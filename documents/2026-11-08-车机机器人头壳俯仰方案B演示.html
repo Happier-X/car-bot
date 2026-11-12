@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>车机机器人 · 头壳俯仰方案 B 演示</title>
+<style>
+  :root{
+    --bg:#08090b; --panel:#101216; --panel2:#15181d; --line:#24282f;
+    --ink:#e9ecef; --dim:#8b929b; --dim2:#5f666f; --accent:#4dd7c4; --accent2:#2bb6a6;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--bg); color:var(--ink); padding:22px 18px 60px;
+    font:15px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px;margin:0 auto;}
+  h1{font-size:20px;margin:0 0 4px;letter-spacing:.5px;}
+  .sub{color:var(--dim);font-size:13px;margin-bottom:26px;}
+  h2{font-size:15px;margin:34px 0 12px;color:var(--accent);letter-spacing:.5px;font-weight:600;}
+  p{margin:0 0 12px;color:#cfd4da;font-size:14px;}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;}
+
+  /* ---------- 舞台 ---------- */
+  .stage{
+    perspective:1000px; display:flex; justify-content:center; align-items:center;
+    padding:26px 0 18px; min-height:300px;
+  }
+  .head{transform-style:preserve-3d;transition:transform .55s cubic-bezier(.34,1.3,.5,1);}
+  .shell{
+    width:196px;height:236px;border-radius:28px;padding:13px;
+    background:linear-gradient(180deg,#1b1f25,#0d0f12);
+    border:1px solid #2b3037;
+    box-shadow:0 26px 60px -18px rgba(0,0,0,.9), inset 0 1px 0 rgba(255,255,255,.05);
+  }
+  .screen{
+    width:100%;height:100%;border-radius:19px;background:#000;
+    display:flex;align-items:center;justify-content:center;gap:24px;
+    overflow:hidden;transform-style:preserve-3d;
+    transition:transform .45s cubic-bezier(.34,1.3,.5,1);
+    box-shadow:inset 0 0 40px rgba(77,215,196,.05);
+  }
+  .eye{
+    width:50px;height:64px;border-radius:25px;
+    background:linear-gradient(180deg,#8bf3e6,#26a99b);
+    box-shadow:0 0 24px rgba(77,215,196,.5), 0 0 4px rgba(255,255,255,.6) inset;
+    position:relative;transition:transform .4s,height .1s,opacity .3s;
+  }
+  .eye i{
+    position:absolute;left:50%;top:52%;width:13px;height:19px;border-radius:6px;
+    background:#04120f;transform:translate(-50%,-50%);transition:transform .38s cubic-bezier(.34,1.3,.5,1);
+  }
+  .eye::after{
+    content:"";position:absolute;left:50%;top:24%;width:6px;height:6px;border-radius:50%;
+    background:rgba(255,255,255,.85);transform:translateX(-50%);filter:blur(1px);
+  }
+  .blink .eye{height:7px;}
+  .look-left .eye i{transform:translate(calc(-50% - 11px),-50%);}
+  .look-right .eye i{transform:translate(calc(-50% + 11px),-50%);}
+  .sleep .eye{height:9px;opacity:.5;}
+
+  /* ---------- 控制 ---------- */
+  .controls{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:6px;}
+  button{
+    font:inherit;font-size:13px;padding:9px 15px;border-radius:10px;cursor:pointer;
+    background:var(--panel2);color:var(--ink);border:1px solid var(--line);
+    transition:.18s; -webkit-tap-highlight-color:transparent;
+  }
+  button:hover{background:#1d2128;border-color:#39404a;}
+  button:active{transform:scale(.96);}
+  button.on{border-color:var(--accent);color:var(--accent);box-shadow:0 0 0 1px rgba(77,215,196,.25);}
+  .readout{
+    text-align:center;color:var(--dim2);font-size:12px;margin-top:14px;
+    font-variant-numeric:tabular-nums;letter-spacing:.4px;
+  }
+
+  /* ---------- 剖面 ---------- */
+  .layers{display:flex;gap:0;margin:8px 0 4px;border-radius:8px;overflow:hidden;height:112px;}
+  .layer{position:relative;display:flex;align-items:flex-end;justify-content:center;padding-bottom:7px;
+    font-size:10px;color:#cfd4da;border-right:1px solid rgba(0,0,0,.55);}
+  .layer:last-child{border-right:none;}
+  .layer span{writing-mode:vertical-rl;transform:rotate(180deg);letter-spacing:1px;}
+  .lg{display:grid;grid-template-columns:1fr 1fr;gap:6px 16px;margin-top:14px;font-size:12.5px;color:#b9bfc7;}
+  .lg b{color:var(--accent);font-weight:600;margin-right:6px;font-variant-numeric:tabular-nums;}
+
+  /* ---------- 帧 ---------- */
+  .frames{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
+  @media(max-width:520px){.frames{grid-template-columns:repeat(2,1fr);}}
+  .frame{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:12px 8px 10px;text-align:center;}
+  .mini{width:74px;height:90px;margin:0 auto 8px;border-radius:16px;background:#000;
+    border:3px solid #1b1f25;display:flex;align-items:center;justify-content:center;gap:8px;}
+  .mini .eye{width:18px;height:24px;border-radius:9px;box-shadow:0 0 8px rgba(77,215,196,.45);}
+  .mini .eye i{width:5px;height:7px;border-radius:3px;}
+  .mini .eye::after{width:2px;height:2px;top:26%;}
+  .mini.blink .eye{height:3px;}
+  .mini.look-left .eye i{transform:translate(calc(-50% - 3px),-50%);}
+  .mini.look-right .eye i{transform:translate(calc(-50% + 3px),-50%);}
+  .mini.nod .eye{height:19px;border-radius:9px 9px 12px 12px;opacity:.92;}
+  .mini.sleep .eye{height:3px;opacity:.45;}
+  .cap{font-size:11.5px;color:var(--dim);}
+  .cap b{display:block;color:var(--ink);font-weight:500;font-size:12.5px;margin-bottom:2px;}
+
+  .note{border-left:2px solid var(--accent);padding-left:13px;color:#aeb4bc;font-size:13.5px;margin:16px 0;}
+  .kbd{display:inline-block;padding:1px 7px;border-radius:5px;background:#1b1f25;border:1px solid var(--line);
+    font-size:11.5px;color:var(--accent);font-family:ui-monospace,Menlo,monospace;}
+  table{width:100%;border-collapse:collapse;font-size:13px;margin-top:6px;}
+  th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);}
+  th{color:var(--dim);font-weight:500;font-size:12px;}
+  td:last-child{color:var(--accent);font-variant-numeric:tabular-nums;text-align:right;}
+
+  @media print{
+    body{padding:0;font-size:14px;}
+    h2{margin:16px 0 8px;}
+    .sub{margin-bottom:10px;}
+    p{margin-bottom:7px;line-height:1.55;}
+    .stage{min-height:180px;padding:8px 0;}
+    .shell{width:150px;height:180px;padding:10px;border-radius:22px;}
+    .screen{border-radius:14px;gap:18px;}
+    .eye{width:38px;height:50px;border-radius:19px;}
+    .eye i{width:10px;height:15px;}
+    .controls,.readout{display:none;}
+    .card{padding:14px;}
+    .layers{height:90px;}
+    .card,.frames,.layers,table{break-inside:avoid;page-break-inside:avoid;}
+    h2{break-after:avoid;page-break-after:avoid;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>头壳俯仰 · 方案 B</h1>
+  <div class="sub">头壳不动，屏幕在壳内做 ±12° 俯仰 —— 交互演示</div>
+
+  <!-- 舞台 -->
+  <div class="stage">
+    <div class="head" id="head">
+      <div class="shell">
+        <div class="screen" id="screen">
+          <div class="eye"><i></i></div>
+          <div class="eye"><i></i></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button onclick="look(-1)">看左</button>
+    <button onclick="look(1)">看右</button>
+    <button onclick="look(0)">回正</button>
+    <button onclick="nod(-1)">抬头</button>
+    <button onclick="nod(1)">低头</button>
+    <button onclick="blinkOnce()">眨眼</button>
+  </div>
+  <div class="readout" id="readout">偏航 0° · 俯仰 0°</div>
+
+  <div class="note">
+    上面这块屏幕是整个头壳的「脸」。按「抬头／低头」时，动的只有壳里的屏幕，外壳纹丝不动——
+    但你看上去就是它在点头。
+  </div>
+
+  <!-- 剖面 -->
+  <h2>头壳内部分层（从前到后）</h2>
+  <div class="card">
+    <div class="layers">
+      <div class="layer" style="flex:0 0 8%;background:#1a2b34;"><span>屏</span></div>
+      <div class="layer" style="flex:0 0 10%;background:#17303a;"><span>支架</span></div>
+      <div class="layer" style="flex:0 0 8%;background:#0e1418;"><span>间隙</span></div>
+      <div class="layer" style="flex:0 0 40%;background:#1c3540;"><span>舵机</span></div>
+      <div class="layer" style="flex:0 0 13%;background:#14232b;"><span>主板</span></div>
+      <div class="layer" style="flex:0 0 21%;background:#111a20;"><span>后盖</span></div>
+    </div>
+
+    <div class="lg">
+      <div><b>0.8</b>屏幕（含 FPC 出线）</div>
+      <div><b>1.5</b>屏支架（3D 打印）</div>
+      <div><b>1.5</b>转动间隙</div>
+      <div><b>9.0</b>微型舵机（横躺）</div>
+      <div><b>1.6</b>驱动/转接板</div>
+      <div><b>3.0</b>后盖 + 走线</div>
+    </div>
+    <div class="readout" style="text-align:left;margin-top:14px;color:var(--dim)">
+      合计约 <span style="color:var(--accent)">17.4 mm</span>，头壳总厚 25 mm，余量 <span style="color:var(--accent)">7.6 mm</span>
+    </div>
+  </div>
+
+  <h2>舵机为什么选这么小的</h2>
+  <div class="card">
+    <table>
+      <tr><th>项目</th><th>数值</th></tr>
+      <tr><td>屏幕 + 支架重量</td><td>约 15 g</td></tr>
+      <tr><td>重心到轴距离</td><td>约 20 mm</td></tr>
+      <tr><td>所需扭矩</td><td>0.03 kg·cm</td></tr>
+      <tr><td>3.7g 舵机扭矩</td><td>0.6–0.8 kg·cm</td></tr>
+      <tr><td>余量</td><td>20 倍以上</td></tr>
+    </table>
+    <p style="margin-top:14px;color:#9aa1a9;font-size:13px;">
+      扭矩完全不是问题，所以选舵机只看两个指标：<b style="color:var(--ink)">厚度</b>和<b style="color:var(--ink)">噪音</b>。
+      3.7–4.3 g 数字微舵机（银燕 ES9051、蓝箭 3.7g 一类）厚度 8–9 mm，正好塞进屏幕后面。
+    </p>
+  </div>
+
+  <h2>关键状态</h2>
+  <div class="frames">
+    <div class="frame"><div class="mini"><div class="eye"><i></i></div><div class="eye"><i></i></div></div>
+      <div class="cap"><b>待机</b>眼睛半睁，缓慢游移</div></div>
+    <div class="frame"><div class="mini look-left"><div class="eye"><i></i></div><div class="eye"><i></i></div></div>
+      <div class="cap"><b>看左</b>偏航 −18°，瞳孔偏移</div></div>
+    <div class="frame"><div class="mini look-right"><div class="eye"><i></i></div><div class="eye"><i></i></div></div>
+      <div class="cap"><b>看右</b>偏航 +18°，瞳孔偏移</div></div>
+    <div class="frame"><div class="mini nod"><div class="eye"><i></i></div><div class="eye"><i></i></div></div>
+      <div class="cap"><b>低头</b>屏幕内倾 +12°，像在看你</div></div>
+    <div class="frame"><div class="mini blink"><div class="eye"><i></i></div><div class="eye"><i></i></div></div>
+      <div class="cap"><b>眨眼</b>120 ms，随机间隔</div></div>
+    <div class="frame"><div class="mini sleep"><div class="eye"><i></i></div><div class="eye"><i></i></div></div>
+      <div class="cap"><b>休眠</b>熄火后闭眼，功耗最低</div></div>
+  </div>
+
+  <h2>三条机械约束</h2>
+  <p><b style="color:var(--ink)">1. 铰链要有摩擦。</b>屏幕只有 15 g，断电后靠尼龙垫片的摩擦力就能停在任意角度，舵机不需要一直通电找位置——这是彻底消除嗡嗡声的关键。</p>
+  <p><b style="color:var(--ink)">2. FPC 留 S 形余量。</b>排线从铰链一侧引出，转动 ±12° 时预留 10 mm 弯曲余量，弯曲半径不小于 3 mm。排线是最脆的零件，别让它当转轴。</p>
+  <p><b style="color:var(--ink)">3. 机械限位 ±15°。</b>比软件限位多留 3°，让舵机先撞到结构而不是让排线先被拉断。</p>
+
+  <div class="sub" style="margin-top:34px;text-align:center;color:var(--dim2);">
+    偏航仍由底座里的 MG90S 驱动 · 俯仰只动屏幕 · 总高约 110 mm
+  </div>
+
+</div>
+
+<script>
+  var yaw = 0, pitch = 0;
+  var head = document.getElementById('head');
+  var screen = document.getElementById('screen');
+  var readout = document.getElementById('readout');
+
+  function render(){
+    head.style.transform = 'rotateY(' + yaw + 'deg)';
+    screen.style.transform = 'rotateX(' + pitch + 'deg)';
+    readout.textContent = '偏航 ' + yaw + '° · 俯仰 ' + pitch + '°';
+  }
+
+  function look(dir){
+    yaw = dir * 18;
+    screen.classList.remove('look-left','look-right');
+    if(dir < 0) screen.classList.add('look-left');
+    if(dir > 0) screen.classList.add('look-right');
+    render();
+  }
+
+  function nod(dir){
+    pitch = dir * 12;
+    render();
+    setTimeout(function(){ pitch = 0; render(); }, 700);
+  }
+
+  function blinkOnce(){
+    screen.classList.add('blink');
+    setTimeout(function(){ screen.classList.remove('blink'); }, 130);
+  }
+
+  // 自动眨眼
+  setInterval(function(){
+    if(Math.random() > 0.45) blinkOnce();
+  }, 3400);
+
+  render();
+</script>
+</body>
+</html>

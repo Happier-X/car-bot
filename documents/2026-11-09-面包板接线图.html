@@ -1,0 +1,199 @@
+<!doctype html><meta charset="utf-8">
+<title>车载机器人 · 面包板接线图</title>
+<style>
+ body{margin:0;background:#f7f9fb;color:#1f2a33;font-family:system-ui,-apple-system,"Microsoft YaHei",sans-serif;line-height:1.7}
+ .wrap{max-width:980px;margin:0 auto;padding:36px 28px 80px}
+ h1{font-size:24px;margin:0 0 6px;letter-spacing:.5px}
+ .sub{color:#6b7d8c;font-size:13px;margin-bottom:34px}
+ h2{font-size:17px;margin:40px 0 12px;padding-left:10px;border-left:4px solid #3d7fb5}
+ h3{font-size:14.5px;margin:24px 0 8px;color:#2c3e4c}
+ p{font-size:14px;margin:8px 0}
+ table{border-collapse:collapse;width:100%;font-size:13.5px;margin:12px 0 6px;background:#fff}
+ th,td{border:1px solid #dde5ec;padding:7px 11px;text-align:left;vertical-align:top}
+ th{background:#eaf1f8;font-weight:600;color:#2c3e4d}
+ tr:nth-child(even) td{background:#fbfcfe}
+ .card{background:#fff;border:1px solid #e2e9f0;border-radius:10px;padding:16px 20px;margin:14px 0}
+ .k{color:#b04a2f;font-weight:600}
+ .g{color:#2f7a4f;font-weight:600}
+ .warn{background:#fdf6ec;border:1px solid #ecd9b5;border-radius:10px;padding:6px 20px;margin:18px 0}
+ .warn b{color:#9a6a1c}
+ .warn p{font-size:13.8px}
+ svg{display:block;margin:10px auto 0;max-width:760px}
+ code{background:#eef3f8;padding:1px 6px;border-radius:4px;font-size:12.5px}
+ ol,ul{font-size:14px;margin:8px 0;padding-left:22px}
+ li{margin:6px 0}
+</style>
+<div class="wrap">
+<h1>面包板接线图</h1>
+<div class="sub">ESP32-S3 N16R8 · 2.06" AMOLED · 双麦 · 9g 舵机 ×2 —— 第一轮验证用</div>
+
+<h2>一、先看电源分几层</h2>
+<p>一共三根轨：<span class="k">5V</span>、<span class="g">3.3V</span>、GND。5V 从充电器来，直接喂舵机和功放；3.3V 由开发板产生，喂所有数字器件。</p>
+
+<svg viewBox="0 0 760 300" width="100%">
+  <style>
+    .bx{fill:#eef4fa;stroke:#9dbfdc;stroke-width:1.2}
+    .bx2{fill:#f3f0e6;stroke:#c9b787;stroke-width:1.2}
+    .t{font:13px system-ui,sans-serif;fill:#1f2a33}
+    .tt{font:12px system-ui,sans-serif;fill:#5a6b79}
+    .r5{stroke:#c0503f;stroke-width:2.4;fill:none}
+    .r3{stroke:#3d7fb5;stroke-width:2.4;fill:none}
+  </style>
+  <rect x="20" y="120" width="120" height="52" rx="6" class="bx"/>
+  <text x="80" y="142" text-anchor="middle" class="t">USB 充电器</text>
+  <text x="80" y="159" text-anchor="middle" class="tt">5V / 3A</text>
+  <path class="r5" d="M140 146 H210"/>
+  <circle cx="210" cy="146" r="4" fill="#c0503f"/>
+  <text x="216" y="140" class="tt">5V 轨</text>
+  <path class="r5" d="M210 146 V57 H300"/>
+  <path class="r5" d="M210 146 V119 H300"/>
+  <path class="r5" d="M210 146 V181 H300"/>
+  <rect x="300" y="34" width="150" height="46" rx="6" class="bx"/>
+  <text x="375" y="54" text-anchor="middle" class="t">ESP32-S3 开发板</text>
+  <text x="375" y="70" text-anchor="middle" class="tt">5V / VIN 进</text>
+  <rect x="300" y="96" width="150" height="46" rx="6" class="bx2"/>
+  <text x="375" y="116" text-anchor="middle" class="t">舵机 ×2</text>
+  <text x="375" y="132" text-anchor="middle" class="tt">红→5V　棕→GND</text>
+  <rect x="300" y="158" width="150" height="46" rx="6" class="bx2"/>
+  <text x="375" y="178" text-anchor="middle" class="t">MAX98357A</text>
+  <text x="375" y="194" text-anchor="middle" class="tt">VIN→5V</text>
+  <rect x="300" y="220" width="150" height="60" rx="6" class="bx"/>
+  <text x="375" y="244" text-anchor="middle" class="t">开发板 3V3 输出</text>
+  <text x="375" y="262" text-anchor="middle" class="tt">→ 3.3V 轨</text>
+  <path class="r3" d="M450 250 H520"/>
+  <circle cx="520" cy="250" r="4" fill="#3d7fb5"/>
+  <path class="r3" d="M520 250 V70"/>
+  <path class="r3" d="M520 96 H590"/>
+  <path class="r3" d="M520 146 H590"/>
+  <path class="r3" d="M520 196 H590"/>
+  <path class="r3" d="M520 246 H590"/>
+  <rect x="590" y="76" width="150" height="40" rx="6" class="bx"/>
+  <text x="665" y="101" text-anchor="middle" class="t">屏幕转接板</text>
+  <rect x="590" y="126" width="150" height="40" rx="6" class="bx"/>
+  <text x="665" y="151" text-anchor="middle" class="t">INMP441 ×2</text>
+  <rect x="590" y="176" width="150" height="40" rx="6" class="bx"/>
+  <text x="665" y="201" text-anchor="middle" class="t">QMI8658</text>
+  <rect x="590" y="226" width="150" height="40" rx="6" class="bx"/>
+  <text x="665" y="251" text-anchor="middle" class="t">SHT30</text>
+</svg>
+<div class="warn">
+<b>面包板的电源轨中间是断开的。</b>板子如果超过 400 孔，左右两段的红蓝轨互相不通——必须用两根短线把左右两边各跳一下。否则插在右边的模块没电，现象还特别迷惑：亮一半、不亮一半。
+</div>
+
+<h2>二、逐模块接线</h2>
+
+<h3>1. ESP32-S3 开发板</h3>
+<table><tr><th>开发板引脚</th><th>接到</th><th>说明</th></tr>
+<tr><td>5V（或 VIN）</td><td>5V 轨</td><td>供电入口</td></tr>
+<tr><td>GND</td><td>GND 轨</td><td>至少一根，建议两根</td></tr>
+<tr><td>3V3</td><td>3.3V 轨</td><td><b>所有数字器件的电源都从这根来</b></td></tr>
+</table>
+
+<h3>2. 屏幕转接板（14 个脚，一字排开）</h3>
+<table><tr><th>转接板丝印</th><th>接到</th><th>说明</th></tr>
+<tr><td>GND</td><td>GND 轨</td><td></td></tr>
+<tr><td>3V3</td><td>3.3V 轨</td><td><b>不是 5V</b>，接错直接烧屏</td></tr>
+<tr><td>CLK</td><td>GPIO 12</td><td>QSPI 时钟</td></tr>
+<tr><td>SI0</td><td>GPIO 11</td><td>数据 0</td></tr>
+<tr><td>SI1</td><td>GPIO 10</td><td>数据 1</td></tr>
+<tr><td>SI2</td><td>GPIO 9</td><td>数据 2</td></tr>
+<tr><td>SI3</td><td>GPIO 8</td><td>数据 3</td></tr>
+<tr><td>CS</td><td>GPIO 40</td><td>片选</td></tr>
+<tr><td>RST</td><td>GPIO 41</td><td>屏幕复位</td></tr>
+<tr><td>TE</td><td>GPIO 42</td><td>刷新同步，第一轮先不接也行</td></tr>
+<tr><td>SCL</td><td>GPIO 14</td><td>触摸 I²C</td></tr>
+<tr><td>SDA</td><td>GPIO 13</td><td>触摸 I²C</td></tr>
+<tr><td>INT</td><td>GPIO 21</td><td>触摸中断</td></tr>
+<tr><td>RST（第二个）</td><td>GPIO 47</td><td>触摸复位，<b>不是屏幕复位</b></td></tr>
+</table>
+
+<h3>3. MAX98357A 功放模块</h3>
+<table><tr><th>模块引脚</th><th>接到</th><th>说明</th></tr>
+<tr><td>VIN</td><td>5V 轨</td><td>功放要 5V 才有输出功率</td></tr>
+<tr><td>GND</td><td>GND 轨</td><td></td></tr>
+<tr><td>LRC</td><td>GPIO 15</td><td>左右声道时钟</td></tr>
+<tr><td>BCLK</td><td>GPIO 7</td><td>位时钟</td></tr>
+<tr><td>DIN</td><td>GPIO 16</td><td>音频数据</td></tr>
+<tr><td>SD</td><td>GPIO 2</td><td>关断脚，拉低即静音。第一轮也可直接接 3.3V 常开</td></tr>
+<tr><td>GAIN</td><td>悬空</td><td>板上有出厂电阻，先不用管</td></tr>
+<tr><td>− / + 绿色端子</td><td>喇叭两根线</td><td>剪掉 2.0 插头、剥 5mm 线皮、拧进端子</td></tr>
+</table>
+
+<h3>4. INMP441 麦克风 ×2</h3>
+<table><tr><th>模块引脚</th><th>左耳</th><th>右耳</th></tr>
+<tr><td>VDD</td><td>3.3V 轨</td><td>3.3V 轨</td></tr>
+<tr><td>GND</td><td>GND 轨</td><td>GND 轨</td></tr>
+<tr><td>SCK</td><td>GPIO 4</td><td>GPIO 4（同一根）</td></tr>
+<tr><td>WS</td><td>GPIO 5</td><td>GPIO 5（同一根）</td></tr>
+<tr><td>SD</td><td>GPIO 6</td><td>GPIO 6（同一根）</td></tr>
+<tr><td>L/R</td><td><b>GND</b></td><td><b>3.3V</b></td></tr>
+</table>
+<p>两只共用一根数据线，靠 L/R 一高一低分时输出——这是 INMP441 的常规用法，不是接错。L/R 要是接成一样，读到的是同一路信号，声源定位直接失效。</p>
+
+<h3>5. QMI8658 六轴 + SHT30 温湿度</h3>
+<table><tr><th>模块引脚</th><th>QMI8658</th><th>SHT30</th></tr>
+<tr><td>VCC</td><td>3.3V 轨</td><td>3.3V 轨</td></tr>
+<tr><td>GND</td><td>GND 轨</td><td>GND 轨</td></tr>
+<tr><td>SDA</td><td>GPIO 38</td><td>GPIO 38（同一根）</td></tr>
+<tr><td>SCL</td><td>GPIO 39</td><td>GPIO 39（同一根）</td></tr>
+</table>
+<p>两个器件挂同一条 I²C 总线没问题，地址不冲突：QMI8658 默认 <code>0x6A</code>，SHT30 是 <code>0x44</code>。总线需要 4.7kΩ 上拉到 3.3V，很多模块自带，先看模块上有没有。</p>
+
+<h3>6. 舵机 ×2</h3>
+<table><tr><th>线色</th><th>接到</th><th>说明</th></tr>
+<tr><td>棕 / 黑</td><td>GND 轨</td><td></td></tr>
+<tr><td>红</td><td>5V 轨</td><td></td></tr>
+<tr><td>橙 / 黄</td><td>GPIO 17（偏航）<br>GPIO 18（俯仰）</td><td>两颗各一根信号线</td></tr>
+</table>
+
+<h2>三、上电顺序</h2>
+<div class="card">
+<ol>
+<li><b>先什么都不接。</b>只把开发板插 USB，确认电脑能认到串口、能烧一个点灯程序。</li>
+<li><b>量电压。</b>万用表量开发板 5V 脚和 3V3 脚对 GND，确认 5.0V 和 3.3V。</li>
+<li><b>接屏幕。</b>只接屏，其它全不接。先把时钟压到 10MHz 点亮纯色。</li>
+<li><b>接麦克风。</b>串口打印 I²S 原始数据，拍手看波形有没有跳。</li>
+<li><b>接舵机。</b>先接一颗，慢慢转；确认方向对了再接第二颗。</li>
+<li><b>最后接功放。</b>放 1kHz 正弦，确认有声。</li>
+</ol>
+<p>每加一个模块就烧一次程序验证，不要一次全接上再找问题——出了故障你不知道是哪一根线。</p>
+</div>
+
+<h2>四、几个一定会踩的坑</h2>
+<div class="warn">
+<p><b>1. QSPI 在面包板上跑不快。</b>杜邦线加面包板的寄生电容会把高速信号糊掉。第一轮把时钟压到 <b>10–20MHz</b>，能点亮就算成功，别指望流畅动画。这不是代码写错了。</p>
+<p><b>2. 舵机别从开发板 5V 脚取电。</b>开发板的 5V 是 USB 口直接过来的，中间只有细铜箔和连接器。两颗 9g 同时动，瞬间电流能把电压拉垮，表现为主控复位。面包板上先只测一颗；两颗一起跑时，充电器直接接到面包板 5V 轨，开发板也从这条轨取电。</p>
+<p><b>3. 触摸的 RST 和屏幕的 RST 不是一回事。</b>转接板最后一脚也叫 RST，那是触摸芯片复位，接 GPIO 47。屏幕自己的复位是前一个 RST，接 GPIO 41。接反了屏幕点不亮。</p>
+<p><b>4. 有些开发板的 GPIO38 接了板载 RGB 灯。</b>我们拿 38/39 做 I²C，那个灯会乱闪。无害，别以为是接错。</p>
+<p><b>5. 转接板上标的是 3V3，不是 5V。</b>接 5V 会烧屏，这是最容易一次毁掉最贵零件的错误。双手上电前先核对这一根。</p>
+</div>
+
+<h2>五、完整引脚表</h2>
+<table><tr><th>用途</th><th>信号</th><th>GPIO</th><th>接哪</th></tr>
+<tr><td>麦克风</td><td>I2S BCLK</td><td>4</td><td>两只 SCK 并联</td></tr>
+<tr><td></td><td>I2S WS</td><td>5</td><td>两只 WS 并联</td></tr>
+<tr><td></td><td>I2S 数据</td><td>6</td><td>两只 SD 并联（靠 L/R 分时）</td></tr>
+<tr><td>功放</td><td>I2S BCLK</td><td>7</td><td>MAX98357A BCLK</td></tr>
+<tr><td></td><td>I2S LRC</td><td>15</td><td>MAX98357A LRC</td></tr>
+<tr><td></td><td>I2S DIN</td><td>16</td><td>MAX98357A DIN</td></tr>
+<tr><td></td><td>静音</td><td>2</td><td>MAX98357A SD</td></tr>
+<tr><td>屏幕</td><td>QSPI CLK</td><td>12</td><td>转接板 CLK</td></tr>
+<tr><td></td><td>QSPI SI0</td><td>11</td><td>转接板 SI0</td></tr>
+<tr><td></td><td>QSPI SI1</td><td>10</td><td>转接板 SI1</td></tr>
+<tr><td></td><td>QSPI SI2</td><td>9</td><td>转接板 SI2</td></tr>
+<tr><td></td><td>QSPI SI3</td><td>8</td><td>转接板 SI3</td></tr>
+<tr><td></td><td>CS</td><td>40</td><td>转接板 CS</td></tr>
+<tr><td></td><td>RST</td><td>41</td><td>转接板 RST</td></tr>
+<tr><td></td><td>TE</td><td>42</td><td>转接板 TE（可先不接）</td></tr>
+<tr><td>触摸</td><td>I2C SCL</td><td>14</td><td>转接板 SCL</td></tr>
+<tr><td></td><td>I2C SDA</td><td>13</td><td>转接板 SDA</td></tr>
+<tr><td></td><td>INT</td><td>21</td><td>转接板 INT</td></tr>
+<tr><td></td><td>RST</td><td>47</td><td>转接板 RST</td></tr>
+<tr><td>舵机</td><td>偏航 PWM</td><td>17</td><td>偏航舵机信号线</td></tr>
+<tr><td></td><td>俯仰 PWM</td><td>18</td><td>俯仰舵机信号线</td></tr>
+<tr><td>传感器</td><td>I2C0 SDA</td><td>38</td><td>QMI8658 + SHT30 并联</td></tr>
+<tr><td></td><td>I2C0 SCL</td><td>39</td><td>QMI8658 + SHT30 并联</td></tr>
+<tr><td>电源</td><td>VBUS 采样</td><td>1</td><td>20k/10k 分压（后面再接）</td></tr>
+</table>
+<p style="color:#6b7d8c;font-size:12.5px;margin-top:10px">GPIO 0 / 3 / 45 / 46 是启动 strapping 脚，19 / 20 是原生 USB，26–37 被 Flash 与 PSRAM 占用，都不能用。</p>
+</div>

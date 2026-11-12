@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>车机机器人 · 头壳 3D 结构示意</title>
+<style>
+  :root{
+    --bg:#07080a; --ink:#e9ecef; --dim:#8b929b; --dim2:#5f666f;
+    --accent:#4dd7c4; --line:#1e2228;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:radial-gradient(ellipse at 50% 20%,#111519 0%,#07080a 62%);
+    color:var(--ink); padding:20px 16px 54px;
+    font:15px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:780px;margin:0 auto;}
+  h1{font-size:19px;margin:0 0 4px;letter-spacing:.5px;}
+  .sub{color:var(--dim);font-size:13px;margin-bottom:4px;}
+  .hint{color:var(--dim2);font-size:12px;margin-bottom:10px;}
+
+  /* ---------- 3D ---------- */
+  .scene{
+    height:430px; perspective:1500px; perspective-origin:50% 45%;
+    display:flex;align-items:center;justify-content:center;
+    touch-action:none; cursor:grab; user-select:none;
+  }
+  .scene:active{cursor:grabbing;}
+  .world{position:relative;width:0;height:0;transform-style:preserve-3d; will-change:transform;}
+  .layer{position:absolute; transform-style:preserve-3d; left:0; top:0;}
+  .face{
+    position:absolute; left:50%; top:50%;
+    border:1px solid rgba(255,255,255,.12);
+    backface-visibility:visible;
+  }
+  .f-front{ } .f-back{filter:brightness(.55);}
+  .f-left{filter:brightness(.72);} .f-right{filter:brightness(.88);}
+  .f-top{filter:brightness(1.22);} .f-bottom{filter:brightness(.45);}
+
+  .tag{
+    position:absolute; left:50%; top:50%;
+    transform:translate(-50%,-50%);
+    font-size:11px; color:#dfe5ea; white-space:nowrap;
+    text-shadow:0 1px 4px #000,0 0 12px #000;
+    pointer-events:none; letter-spacing:.5px;
+  }
+
+  /* ---------- 控制 ---------- */
+  .controls{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:2px;}
+  button{
+    font:inherit;font-size:13px;padding:9px 17px;border-radius:10px;cursor:pointer;
+    background:#12151a;color:var(--ink);border:1px solid #232830;transition:.18s;
+    -webkit-tap-highlight-color:transparent;
+  }
+  button:hover{background:#181c22;border-color:#39404a;}
+  button:active{transform:scale(.97);}
+  button.on{border-color:var(--accent);color:var(--accent);}
+
+  /* ---------- 图例 ---------- */
+  .legend{margin-top:26px;border-top:1px solid var(--line);padding-top:16px;}
+  .row{display:flex;align-items:center;gap:11px;padding:8px 0;border-bottom:1px solid #14171b;font-size:13.5px;}
+  .sw{width:13px;height:13px;border-radius:3px;flex:0 0 13px;box-shadow:0 0 0 1px rgba(255,255,255,.14) inset;}
+  .row .nm{flex:1;color:#cfd4da;}
+  .row .th{color:var(--accent);font-variant-numeric:tabular-nums;font-size:13px;}
+  .row .zeta{color:var(--dim2);font-size:11.5px;font-variant-numeric:tabular-nums;}
+
+  .note{margin-top:22px;border-left:2px solid var(--accent);padding-left:13px;color:#aeb4bc;font-size:13.5px;}
+  .foot{margin-top:26px;text-align:center;color:var(--dim2);font-size:12px;}
+
+  @media(max-width:520px){
+    .scene{height:340px;}
+    h1{font-size:17px;}
+  }
+  @media print{
+    body{padding:0;background:#07080a;}
+    .scene{height:400px;}
+    .controls,.hint{display:none;}
+    .legend,.note{break-inside:avoid;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>头壳 3D 结构示意</h1>
+  <div class="sub">屏幕在壳内做俯仰 · 其余结构固定</div>
+  <div class="hint">按住拖动可以旋转查看 · 点「组装」看它合起来的样子</div>
+
+  <div class="scene" id="scene">
+    <div class="world" id="world"></div>
+  </div>
+
+  <div class="controls">
+    <button id="btnExplode" class="on" onclick="toggle()">组装</button>
+    <button onclick="resetView()">复位视角</button>
+  </div>
+
+  <div class="legend" id="legend"></div>
+
+  <div class="note">
+    屏幕、支架、舵机是三层连在一起整体俯仰的；转接板和后盖固定在壳上不动。
+    舵机轴和铰链同轴，所以转动时屏幕绕自身中心的水平轴倾转，不会前后平移。
+  </div>
+
+  <div class="foot">头壳 55 × 65 × 25 mm · 层叠总厚 18.6 mm · 装配余量 6.4 mm</div>
+</div>
+
+<script>
+  var MM = 2.6;                 // 1mm = 2.6px
+  var EXPLODE_GAP = 22 * MM;    // 爆炸时每层额外间距
+
+  // 从前到后。z 是装配状态下的中心深度（mm）
+  var LAYERS = [
+    { n:'屏幕',      w:34.8, h:43.1, d:0.8, z:0.4,  c:'#2fb8a8' },
+    { n:'屏支架',    w:38,   h:46,   d:1.5, z:1.75, c:'#3d7192' },
+    { n:'微型舵机',  w:20,   h:16,   d:9,   z:8.5,  c:'#c0864d' },
+    { n:'转接/驱动板', w:44, h:52,   d:1.6, z:14.4, c:'#2f6350' },
+    { n:'后盖',      w:55,   h:65,   d:3,   z:17.1, c:'#566270' }
+  ];
+
+  var world = document.getElementById('world');
+  var exploded = true;
+  var els = [];
+
+  function makeBox(L, idx){
+    var w = L.w*MM, h = L.h*MM, d = Math.max(L.d*MM, 1.4);
+    var box = document.createElement('div');
+    box.className = 'layer';
+    var defs = [
+      ['f-front',  w, h, 'translateZ(' + (d/2) + 'px)'],
+      ['f-back',   w, h, 'rotateY(180deg) translateZ(' + (d/2) + 'px)'],
+      ['f-left',   d, h, 'rotateY(-90deg) translateZ(' + (w/2) + 'px)'],
+      ['f-right',  d, h, 'rotateY(90deg) translateZ(' + (w/2) + 'px)'],
+      ['f-top',    w, d, 'rotateX(90deg) translateZ(' + (h/2) + 'px)'],
+      ['f-bottom', w, d, 'rotateX(-90deg) translateZ(' + (h/2) + 'px)']
+    ];
+    defs.forEach(function(f){
+      var el = document.createElement('div');
+      el.className = 'face ' + f[0];
+      el.style.width = f[1] + 'px';
+      el.style.height = f[2] + 'px';
+      el.style.marginLeft = (-f[1]/2) + 'px';
+      el.style.marginTop = (-f[2]/2) + 'px';
+      el.style.transform = f[3];
+      el.style.background = L.c;
+      box.appendChild(el);
+    });
+    // 标签：只给较大的层挂
+    if (L.w > 18) {
+      var t = document.createElement('div');
+      t.className = 'tag';
+      t.textContent = L.n;
+      t.style.transform = 'translate(-50%,-50%) translateZ(' + (d/2 + 0.6) + 'px)';
+      box.appendChild(t);
+    }
+    return { box: box, idx: idx, z: L.z, d: d, L: L };
+  }
+
+  LAYERS.forEach(function(L, i){
+    var o = makeBox(L, i);
+    world.appendChild(o.box);
+    els.push(o);
+  });
+
+  function layout(){
+    els.forEach(function(o){
+      var z = o.z * MM + (exploded ? o.idx * EXPLODE_GAP : 0);
+      o.box.style.transform = 'translateZ(' + z + 'px)';
+    });
+  }
+
+  // 让整体居中：抵消层叠方向的偏移
+  function centerWorld(){
+    var zs = els.map(function(o){ return o.z*MM + (exploded ? o.idx*EXPLODE_GAP : 0); });
+    var mid = (Math.min.apply(null,zs) + Math.max.apply(null,zs)) / 2;
+    world.dataset.mid = mid;
+    applyRotation();
+  }
+
+  var rotX = -22, rotY = -38, zoom = 1;
+
+  function applyRotation(){
+    var mid = parseFloat(world.dataset.mid || 0);
+    world.style.transform =
+      'translateZ(' + (-mid) + 'px) scale(' + zoom + ') rotateX(' + rotX + 'deg) rotateY(' + rotY + 'deg)';
+  }
+
+  function toggle(){
+    exploded = !exploded;
+    var b = document.getElementById('btnExplode');
+    b.textContent = exploded ? '组装' : '拆开';
+    b.classList.toggle('on', exploded);
+    layout(); centerWorld();
+  }
+
+  function resetView(){ rotX = -22; rotY = -38; zoom = 1; applyRotation(); }
+
+  // 拖动旋转
+  var drag = false, lx = 0, ly = 0;
+  var scene = document.getElementById('scene');
+  scene.addEventListener('pointerdown', function(e){
+    drag = true; lx = e.clientX; ly = e.clientY; scene.setPointerCapture(e.pointerId);
+  });
+  scene.addEventListener('pointermove', function(e){
+    if(!drag) return;
+    rotY += (e.clientX - lx) * 0.45;
+    rotX -= (e.clientY - ly) * 0.35;
+    rotX = Math.max(-85, Math.min(85, rotX));
+    lx = e.clientX; ly = e.clientY;
+    applyRotation();
+  });
+  scene.addEventListener('pointerup', function(){ drag = false; });
+  scene.addEventListener('pointercancel', function(){ drag = false; });
+  scene.addEventListener('wheel', function(e){
+    e.preventDefault();
+    zoom = Math.max(0.45, Math.min(1.9, zoom - e.deltaY * 0.0011));
+    applyRotation();
+  }, {passive:false});
+
+  // 图例
+  var lg = document.getElementById('legend');
+  var total = 0;
+  LAYERS.forEach(function(L, i){
+    if (i > 0) total += L.z - LAYERS[i-1].z - (LAYERS[i-1].d + L.d)/2; // 层间间隙
+    total += 0;
+  });
+  var zFront = LAYERS[0].z - LAYERS[0].d/2;
+  LAYERS.forEach(function(L){
+    var r = document.createElement('div');
+    r.className = 'row';
+    r.innerHTML =
+      '<span class="sw" style="background:' + L.c + '"></span>' +
+      '<span class="nm">' + L.n + '</span>' +
+      '<span class="zeta">' + L.w + ' × ' + L.h + ' mm</span>' +
+      '<span class="th">' + L.d.toFixed(1) + ' mm</span>';
+    lg.appendChild(r);
+  });
+
+  layout(); centerWorld();
+</script>
+</body>
+</html>
