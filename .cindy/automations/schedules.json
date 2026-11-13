@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "schedules": [
+    {
+      "id": "teammate-memory-review",
+      "name": "car-bot · 整理记忆",
+      "prompt": "Look back at car-bot's conversations from the last day (teammate id bot_1794136263707_mctuz9) and keep what is worth remembering in this project's memory and skills. If nothing new is worth keeping, finish quietly.",
+      "cronExpr": "30 3 * * *",
+      "timezone": "Asia/Shanghai",
+      "recurring": true,
+      "persistentSession": true,
+      "silentWhenIdle": true,
+      "agentKind": "claude-code",
+      "model": "group/smart-split",
+      "providerId": "magpie-c91d03d5",
+      "effort": "medium",
+      "fastMode": false
+    }
+  ]
+}

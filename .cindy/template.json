@@ -1,7 +1,7 @@
 {
-  "version": 3,
+  "version": 4,
   "files": {
-    "AGENTS.md": "746bbe5f653f292ae8b1b0d9b466bc025181ccc9f87aedaeebe6d35d9dfcf56c",
-    ".agents/skills/hand-off/SKILL.md": "678129747bfe11868a47e523b01bd9a928a7e0399ecec74748c0a32a9fe2182a"
+    "AGENTS.md": "3f9da773aa883c3ffbdc9b1ffd3e62bc178a83cd70520802a88b057a58090054",
+    ".agents/skills/hand-off/SKILL.md": "fdc65911164554e18f4e535a7b7dc73ab41ea0d1ef8953555ee7fcff6ef8ee14"
   }
 }
