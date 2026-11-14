@@ -1,0 +1,76 @@
+{
+  "candidate": "LANDSCAPE-E",
+  "build_exit_code": 0,
+  "hardware_verified": false,
+  "serial_accessed_by_this_task": false,
+  "flashed_by_this_task": false,
+  "project": "C:\\esp\\screen-test-native-landscape-E",
+  "native_geometry": [
+    410,
+    502
+  ],
+  "logical_geometry": [
+    502,
+    410
+  ],
+  "gap": [
+    22,
+    0
+  ],
+  "swap_xy": false,
+  "software_transpose": true,
+  "orient": 0,
+  "mirror_logical_x": 0,
+  "band_rows": 16,
+  "unused_data4_to_7": [
+    -1,
+    -1,
+    -1,
+    -1
+  ],
+  "flash_settings": {
+    "flash_mode": "dio",
+    "flash_size": "16MB",
+    "flash_freq": "80m"
+  },
+  "files": [
+    {
+      "offset": "0x0",
+      "file": "firmware\\bootloader.bin",
+      "bytes": 22560,
+      "sha256": "f38bb86353a78ce0fe2035c7bfe88d9dab7cb8850c0d2cb0110674a383d50b04"
+    },
+    {
+      "offset": "0x8000",
+      "file": "firmware\\partition-table.bin",
+      "bytes": 3072,
+      "sha256": "7f00b6c042a89b15b0cac534f82ed988caf29278ff5700b0c511eb1b5bb7c820"
+    },
+    {
+      "offset": "0x10000",
+      "file": "firmware\\screen-test.bin",
+      "bytes": 240032,
+      "sha256": "f4b4191a76bed78b2e7e735bfd4a2d3a80a4f8e1f0a98329ac1e643b8ab32db1"
+    }
+  ],
+  "comparison": {
+    "bootloader/bootloader.bin": {
+      "A": "fc486cff329490c2ec7faf8a60cbd0a759c4ae68ac117112a2b5527e71ed4078",
+      "D": "f6a1d54ee8311082d4183e0b57c5b692545073ede1d22ab6141739a798300119",
+      "E": "f38bb86353a78ce0fe2035c7bfe88d9dab7cb8850c0d2cb0110674a383d50b04",
+      "E_equals_D": false
+    },
+    "partition_table/partition-table.bin": {
+      "A": "7f00b6c042a89b15b0cac534f82ed988caf29278ff5700b0c511eb1b5bb7c820",
+      "D": "7f00b6c042a89b15b0cac534f82ed988caf29278ff5700b0c511eb1b5bb7c820",
+      "E": "7f00b6c042a89b15b0cac534f82ed988caf29278ff5700b0c511eb1b5bb7c820",
+      "E_equals_D": true
+    },
+    "screen-test.bin": {
+      "A": "a8fbf2430d42200313329425f910aea1a8813428fc29893d0d435158ee03cfac",
+      "D": "c683cee3eccf0bef8409a6fbd36b95c5d83635c8d4c82bb4d529374c8b990115",
+      "E": "f4b4191a76bed78b2e7e735bfd4a2d3a80a4f8e1f0a98329ac1e643b8ab32db1",
+      "E_equals_D": false
+    }
+  }
+}

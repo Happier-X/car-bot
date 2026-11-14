@@ -1,0 +1,81 @@
+{
+  "candidate": "ORIENT-F",
+  "build_exit_code": 0,
+  "hardware_verified": true,
+  "serial_accessed_by_this_task": false,
+  "flashed_by_this_task": false,
+  "project": "C:\\esp\\screen-test-native-orient-F",
+  "native_geometry": [
+    410,
+    502
+  ],
+  "logical_geometry": [
+    502,
+    410
+  ],
+  "gap": [
+    22,
+    0
+  ],
+  "swap_xy": false,
+  "software_transpose": true,
+  "orient": 1,
+  "mirror_logical_x": 0,
+  "band_rows": 16,
+  "corner_marker": "yellow 140x140 right triangle at logical top-left + red square",
+  "basis": "E on-panel: marker seen bottom-right below cross line => 180 deg, not x mirror",
+  "flash_settings": {
+    "flash_mode": "dio",
+    "flash_size": "16MB",
+    "flash_freq": "80m"
+  },
+  "files": [
+    {
+      "offset": "0x0",
+      "file": "firmware\\bootloader.bin",
+      "bytes": 22560,
+      "sha256": "0cf77aa0e51f84e677d4f3b52db04efe299a85983f720af5589f50fd33dfe1f5"
+    },
+    {
+      "offset": "0x8000",
+      "file": "firmware\\partition-table.bin",
+      "bytes": 3072,
+      "sha256": "7f00b6c042a89b15b0cac534f82ed988caf29278ff5700b0c511eb1b5bb7c820"
+    },
+    {
+      "offset": "0x10000",
+      "file": "firmware\\screen-test.bin",
+      "bytes": 240112,
+      "sha256": "f3b483d641149fad102c3eca750a23ce65cd33bea27381e27dd9c1daddd7b06d"
+    }
+  ],
+  "comparison": {
+    "bootloader/bootloader.bin": {
+      "D": "f6a1d54ee8311082d4183e0b57c5b692545073ede1d22ab6141739a798300119",
+      "E": "f38bb86353a78ce0fe2035c7bfe88d9dab7cb8850c0d2cb0110674a383d50b04",
+      "F": "0cf77aa0e51f84e677d4f3b52db04efe299a85983f720af5589f50fd33dfe1f5",
+      "F_equals_E": false
+    },
+    "partition_table/partition-table.bin": {
+      "D": "7f00b6c042a89b15b0cac534f82ed988caf29278ff5700b0c511eb1b5bb7c820",
+      "E": "7f00b6c042a89b15b0cac534f82ed988caf29278ff5700b0c511eb1b5bb7c820",
+      "F": "7f00b6c042a89b15b0cac534f82ed988caf29278ff5700b0c511eb1b5bb7c820",
+      "F_equals_E": true
+    },
+    "screen-test.bin": {
+      "D": "c683cee3eccf0bef8409a6fbd36b95c5d83635c8d4c82bb4d529374c8b990115",
+      "E": "f4b4191a76bed78b2e7e735bfd4a2d3a80a4f8e1f0a98329ac1e643b8ab32db1",
+      "F": "f3b483d641149fad102c3eca750a23ce65cd33bea27381e27dd9c1daddd7b06d",
+      "F_equals_E": false
+    }
+  },
+  "verification": {
+    "date": "2026-11-14",
+    "reported_by": "source session 89afc091 (user visual confirmation)",
+    "observed": "yellow triangle and red square at top-left; all four white frame borders complete; cross continuous; no green edge band",
+    "pose_during_check": "adapter board on the right, panel lying flat",
+    "orient_confirmed": 1,
+    "limits": "single pose and single unit; brightness, touch (CST9217), long-term stability not re-tested"
+  },
+  "phase_status": "screen bring-up closed; no further geometry variables"
+}

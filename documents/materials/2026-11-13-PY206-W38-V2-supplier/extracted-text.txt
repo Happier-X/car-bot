@@ -1,0 +1,757 @@
+===== PDF PAGE 1 =====
+Shenzhen P&O Technology Co.,Limited
+Rev No
+Issued Date.
+Page
+A
+2025.06.28
+1/13
+Project Size.
+2.06 inch
+Model No.
+PY206-W38-V2
+Display mode.
+AMOLED
+Product type.
+410xRGBx502
+QSPI mode
+Signature by customer:
+Prepared
+Checked
+Approved
+Shenzhen P&O Technology Co.,Limited
+Email: polcd@polcd.com
+Mobile: 86-136 0019 7172
+
+===== PDF PAGE 2 =====
+Shenzhen P&O Technology Co.,Limited
+Rev No
+Issued Date.
+Page
+A
+2025.06.28
+2/13
+1.0 GENERAL DESCRIPTION
+1.1
+Features
+
+QSPI interface.
+1.2
+Applications
+
+MPOS Device.
+
+Personal Navigation Device.
+
+Other devices which require high quality displays.
+Item
+Specification
+Unit
+Screen Size
+2.06 inch
+Diagonal
+Number of Pixel
+410RGB(H)x502(V)
+Pixels
+Display area
+32.24(H)x40.48(V)
+mm
+Pixel pitch
+0.807(H)x0.807(V)
+mm
+Outline Dimension
+37.3x45.5x2.3±0.1
+mm
+Pixel arrangement
+RGB Vertical Stripe
+――
+Display mode
+Normally Black
+――
+Viewing Direction(eye)
+ALL
+――
+Gray inversion direction
+--
+Display Color
+16.7M
+――
+Luminance(cd/m2)
+600
+nit
+Contrast Ratio
+60000:1
+――
+Surface treatment
+――
+――
+Interface
+QSPI
+Back-light
+--
+――
+Drive IC
+CO5300AF-51
+Touch IC
+CST9217
+Operation Temperature
+-30~80
+℃
+Storage Temperature
+-40~70
+℃
+Weight
+――
+g
+
+===== PDF PAGE 3 =====
+Shenzhen P&O Technology Co.,Limited
+Rev No
+Issued Date.
+Page
+A
+2025.06.28
+3/13
+2.0 INPUT INTERFACE PIN ASSIGNMENT
+FPC connector is used for electronics interface
+PinNo.
+Symbol
+Function
+1
+TP-VDD 3V
+Touch Power Supply
+2
+TP SCL 3V
+Touch screen clock signal
+3
+TP-SDA 3V
+Touch data input/output bidirectional pins
+4
+TP INT 3V
+Touch screen interrupt signa
+5
+TPRST 3V
+Touch screen reset signal
+6
+TP-GND
+Ground
+7
+VDD 3V
+Power Supply
+8
+VBAT
+Power Supply
+9
+MTP/NC
+NC
+10
+VDD 3V
+Power Supply
+11
+GND
+Ground
+12
+L RES
+External reset input.
+13
+GND
+Ground
+14
+L IOO
+QSPI serial data Input
+15
+GND
+Ground
+16
+L_SCLK
+QSPI interface clock
+17
+GND
+Ground
+18
+L IO3
+QSPI serial data Input
+19
+NC
+NC
+20
+L IO2
+QSPI serial data Input
+21
+CS
+Chip select input pin
+22
+L IO1
+QSPI serial data Input
+23
+OLE EN
+Power IC enable control pin,
+24
+L TE
+Tearing effect output pin to synchronize MPU to frame writing
+
+===== PDF PAGE 4 =====
+Shenzhen P&O Technology Co.,Limited
+Rev No
+Issued Date.
+Page
+A
+2025.06.28
+4/13
+
+===== PDF PAGE 5 =====
+Shenzhen P&O Technology Co.,Limited
+Rev No
+Issued Date.
+Page
+A
+2025.06.28
+5/13
+3.0 OPTICAL CHARACTERISTICS
+3.1 Optical specification
+3.3 Measuring Equipment
+
+FPM520 of Westar Display technologies, INC., which utilized SR-3 for Chromaticity
+and BM-7 for other optical characteristics.
+
+Measuring spot size：20 ~ 21 mm
+
+===== PDF PAGE 6 =====
+Shenzhen P&O Technology Co.,Limited
+Rev No
+Issued Date.
+Page
+A
+2025.06.28
+6/13
+Note (1) Definition of Viewing Angle
+Note (2) Definition of Contrast Ratio(CR):
+Measured at the center point of panel
+Luminance with all pixels white
+CR=
+Luminance with all pixels black
+Note (3) Definition of Response Time: Sum of TR and TF
+Note (4) Definition of optical measurement setup
+
+===== PDF PAGE 7 =====
+Shenzhen P&O Technology Co.,Limited
+Rev No
+Issued Date.
+Page
+A
+2025.06.28
+7/13
+Note (5) Definition of brightness uniformity
+The luminance uniformity is calculated by using following formula.
+△Bp = Bp (Min.) / Bp (Max.)×100 (%)
+Bp (Max.) = Maximum brightness in 9 measured spots
+Bp (Min.) = Minimum brightness in 9 measured spots .
+Note (6) Definition of Color of CIE1931 Coordinate and NTSC Ratio.
+Color gamut:
+Area of RGB triangle
+S =
+x 100%
+Area of NTSC triangle
+Note (7) Measured the luminance of white state at center point.
+
+===== PDF PAGE 8 =====
+Shenzhen P&O Technology Co.,Limited
+Rev No
+Issued Date.
+Page
+A
+2025.06.28
+8/13
+4.0 ELECTRICAL CHARACTERISTICS
+Item
+Symbol
+Min.
+Typ.
+Max.
+Unit
+Remark
+Analog supply voltage
+VDD
+2.7
+3.3
+3.6
+V
+Digital supply voltage
+VDDI
+-
+-
+-
+Input signal Voltage
+VIH
+0.7VDDI
+-
+VDDI
+V
+VIL
+GND
+-
+0.3VDDI
+V
+
+===== PDF PAGE 9 =====
+Shenzhen P&O Technology Co.,Limited
+Rev No
+Issued Date.
+Page
+A
+2025.06.28
+9/13
+5.0 OUTINE DIMENSION
+SCALE:1:1
+VERSION
+MODEL  NO:
+CUSTOM NO:
+THIRD ANGLE:
+V1
+DRAWING BY
+DATE
+APPR'D BY
+DATE
+CHECK BY
+DATE
+UNSPECIFIED TOLERANCE
+±0.1
+NOTE
+REVISION RECORD
+SYM
+REVISED BY
+DATE
+UNIT:MM
+TITLE
+正视图
+侧视图
+WHB
+1
+2
+背视图
+弯折示意图
+折叠出货
+TP PIN定义
+PY206-W38-V2
+2025.07.02
+1
+2
+3
+4
+5
+6
+TP
+SYMBOL
+TP_VDD
+TP_RST
+TP_INT
+TP_SDA
+TP_SCL
+TP_GND
+410*502
+2.06 INCH
+单面带胶泡棉
+此2处需要点氟化液
+此处需要点氟化液
+CO5300-51
+Specification:
+ 1). Display mode: 2.06" 410*502 16.7M Colors AMOLED;
+ 2). Viewing angle: L88/R88/T88/B88 (Min);
+ 3). Operating temp.: -30°C~+80°C;
+    Storage temp.: -40°C~+70°C;
+ 4). IC: CO5300AF-51(Display); CST9217(Touch);OCP21351 (Power)
+ 5). Interface: QSPI;Brightness: 700CD/M2(Type);
+ 6). General Tolerance:±0.20.
+ 7). Rohs Compliancy.
+ 8). Recommended Case Open Area should be less than Module V.A;
+EMI接地
+器件区
+贴绝缘胶
+元件点胶
+1.3MAX
+器件区
+贴绝缘胶
+元件点胶
+1.0MAX
+单层弯折区
+EMI接地
+0.15MM钢片补强
+(钢片接地，
+接地阻值≤10Ω)
+0.15MM钢片补强
+(钢片接地，
+接地阻值≤10Ω)
+3M双面胶0.1MM
+双面胶撕手
+单层弯折区
+0.15MM钢片补强
+(钢片接地，
+接地阻值≤10Ω)
+EMI接地
+器件区
+贴绝缘胶
+元件点胶
+1.3MAX
+器件区
+贴绝缘胶
+元件点胶
+1.0MAX
+VDD_3V
+L_IO3
+L_SCLK
+12
+11
+10
+9
+8
+7
+GND
+6
+L_RES
+5
+4
+3
+2
+1
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+VBAT
+MTP/NC
+TP-VDD_3V
+VDD_3V
+L_IO0
+GND
+GND
+GND
+L_IO2
+L_CS
+L_IO1
+VCI_EN
+L_TE
+NC
+PY-W38-OLED-FPC-V1
+2.5D弧宽2.50
+[6]1.30±0.05
+2-C0.1*0.1
+[5]0.50±0.05
+2.50
+技术参数:
+1.LENS材质：旭硝子 1.3MM厚度；
+2.表面硬度：≥7H(三菱铅笔7H,750g,与待测面呈45度);
+  强化要求:CS≥450Mpa , DOL＞8~12um;
+3.落球规格: 64g @ 30cm，中心冲击3次不破;
+4.表面需蒸镀AF,水滴角大于115度
+（500克力无尘布摩擦2000次后大于100度）；
+5.透光率：≥85％（550nm）
+6.未住尺寸公差：±0.1,标[ ]为重点管控尺寸；
+7.倒边：C=0.15*0.15
+8.百格测试；
+9。用34的达因笔测试OK；
+10.工作环境：-20℃~+70℃，≤90%RH；
+11.储存环境：-30℃~+80℃，≤90%RH；
+12.产品符合ROHS；
+2.31±0.1 LCM+CTP
+
+===== PDF PAGE 10 =====
+Shenzhen P&O Technology Co.,Limited
+Rev No
+Issued Date.
+Page
+A
+2025.06.28
+10/13
+6.0 PACKAGE SPECIFICATION
+6.1 Packing form
+6.2 Packing assembly drawings11.2 Packing assembly drawings
+LCM Model
+LCM Qty. in the box
+Inner Box Size ( mm )
+Notice
+TDB
+TDB
+Items
+Material
+Notice
+Box
+Corrugated Paper Board
+AB Flute
+Partition/Pad
+Corrugated Paper Board
+A/B Flute
+
+===== PDF PAGE 11 =====
+Shenzhen P&O Technology Co.,Limited
+Rev No
+Issued Date.
+Page
+A
+2025.06.28
+11/13
+7.0 Items and Criteria：
+7.1 Guarantee
+APEX warrants the quality of our products for 1 year (from the date of delivery). If there are functional defects
+found
+during
+the
+period
+of
+warranty,
+the
+defective
+products
+would
+be
+replaced
+on
+a
+one-to-one
+basis.
+Apex would not be responsible for any direct /indirect liabilities consequential to any parties.
+All the products should be stored or used as specified conditions described in these sheets. If module productions
+are not stored or used as specified conditions, herein, it will be void the 1 year warranty(guarantee).
+7.2 Visual inspection criterion in cosmetic
+(1) Glass defect
+Glass defect
+NO
+Defect
+Criteria
+Remark
+1
+Dimension(Minor)
+By engineering diagram
+2
+Cracks(Major)
+Extensive crack 【Reject】
+(2) LCM appearance defect
+NO
+Defect
+Criteria
+Remark
+1
+Round type(Minor)
+Spec
+Permissible
+Qty
+1.ψ=(L+W)/2, L: Length,
+W: Width
+ψ≦0.10mm
+Disregard
+0.10mm<ψ ≦0.20mm
+3
+0.20mm<ψ
+0
+2
+Line type(Minor)
+Spec
+Permissible
+Qty
+1.
+L: Length, W: Width
+2.
+Disregard if out of A.A.
+W≦0.03mm
+Disregard
+L≦3.0mm and
+0.03mm<W≦0.05mm
+2
+L≦3.0mm and
+0.05mm<W≦0.10mm
+1
+W>0.10mm orL>3.0mm
+0
+3
+Spec.
+Permissible
+1.ψ=(L+W)/2 , L: Length,
+Corner Pad
+Corrugated Paper Board
+AB Flute
+ESD bag
+PE
+
+===== PDF PAGE 12 =====
+Shenzhen P&O Technology Co.,Limited
+Rev No
+Issued Date.
+Page
+A
+2025.06.28
+12/13
+Polarizer
+dent(Minor)
+Qty
+W: Width
+2.Disregard if out of A.A.
+ψ≦0.20mm
+Disregard
+0.20mm<ψ≦0.30mm
+2
+0.30mm<ψ≦0.50mm
+1
+(3) FPC
+NO
+Defect
+Criteria
+Remark
+1
+Copper peeling(Minor)
+Copper peeling
+【Reject】
+2
+Golden finger
+FPC golden finger broken, dead fold, indentation
+makes FPC surface broken
+【Reject】
+Tin plating layer(or gold plating) scratch, but not hurt
+circuit
+【Accept】
+Except circuit, other position scratch but not expose
+metal wire
+【Accept】
+3
+Pin
+FPC PI layer delamination
+【Reject】
+Material and color are inconsistent with sample, FPC
+burrs
+【Reject】
+FPC Pin deformation but not affect function. 【Accept】
+FPC Pin area is dirty
+【Reject】
+Other than FPC Pin area is dirty but not affect function
+【Accept】
+4
+Golden finger
+Golden finger edge has burrs,foreign material【Reject】
+Golden finger oxidation (dark), uneven electroplating,
+pinhole, foreign material
+【Reject】
+Golden finger soldering pad crack exceeds 1/3 length
+of soldering pad, and soldering pad crack exceed 2
+Pins【Reject】
+Golden finger tin plating(or gold plating)scratch, but
+not hurt circuit
+【Accept】
+Other than golden finger area scratch but not expose
+metal circuit
+【Accept】
+5
+FPC Silk printing
+Ghosting,
+incomplete
+silk
+printing,
+wrong
+printing
+【Reject】
+6
+FPC Circuit line width
+Line width deviation exceed 1/3 line width【Reject】
+(4) Black tape
+NO
+Defect
+Criteria
+Remark
+1
+Shift(Minor)
+IC exposed
+【Reject】
+2
+No black tape(Minor)
+No black tape【Reject】
+(5) Silicon
+NO
+Defect
+Criteria
+Remark
+1
+Amount of silicon
+(Minor)
+ITO exposed 【Reject】
+
+===== PDF PAGE 13 =====
+Shenzhen P&O Technology Co.,Limited
+Rev No
+Issued Date.
+Page
+A
+2025.06.28
+13/13
+7.3
+Visual inspection criterion in electrical display
+NO
+Defect
+Criteria
+Remark
+1
+No display (Major)
+Not allowed
+2
+Missing line (Major)
+Not allowed
+3
+Darker or lighter
+Line (Major)
+Not allowed
+4
+Weak line(Major)
+By limited sample
+5
+Bright / Dark point
+(Minor)
+Spec.
+Permissible
+Qty
+1:1sub-pixel: 1R or 1G or1B
+2:Point defect area≧1/2 sub
+pixel.
+Bright
+point
+1
+Dark
+point
+2
+6
+Round type (Minor)
+Spec
+Permissible
+Qty
+1.ψ=(L+W)/2, L: Length,
+W: Width
+ψ≦0.10mm
+Disregard
+0.10mm<ψ≦0.20mm
+3
+0.20mm<ψ
+0
+7
+Line type (Minor)
+Spec.
+Permissible
+Qty
+1. L: Length, W: Width
+2. Disregard if out of A.A.
+W≦0.03mm
+Disregard
+L≦3.0mm and
+0.03mm<W≦0.05mm
+2
+L≦3.0mm and
+0.05mm<W≦0.10mm
+1
+W>0.10mm
+or
+L>3.0mm
+0
+8
+Mura (Minor)
+By 5% ND filter invisible

@@ -1,0 +1,96 @@
+--- D/main/screen_main.c
++++ E/main/screen_main.c
+@@ -1,7 +1,8 @@
+ // PY206-W38-V2 bring-up candidate. Compiled does NOT mean panel-verified.
+-// Candidate D: C plus a single geometry test, x_gap 0 -> 22 (even, within 10-bit range).
+-// Basis: A video shows ~17-20 never-written columns at one end and content cut at
+-// the other. This is a hypothesis test, not a confirmed panel offset.
++// Candidate E: D (gap 22,0 verified on the real panel) plus software transpose.
++// The panel keeps its native 410x502 window; a 502x410 landscape image is rotated
++// in the buffer itself, so no hardware axis swap (MADCTL MV) is involved.
++// ORIENT/MIRROR_LOGICAL_X select the mounting direction; the red marker shows which.
+ #include <stdio.h>
+ #include <inttypes.h>
+ #include "freertos/FreeRTOS.h"
+@@ -28,9 +29,15 @@
+ #define PIN_TP_SDA GPIO_NUM_13
+ #define PIN_TP_SCL GPIO_NUM_14
+ #define ENABLE_TOUCH_SCAN 0 // Connect all 4 touch wires before enabling/rebuilding
+-#define WIDTH 410
+-#define HEIGHT 502
++#define WIDTH 410   // native panel columns (unchanged, keeps gap alignment)
++#define HEIGHT 502  // native panel rows
+ #define BAND 16
++#define LW 502      // logical landscape width
++#define LH 410      // logical landscape height
++// 0 = rotate content 90 deg clockwise into the panel, 1 = 90 deg counter-clockwise.
++// Change only if the red marker lands in the wrong corner after a physical check.
++#define ORIENT 0
++#define MIRROR_LOGICAL_X 0
+ #define LCD_CLOCK_HZ (10 * 1000 * 1000)
+ static const char *TAG = "screen";
+ static esp_lcd_panel_handle_t s_panel;
+@@ -83,25 +90,45 @@
+     if (y == 0) ESP_LOGI(TAG,"FIRST-BAND completion received");
+ }
+ static const uint16_t colors[] = {0xF800,0x07E0,0x001F,0xFFFF,0x0000,0xFFE0,0x07FF,0xF81F};
++
++// Map one native panel pixel back to the logical landscape canvas.
++// ORIENT 0 puts logical +X along native +Y and logical +Y along native -X,
++// which rotates the stored image 90 degrees clockwise on the panel.
++static inline void logical_from_native(int nx, int ny, int *lx, int *ly) {
++#if ORIENT == 0
++    *lx = ny;
++    *ly = LH - 1 - nx;
++#else
++    *lx = LW - 1 - ny;
++    *ly = nx;
++#endif
++#if MIRROR_LOGICAL_X
++    *lx = LW - 1 - *lx;
++#endif
++}
++
+ static void draw_pattern(int mode, uint16_t solid) {
+     const char *kind = mode == 1 ? "bars" : mode == 2 ? "frame" : "solid";
+-    ESP_LOGI(TAG,"PATTERN begin kind=%s rgb565=0x%04X",kind,(unsigned)solid);
++    ESP_LOGI(TAG,"PATTERN begin kind=%s rgb565=0x%04X logical=%dx%d orient=%d mirror=%d",
++             kind,(unsigned)solid,LW,LH,ORIENT,MIRROR_LOGICAL_X);
+     for (int y = 0; y < HEIGHT; y += BAND) {
+         int h = HEIGHT - y < BAND ? HEIGHT - y : BAND;
+         for (int r = 0; r < h; ++r) {
+-            int yy = y + r;
+-            for (int x = 0; x < WIDTH; ++x) {
++            int ny = y + r;
++            for (int nx = 0; nx < WIDTH; ++nx) {
++                int lx, ly;
++                logical_from_native(nx, ny, &lx, &ly);
+                 uint16_t c = solid;
+-                if (mode == 1) c = colors[x * 8 / WIDTH];
++                if (mode == 1) c = colors[lx * 8 / LW];
+                 if (mode == 2) {
+-                    bool edge = x < 6 || x >= WIDTH-6 || yy < 6 || yy >= HEIGHT-6;
+-                    bool cross = (x >= WIDTH/2-2 && x < WIDTH/2+2) ||
+-                                 (yy >= HEIGHT/2-2 && yy < HEIGHT/2+2);
++                    bool edge = lx < 6 || lx >= LW-6 || ly < 6 || ly >= LH-6;
++                    bool cross = (lx >= LW/2-2 && lx < LW/2+2) ||
++                                 (ly >= LH/2-2 && ly < LH/2+2);
+                     c = edge || cross ? 0xFFFF : 0;
+                     // Asymmetric red top-left marker reveals rotation/mirroring.
+-                    if (x >= 12 && x < 52 && yy >= 12 && yy < 52) c = 0xF800;
++                    if (lx >= 12 && lx < 52 && ly >= 12 && ly < 52) c = 0xF800;
+                 }
+-                s_band[r * WIDTH + x] = wire565(c);
++                s_band[r * WIDTH + nx] = wire565(c);
+             }
+         }
+         flush_band(y, h);
+@@ -171,7 +198,7 @@
+ }
+ #endif
+ void app_main(void) {
+-    ESP_LOGI(TAG,"NATIVE-GAP22-D: 410x502 BAND=16 swap=false gap=22,0 IO4..7=-1; QSPI 10MHz, RGB565 MSB first, brightness ~20%%");
++    ESP_LOGI(TAG,"LANDSCAPE-E: panel 410x502 gap=22,0 swap=false, software transpose to %dx%d orient=%d mirror=%d; BAND=16 IO4..7=-1; QSPI 10MHz, brightness ~20%%",LW,LH,ORIENT,MIRROR_LOGICAL_X);
+     s_done=xSemaphoreCreateBinary();
+     if (!s_done) { checked(ESP_ERR_NO_MEM,"DMA semaphore"); return; }
+     s_band=heap_caps_malloc(WIDTH*BAND*sizeof(uint16_t),MALLOC_CAP_INTERNAL|MALLOC_CAP_DMA);

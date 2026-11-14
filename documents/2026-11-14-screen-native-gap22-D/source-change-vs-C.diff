@@ -1,0 +1,31 @@
+--- C/main/screen_main.c
++++ D/main/screen_main.c
+@@ -1,7 +1,7 @@
+ // PY206-W38-V2 bring-up candidate. Compiled does NOT mean panel-verified.
+-// Candidate C: A's native 410x502/BAND16 settings, with unused IO4..7 disabled.
+-// Add task-side pattern/first-band logs; do not change panel init or geometry.
+-// This fixes unwanted GPIO0 routing, not a verified display-image repair.
++// Candidate D: C plus a single geometry test, x_gap 0 -> 22 (even, within 10-bit range).
++// Basis: A video shows ~17-20 never-written columns at one end and content cut at
++// the other. This is a hypothesis test, not a confirmed panel offset.
+ #include <stdio.h>
+ #include <inttypes.h>
+ #include "freertos/FreeRTOS.h"
+@@ -138,7 +138,7 @@
+     CHECK(esp_lcd_panel_invert_color(s_panel, false));
+     CHECK(esp_lcd_panel_swap_xy(s_panel, false));
+     CHECK(esp_lcd_panel_mirror(s_panel, false, false));
+-    CHECK(esp_lcd_panel_set_gap(s_panel, 0, 0));
++    CHECK(esp_lcd_panel_set_gap(s_panel, 22, 0)); // D: single variable under test
+     CHECK(esp_lcd_panel_disp_on_off(s_panel, true));
+     ESP_LOGW(TAG, "Commands accepted by host only; panel model/init/geometry remain unverified.");
+ }
+@@ -171,7 +171,7 @@
+ }
+ #endif
+ void app_main(void) {
+-    ESP_LOGI(TAG,"NATIVE-DIAG-C: 410x502 BAND=16 swap=false gap=0,0 IO4..7=-1; QSPI 10MHz, RGB565 MSB first, brightness ~20%%");
++    ESP_LOGI(TAG,"NATIVE-GAP22-D: 410x502 BAND=16 swap=false gap=22,0 IO4..7=-1; QSPI 10MHz, RGB565 MSB first, brightness ~20%%");
+     s_done=xSemaphoreCreateBinary();
+     if (!s_done) { checked(ESP_ERR_NO_MEM,"DMA semaphore"); return; }
+     s_band=heap_caps_malloc(WIDTH*BAND*sizeof(uint16_t),MALLOC_CAP_INTERNAL|MALLOC_CAP_DMA);

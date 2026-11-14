@@ -1,0 +1,16 @@
+{
+  "CMakeLists.txt": "e8e855476a44741109972cc729364f951da42db753fc1b6b7db179b4cbe57a8a",
+  "main\\CMakeLists.txt": "79076a92a6d98bf392e69d1a4387965efb4c1dcb67e1e94543a167ee39ef8c04",
+  "main\\screen_main.c": "a5b16207920316112a27a1264feee2528dcc21be1b9800bc1287c723184a8d27",
+  "components\\cmake_utilities\\CMakeLists.txt": "1b07b2a81841a6e12fc589126fca551dfa39cd6db0646f802740972b48a2cf1b",
+  "components\\cmake_utilities\\idf_component.yml": "46d6f91d8d8cd538e3b19dbf367337a6bc443a6135f63394bf13bc55c66f4d5e",
+  "components\\cmake_utilities\\license.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+  "components\\esp_lcd_co5300\\CMakeLists.txt": "e65832ced7af4b9e680651ddb5a58e3c88b9e8c0883eb2227748853593d15c9c",
+  "components\\esp_lcd_co5300\\esp_lcd_co5300.c": "db5c9331ca11428c896ea247a78acc1495486f842fc9644e059fcf62762f1893",
+  "components\\esp_lcd_co5300\\esp_lcd_co5300_mipi.c": "cd4e6edd89883ab39899b888fc6b90a5380cdd7b3d13eda40edea0de2f1f90ac",
+  "components\\esp_lcd_co5300\\esp_lcd_co5300_spi.c": "823bda75000ebe4236ef06911cf26fc873e6507c8cc5de17a5104d89d19a9c34",
+  "components\\esp_lcd_co5300\\idf_component.yml": "9b39a7e1112612918d3c5a622f018c7e39f37ffd9478680a0a0360fcaa1c7454",
+  "components\\esp_lcd_co5300\\license.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+  "components\\esp_lcd_co5300\\include\\esp_lcd_co5300.h": "2566021c1d1b327f9b53667d64c596a97049150c78ff6aec84f6e6cf0b31ce1a",
+  "components\\esp_lcd_co5300\\priv_include\\esp_lcd_co5300_interface.h": "e341959b5e50bdc1bdf468274c4bd6689ec3f06c38756cab4ae12a76125c993d"
+}

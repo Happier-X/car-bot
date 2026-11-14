@@ -1,0 +1,49 @@
+{
+  "source": "C:\\Users\\zhf52\\Documents\\xwechat_files\\wxid_y3lpyvu63tfm22_529f\\temp\\RWTemp\\2026-11\\9e20f478899dc29eb19741386f9343c8\\4cf5a2e90701249dda3ee873be54b473.mp4",
+  "sha256": "01bbde8a1b8132c88c1547ead47c11db7eba182d8ddc59528ba607e11aa59802",
+  "fps": 30.0,
+  "frames": 508.0,
+  "size": [
+    720.0,
+    1280.0
+  ],
+  "audio_reviewed": false,
+  "out": [
+    {
+      "t": 0.5,
+      "file": "e-000.5.png"
+    },
+    {
+      "t": 2.0,
+      "file": "e-002.0.png"
+    },
+    {
+      "t": 4.0,
+      "file": "e-004.0.png"
+    },
+    {
+      "t": 6.0,
+      "file": "e-006.0.png"
+    },
+    {
+      "t": 8.0,
+      "file": "e-008.0.png"
+    },
+    {
+      "t": 10.0,
+      "file": "e-010.0.png"
+    },
+    {
+      "t": 12.0,
+      "file": "e-012.0.png"
+    },
+    {
+      "t": 14.0,
+      "file": "e-014.0.png"
+    },
+    {
+      "t": 16.0,
+      "file": "e-016.0.png"
+    }
+  ]
+}

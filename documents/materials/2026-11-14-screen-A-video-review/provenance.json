@@ -1,0 +1,41 @@
+{
+  "source": "C:\\Users\\zhf52\\Documents\\xwechat_files\\wxid_y3lpyvu63tfm22_529f\\temp\\RWTemp\\2026-11\\9e20f478899dc29eb19741386f9343c8\\6bf1a2e3c30c44e9a5a65e0645828dc8.mp4",
+  "sha256": "8de5ac7b8c8d5cb2bea3bc5baeecbda68de88debdc6e72363eedded16278cc13",
+  "fps": 30.0,
+  "frames": 475.0,
+  "width": 720.0,
+  "height": 1280.0,
+  "audio_reviewed": false,
+  "extracted": [
+    {
+      "requested_seconds": 1.0,
+      "frame_index": 30,
+      "nominal_seconds": 1.0,
+      "file": "frame-0030.png"
+    },
+    {
+      "requested_seconds": 6.0,
+      "frame_index": 180,
+      "nominal_seconds": 6.0,
+      "file": "frame-0180.png"
+    },
+    {
+      "requested_seconds": 6.8,
+      "frame_index": 204,
+      "nominal_seconds": 6.8,
+      "file": "frame-0204.png"
+    },
+    {
+      "requested_seconds": 9.8,
+      "frame_index": 294,
+      "nominal_seconds": 9.8,
+      "file": "frame-0294.png"
+    },
+    {
+      "requested_seconds": 12.5,
+      "frame_index": 375,
+      "nominal_seconds": 12.5,
+      "file": "frame-0375.png"
+    }
+  ]
+}
