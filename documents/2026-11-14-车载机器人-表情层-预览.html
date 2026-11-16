@@ -1,0 +1,831 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>车载机器人 · 表情层预览 · 502×410</title>
+<style>
+  :root{
+    --bg:#0a0c10; --panel:#12161d; --panel2:#0e1218; --line:#1f2732;
+    --text:#e7edf6; --dim:#8d9aab; --dim2:#5f6b7c;
+    --accent:#57e6d0; --warn:#ffb454; --err:#ff6b6b;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0}
+  body{
+    background:var(--bg); color:var(--text);
+    font:14px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    padding:22px 18px 40px;
+  }
+  .app{max-width:1080px;margin:0 auto;display:flex;gap:26px;align-items:flex-start;justify-content:center;flex-wrap:wrap}
+  .stage-col{flex:0 1 502px;min-width:290px}
+  .panel{flex:1 1 400px;min-width:288px;max-width:470px;display:flex;flex-direction:column;gap:14px}
+
+  /* ---------- 屏幕 ---------- */
+  .screen-wrap{position:relative}
+  .bezel{
+    background:#05070a;border:1px solid #202a37;border-radius:16px;
+    padding:9px; box-shadow:0 24px 60px rgba(0,0,0,.65), inset 0 0 0 1px #05070a;
+  }
+  canvas{display:block;width:100%;height:auto;border-radius:13px}
+  .under{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px;color:var(--dim2);font-size:11.5px}
+  .under b{color:var(--dim);font-weight:600;font-variant-numeric:tabular-nums}
+  .hint{margin-top:6px;color:var(--dim2);font-size:11.5px;line-height:1.7}
+
+  /* ---------- 面板 ---------- */
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 14px 15px}
+  h1{font-size:15px;margin:0 0 3px;letter-spacing:.2px}
+  .sub{color:var(--dim);font-size:12px;margin:0 0 2px}
+  h2{font-size:11px;letter-spacing:.9px;color:var(--dim2);font-weight:600;margin:0 0 9px;text-transform:uppercase}
+  .row{display:flex;flex-wrap:wrap;gap:7px}
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
+  @media(max-width:430px){.grid{grid-template-columns:repeat(3,1fr)}}
+
+  button{
+    appearance:none;font:inherit;color:var(--text);cursor:pointer;
+    background:#182029;border:1px solid #263140;border-radius:10px;
+    padding:9px 6px;font-size:12.5px;line-height:1.25;text-align:center;
+    transition:background .12s,border-color .12s,transform .06s,color .12s;
+  }
+  button:hover{background:#1e2833;border-color:#33404f}
+  button:active{transform:scale(.975)}
+  button.on{background:rgba(87,230,208,.13);border-color:rgba(87,230,208,.75);color:var(--accent)}
+  button .en{display:block;font-size:9.5px;color:var(--dim2);letter-spacing:.4px;margin-top:2px}
+  button.on .en{color:rgba(87,230,208,.65)}
+  .chip{
+    padding:7px 11px;border-radius:999px;font-size:12px;
+    background:#151b23;border:1px solid #242e3b;color:var(--dim);cursor:pointer;
+    transition:.12s;user-select:none;
+  }
+  .chip:hover{color:var(--text)}
+  .chip.on{background:rgba(87,230,208,.12);border-color:rgba(87,230,208,.6);color:var(--accent)}
+  .chip small{opacity:.6;font-size:10px;margin-left:4px}
+
+  .switch{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--dim);cursor:pointer;user-select:none}
+  .switch input{accent-color:#57e6d0;width:15px;height:15px;margin:0}
+
+  /* ---------- HUD ---------- */
+  .hud{display:grid;grid-template-columns:1fr 1fr;gap:5px 14px;font-size:12px;color:var(--dim)}
+  .hud div{display:flex;justify-content:space-between;gap:8px;border-bottom:1px solid #1a212a;padding:3px 0}
+  .hud b{color:var(--text);font-weight:600;font-variant-numeric:tabular-nums}
+  .hud .wide{grid-column:1/-1}
+  .budget{margin-top:9px;font-size:11.5px;color:var(--dim2);line-height:1.7}
+  .budget b{color:var(--accent);font-weight:600;font-variant-numeric:tabular-nums}
+  .budget .warnv{color:var(--warn)}
+
+  /* ---------- 日志 ---------- */
+  .log{font:11.5px/1.65 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--dim2);
+       max-height:112px;overflow:auto;padding-right:4px}
+  .log div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .log .t{color:#4a5769}
+  .log .hi{color:var(--accent)}
+  .log .wn{color:var(--warn)}
+
+  .legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:11.5px;color:var(--dim2);margin-top:2px}
+  .legend i{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+  .foot{color:var(--dim2);font-size:11.5px;line-height:1.75;margin-top:2px}
+  code{font:11.5px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:#171e27;border:1px solid #232c38;border-radius:5px;padding:1px 5px;color:#b9c6d8}
+  @media(max-width:760px){ body{padding:14px 12px 30px} .app{gap:18px} }
+</style>
+</head>
+<body>
+<div class="app">
+
+  <!-- ======================= 屏 ======================= -->
+  <div class="stage-col">
+    <div class="card" style="padding:12px">
+      <div class="screen-wrap">
+        <div class="bezel">
+          <canvas id="face" width="1004" height="820"></canvas>
+        </div>
+      </div>
+      <div class="under">
+        <span>点上半屏 = 摸头</span>
+        <span><b id="fps">60</b> fps 预览</span>
+      </div>
+      <div class="hint">画布 502×410，逻辑像素与实物一致；四角不发光，画面已按圆角裁掉。眼型在右侧切换。<br>
+        预览按 60 fps 渲染看动作；实机受 10 MHz QSPI 限制是 12.5 fps（眨眼时临时到 20 fps），动作曲线完全相同。</div>
+    </div>
+  </div>
+
+  <!-- ======================= 控制 ======================= -->
+  <div class="panel">
+
+    <div class="card">
+      <h1>表情层 · 交互样张</h1>
+      <p class="sub">待机 / 聆听 / 思考 / 说话 / 困 / 睡着 是<b>基底态</b>，会一直保持；唤醒 / 开心 / 惊讶 / 难过 / 生气 / 摸头 / 错误 是<b>一次性</b>的，到时自己退场；<b>低电</b>是叠在当下表情上的修饰。所有形状都是矢量，没有一张图片。</p>
+      <h2 style="margin-top:14px">表情</h2>
+      <div class="grid" id="exprGrid"></div>
+    </div>
+
+    <div class="card">
+      <h2 style="margin-top:14px">眼型</h2>
+      <div class="row" id="styleRow"></div>
+      <h2 style="margin-top:14px">选项</h2>
+      <div class="row" style="gap:14px 18px">
+        <label class="switch"><input type="checkbox" id="optBlink" checked>自动眨眼</label>
+        <label class="switch"><input type="checkbox" id="optGaze" checked>视线漂移</label>
+        <label class="switch"><input type="checkbox" id="optBreath" checked>呼吸</label>
+        <label class="switch"><input type="checkbox" id="optSafe">安全区</label>
+        <label class="switch"><input type="checkbox" id="optDemo">自动演示</label>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>当前状态</h2>
+      <div class="hud">
+        <div><span>基底</span><b id="hBase">待机</b></div>
+        <div><span>叠加</span><b id="hOverlay">—</b></div>
+        <div><span>开眼</span><b id="hOpen">1.00</b></div>
+        <div><span>眨眼</span><b id="hBlink">0%</b></div>
+        <div><span>注视 x</span><b id="hGazeX">0.00</b></div>
+        <div><span>注视 y</span><b id="hGazeY">0.00</b></div>
+        <div><span>嘴</span><b id="hMouth">0</b></div>
+        <div><span>口型</span><b id="hShape">胶囊</b></div>
+      </div>
+      <div class="budget">
+        本帧局部刷新 <b id="hRect">—</b>，约 <b id="hKb">—</b>，按 10 MHz QSPI 实测口径 <b id="hMs">—</b>。
+        <span id="hWarn" class="warnv"></span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>事件日志（谁抢到了眼睛）</h2>
+      <div class="log" id="log"></div>
+      <div class="legend">
+        <span><i style="background:var(--accent)"></i>聆听 / 思考</span>
+        <span><i style="background:var(--warn)"></i>低电</span>
+        <span><i style="background:var(--err)"></i>错误</span>
+        <span><i style="background:#F2F6FF"></i>表情主体</span>
+      </div>
+      <p class="foot" style="margin-top:10px">眼睛和嘴是两个独立通道：摸头、开心只拿眼睛，说话时的嘴照旧动。这就是不抢屏的关键。</p>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function(){
+'use strict';
+
+/* =====================================================================
+   0. 画布与常量
+   ===================================================================== */
+const W = 502, H = 410, DPR = 2;
+const cv = document.getElementById('face');
+const ctx = cv.getContext('2d');
+ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+
+const C = {
+  bg:     '#000000',
+  face:   '#F2F6FF',
+  pupil:  '#07090D',
+  accent: '#57E6D0',
+  warn:   '#FFB454',
+  err:    '#FF6B6B',
+  blush:  '#FF7A93',
+  corner: 52              // 面板圆角（估）
+};
+
+// 眼睛基准几何：两只眼中心、基准尺寸；风格只改形状不改位置
+const G = {
+  eyeCX: [151, 351],
+  eyeCY: 176,
+  mouth: { w: 88, h: 12, cy: 300 },
+  dotY:  352
+};
+
+const STYLES = [
+  { id:'round', name:'圆瞳', en:'pupil',
+    w:128, h:150, r:64, pupil:56, pupilR:28, square:false, glint:[9,4],   mouthW:92 },
+  { id:'bean',  name:'豆眼', en:'bean',
+    w:124, h:154, r:62, pupil:0,  pupilR:0,  square:false, glint:[9,4],   mouthW:86 },
+  { id:'sq',    name:'方瞳', en:'squircle',
+    w:136, h:144, r:32, pupil:46, pupilR:14, square:true,  glint:[7,3],   mouthW:96 }
+];
+
+/* =====================================================================
+   1. 表情定义
+   ---------------------------------------------------------------------
+   pri      ：眼睛通道的优先级，大的赢
+   ttl      ：自动退场时间（秒），base=true 的表情不设 ttl
+   pose     ：目标姿态，渲染器只做插值，不写死关键帧
+   ===================================================================== */
+const EXPR = {
+  idle:      {label:'待机', en:'idle',      pri:1, base:true,
+              pose:{open:1.00, droop:0.00, cres:0.00, pupil:1.00, blush:0.00, mouth:'pill',  look:[0.00, 0.00], accent:'none'}},
+  listening: {label:'聆听', en:'listen',    pri:5, base:true,
+              pose:{open:1.03, droop:0.00, cres:0.00, pupil:1.05, blush:0.00, mouth:'pill',  look:[0.00, 0.00], accent:'listen'}},
+  thinking:  {label:'思考', en:'think',     pri:4, base:true,
+              pose:{open:0.92, droop:0.06, cres:0.00, pupil:0.96, blush:0.00, mouth:'pill',  look:[-0.45,-0.42], accent:'think'}},
+  speaking:  {label:'说话', en:'speak',     pri:5, base:true,
+              pose:{open:0.94, droop:0.00, cres:0.00, pupil:1.00, blush:0.00, mouth:'open',  look:[0.00, 0.10], accent:'none'}},
+  sleepy:    {label:'困',   en:'sleepy',    pri:3, base:true,
+              pose:{open:0.55, droop:0.34, cres:0.00, pupil:0.94, blush:0.00, mouth:'o',     look:[0.00, 0.45], accent:'none'}},
+  asleep:    {label:'睡着', en:'asleep',    pri:2, base:true,
+              pose:{open:0.00, droop:1.00, cres:0.00, pupil:1.00, blush:0.00, mouth:'pill',  look:[0.00, 0.30], accent:'none'}},
+
+  happy:     {label:'开心', en:'happy',     pri:8, ttl:1.7, mouthOverride:true,
+              pose:{open:1.00, droop:0.00, cres:0.95, pupil:1.00, blush:0.42, mouth:'smile', look:[0.00,-0.10], accent:'none'}},
+  pet:       {label:'摸头', en:'pet',       pri:9, ttl:1.5,
+              pose:{open:1.00, droop:0.00, cres:1.00, pupil:1.00, blush:0.92, mouth:'smile', look:[0.00,-0.18], accent:'none'}},
+  surprised: {label:'惊讶', en:'surprised', pri:8, ttl:0.95,
+              pose:{open:1.16, droop:0.00, cres:0.00, pupil:0.72, blush:0.10, mouth:'o',     look:[0.00, 0.00], accent:'none'}},
+  sad:       {label:'难过', en:'sad',       pri:8, ttl:2.2,
+              pose:{open:0.86, droop:0.22, cres:0.00, pupil:0.92, blush:0.00, mouth:'frown', look:[0.00, 0.55], accent:'none'}},
+  angry:     {label:'生气', en:'angry',     pri:8, ttl:1.8,
+              pose:{open:0.90, droop:0.16, cres:0.00, pupil:0.88, blush:0.12, mouth:'frown', look:[0.00, 0.10], accent:'none'}},
+  wake:      {label:'唤醒', en:'wake',      pri:7, ttl:0.34,
+              pose:{open:1.14, droop:0.00, cres:0.00, pupil:1.10, blush:0.08, mouth:'pill',  look:[0.00,-0.12], accent:'none'}},
+  // 低电不是一个抢占眼睛的表情，而是一个"心情"修饰：谁当前在台上，就在谁身上
+  // 压一层眼皮 + 挂一个琥珀点。这样低电和摸头、说话都叠得起来。
+  lowbat:    {label:'低电', en:'low battery', pri:6, modifier:true,
+              pose:{open:0.80, droop:0.30, cres:0.00, pupil:0.96, blush:0.00, mouth:'pill',  look:[0.00, 0.30], accent:'warn'}},
+  error:     {label:'错误', en:'error',     pri:10, ttl:2.4,
+              pose:{open:0.70, droop:0.42, cres:0.00, pupil:1.00, blush:0.00, mouth:'frown', look:[0.00, 0.20], accent:'err'}}
+};
+
+const MOUTH_NAME  = {pill:'胶囊', open:'开合', smile:'微笑', frown:'撇嘴角', o:'小圆'};
+
+/* =====================================================================
+   2. 状态
+   ===================================================================== */
+const S = {
+  t: 0,
+  base: 'idle',
+  overlay: null,                 // {id, left, pri}
+  lowbat: false,                 // 低电修饰，独立于基底与叠加
+  style: 0,
+  P: {open:1, droop:0, cres:0, pupil:1, blush:0, mouthOpen:0},
+  mouthShape: 'pill',
+  gazeX: 0, gazeY: 0, gazeTX: 0, gazeTY: 0, gazeDrift:[0,0], nextGaze: 1.0,
+  blinkStart: -1, nextBlink: 2.6, blink: 0,
+  speakLevel: 0, sylT: 0, sylTarget: 0,
+  autoBlink: true, autoGaze: true, breathing: true, showSafe: false,
+  demo: false, demoT: 0, demoIdx: 0,
+  lastT: 0
+};
+
+/* =====================================================================
+   3. 工具
+   ===================================================================== */
+const clamp = (v,a,b)=> v<a?a:v>b?b:v;
+const lerp  = (a,b,t)=> a+(b-a)*t;
+const ease  = x => { x=clamp(x,0,1); return x*x*(3-2*x); };
+const approach = (cur,tgt,dt,rate)=> cur + (tgt-cur) * (1-Math.exp(-dt*rate));
+
+function roundRect(x,y,w,h,r){
+  r = Math.max(0, Math.min(r, w/2, h/2));
+  ctx.beginPath();
+  if (ctx.roundRect) { ctx.roundRect(x,y,w,h,r); return; }
+  ctx.moveTo(x+r,y);
+  ctx.arcTo(x+w,y,x+w,y+h,r);
+  ctx.arcTo(x+w,y+h,x,y+h,r);
+  ctx.arcTo(x,y+h,x,y,r);
+  ctx.arcTo(x,y,x+w,y,r);
+  ctx.closePath();
+}
+
+/* =====================================================================
+   4. 事件入口
+   ===================================================================== */
+function log(msg, cls){
+  const el = document.getElementById('log');
+  const d = document.createElement('div');
+  const tt = S.t.toFixed(1).padStart(5,' ');
+  d.innerHTML = '<span class="t">'+tt+'s</span>  '+
+                (cls ? '<span class="'+cls+'">'+msg+'</span>' : msg);
+  el.prepend(d);
+  while (el.children.length > 30) el.lastChild.remove();
+}
+
+function setBase(id, why){
+  if (!EXPR[id] || !EXPR[id].base) return;
+  if (S.base === id && !why) return;
+  S.base = id;
+  log('基底 → <span class="hi">'+EXPR[id].label+'</span>' + (why?('（'+why+'）'):''));
+  syncUI();
+}
+
+function fire(id){
+  const e = EXPR[id];
+  if (!e) return;
+  if (e.base) { setBase(id, '按钮'); return; }
+  if (!e.ttl) return;
+  // 优先级仲裁：同级后到者赢；低优先级不打断，避免抢屏
+  if (S.overlay && S.overlay.left > 0 && e.pri < S.overlay.pri) {
+    log('忽略 <span class="wn">'+e.label+'</span>（'+e.pri+' < '+S.overlay.pri+'）','wn');
+    return;
+  }
+  S.overlay = {id:id, left:e.ttl, pri:e.pri};
+  log('叠加 <span class="hi">'+e.label+'</span> p'+e.pri+' · '+e.ttl.toFixed(2)+'s');
+  syncUI();
+}
+
+/* =====================================================================
+   5. 更新
+   ===================================================================== */
+function modPose(p){
+  if (!S.lowbat) return p;
+  const m = EXPR.lowbat.pose;
+  return {
+    open:   p.open  * m.open,
+    droop:  Math.min(1, p.droop + m.droop),
+    cres:   p.cres,
+    pupil:  p.pupil * m.pupil,
+    blush:  p.blush,
+    mouth:  p.mouth,
+    look:   [p.look[0], Math.max(p.look[1], m.look[1])],
+    accent: p.accent === 'none' ? m.accent : p.accent
+  };
+}
+function eyePose(){ return modPose(S.overlay ? EXPR[S.overlay.id].pose : EXPR[S.base].pose); }
+function mouthPose(){
+  const b = EXPR[S.base].pose;
+  const o = S.overlay ? EXPR[S.overlay.id].pose : null;
+  if (o && b.mouth !== 'open') return o;      // 说话时嘴归基底所有
+  return b;
+}
+
+function blinkInterval(){
+  if (S.base === 'asleep') return 1e9;
+  let base = 2.3 + Math.random()*3.2;
+  if (S.base === 'speaking') base *= 1.35;
+  if (S.base === 'listening') base *= 0.85;
+  if (S.base === 'sleepy') base *= 1.7;
+  return base;
+}
+
+function startBlink(){
+  if (S.blinkStart < 0 && S.base !== 'asleep') S.blinkStart = S.t;
+}
+
+function blinkValue(){
+  if (S.blinkStart < 0) return 0;
+  const CLOSE=0.07, HOLD=0.05, OPEN=0.145;
+  const d = S.t - S.blinkStart;
+  if (d < CLOSE) return ease(d/CLOSE);
+  if (d < CLOSE+HOLD) return 1;
+  if (d < CLOSE+HOLD+OPEN) return 1 - ease((d-CLOSE-HOLD)/OPEN);
+  S.blinkStart = -1;
+  // 12% 概率连眨第二下
+  if (Math.random() < 0.12) setTimeout(startBlink, 150);
+  return 0;
+}
+
+function pickGazeBase(){
+  const p = eyePose();
+  return p.look || [0,0];
+}
+
+function update(dt){
+  S.t += dt;
+
+  // 叠加层到期
+  if (S.overlay) {
+    S.overlay.left -= dt;
+    if (S.overlay.left <= 0) {
+      log('退场 '+EXPR[S.overlay.id].label+' → 回到 '+EXPR[S.base].label);
+      S.overlay = null;
+      syncUI();
+    }
+  }
+
+  // 自动眨眼
+  if (S.autoBlink) {
+    if (S.blinkStart < 0) {
+      S.nextBlink -= dt;
+      if (S.nextBlink <= 0) { startBlink(); S.nextBlink = blinkInterval(); }
+    }
+  }
+  S.blink = blinkValue();
+
+  // 视线：目标 = 表情自带偏置 + 缓慢漂移
+  const tp = eyePose();
+  if (S.autoGaze) {
+    S.nextGaze -= dt;
+    if (S.nextGaze <= 0) {
+      S.nextGaze = 1.1 + Math.random()*2.4;
+      const amp = (tp.look && (Math.abs(tp.look[0])+Math.abs(tp.look[1]) > 0.3)) ? 0.10 : 0.32;
+      S.gazeDrift = [(Math.random()*2-1)*amp, (Math.random()*2-1)*amp*0.7];
+    }
+  } else {
+    S.gazeDrift = [0,0];
+  }
+  S.gazeTX = clamp((tp.look?tp.look[0]:0) + S.gazeDrift[0], -1, 1);
+  S.gazeTY = clamp((tp.look?tp.look[1]:0) + S.gazeDrift[1], -1, 1);
+  S.gazeX = approach(S.gazeX, S.gazeTX, dt, 9);
+  S.gazeY = approach(S.gazeY, S.gazeTY, dt, 9);
+
+  // 姿态插值
+  const target = tp;
+  S.P.open   = approach(S.P.open,   target.open,   dt, 16);
+  S.P.droop  = approach(S.P.droop,  target.droop,  dt, 10);
+  S.P.cres   = approach(S.P.cres,   target.cres,   dt, 14);
+  S.P.pupil  = approach(S.P.pupil,  target.pupil,  dt, 12);
+  S.P.blush  = approach(S.P.blush,  target.blush,  dt,  9);
+
+  // 嘴：口型直接切换，开合用包络驱动
+  const mp = mouthPose();
+  S.mouthShape = mp.mouth;
+  let mt = 0;
+  if (mp.mouth === 'open') {
+    // 没有真实音频时用音节包络模拟；接上固件后换成 AudioCodec 的峰值表
+    S.sylT -= dt;
+    if (S.sylT <= 0) {
+      S.sylT = 0.07 + Math.random()*0.09;
+      S.sylTarget = (Math.random() < 0.14) ? 0.02 : 0.22 + Math.random()*0.78;
+    }
+    const k = S.sylTarget > S.speakLevel ? 26 : 10;
+    S.speakLevel = approach(S.speakLevel, S.sylTarget, dt, k);
+    mt = S.speakLevel;
+  } else {
+    S.speakLevel = approach(S.speakLevel, 0, dt, 18);
+  }
+  S.P.mouthOpen = approach(S.P.mouthOpen, mt, dt, 26);
+
+  // 自动演示剧本
+  if (S.demo) {
+    S.demoT += dt;
+    const script = [
+      [0.0,  ()=> fire('wake')],
+      [0.35, ()=> setBase('listening', '唤醒后')],
+      [3.2,  ()=> setBase('thinking')],
+      [5.8,  ()=> setBase('speaking')],
+      [9.4,  ()=> fire('happy')],
+      [11.6, ()=> setBase('idle')],
+      [13.4, ()=> fire('pet')],
+      [16.2, ()=> setBase('sleepy')],
+      [19.6, ()=> setBase('asleep')],
+      [22.8, ()=> { setBase('idle'); S.lowbat = true; syncUI(); }],
+      [25.4, ()=> { S.lowbat = false; setBase('idle'); syncUI(); }],
+      [27.0, ()=> fire('surprised')],
+      [28.6, ()=> fire('sad')]
+    ];
+    while (S.demoIdx < script.length && S.demoT >= script[S.demoIdx][0]) {
+      script[S.demoIdx][1](); S.demoIdx++;
+    }
+    if (S.demoT > 31) { S.demoT = 0; S.demoIdx = 0; }
+  }
+}
+
+/* =====================================================================
+   6. 绘制
+   ===================================================================== */
+function drawEye(cx, cy, w, h, cres, style, pupilScale){
+  const r = Math.min(style.r, h/2, w/2);
+
+  roundRect(cx-w/2, cy-h/2, w, h, r);
+  ctx.fillStyle = C.face;
+  ctx.fill();
+
+  ctx.save();
+  ctx.clip();
+
+  // 瞳孔：随注视在眼内偏移，比整只眼多走一点，眼神才"活"
+  if (style.pupil > 0 && cres < 0.35 && h > 18) {
+    const px = cx + S.gazeX*13 - w*0.02;
+    const py = cy + S.gazeY*10 - h*0.02;
+    const d  = style.pupil * pupilScale;
+    ctx.fillStyle = C.pupil;
+    if (style.square) {
+      roundRect(px-d/2, py-d/2, d, d, style.pupilR);
+    } else {
+      ctx.beginPath();
+      ctx.arc(px, py, d/2, 0, Math.PI*2);
+    }
+    ctx.fill();
+
+    // 高光：一颗大的在左上，一颗小的在右下，眼神立刻有焦点
+    const g1 = style.glint[0], g2 = style.glint[1];
+    ctx.fillStyle = '#ffffff';
+    ctx.globalAlpha = 0.92;
+    ctx.beginPath(); ctx.arc(px - d*0.24, py - d*0.26, g1, 0, Math.PI*2); ctx.fill();
+    ctx.globalAlpha = 0.38;
+    ctx.beginPath(); ctx.arc(px + d*0.24, py + d*0.26, g2, 0, Math.PI*2); ctx.fill();
+    ctx.globalAlpha = 1;
+  } else if (style.pupil === 0 && cres < 0.35 && h > 18) {
+    // 豆眼：不画瞳孔，只留两点光，干净
+    ctx.fillStyle = '#ffffff';
+    ctx.globalAlpha = 0.85;
+    ctx.beginPath();
+    ctx.arc(cx - w*0.17, cy - h*0.19, style.glint[0], 0, Math.PI*2);
+    ctx.fill();
+    ctx.globalAlpha = 0.35;
+    ctx.beginPath();
+    ctx.arc(cx + w*0.16, cy + h*0.13, style.glint[1]+1, 0, Math.PI*2);
+    ctx.fill();
+    ctx.globalAlpha = 1;
+  }
+
+  ctx.restore();
+
+  // 弯月：拿一个比眼睛更宽的椭圆从下往上"吃掉"眼睛，剩下上弧 ∩。
+  // 必须画在裁剪外面：裁剪边界会把描边 AA 留在眼睛轮廓上，看起来像一圈虚边。
+  // 椭圆左右都超出眼宽，两侧才不会残留月牙边。
+  // cres 只是椭圆的落位深度：0 时完全在眼睛下方，1 时停在上 30% 处。
+  if (cres > 0.005) {
+    const rx = w * 0.62;
+    const ry = h * 0.55;
+    const cyE = cy + h*0.5 + ry - cres * (h * 0.80);
+    ctx.fillStyle = C.bg;
+    ctx.beginPath();
+    ctx.ellipse(cx, cyE, rx, ry, 0, 0, Math.PI*2);
+    ctx.fill();
+  }
+}
+
+// 腮红在纯黑底上只会变成一块脏红晕，所以不画。
+// pet/开心靠弯月眼 + 微笑 + 视线抬高来区分，保持"线条干净"。
+function drawBlush(alpha){ void alpha; }
+
+function drawMouth(shape, open, style){
+  const mw = style.mouthW, cy = G.mouth.cy;
+  ctx.fillStyle = C.face;
+  ctx.strokeStyle = C.face;
+  ctx.lineCap = 'round';
+
+  if (shape === 'open') {
+    const w = mw * (1 - open*0.06);
+    const h = 14 + open * 40;
+    roundRect(251 - w/2, cy - 6, w, h, h/2);
+    ctx.fill();
+  } else if (shape === 'smile') {
+    ctx.lineWidth = 12;
+    ctx.beginPath();
+    ctx.arc(251, cy - 12, 44, Math.PI*0.18, Math.PI*0.82);
+    ctx.stroke();
+  } else if (shape === 'frown') {
+    ctx.lineWidth = 11;
+    ctx.beginPath();
+    ctx.arc(251, cy + 30, 40, Math.PI*1.18, Math.PI*1.82);
+    ctx.stroke();
+  } else if (shape === 'o') {
+    ctx.beginPath();
+    ctx.arc(251, cy - 1, 12, 0, Math.PI*2);
+    ctx.fill();
+  } else {
+    roundRect(251 - mw/2, cy - G.mouth.h/2, mw, G.mouth.h, G.mouth.h/2);
+    ctx.fill();
+  }
+}
+
+function drawAccent(kind, t){
+  if (kind === 'none') return;
+  const color = kind === 'warn' ? C.warn : kind === 'err' ? C.err : C.accent;
+  const y = G.dotY;
+  ctx.fillStyle = color;
+
+  if (kind === 'warn' || kind === 'err') {
+    const pulse = 0.55 + 0.45*Math.sin(t*3.4);
+    ctx.globalAlpha = pulse;
+    ctx.beginPath(); ctx.arc(251, y, 5, 0, Math.PI*2); ctx.fill();
+    ctx.globalAlpha = 1;
+    return;
+  }
+
+  // 三个点：聆听是呼吸，思考是追逐
+  for (let i=0;i<3;i++){
+    let a, r;
+    if (kind === 'think') {
+      const ph = (t*1.6 - i*0.22) % 1;
+      a = 0.22 + 0.78*Math.max(0, Math.sin(ph*Math.PI));
+      r = 3.4 + 1.8*Math.max(0, Math.sin(ph*Math.PI));
+    } else {
+      a = 0.30 + 0.45*(0.5+0.5*Math.sin(t*2.2 - i*0.6));
+      r = 3.4;
+    }
+    ctx.globalAlpha = a;
+    ctx.beginPath(); ctx.arc(251 + (i-1)*17, y, r, 0, Math.PI*2); ctx.fill();
+  }
+  ctx.globalAlpha = 1;
+}
+
+function drawSafe(){
+  ctx.save();
+  ctx.strokeStyle = 'rgba(87,230,208,.35)';
+  ctx.setLineDash([6,6]);
+  ctx.lineWidth = 1;
+  roundRect(26, 26, W-52, H-52, C.corner-14);
+  ctx.stroke();
+  ctx.setLineDash([]);
+  // 四角圆弧
+  ctx.strokeStyle = 'rgba(255,180,84,.5)';
+  for (const [cx,cy,a0] of [[C.corner,C.corner,Math.PI],[W-C.corner,C.corner,-Math.PI/2],[C.corner,H-C.corner,Math.PI/2],[W-C.corner,H-C.corner,0]]) {
+    ctx.beginPath();
+    ctx.arc(cx, cy, C.corner, a0, a0+Math.PI/2);
+    ctx.stroke();
+  }
+  ctx.restore();
+}
+
+function draw(){
+  const st = STYLES[S.style];
+  const ep = eyePose();
+
+  ctx.clearRect(0,0,W,H);
+
+  // 面板：圆角外是不发光的
+  ctx.save();
+  roundRect(0,0,W,H,C.corner);
+  ctx.clip();
+  ctx.fillStyle = C.bg;
+  ctx.fillRect(0,0,W,H);
+
+  // 呼吸：只让眼睛高低起伏 1.2%，背景不动，刷新面积依旧困在眼区
+  const breath = S.breathing ? 1 + 0.012*Math.sin(S.t*Math.PI*2*0.22) : 1;
+
+  const baseH = st.h;
+  const open = clamp(S.P.open * (1 - S.blink*0.94) * (1 - S.P.droop*0.52) * breath, 0.02, 1.35);
+  const h = Math.max(6, baseH * open);
+
+  // 整只眼随注视平移一点点；远的眼睛收窄，做出 3/4 侧脸
+  const shiftX = S.gazeX * 10;
+  const shiftY = S.gazeY * 7;
+  const narrow = 0.06;
+
+  const wL = st.w * (1 - narrow*Math.max(0,  S.gazeX));
+  const wR = st.w * (1 - narrow*Math.max(0, -S.gazeX));
+  const yL = G.eyeCY + shiftY + (baseH-h)*0.35;
+  const yR = yL;
+
+  drawEye(G.eyeCX[0] + shiftX, yL, wL, h, S.P.cres, st, S.P.pupil);
+  drawEye(G.eyeCX[1] + shiftX, yR, wR, h, S.P.cres, st, S.P.pupil);
+
+  drawBlush(S.P.blush * (1 - S.blink*0.5));
+  drawMouth(S.mouthShape, S.P.mouthOpen, st);
+  drawAccent(ep.accent, S.t);
+
+  if (S.showSafe) drawSafe();
+
+  // 内描边：让"屏"和"壳"分开
+  ctx.strokeStyle = 'rgba(120,150,190,.13)';
+  ctx.lineWidth = 1;
+  roundRect(0.5,0.5,W-1,H-1,C.corner);
+  ctx.stroke();
+  ctx.restore();
+}
+
+/* =====================================================================
+   7. HUD / 带宽估算
+   ===================================================================== */
+// LVGL 只会刷脏区，而且按 20 行一带下发。这里把三块脏区分开算再加起来，
+// 不能用"包围盒"——眼和嘴之间那一大片黑是白刷的。
+function dirtyRect(){
+  const st = STYLES[S.style];
+  const h = st.h * Math.max(0.05, S.P.open);
+  const shiftX = S.gazeX*10, shiftY = S.gazeY*7;
+  const band = (x0,y0,x1,y1)=>{
+    x0=Math.max(0,x0); y0=Math.max(0,y0); x1=Math.min(W,x1); y1=Math.min(H,y1);
+    const w = Math.ceil(x1-x0);
+    const hh = Math.min(Math.ceil((y1-y0)/20)*20, H);
+    return {w:w, h:hh, area:Math.max(0,w)*Math.max(0,hh)};
+  };
+  const e0 = band(G.eyeCX[0]-st.w/2+shiftX-4, G.eyeCY-h/2+shiftY-4,
+                  G.eyeCX[1]+st.w/2+shiftX+4, G.eyeCY+h/2+shiftY+4);
+
+  let mh = 24, mw = 120;
+  if (S.mouthShape === 'open')   mh = 20 + S.P.mouthOpen*42 + 8;
+  if (S.mouthShape === 'smile' || S.mouthShape === 'frown') { mh = 64; mw = 124; }
+  const m0 = band(251-mw/2, G.mouth.cy-mh/2-8, 251+mw/2, G.mouth.cy+mh/2+8);
+
+  const ep = eyePose();
+  const a0 = ep.accent === 'none' ? {area:0} : band(251-40, G.dotY-12, 251+40, G.dotY+12);
+  return {w:e0.w, h:e0.h, area:e0.area + m0.area + a0.area, blocks:ep.accent==='none'?2:3};
+}
+
+const el = id=>document.getElementById(id);
+let lastHud = 0;
+
+function updateHud(dt){
+  lastHud += dt;
+  if (lastHud < 0.1) return;
+  lastHud = 0;
+  el('hBase').textContent = EXPR[S.base].label;
+  el('hOverlay').textContent = (S.overlay ? (EXPR[S.overlay.id].label+' '+S.overlay.left.toFixed(1)+'s') : '—')
+                             + (S.lowbat ? ' · 低电' : '');
+  el('hOpen').textContent = S.P.open.toFixed(2);
+  el('hBlink').textContent = Math.round(S.blink*100)+'%';
+  el('hGazeX').textContent = S.gazeX.toFixed(2);
+  el('hGazeY').textContent = S.gazeY.toFixed(2);
+  el('hMouth').textContent = S.P.mouthOpen.toFixed(2);
+  el('hShape').textContent = MOUTH_NAME[S.mouthShape] || '—';
+
+  const d = dirtyRect();
+  const bytes = d.area * 2 * 1.12;                 // RGB565 + 每带的窗口命令开销
+  const ms = bytes / (4.0 * 1e6) * 1000;           // 10MHz QSPI 四线，有效约 4MB/s
+  el('hRect').textContent = d.blocks + ' 块 / ' + (d.area/1000).toFixed(1) + 'k px';
+  el('hKb').textContent = (bytes/1024).toFixed(0) + ' KB';
+  el('hMs').textContent = ms.toFixed(1) + ' ms';
+  el('hWarn').textContent = ms > 80 ? '（超过 12.5fps 预算）' : '';
+}
+
+/* =====================================================================
+   8. 界面
+   ===================================================================== */
+function syncUI(){
+  document.querySelectorAll('[data-expr]').forEach(b=>{
+    const id = b.dataset.expr;
+    let on;
+    if (EXPR[id].modifier)      on = S.lowbat;
+    else if (S.overlay)         on = (id === S.overlay.id);
+    else                        on = (id === S.base);
+    b.classList.toggle('on', on);
+  });
+  document.querySelectorAll('[data-style]').forEach(b=>{
+    b.classList.toggle('on', +b.dataset.style === S.style);
+  });
+}
+
+function buildUI(){
+  const grid = el('exprGrid');
+  const ALL = ['idle','wake','listening','thinking','speaking',
+               'happy','surprised','sad','angry','sleepy','asleep','pet','lowbat','error'];
+  for (const id of ALL){
+    const e = EXPR[id];
+    const b = document.createElement('button');
+    b.dataset.expr = id;
+    if (e.base) b.dataset.base = id;
+    b.innerHTML = e.label + '<span class="en">' + e.en + '</span>';
+    b.onclick = ()=> {
+      if (e.modifier) { S.lowbat = !S.lowbat; log('低电修饰 ' + (S.lowbat?'开':'关')); syncUI(); }
+      else if (e.base) setBase(id, '按钮');
+      else fire(id);
+    };
+    grid.appendChild(b);
+  }
+
+
+  const styleRow = el('styleRow');
+  for (let i=0;i<STYLES.length;i++){
+    const s = STYLES[i];
+    const b = document.createElement('div');
+    b.className = 'chip';
+    b.dataset.style = i;
+    b.innerHTML = s.name + '<small>' + s.en + '</small>';
+    b.onclick = ()=> { S.style = i; syncUI(); log('眼型 → '+s.name); };
+    styleRow.appendChild(b);
+  }
+
+  el('optBlink').onchange  = e => S.autoBlink  = e.target.checked;
+  el('optGaze').onchange   = e => S.autoGaze   = e.target.checked;
+  el('optBreath').onchange = e => S.breathing  = e.target.checked;
+  el('optSafe').onchange   = e => S.showSafe   = e.target.checked;
+  el('optDemo').onchange   = e => {
+    S.demo = e.target.checked;
+    S.demoT = 0; S.demoIdx = 0;
+    log(e.target.checked ? '自动演示开始' : '自动演示停止');
+  };
+
+  syncUI();
+}
+
+// 点上半屏 = 摸头；右上角一小块 = 低电演示的替身不做，保持交互单纯
+cv.addEventListener('pointerdown', ev=>{
+  const r = cv.getBoundingClientRect();
+  const y = (ev.clientY - r.top) / r.height * H;
+  if (y < 150) fire('pet');
+});
+
+/* =====================================================================
+   9. 主循环
+   ===================================================================== */
+let last = performance.now(), frames = 0, fpsT = 0;
+
+function frame(now){
+  const dt = Math.min(0.05, (now - last)/1000);
+  last = now;
+  if (!S.hold) update(dt);
+  draw();
+  updateHud(dt);
+
+  frames++; fpsT += dt;
+  if (fpsT >= 0.5){ el('fps').textContent = Math.round(frames/fpsT); frames = 0; fpsT = 0; }
+
+  requestAnimationFrame(frame);
+}
+
+buildUI();
+log('启动 · 基底 待机');
+
+// 调试/验收用的小口子（不影响正常使用）
+window.__face = {
+  fire, setBase,
+  style(i){ S.style = i; syncUI(); },
+  clear(){ S.overlay = null; syncUI(); },
+  pause(v){ S.hold = !!v; },
+  snap(p, mouth, gaze){                       // 验收时直接落一帧，不受浏览器后台节流影响
+    if (p) Object.assign(S.P, p);
+    if (mouth) S.mouthShape = mouth;
+    if (gaze) { S.gazeX = gaze[0]; S.gazeY = gaze[1]; }
+    draw();
+  },
+  state(){ return {base:S.base, overlay:S.overlay, pose:S.P, blink:S.blink, gaze:[S.gazeX,S.gazeY], mouth:S.mouthShape}; }
+};
+
+requestAnimationFrame(frame);
+
+})();
+</script>
+</body>
+</html>

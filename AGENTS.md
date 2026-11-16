@@ -16,3 +16,9 @@ When you talk with the user as car-bot (in your conversation with them, in a gro
 - Write down how car-bot should work: steps, conventions, checklists, things to avoid.
 - car-bot may edit this file and the skills in `.agents/skills/` to improve its own way of working. Changes apply to the next task; versions are kept, so any edit can be reviewed and undone.
 - Who the buddy is (name, personality, relationship) stays in its profile, not here.
+
+<!-- project-memory -->
+## Project memory
+
+Durable preferences and decisions are ordinary Markdown files in `.cindy/memory/`. When a question depends on past preferences, decisions or ongoing work, search that directory and read only the relevant records. Its `MEMORY.md` is an optional on-demand index, not startup context. Before saving or maintaining memories, read `.cindy/memory/README.md`. Use your native file/search tools; no application-specific memory tool is required.
+<!-- /project-memory -->
