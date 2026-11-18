@@ -1,0 +1,37 @@
+﻿[
+    {
+        "name":  "build_touch_20261117_retry.log",
+        "bytes":  16816,
+        "sha256":  "60208c3131f12134d1563c503feb8e62dfcbd9ca7e1b2f8ad8a69133de41d7d7"
+    },
+    {
+        "name":  "build_touch_20261117_retry_err.log",
+        "bytes":  0,
+        "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+        "name":  "car_robot_board.cc",
+        "bytes":  35971,
+        "sha256":  "40fcb705bb94afa4e40df211ad4255985e4e7b4a57d0b523b1db7a0fdfa58494"
+    },
+    {
+        "name":  "config.h",
+        "bytes":  4735,
+        "sha256":  "cb2b2a1fd9cf9cd20523bf98a4d8dcce1d586ec7473251da5b0a98f470e415c2"
+    },
+    {
+        "name":  "README.md",
+        "bytes":  5241,
+        "sha256":  "e38691b4e20fc4834ad6e14534fc13c9928dcb45f91b4470b0da4ce4e3cb5f13"
+    },
+    {
+        "name":  "xiaozhi.bin",
+        "bytes":  2626496,
+        "sha256":  "e5277288011a036241ddade759e95c03e5ecc334cb93cfd36e518e646db25e6f"
+    },
+    {
+        "name":  "xiaozhi.elf",
+        "bytes":  30220700,
+        "sha256":  "2733742854eef14a1ac45c24a55ca8f1db939f1caab039e08da528f5182fa8ba"
+    }
+]

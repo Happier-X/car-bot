@@ -19,3 +19,12 @@ pg_wal/
 !.cindy/memory/.cindy-memory-migration-v1.json
 .cindy/memory/MEMORY.md
 .cindy/
+
+# 固件仓库单独管理，测试构建产物与工具链不入库
+firmware/
+hardware-tests/v5.5.6/
+hardware-tests/v6.1/
+hardware-tests/**/build/
+hardware-tests/**/managed_components/
+hardware-tests/**/components/
+hardware-tests/**/sdkconfig

@@ -1,0 +1,9 @@
+{
+  "xdtMaker": {
+    "builtinTools": {
+      "browser": {
+        "enabled": false
+      }
+    }
+  }
+}

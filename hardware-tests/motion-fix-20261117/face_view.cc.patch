@@ -1,0 +1,89 @@
+--- face_view.cc.before
++++ face_view.cc
+@@ -122,9 +122,8 @@
+     else if (activity == kDeviceStateConnecting) mood = Mood::Thinking;
+     else if (activity == kDeviceStateSpeaking) mood = Mood::Speaking;
+     // 静置不自动入睡：没有可靠的唤醒路径前，长时间无交互只会让脸停在半闭状态。
+-    if (now < overlay_until_) mood = overlay_;
+-
+-    // 驾驶反馈：横向加速度让视线跟着车晃，急加速/急刹的冲击给一次惊讶
++
++    // 驾驶反馈：当前安装方向绕 Y 轴左右转，X/Z 相对静止重力基准映射横向/上下。
+     auto& board = Board::GetInstance();
+     auto* codec = board.GetAudioCodec();
+     float accel[3];
+@@ -138,18 +137,39 @@
+         const float dy = accel[1] - prev_accel_[1];
+         const float dz = accel[2] - prev_accel_[2];
+         std::memcpy(prev_accel_, accel, sizeof(prev_accel_));
+-        if (std::sqrt(dx * dx + dy * dy + dz * dz) > 0.55f) {
+-            jolt_until_ = now + 700;
+-            ESP_LOGI("FaceView", "驾驶反馈：冲击 %.2fg → 惊讶", std::sqrt(dx * dx + dy * dy + dz * dz));
+-        }
+-        lean_ += (std::clamp(accel[0], -0.8f, 0.8f) * 0.45f - lean_) * std::min(dt * 6, 1.0f);
+-        turn_ += (std::clamp(gyro[2] / 120.0f, -1.0f, 1.0f) * 0.5f - turn_) * std::min(dt * 6, 1.0f);
+-    }
+-    if (now < jolt_until_ && now >= overlay_until_) {
++        // 上电保持静止：前 8 次有效读取取均值，扣除安装角度和陀螺静态偏置。
++        if (motion_baseline_samples_ < 8) {
++            const float weight = 1.0f / ++motion_baseline_samples_;
++            for (int axis = 0; axis < 3; ++axis) {
++                accel_baseline_[axis] += (accel[axis] - accel_baseline_[axis]) * weight;
++            }
++            turn_baseline_ += (gyro[1] - turn_baseline_) * weight;
++        } else {
++            const float jolt = std::sqrt(dx * dx + dy * dy + dz * dz);
++            if (jolt > 0.55f) {
++                jolt_until_ = now + 700;
++                ESP_LOGI("FaceView", "驾驶反馈：冲击 %.2fg → 惊讶", jolt);
++            }
++            const float smooth = std::min(dt * 8, 1.0f);
++            lean_ += (std::clamp((accel[0] - accel_baseline_[0]) * 1.8f, -0.8f, 0.8f) - lean_) * smooth;
++            turn_ += (std::clamp((gyro[1] - turn_baseline_) / 65.0f, -1.25f, 1.25f) - turn_) * smooth;
++            // Z 随前后倾斜变化；正负方向尚需按实际屏幕摆放验证。
++            pitch_ += (std::clamp((accel[2] - accel_baseline_[2]) * 2.6f, -1.0f, 1.0f) - pitch_) * smooth;
++        }
++    } else {
++        const float decay = 1 - std::min(dt * 6, 1.0f);
++        lean_ *= decay;
++        turn_ *= decay;
++        pitch_ *= decay;
++    }
++    const bool driving_mood = mood == Mood::Idle || mood == Mood::Listening || mood == Mood::Speaking;
++    if (driving_mood && now < jolt_until_ && now >= overlay_until_) {
+         overlay_ = Mood::Surprised;
+         overlay_priority_ = 7;
+         overlay_until_ = jolt_until_;
+     }
++    // 先更新冲击 overlay，再选本帧情绪；已有特殊表情保持优先，不被冲击抢占。
++    if (now < overlay_until_) mood = overlay_;
+ 
+     // 声源定位：哪边响就往哪边看，响完再保持一段时间，别刚看上就飘走
+     const float balance = codec != nullptr ? codec->mic_balance() : 0;
+@@ -168,7 +188,7 @@
+         next_gaze_ = now + 1100 + esp_random() % 2400;
+     }
+     Pose target;
+-    target.gaze_x = gaze_target_x_ * 0.45f + lean_ + turn_;
++    target.gaze_x = gaze_target_x_ * 0.45f;
+     target.gaze_y = gaze_target_y_;
+     if (mood == Mood::Listening) { target.open = 1.03f; target.pupil = 1.05f; }
+     if (mood == Mood::Thinking) { target.open = 0.9f; target.gaze_x = -0.55f; target.gaze_y = -0.45f; }
+@@ -180,7 +200,16 @@
+     if (mood == Mood::Sleepy) { target.open = 0.5f; target.gaze_y = 0.4f; }
+     if (mood == Mood::Asleep) { target.open = 0.04f; target.gaze_x = 0; target.gaze_y = 0; }
+     if (mood == Mood::Error) { target.open = 0.55f; target.gaze_x = 0; target.gaze_y = 0; }
+-    if (now < sound_until_) { target.gaze_x = sound_gaze_; target.gaze_y = 0; }
++    // 普通交互/驾驶惊讶才接受外界注视；其余特殊表情保留自己的姿态。
++    const bool reactive_gaze = mood == Mood::Idle || mood == Mood::Listening || mood == Mood::Speaking ||
++        (mood == Mood::Surprised && overlay_priority_ == 7);
++    if (reactive_gaze) {
++        const bool sound_active = now < sound_until_;
++        const float base_x = sound_active ? sound_gaze_ : target.gaze_x;
++        const float base_y = sound_active ? 0 : target.gaze_y;
++        target.gaze_x = std::clamp(base_x + std::clamp(lean_ + turn_, -1.25f, 1.25f), -1.35f, 1.35f);
++        target.gaze_y = std::clamp(base_y + pitch_, -1.0f, 1.0f);
++    }
+     pose_.open += (target.open - pose_.open) * std::min(dt * 16, 1.0f);
+     pose_.crescent += (target.crescent - pose_.crescent) * std::min(dt * 14, 1.0f);
+     pose_.pupil += (target.pupil - pose_.pupil) * std::min(dt * 12, 1.0f);

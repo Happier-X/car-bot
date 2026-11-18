@@ -1,0 +1,71 @@
+{
+  "id": "CAR_WIFI_DIAG_01",
+  "chip": "esp32s3",
+  "app": {
+    "name": "car_robot_wifi_diag.bin",
+    "bytes": 758720,
+    "sha256": "15fc3e5de4e7cf5a70963f9c1571edd9a401b27e95448b92cbb57254883c968b"
+  },
+  "build_child_exit_code": 0,
+  "build_stderr_bytes": 4838,
+  "matching_production_config": [
+    "CONFIG_IDF_TARGET",
+    "CONFIG_ESPTOOLPY_FLASHMODE",
+    "CONFIG_ESPTOOLPY_FLASHFREQ",
+    "CONFIG_ESPTOOLPY_FLASHSIZE",
+    "CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ",
+    "CONFIG_SPIRAM",
+    "CONFIG_SPIRAM_MODE_OCT",
+    "CONFIG_SPIRAM_SPEED",
+    "CONFIG_SPIRAM_MALLOC_ALWAYSINTERNAL",
+    "CONFIG_SPIRAM_MALLOC_RESERVE_INTERNAL",
+    "CONFIG_ESP_BROWNOUT_DET",
+    "CONFIG_ESP_BROWNOUT_DET_LVL",
+    "CONFIG_ESP_BROWNOUT_USE_INTR",
+    "CONFIG_ESP_PHY_CALIBRATION_AND_DATA_STORAGE",
+    "CONFIG_ESP_PHY_CALIBRATION_MODE",
+    "CONFIG_ESP_PHY_MAX_WIFI_TX_POWER",
+    "CONFIG_ESP_PHY_MAX_TX_POWER",
+    "CONFIG_ESP_CONSOLE_UART_NUM",
+    "CONFIG_ESP_CONSOLE_UART_BAUDRATE",
+    "CONFIG_ESP_CONSOLE_SECONDARY_USB_SERIAL_JTAG"
+  ],
+  "partitions": {
+    "nvs": [
+      "0x9000",
+      "16K"
+    ],
+    "otadata": [
+      "0xd000",
+      "8K"
+    ],
+    "phy_init": [
+      "0xf000",
+      "4K"
+    ],
+    "ota_0": [
+      "0x20000",
+      "4032K"
+    ],
+    "ota_1": [
+      "0x410000",
+      "4032K"
+    ],
+    "assets": [
+      "0x800000",
+      "8M"
+    ]
+  },
+  "partition_table": {
+    "bytes": 3072,
+    "sha256": "4811619cacae08ef2e0e71b7220c6033a346ca5da7ca179082408c963ef530b5"
+  },
+  "matches_production_partition_table": true,
+  "build_app_offset": "0x20000",
+  "hardware_tested": false,
+  "rollback_image": {
+    "path": "C:\\esp\\touch-check-20261117-02\\xiaozhi.bin",
+    "bytes": 2627472,
+    "sha256": "7a77aebd1f6b1c98269c8d9b15d23dcf6203622c193b62cfac90767c518e2fd0"
+  }
+}
