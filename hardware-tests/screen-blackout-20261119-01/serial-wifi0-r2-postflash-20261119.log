@@ -1,0 +1,110 @@
+
+=== CAPTURE START 2026-11-19T20:42:52.977694 port=COM6 duration=15.0 ===
+W (1123) co5300_spi: The 3Ah command has been used and will be overwritten by external initialization sequence
+W (1123) co5300_spi: The 34h command has been used and will be overwritten by external initialization sequence
+I (1243) Display: Power management not supported
+I (1383) LcdDisplay: Turning display on
+I (1383) LcdDisplay: Initialize LVGL library
+I (1383) LcdDisplay: Added 2560KB LVGL pool in PSRAM
+I (1383) LcdDisplay: Use 2MB of PSRAM for image cache
+I (1393) LcdDisplay: Initialize LVGL port
+I (1393) LcdDisplay: Adding LCD display
+I (1393) LVGL: Starting LVGL task
+I (1403) CarRobotBoard: CO5300局部刷新已启用2像素对齐
+I (1403) CarRobotBoard: 转置 flush 已接管：逻辑 502x410 → 原生 410x502，gap=22,0，ORIENT=0 MIRROR=0
+I (1483) CST9217: Checkcode: 0x204ECACA
+I (1483) CST9217: Resolution X: 410, Y: 502
+I (1483) CST9217: Chip Type: 0x9217, ProjectID: 0x5115
+I (1483) CarRobotBoard: 触摸坐标验证：SDA=38 SCL=39 RST=47 INT=21 地址=0x5a 100000Hz；不触发对话
+I (1493) CarRobotBoard: 舵机控制就绪：偏航=17 俯仰=18，50Hz，默认无脉冲
+I (1503) Backlight: Set brightness to 75
+I (1503) StateMachine: State: unknown -> starting
+I (1523) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (1523) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (1543) NoAudioCodec: Simplex channels created，麦克风双声道
+I (1543) FaceView: 矢量表情已启动：双眼、瞳孔、眨眼与注视，局部刷新
+I (1683) AudioCodec: Audio codec started
+I (1683) Application: After board/audio init
+I (1683) SystemInfo: free sram: 158431 minimal sram: 56904
+I (1683) MCP: Add tool: self.get_device_status
+I (1693) MCP: Add tool: self.audio_speaker.set_volume
+I (1693) MCP: Add tool: self.screen.set_brightness
+I (1703) MCP: Add tool: self.screen.set_theme
+I (1703) MCP: Add tool: self.get_system_info [user]
+I (1713) MCP: Add tool: self.reboot [user]
+I (1713) MCP: Add tool: self.upgrade_firmware [user]
+I (1713) MCP: Add tool: self.screen.get_info [user]
+I (1723) MCP: Add tool: self.screen.snapshot [user]
+I (1723) MCP: Add tool: self.screen.preview_image [user]
+I (1733) MCP: Add tool: self.assets.set_download_url [user]
+I (1733) MCP: 11 tools registered: 4 visible to the model, 7 user-only
+I (1743) AudioCodec: Set input enable to true
+I (1743) Application: 使用本地矢量表情，不加载通用表情图片
+I (1753) StateMachine: State: starting -> idle
+I (1753) Application: 车载固件就绪：无线关闭，舵机默认无脉冲
+W (1763) Display: System time not set (tm_year=70)
+I (1773) FaceView: 表情请求：neutral
+I (1773) Application: 待机表情：显示已提交
+I (2503) CarRobotBoard: 温湿度：温度=16.91℃ 湿度=58.49% 校验通过
+I (2503) CarRobotBoard: 六轴：加速度[g] X=-0.059 Y=-1.001 Z=-0.172 合量=1.017；角速度[度/秒] X=-2.84 Y=-4.16 Z=0.03
+I (2523) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (2523) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+W (2723) Display: System time not set (tm_year=70)
+I (3523) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (3523) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+W (3683) Display: System time not set (tm_year=70)
+I (4503) FaceView: 眨眼采样：8次更新，历时290ms，最大更新间隔50ms
+I (4523) CarRobotBoard: 温湿度：温度=16.88℃ 湿度=58.52% 校验通过
+I (4523) CarRobotBoard: 六轴：加速度[g] X=-0.061 Y=-0.999 Z=-0.169 合量=1.015；角速度[度/秒] X=-2.77 Y=-3.83 Z=0.05
+I (4523) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (4533) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+W (4703) Display: System time not set (tm_year=70)
+I (5533) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (5533) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+W (5683) Display: System time not set (tm_year=70)
+I (6533) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (6533) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (6543) CarRobotBoard: 温湿度：温度=16.86℃ 湿度=58.60% 校验通过
+I (6543) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.001 Z=-0.172 合量=1.017；角速度[度/秒] X=-2.19 Y=-4.00 Z=0.53
+W (6683) Display: System time not set (tm_year=70)
+I (7533) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (7533) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+W (7683) Display: System time not set (tm_year=70)
+I (8363) FaceView: 声源换向：能量差 0.28 → 看向右
+I (8363) FaceView: 眨眼采样：8次更新，历时290ms，最大更新间隔50ms
+I (8533) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (8533) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (8593) CarRobotBoard: 温湿度：温度=16.88℃ 湿度=58.68% 校验通过
+I (8593) CarRobotBoard: 六轴：加速度[g] X=-0.059 Y=-1.004 Z=-0.174 合量=1.021；角速度[度/秒] X=-2.92 Y=-4.30 Z=-0.14
+W (8683) Display: System time not set (tm_year=70)
+I (9533) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (9533) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+W (9683) Display: System time not set (tm_year=70)
+I (10533) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (10533) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (10613) CarRobotBoard: 温湿度：温度=16.90℃ 湿度=58.66% 校验通过
+I (10613) CarRobotBoard: 六轴：加速度[g] X=-0.059 Y=-1.003 Z=-0.171 合量=1.019；角速度[度/秒] X=-2.22 Y=-0.66 Z=-0.02
+W (10683) Display: System time not set (tm_year=70)
+I (11533) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (11533) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+W (11683) Display: System time not set (tm_year=70)
+I (11683) SystemInfo: free sram: 154971 minimal sram: 53204
+I (12533) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (12533) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (12643) CarRobotBoard: 温湿度：温度=16.87℃ 湿度=58.65% 校验通过
+I (12643) CarRobotBoard: 六轴：加速度[g] X=-0.060 Y=-1.004 Z=-0.175 合量=1.021；角速度[度/秒] X=-3.36 Y=-4.38 Z=-0.72
+W (12683) Display: System time not set (tm_year=70)
+I (13533) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (13533) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+W (13683) Display: System time not set (tm_year=70)
+I (13863) FaceView: 眨眼采样：8次更新，历时290ms，最大更新间隔50ms
+I (14533) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (14533) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (14663) CarRobotBoard: 温湿度：温度=16.88℃ 湿度=58.69% 校验通过
+I (14663) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.001 Z=-0.174 合量=1.017；角速度[度/秒] X=-2.16 Y=-4.30 Z=-0.34
+W (14683) Display: System time not set (tm_year=70)
+I (15533) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (15533) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+W (15683) Display: System time not set (tm_year=70)
+
+=== CAPTURE END 2026-11-19T20:43:08.177429 bytes=6897 ===
