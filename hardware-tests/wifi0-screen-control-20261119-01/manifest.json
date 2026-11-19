@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-19",
+  "purpose": "WiFi=0 control image for black-screen comparison",
+  "wifi_enabled": false,
+  "child_exit_code": 0,
+  "build_complete_marker": true,
+  "stderr_bytes": 0,
+  "hardware_tested": false,
+  "source_sha256": {
+    "main/boards/car-robot/config.h": "cb2b2a1fd9cf9cd20523bf98a4d8dcce1d586ec7473251da5b0a98f470e415c2",
+    "main/boards/car-robot/car_robot_board.cc": "e66b25e5cc63c310a27d3f905e55151b194f024466ab417a9a1667788659153d",
+    "main/application.cc": "0cea116be4655e1d51eaf13200abc89cbf5ddd38f8db8446b621638cd68e2707",
+    "main/audio/codecs/no_audio_codec.cc": "af816374e8ea9813e1524f99fe849439c2c7e68a53ba0371288f9805ecd898fa"
+  },
+  "files": {
+    "xiaozhi.bin": {
+      "bytes": 2627472,
+      "sha256": "e1a3b5742267b9ce1c07cd766892d5f1e41121c54a45b657de3153c5a5c46d64"
+    },
+    "generated_assets.bin": {
+      "bytes": 1578891,
+      "sha256": "070aa0e50b2cf822e91129e3060d87b6946076fb9f5a15572c6ec2b6a4fb0aa0"
+    },
+    "bootloader.bin": {
+      "bytes": 16736,
+      "sha256": "0f53805b2fee489077e6c3c04c60732328c67f1036f817f5c6e17e6dbd928dda"
+    },
+    "partition-table.bin": {
+      "bytes": 3072,
+      "sha256": "4811619cacae08ef2e0e71b7220c6033a346ca5da7ca179082408c963ef530b5"
+    },
+    "ota_data_initial.bin": {
+      "bytes": 8192,
+      "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    "build-stdout.log": {
+      "bytes": 18276,
+      "sha256": "58c56acf31d5500bcbd4b0bede680128fa5e5816e2ffd33a0ea46b1ea3c8a47a"
+    },
+    "build-stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "build-script.ps1": {
+      "bytes": 2154,
+      "sha256": "82745c7e4ddd4b8a1ed218a03f233f95f98440abfbd750e10e659b63319d25e2"
+    },
+    "config.h": {
+      "bytes": 4735,
+      "sha256": "cb2b2a1fd9cf9cd20523bf98a4d8dcce1d586ec7473251da5b0a98f470e415c2"
+    },
+    "serial-control.log": {
+      "bytes": 14731,
+      "sha256": "ecbd645a9101d8f892b62cda7d2c9719cb1453f62385530a68ab3d332b2e79d4"
+    },
+    "flash-stdout.log": {
+      "bytes": 16474,
+      "sha256": "c60932091132ce415c8086320e6ba588a0833704004af7da342c6a5c1ca301fd"
+    },
+    "flash-stderr.log": {
+      "bytes": 111,
+      "sha256": "152de8a42cfedd891df69f92ae6c170d0156502f8d751f50c9f12439e5173771"
+    },
+    "validation.md": {
+      "bytes": 3606,
+      "sha256": "38866f100e9a015b5f9d9af72de3a32e63cb8dbc294c295a3f6a7eedce4a3cb0"
+    }
+  }
+}
