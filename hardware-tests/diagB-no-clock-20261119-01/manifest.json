@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-19",
+  "purpose": "Diagnostic B: WiFi=1 with normal network, clock/status-bar time update suppressed",
+  "wifi_enabled": true,
+  "diag_skip_network": false,
+  "diag_skip_clock": true,
+  "child_exit_code": 0,
+  "build_complete_marker": true,
+  "stderr_bytes": 0,
+  "hardware_tested": true,
+  "source_sha256": {
+    "main/boards/car-robot/config.h": "cc30c90f999d567bd1c478c95a8fa9f4c28ef269ecb8012d12b5b3486dacdefb",
+    "main/boards/car-robot/car_robot_board.cc": "e66b25e5cc63c310a27d3f905e55151b194f024466ab417a9a1667788659153d",
+    "main/application.cc": "7f78a2619a08c74dfb71ad08114f0cb1346893c54d7c455531f45db16d1bc115",
+    "main/display/lvgl_display/lvgl_display.cc": "2be9652dd0e808199309b3e187143aafa2b8a736b415abe06878d168d345fedc",
+    "main/display/lvgl_display/lvgl_display.h": "122cb7a53ba26e43ad565f811af0da3c47b3d3a85575bcd409f536d2f76cd5bb"
+  },
+  "files": {
+    "xiaozhi.bin": {
+      "bytes": 2620640,
+      "sha256": "3efe8661e40e9209fb9b220f5bad91cd2d01e66207fe40e8ff2e60002d13a3fa"
+    },
+    "generated_assets.bin": {
+      "bytes": 1578891,
+      "sha256": "070aa0e50b2cf822e91129e3060d87b6946076fb9f5a15572c6ec2b6a4fb0aa0"
+    },
+    "bootloader.bin": {
+      "bytes": 16736,
+      "sha256": "0f53805b2fee489077e6c3c04c60732328c67f1036f817f5c6e17e6dbd928dda"
+    },
+    "partition-table.bin": {
+      "bytes": 3072,
+      "sha256": "4811619cacae08ef2e0e71b7220c6033a346ca5da7ca179082408c963ef530b5"
+    },
+    "ota_data_initial.bin": {
+      "bytes": 8192,
+      "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    "build-stdout.log": {
+      "bytes": 18385,
+      "sha256": "ae18a86ec74ba26d95addcf9d7af688af77ee7febb06b259d8159ba2f6cdac3f"
+    },
+    "build-stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "build-script.ps1": {
+      "bytes": 2549,
+      "sha256": "3b15bacb35a9b99357be0dd54c805e035c0ce527cc5223b7f8a9651ac686666c"
+    },
+    "config.h": {
+      "bytes": 4999,
+      "sha256": "cc30c90f999d567bd1c478c95a8fa9f4c28ef269ecb8012d12b5b3486dacdefb"
+    }
+  },
+  "test_result": "black after ~30-60s; WiFi connected, clock suppressed"
+}

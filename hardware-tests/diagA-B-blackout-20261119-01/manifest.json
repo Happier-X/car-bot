@@ -1,0 +1,71 @@
+{
+  "date": "2026-11-19",
+  "purpose": "A/B diagnostics: separate WiFi RF, clock/status bar, and WiFi=1 code path",
+  "result": "A (no network, no clock) black on both power cycles; B (network, no clock) black after ~30-60s; RF and clock not necessary",
+  "images": {
+    "diagA": {
+      "dir": "hardware-tests/diagA-no-network-20261119-01",
+      "xiaozhi_sha256": "dd8eeec3d70a9110c2f2a53582475c9e8350d17a73fdbc14918843a3f15ddc72",
+      "size": 2628128
+    },
+    "diagB": {
+      "dir": "hardware-tests/diagB-no-clock-20261119-01",
+      "xiaozhi_sha256": "3efe8661e40e9209fb9b220f5bad91cd2d01e66207fe40e8ff2e60002d13a3fa",
+      "size": 2620640
+    }
+  },
+  "build": {
+    "project_build_complete": true,
+    "child_exit_code": 0,
+    "stderr_bytes": 0
+  },
+  "flash": {
+    "offsets": [
+      "0x0",
+      "0x8000",
+      "0xd000",
+      "0x20000",
+      "0x800000"
+    ],
+    "child_exit_code": 0,
+    "writes": 5,
+    "verified": 5,
+    "stderr_bytes": 111,
+    "full_erase": false
+  },
+  "privacy": "serial logs sanitized: WiFi SSID, device IP and hostname replaced with placeholders",
+  "files": {
+    "flash-diagA-r1-20261119-205959-stderr.log": {
+      "bytes": 111,
+      "sha256": "152de8a42cfedd891df69f92ae6c170d0156502f8d751f50c9f12439e5173771"
+    },
+    "flash-diagA-r1-20261119-205959-stdout.log": {
+      "bytes": 16453,
+      "sha256": "d8e93fed520741d30d5b7f3e949eb657acd198dea7b279aee267b401466b93be"
+    },
+    "flash-diagB-r1-20261119-213025-stderr.log": {
+      "bytes": 111,
+      "sha256": "152de8a42cfedd891df69f92ae6c170d0156502f8d751f50c9f12439e5173771"
+    },
+    "flash-diagB-r1-20261119-213025-stdout.log": {
+      "bytes": 16356,
+      "sha256": "8d56e99ad1544b2ca797505045a5102f663e2dd397c68fd2a7e9384f16392991"
+    },
+    "serial-diagA-r1-postpower-20261119.log": {
+      "bytes": 63060,
+      "sha256": "695f5bdb7c35f54b62d8c4911a608d5230004288c5ef1b327cc803b2ae52730a"
+    },
+    "serial-diagA-r2-postpower-watch-20261119.log": {
+      "bytes": 59135,
+      "sha256": "8d54cb785be3ff579ec43def59a5a744e70bd4fc57676af750daeafc921ca033"
+    },
+    "serial-diagB-r1-postpower-watch-20261119.log": {
+      "bytes": 49345,
+      "sha256": "2bb985d0baef465dea3fd5833c4a159d054deaa208ff4c8c806b4154a84e04ef"
+    },
+    "validation.md": {
+      "bytes": 4539,
+      "sha256": "dc87e1cba4e9b903a693ad5878e6d7b544476c0ab182a1a549b1884b5332d433"
+    }
+  }
+}
