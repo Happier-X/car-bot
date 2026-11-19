@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-19",
+  "purpose": "C/D isolate WiFi=1 idle branch; C forces WiFi=0 idle behavior; D enables wake word",
+  "result": "C stayed on 190s; D stayed on 190s with wake word; wake word/AFE ruled out; remaining candidates are SetStatus(STANDBY) and ClearChatMessages()",
+  "images": {
+    "diagC": {
+      "dir": "hardware-tests/diagC-wifi0-idle-20261119-01",
+      "xiaozhi_sha256": "8af30d4732bea1e49f6a2dd911e416567503cc07929381502350d7f2068e9248",
+      "size": 2628240
+    },
+    "diagD": {
+      "dir": "hardware-tests/diagD-wake-word-20261119-01",
+      "xiaozhi_sha256": "16714cf6179c2436e7fe15d65dd7761a911a77b7af06ea79109750a3e8019cef",
+      "size": 2628240
+    }
+  },
+  "build": {
+    "project_build_complete": true,
+    "child_exit_code": 0,
+    "stderr_bytes": 0
+  },
+  "flash": {
+    "offsets": [
+      "0x0",
+      "0x8000",
+      "0xd000",
+      "0x20000",
+      "0x800000"
+    ],
+    "child_exit_code": 0,
+    "writes": 5,
+    "verified": 5,
+    "stderr_bytes": 111,
+    "full_erase": false
+  },
+  "files": {
+    "flash-diagC-r1-20261119-221209-stderr.log": {
+      "bytes": 111,
+      "sha256": "152de8a42cfedd891df69f92ae6c170d0156502f8d751f50c9f12439e5173771"
+    },
+    "flash-diagC-r1-20261119-221209-stdout.log": {
+      "bytes": 16453,
+      "sha256": "4cfee0a5bcc94a8f0f9ccfe9f9ffa283112796c59c2e66b348d0c62ab84eaca8"
+    },
+    "flash-diagD-r1-20261119-222429-stderr.log": {
+      "bytes": 111,
+      "sha256": "152de8a42cfedd891df69f92ae6c170d0156502f8d751f50c9f12439e5173771"
+    },
+    "flash-diagD-r1-20261119-222429-stdout.log": {
+      "bytes": 16448,
+      "sha256": "93c8a3cd3c0495b5872738c36493c763457154e79e8554694e1ae4667cabd49f"
+    },
+    "serial-diagC-r1-postpower-watch-20261119.log": {
+      "bytes": 59150,
+      "sha256": "187b71a3eeba90866ea7f2521cd23f1ea5cccebd5ee3141d2185362e695fe025"
+    },
+    "serial-diagD-r1-postpower-watch-20261119.log": {
+      "bytes": 58508,
+      "sha256": "6667aedeef214435efb750534f2f0228b78bda144a47e3650e5c851ae34a6610"
+    },
+    "validation.md": {
+      "bytes": 4036,
+      "sha256": "a220ba69e07aa3340ca21b4421cbf1d3d8f867748cddb69ec65b8616dfa91618"
+    }
+  }
+}
