@@ -1,0 +1,47 @@
+{
+  "date": "2026-11-18",
+  "wifi_enabled": true,
+  "child_exit_code": 0,
+  "build_complete_marker": true,
+  "hardware_tested": false,
+  "source_sha256": {
+    "main/boards/car-robot/config.h": "aaec7030925ec41d354ee069870c85e760dca0e3c13bed9373bab7159b0267e6",
+    "main/boards/car-robot/car_robot_board.cc": "e66b25e5cc63c310a27d3f905e55151b194f024466ab417a9a1667788659153d",
+    "main/application.cc": "0cea116be4655e1d51eaf13200abc89cbf5ddd38f8db8446b621638cd68e2707",
+    "main/audio/codecs/no_audio_codec.cc": "af816374e8ea9813e1524f99fe849439c2c7e68a53ba0371288f9805ecd898fa"
+  },
+  "files": {
+    "xiaozhi.bin": {
+      "bytes": 2627968,
+      "sha256": "3ef8da97e0d9e403f4c7bc40505bd307225d3f2621885dd36c6a4dffb5db2a87"
+    },
+    "generated_assets.bin": {
+      "bytes": 1578891,
+      "sha256": "070aa0e50b2cf822e91129e3060d87b6946076fb9f5a15572c6ec2b6a4fb0aa0"
+    },
+    "bootloader.bin": {
+      "bytes": 16736,
+      "sha256": "0f53805b2fee489077e6c3c04c60732328c67f1036f817f5c6e17e6dbd928dda"
+    },
+    "partition-table.bin": {
+      "bytes": 3072,
+      "sha256": "4811619cacae08ef2e0e71b7220c6033a346ca5da7ca179082408c963ef530b5"
+    },
+    "build-stdout.log": {
+      "bytes": 339107,
+      "sha256": "d829eaea61abe93efcfaf5584ed54be7a059ca418f734e16ba20f8a7bc9d31b6"
+    },
+    "build-stderr.log": {
+      "bytes": 39476,
+      "sha256": "b25cf59cfab9ea79fe1e6eb2eed9081197cc1e1b0a396244b9d7dad519c33d5a"
+    },
+    "build-script.ps1": {
+      "bytes": 2274,
+      "sha256": "4dd3c395eed0ef7ee54d727c9a461eeecb1ebff4ddc13392383e9a91be63eabc"
+    },
+    "ota_data_initial.bin": {
+      "bytes": 8192,
+      "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    }
+  }
+}
