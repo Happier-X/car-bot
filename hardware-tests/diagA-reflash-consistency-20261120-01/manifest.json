@@ -1,0 +1,55 @@
+{
+  "date": "2026-11-20",
+  "purpose": "Reflash frozen Diag A image and repeat under identical 15s power-off / 190s observation to test consistency with earlier 2/2 black",
+  "result": "2/2 bright. Earlier A black not reproduced; prior \"WiFi=1 runtime always black\" conclusion must be corrected.",
+  "image": {
+    "dir": "hardware-tests/diagA-no-network-20261119-01",
+    "xiaozhi_sha256": "dd8eeec3d70a9110c2f2a53582475c9e8350d17a73fdbc14918843a3f15ddc72",
+    "size": 2628128,
+    "preflight_match": true
+  },
+  "flash": {
+    "offsets": [
+      "0x0",
+      "0x8000",
+      "0xd000",
+      "0x20000",
+      "0x800000"
+    ],
+    "child_exit_code": 0,
+    "writes": 5,
+    "verified": 5,
+    "stderr_bytes": 111,
+    "full_erase": false,
+    "flashes": 1,
+    "cold_boots": 2,
+    "power_off_seconds_min": 15,
+    "observation_seconds": 190
+  },
+  "build": {
+    "rebuilt": false,
+    "reason": "reused frozen Diag A image"
+  },
+  "files": {
+    "preflight-diagA-reflash-20261120.log": {
+      "bytes": 785,
+      "sha256": "1e42c8a824439ba9e73e75f9aad50d9a33fe0cc79f3c3edf6da1d6aa1f7d230b"
+    },
+    "flash-diagA-reflash-r1-20261120-201539-stdout.log": {
+      "bytes": 16774,
+      "sha256": "23997f7d9acf56786c2068b1c8fd0d4b154c87655a1ab5af741ff9b5c3602eb6"
+    },
+    "flash-diagA-reflash-r1-20261120-201539-stderr.log": {
+      "bytes": 111,
+      "sha256": "152de8a42cfedd891df69f92ae6c170d0156502f8d751f50c9f12439e5173771"
+    },
+    "serial-diagA-reflash-r1-postpower-watch-20261120.log": {
+      "bytes": 113992,
+      "sha256": "31f8f925aa53253227404f76eb398a8c93848908b69c7558cb46b0fee4e76f3b"
+    },
+    "serial-diagA-reflash-r2-postpower-watch-20261120.log": {
+      "bytes": 74866,
+      "sha256": "78e21d848c6bfa1e561a4a5ed4b5f661ad8afbd7036f5f776291d9f41b6422dc"
+    }
+  }
+}

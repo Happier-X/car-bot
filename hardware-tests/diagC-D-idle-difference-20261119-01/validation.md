@@ -3,6 +3,8 @@
 日期：2026-11-19
 目的：在 A/B 排除 WiFi 射频和时间栏之后，进一步缩小 WiFi=1 idle 分支中导致黑屏的具体差异。
 
+> **2026-11-20 后续更正**：E3/E4 也是 2/2 常亮，且重烧 Diag A 后 2/2 常亮。C/D 说明三处 idle 差异不足以解释黑屏；早期“剩余候选”不再成立。详见 `hardware-tests/diagA-reflash-consistency-20261120-01/validation.md`。
+
 ## 结论
 
 **强制 idle 走 WiFi=0 行为后，屏幕稳定；单独打开唤醒词检测仍然稳定。**

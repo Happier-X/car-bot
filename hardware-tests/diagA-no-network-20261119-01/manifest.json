@@ -53,5 +53,10 @@
       "sha256": "c91157a4246611174545aaee4a685eb8e1733a98a6974d87f1c46e2dd74a546b"
     }
   },
-  "test_result": "black on both power cycles; no RF and no clock"
+  "test_result": "REVISED 2026-11-20: same frozen image reflashed and 2/2 cold boots stayed bright for 190s with 15s power-off; earlier 2/2 black not reproduced",
+  "previous_test_result": "black on both power cycles; no RF and no clock",
+  "retest_2026_11_20": {
+    "result": "2/2 bright for 190s after 15s power-off",
+    "conclusion": "earlier black likely power-off/panel state or first-start, not the image runtime path"
+  }
 }

@@ -5,6 +5,8 @@
 1. `SetStatus(STANDBY)` 显示“待机”；
 2. `ClearChatMessages()` 清空聊天气泡。
 
+> **2026-11-20 后续更正**：E3/E4 组合也 2/2 常亮，重烧 Diag A 也 2/2 常亮。状态文字和清空聊天不是黑屏触发点；早期“组合路径”不再成立。详见 `hardware-tests/diagA-reflash-consistency-20261120-01/validation.md`。
+
 ## 结论
 
 **E1 和 E2 单独运行都一直亮，没有黑屏。**
