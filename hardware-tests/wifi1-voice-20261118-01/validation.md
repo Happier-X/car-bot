@@ -1,5 +1,7 @@
 # WiFi=1 语音链路实测记录（未完成）
 
+> **2026-11-20 后续**：重烧同一冻结镜像后，15 秒冷启动 2/2 屏幕常亮；设备已处于 `Activation done`，不需要新激活码；BOOT 单击语音对话已通过（识别、回复、实际声音/口型、下一轮）。本页“未完成/黑屏无法激活”是 2026-11-18 当时的状态，不是最终结论。详见 `hardware-tests/wifi1-formal-voice-20261120-01/validation.md`。
+
 日期：2026-11-18
 固件仓库：`C:/code/car-bot/firmware/xiaozhi-esp32`（基线 547b140）
 顶层仓库：`C:/code/car-bot`（基线 861a7e6）

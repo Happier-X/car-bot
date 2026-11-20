@@ -3,7 +3,7 @@
   "wifi_enabled": true,
   "child_exit_code": 0,
   "build_complete_marker": true,
-  "hardware_tested": false,
+  "hardware_tested": true,
   "source_sha256": {
     "main/boards/car-robot/config.h": "aaec7030925ec41d354ee069870c85e760dca0e3c13bed9373bab7159b0267e6",
     "main/boards/car-robot/car_robot_board.cc": "e66b25e5cc63c310a27d3f905e55151b194f024466ab417a9a1667788659153d",
@@ -43,5 +43,14 @@
       "bytes": 8192,
       "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
     }
+  },
+  "test_result": "REVISED 2026-11-20: reflashed frozen image; 2/2 cold boots bright 190s; WiFi/OTA/activation OK; BOOT voice round passed",
+  "retest_2026_11_20": {
+    "record": "hardware-tests/wifi1-formal-voice-20261120-01/validation.md",
+    "screen": "2/2 bright for 190s",
+    "wifi": "connected, got IP",
+    "ota": "2.5.3 latest, ota_0",
+    "activation": "Activation done, already bound",
+    "boot_voice": "passed with actual audio and lip movement"
   }
 }

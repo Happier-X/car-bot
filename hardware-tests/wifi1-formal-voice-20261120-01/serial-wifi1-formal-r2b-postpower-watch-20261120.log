@@ -1,0 +1,697 @@
+
+=== RESILIENT CAPTURE START 2026-11-20T20:37:32.232672 port=COM6 duration=360.0 ===
+
+=== SESSION 1 OPEN 2026-11-20T20:37:32.233770 ===
+I (376518) CarRobotBoard: 温湿度：温度=16.31℃ 湿度=52.61% 校验通过
+I (376518) CarRobotBoard: 六轴：加速度[g] X=-0.059 Y=-1.002 Z=-0.173 合量=1.019；角速度[度/秒] X=-2.39 Y=-4.58 Z=-0.02
+I (376558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (376558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (376598) FaceView: 声源换向：能量差 -0.40 → 看向左
+I (376598) FaceView: 眨眼采样：7次更新，历时320ms，最大更新间隔90ms
+I (376668) FaceView: 声源换向：能量差 0.31 → 看向右
+I (376768) FaceView: 声源换向：能量差 -0.52 → 看向左
+I (376818) FaceView: 声源换向：能量差 0.28 → 看向右
+I (377558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (377558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (377648) SystemInfo: free sram: 92867 minimal sram: 33468
+I (378538) CarRobotBoard: 温湿度：温度=16.31℃ 湿度=52.68% 校验通过
+I (378538) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.001 Z=-0.172 合量=1.017；角速度[度/秒] X=-1.58 Y=-4.34 Z=-0.53
+I (378558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (378558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (379558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (379558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (380248) FaceView: 眨眼采样：7次更新，历时283ms，最大更新间隔59ms
+I (380558) CarRobotBoard: 温湿度：温度=16.28℃ 湿度=52.73% 校验通过
+I (380558) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.004 Z=-0.166 合量=1.019；角速度[度/秒] X=-2.41 Y=-3.91 Z=-0.58
+I (380558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (380568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (381568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (381568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (382568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (382568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (382578) CarRobotBoard: 温湿度：温度=16.31℃ 湿度=52.81% 校验通过
+I (382578) CarRobotBoard: 六轴：加速度[g] X=-0.062 Y=-1.002 Z=-0.171 合量=1.019；角速度[度/秒] X=-3.19 Y=-3.58 Z=0.45
+I (383568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (383568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (384528) FaceView: 眨眼采样：7次更新，历时272ms，最大更新间隔52ms
+I (384568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (384568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (384608) CarRobotBoard: 温湿度：温度=16.29℃ 湿度=52.89% 校验通过
+I (384608) CarRobotBoard: 六轴：加速度[g] X=-0.059 Y=-0.998 Z=-0.167 合量=1.013；角速度[度/秒] X=-1.86 Y=-3.17 Z=-0.67
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:41.701251 SerialException: GetOverlappedResult failed (PermissionError(13, '拒绝访问。', None, 5)) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:41.951862 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:42.202413 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:42.452927 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:42.703536 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:42.954116 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:43.204883 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:43.455435 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:43.706167 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:43.956769 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:44.207340 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:44.457664 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:44.708149 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:44.958644 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:45.209212 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:45.459780 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:45.710282 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:45.960770 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:46.211263 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:46.461740 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:46.712487 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:46.963131 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:47.213647 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:47.464359 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:47.714614 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:47.965477 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:48.215924 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:48.466230 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:48.717155 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:48.967622 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:49.218521 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:49.469226 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:49.719954 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:49.970806 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:50.221144 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:50.471538 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:50.722281 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:50.973003 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:51.223551 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:51.474279 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:51.724614 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:51.975008 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:52.225891 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:52.476492 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:52.727253 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:52.977988 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:53.228667 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:53.479214 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:53.729802 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:53.980229 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:54.230991 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:54.481526 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:54.732239 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:54.982462 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:55.233136 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:55.483572 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:55.734315 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:55.985105 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:56.235797 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:56.486609 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:56.736885 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:56.987119 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:57.237673 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:57.488112 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:57.738793 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:57.989131 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:58.239467 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:58.490175 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:58.740566 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:58.990798 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:59.241209 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:59.491647 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:59.742090 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:37:59.992645 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:00.243333 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:00.493900 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:00.744633 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:00.995227 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:01.245783 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:01.496329 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:01.747372 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:01.997905 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:02.248547 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:02.499338 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:02.750077 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:03.000691 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:03.251398 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:03.502037 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:03.752784 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:04.003482 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:04.253845 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:04.504549 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:04.754846 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:05.005229 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:05.255531 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:05.505812 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:05.756304 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:06.006789 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:06.257252 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:06.507627 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:06.758234 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:07.008878 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:07.259245 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:07.509635 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:07.760344 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:08.011121 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:08.261592 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:08.512037 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:08.762464 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:09.012962 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:09.263791 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:09.514375 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:09.764799 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:10.015294 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:10.265919 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:10.516533 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:10.766955 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:11.017764 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:11.268519 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:11.519029 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:11.769640 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:12.019992 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:12.270899 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:12.521501 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:12.772055 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:38:13.022918 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 2 OPEN 2026-11-20T20:38:13.274008 ===
+W (1088) co5300_spi: The 3Ah command has been used and will be overwritten by external initialization sequence
+W (1088) co5300_spi: The 34h command has been used and will be overwritten by external initialization sequence
+I (1208) Display: Power management not supported
+I (1348) LcdDisplay: Turning display on
+I (1348) LcdDisplay: Initialize LVGL library
+I (1348) LcdDisplay: Added 2560KB LVGL pool in PSRAM
+I (1348) LcdDisplay: Use 2MB of PSRAM for image cache
+I (1358) LcdDisplay: Initialize LVGL port
+I (1358) LcdDisplay: Adding LCD display
+I (1358) LVGL: Starting LVGL task
+I (1358) CarRobotBoard: CO5300局部刷新已启用2像素对齐
+I (1368) CarRobotBoard: 转置 flush 已接管：逻辑 502x410 → 原生 410x502，gap=22,0，ORIENT=0 MIRROR=0
+I (1448) CST9217: Checkcode: 0x204ECACA
+I (1448) CST9217: Resolution X: 410, Y: 502
+I (1448) CST9217: Chip Type: 0x9217, ProjectID: 0x5115
+I (1448) CarRobotBoard: 触摸坐标验证：SDA=38 SCL=39 RST=47 INT=21 地址=0x5a 100000Hz；不触发对话
+I (1458) CarRobotBoard: 舵机控制就绪：偏航=17 俯仰=18，50Hz，默认无脉冲
+I (1468) Backlight: Set brightness to 75
+I (1468) StateMachine: State: unknown -> starting
+I (1488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (1488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (1508) NoAudioCodec: Simplex channels created，麦克风双声道
+I (1508) FaceView: 矢量表情已启动：双眼、瞳孔、眨眼与注视，局部刷新
+I (1648) AudioCodec: Audio codec started
+I (1648) Application: After board/audio init
+I (1648) SystemInfo: free sram: 158431 minimal sram: 56904
+I (1648) MCP: Add tool: self.get_device_status
+I (1658) MCP: Add tool: self.audio_speaker.set_volume
+I (1658) MCP: Add tool: self.screen.set_brightness
+I (1668) MCP: Add tool: self.screen.set_theme
+I (1668) MCP: Add tool: self.get_system_info [user]
+I (1668) MCP: Add tool: self.reboot [user]
+I (1678) MCP: Add tool: self.upgrade_firmware [user]
+I (1678) MCP: Add tool: self.screen.get_info [user]
+I (1688) MCP: Add tool: self.screen.snapshot [user]
+I (1688) MCP: Add tool: self.screen.preview_image [user]
+I (1698) MCP: Add tool: self.assets.set_download_url [user]
+I (1698) MCP: 11 tools registered: 4 visible to the model, 7 user-only
+I (1708) AudioCodec: Set input enable to true
+I (1708) WifiManager: Initializing...
+I (1718) pp: pp rom version: e7ae62f
+I (1718) net80211: net80211 rom version: e7ae62f
+I (1728) wifi:wifi driver task: 3fce93fc, prio:23, stack:6656, core=0
+I (1728) wifi:wifi firmware version: e12a754
+I (1728) wifi:wifi certification version: v7.0
+I (1738) wifi:config NVS flash: disabled
+I (1738) wifi:config nano formatting: disabled
+I (1748) wifi:Init data frame dynamic rx buffer num: 6
+I (1748) wifi:Init dynamic rx mgmt buffer num: 5
+I (1758) wifi:Init management short buffer num: 32
+I (1758) wifi:Init dynamic tx buffer num: 32
+I (1758) wifi:Init static tx FG buffer num: 2
+I (1768) wifi:Init static rx buffer size: 1600
+I (1768) wifi:Init static rx buffer num: 3
+I (1778) wifi:Init dynamic rx buffer num: 6
+I (1778) wifi_init: rx ba win: 3
+I (1778) wifi_init: accept mbox: 6
+I (1788) wifi_init: tcpip mbox: 16
+I (1788) wifi_init: udp mbox: 6
+I (1788) wifi_init: tcp mbox: 6
+I (1788) wifi_init: tcp tx win: 5760
+I (1798) wifi_init: tcp rx win: 5760
+I (1798) wifi_init: tcp mss: 1440
+I (1798) WifiManager: Initialized
+I (1808) WifiBoard: Starting WiFi connection attempt
+I (1808) WifiManager: Starting station
+I (1818) WifiStation: Station DHCP hostname: {{HOSTNAME}}
+I (1818) phy_init: phy_version 712,87e8c20e,Apr 13 2026,18:51:10
+I (1858) wifi:mode : sta ({{MAC}})
+I (1858) wifi:enable tsf
+I (1858) WifiStation: Scanning saved channel 6
+I (1858) WifiBoard: WiFi scanning
+I (1988) WifiStation: Found AP: {{SSID}}, BSSID: {{MAC}}, RSSI: -81, Channel: 6, Authmode: 4
+I (1988) WifiBoard: WiFi connecting to {{SSID}}
+W (1988) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2
+I (2048) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0
+I (2048) wifi:state: init -> auth (0xb0)
+I (2058) wifi:state: auth -> assoc (0x0)
+I (2078) wifi:state: assoc -> run (0x10)
+I (2118) wifi:connected with {{SSID}}, aid = 13, channel 6, BW20, bssid = {{MAC}}
+I (2118) wifi:security: WPA2-PSK, phy: bgn, rssi: -78, cipher(pairwise:0x3, group:0x1), pmf:0
+I (2118) wifi:pm start, type: 1
+
+I (2118) wifi:dp: 1, bi: 102400, li: 10, scale listen interval from 1024000 us to 1024000 us
+I (2128) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000
+I (2138) wifi:AP's beacon interval = 102400 us, DTIM period = 1
+I (2488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (2488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (2578) CarRobotBoard: 温湿度：温度=16.29℃ 湿度=52.77% 校验通过
+I (2578) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-1.003 Z=-0.170 合量=1.019；角速度[度/秒] X=-2.59 Y=-4.45 Z=0.30
+I (3258) esp_netif_handlers: sta ip: {{IP}}, mask: 255.255.255.0, gw: 192.168.1.1
+I (3258) WifiStation: Got IP: {{IP}}
+I (3258) WifiBoard: Connected to WiFi: {{SSID}}
+I (3258) Application: Network connected
+I (3258) StateMachine: State: starting -> activating
+I (3268) Assets: The storage free size is 22080 KB
+I (3268) Assets: The assets map size is 1600 KB (partition 8192 KB)
+I (3368) Assets: The checksum calculation time is 91 ms
+I (3368) MODEL_LOADER: Successfully load srmodels
+I (3378) Assets: Refreshing display theme...
+I (3378) FaceView: 表情请求：neutral
+I (3378) Ota: Current version: 2.5.3
+I (3488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (3488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (3568) wifi:<ba-add>idx:0 (ifx:0, {{MAC}}), tid:0, ssn:572, winSize:64
+I (3798) FaceView: 声源换向：能量差 0.40 → 看向右
+I (4458) FaceView: 眨眼采样：9次更新，历时310ms，最大更新间隔50ms
+I (4488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (4488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (4608) CarRobotBoard: 温湿度：温度=16.27℃ 湿度=52.79% 校验通过
+I (4608) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.000 Z=-0.168 合量=1.016；角速度[度/秒] X=-2.23 Y=-4.36 Z=-0.11
+I (5488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (5488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (5768) HttpClient: Established new connection to api.tenclass.net:443 protocol=https cost=2380
+I (6068) HttpClient: HTTP connection closed
+I (6078) Ota: Current is the latest version
+I (6078) Ota: Running partition: ota_0
+I (6078) MQTT: Connecting to endpoint api.tenclass.net:8883
+I (6078) MQTT: Resolved MQTT host api.tenclass.net -> 47.112.110.152
+I (6488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (6488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (6628) CarRobotBoard: 温湿度：温度=16.27℃ 湿度=52.84% 校验通过
+I (6628) CarRobotBoard: 六轴：加速度[g] X=-0.057 Y=-1.001 Z=-0.167 合量=1.016；角速度[度/秒] X=-2.25 Y=-4.09 Z=0.28
+I (7308) FaceView: 眨眼采样：9次更新，历时310ms，最大更新间隔60ms
+I (7398) MQTT: Connected to endpoint
+I (7398) Application: Activation done
+I (7398) SystemInfo: free sram: 106099 minimal sram: 39812
+I (7398) StateMachine: State: activating -> idle
+I (7398) WifiStation: Setting WiFi power save level: LOW_POWER (MAX_MODEM)
+I (7408) wifi:Set ps type: 2, coexist: 0
+
+I (7418) FaceView: 表情请求：neutral
+I (7418) AfeAudioEngine: Model 0: wn9_nihaoxiaozhi_tts
+I (7418) WakeWordCache: Allocated 64000 bytes in PSRAM
+I (7428) AFE_CONFIG: Set WakeNet Model: wn9_nihaoxiaozhi_tts
+I (7428) AfeAudioEngine: Before AFE create: free=114847 min=39812 largest=63488
+MC Quantized wakenet9: wakenet9l_tts1h8_你好小智_3_0.631_0.635, tigger:v4, mode:0, p:0, (May 25 2026 15:51:00)
+I (7478) AFE: AFE Version: (1MIC_V251128)
+I (7488) AFE: Input PCM Config: total 1 channels(1 microphone, 0 playback), sample rate:16000
+I (7488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (7488) AFE: AFE Pipeline: [input] -> |VAD(WebRTC)| -> |WakeNet(wn9_nihaoxiaozhi_tts,)| -> [output]
+I (7498) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (7508) AFE: AFE Version: (1MIC_V251128)
+I (7518) AFE: Input PCM Config: total 1 channels(1 microphone, 0 playback), sample rate:16000
+I (7518) AFE: AFE Pipeline: [input] -> |VAD(WebRTC)| -> [output]
+I (7528) AfeAudioEngine: Initialized FD AFE, detector: WakeNet, NS: off, feed: 512, fetch: 512
+I (7538) AfeAudioEngine: After AFE create: free=93611 min=33468 largest=51200
+I (7548) AudioCodec: Set output enable to true
+I (7548) Application: Startup wake word hint: 说「你好小智」就能唤醒我。
+I (7548) AudioService: Resampling audio from 16000 to 24000
+I (8508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (8508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (8738) CarRobotBoard: 温湿度：温度=16.28℃ 湿度=52.82% 校验通过
+I (8738) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.002 Z=-0.167 合量=1.017；角速度[度/秒] X=-2.59 Y=-4.12 Z=-0.41
+I (9508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (9508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (10508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (10508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (10758) CarRobotBoard: 温湿度：温度=16.28℃ 湿度=52.82% 校验通过
+I (10758) CarRobotBoard: 六轴：加速度[g] X=-0.057 Y=-1.003 Z=-0.171 合量=1.019；角速度[度/秒] X=-2.45 Y=-4.73 Z=0.97
+I (11508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (11508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (12288) FaceView: 声源换向：能量差 -0.33 → 看向左
+I (12338) FaceView: 声源换向：能量差 0.66 → 看向右
+I (12508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (12508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (12778) CarRobotBoard: 温湿度：温度=16.25℃ 湿度=52.81% 校验通过
+I (12778) CarRobotBoard: 六轴：加速度[g] X=-0.057 Y=-1.003 Z=-0.171 合量=1.019；角速度[度/秒] X=-2.34 Y=-3.73 Z=0.17
+I (13118) FaceView: 眨眼采样：8次更新，历时322ms，最大更新间隔60ms
+I (13508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (13508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (14508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (14508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (14798) CarRobotBoard: 温湿度：温度=16.28℃ 湿度=52.82% 校验通过
+I (14798) CarRobotBoard: 六轴：加速度[g] X=-0.060 Y=-1.002 Z=-0.171 合量=1.018；角速度[度/秒] X=-2.91 Y=-3.89 Z=0.56
+I (15508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (15508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (16508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (16508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (16648) SystemInfo: free sram: 92787 minimal sram: 33468
+I (16818) CarRobotBoard: 温湿度：温度=16.28℃ 湿度=52.77% 校验通过
+I (16818) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.003 Z=-0.169 合量=1.019；角速度[度/秒] X=-2.36 Y=-4.12 Z=0.03
+I (17508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (17508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (18208) FaceView: 眨眼采样：7次更新，历时324ms，最大更新间隔63ms
+I (18508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (18508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (18838) CarRobotBoard: 温湿度：温度=16.28℃ 湿度=52.76% 校验通过
+I (18838) CarRobotBoard: 六轴：加速度[g] X=-0.060 Y=-1.000 Z=-0.168 合量=1.016；角速度[度/秒] X=-2.31 Y=-3.88 Z=0.66
+I (19508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (19508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (20508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (20508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (20858) CarRobotBoard: 温湿度：温度=16.28℃ 湿度=52.77% 校验通过
+I (20858) CarRobotBoard: 六轴：加速度[g] X=-0.060 Y=-1.001 Z=-0.167 合量=1.017；角速度[度/秒] X=-3.17 Y=-3.97 Z=0.80
+I (20858) FaceView: 眨眼采样：7次更新，历时274ms，最大更新间隔60ms
+I (21398) FaceView: 眨眼采样：8次更新，历时320ms，最大更新间隔60ms
+I (21508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (21508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (22508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (22508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (22638) FaceView: 声源换向：能量差 -0.33 → 看向左
+I (22848) FaceView: 声源换向：能量差 0.58 → 看向右
+I (22878) CarRobotBoard: 温湿度：温度=16.29℃ 湿度=52.64% 校验通过
+I (22878) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.000 Z=-0.171 合量=1.017；角速度[度/秒] X=-2.36 Y=-3.77 Z=-0.48
+I (23508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (23508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (24508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (24508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (24548) AudioCodec: Set output enable to false
+I (24898) CarRobotBoard: 温湿度：温度=16.28℃ 湿度=52.50% 校验通过
+I (24898) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.002 Z=-0.174 合量=1.019；角速度[度/秒] X=-2.58 Y=-4.27 Z=0.06
+I (25298) FaceView: 声源换向：能量差 -0.30 → 看向左
+I (25398) FaceView: 声源换向：能量差 0.74 → 看向右
+I (25508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (25508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (25618) FaceView: 眨眼采样：7次更新，历时274ms，最大更新间隔54ms
+I (26508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (26508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (26648) SystemInfo: free sram: 92787 minimal sram: 33468
+I (26918) CarRobotBoard: 温湿度：温度=16.28℃ 湿度=52.53% 校验通过
+I (26918) CarRobotBoard: 六轴：加速度[g] X=-0.059 Y=-1.002 Z=-0.165 合量=1.017；角速度[度/秒] X=-1.92 Y=-4.41 Z=0.66
+I (27508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (27508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (28508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (28508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (28728) FaceView: 声源换向：能量差 -0.72 → 看向左
+I (28938) CarRobotBoard: 温湿度：温度=16.31℃ 湿度=52.59% 校验通过
+I (28938) CarRobotBoard: 六轴：加速度[g] X=-0.060 Y=-1.001 Z=-0.168 合量=1.017；角速度[度/秒] X=-2.72 Y=-3.80 Z=-0.30
+I (29028) FaceView: 声源换向：能量差 0.35 → 看向右
+I (29448) FaceView: 眨眼采样：7次更新，历时270ms，最大更新间隔52ms
+I (29508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (29508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (30508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (30508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (30958) CarRobotBoard: 温湿度：温度=16.28℃ 湿度=52.58% 校验通过
+I (30958) CarRobotBoard: 六轴：加速度[g] X=-0.055 Y=-1.005 Z=-0.169 合量=1.020；角速度[度/秒] X=-1.83 Y=-3.78 Z=0.34
+I (31508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (31508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (32508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (32508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (32778) FaceView: 眨眼采样：8次更新，历时333ms，最大更新间隔74ms
+I (32978) CarRobotBoard: 温湿度：温度=16.28℃ 湿度=52.59% 校验通过
+I (32978) CarRobotBoard: 六轴：加速度[g] X=-0.059 Y=-1.002 Z=-0.170 合量=1.018；角速度[度/秒] X=-1.59 Y=-3.67 Z=-0.73
+I (33508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (33508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (34218) FaceView: 声源换向：能量差 -0.47 → 看向左
+I (34508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (34508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (34968) FaceView: 声源换向：能量差 0.45 → 看向右
+I (34998) CarRobotBoard: 温湿度：温度=16.28℃ 湿度=52.63% 校验通过
+I (34998) CarRobotBoard: 六轴：加速度[g] X=-0.060 Y=-1.003 Z=-0.170 合量=1.019；角速度[度/秒] X=-1.47 Y=-4.97 Z=0.19
+I (35508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (35508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (36238) FaceView: 眨眼采样：7次更新，历时267ms，最大更新间隔50ms
+I (36508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (36508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (36688) SystemInfo: free sram: 92787 minimal sram: 33468
+I (37018) CarRobotBoard: 温湿度：温度=16.31℃ 湿度=52.68% 校验通过
+I (37018) CarRobotBoard: 六轴：加速度[g] X=-0.059 Y=-1.003 Z=-0.169 合量=1.019；角速度[度/秒] X=-2.56 Y=-3.89 Z=-0.38
+I (37508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (37508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (38508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (38508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (39038) CarRobotBoard: 温湿度：温度=16.29℃ 湿度=52.71% 校验通过
+I (39038) CarRobotBoard: 六轴：加速度[g] X=-0.060 Y=-1.005 Z=-0.169 合量=1.021；角速度[度/秒] X=-1.98 Y=-4.06 Z=-0.19
+I (39508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (39508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (40508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (40508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (41058) CarRobotBoard: 温湿度：温度=16.29℃ 湿度=52.80% 校验通过
+I (41058) CarRobotBoard: 六轴：加速度[g] X=-0.061 Y=-1.000 Z=-0.171 合量=1.017；角速度[度/秒] X=-2.55 Y=-4.64 Z=0.03
+I (41508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (41508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (41938) FaceView: 眨眼采样：7次更新，历时320ms，最大更新间隔61ms
+I (42418) FaceView: 眨眼采样：7次更新，历时267ms，最大更新间隔50ms
+I (42508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (42508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (43078) CarRobotBoard: 温湿度：温度=16.28℃ 湿度=52.77% 校验通过
+I (43078) CarRobotBoard: 六轴：加速度[g] X=-0.059 Y=-1.003 Z=-0.169 合量=1.019；角速度[度/秒] X=-2.19 Y=-3.84 Z=0.22
+I (43508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (43508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (43508) FaceView: 声源换向：能量差 -0.30 → 看向左
+I (43568) FaceView: 声源换向：能量差 0.60 → 看向右
+I (44508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (44508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (45098) CarRobotBoard: 温湿度：温度=16.28℃ 湿度=52.76% 校验通过
+I (45098) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.000 Z=-0.171 合量=1.016；角速度[度/秒] X=-2.16 Y=-5.08 Z=-0.41
+I (45508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (45508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (46018) FaceView: 声源换向：能量差 -0.41 → 看向左
+I (46128) FaceView: 声源换向：能量差 0.34 → 看向右
+I (46508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (46508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (46648) SystemInfo: free sram: 92787 minimal sram: 33468
+I (47118) CarRobotBoard: 温湿度：温度=16.27℃ 湿度=52.81% 校验通过
+I (47118) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-1.003 Z=-0.169 合量=1.019；角速度[度/秒] X=-0.50 Y=-3.58 Z=0.25
+I (47508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (47508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (47928) FaceView: 眨眼采样：6次更新，历时277ms，最大更新间隔80ms
+I (48288) FaceView: 声源换向：能量差 -0.37 → 看向左
+I (48508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (48508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (48738) FaceView: 声源换向：能量差 0.56 → 看向右
+I (49138) CarRobotBoard: 温湿度：温度=16.29℃ 湿度=52.82% 校验通过
+I (49138) CarRobotBoard: 六轴：加速度[g] X=-0.057 Y=-1.003 Z=-0.169 合量=1.019；角速度[度/秒] X=-1.84 Y=-4.19 Z=0.47
+I (49508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (49508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (50508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (50508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (51158) CarRobotBoard: 温湿度：温度=16.28℃ 湿度=52.80% 校验通过
+I (51158) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.000 Z=-0.171 合量=1.017；角速度[度/秒] X=-1.72 Y=-3.27 Z=-0.83
+I (51418) FaceView: 眨眼采样：6次更新，历时274ms，最大更新间隔74ms
+I (51508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (51508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (52508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (52508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (53188) CarRobotBoard: 温湿度：温度=16.29℃ 湿度=52.74% 校验通过
+I (53188) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.002 Z=-0.171 合量=1.019；角速度[度/秒] X=-3.12 Y=-4.17 Z=-0.50
+I (53508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (53508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (54118) FaceView: 眨眼采样：8次更新，历时324ms，最大更新间隔64ms
+I (54508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (54508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (55208) CarRobotBoard: 温湿度：温度=16.28℃ 湿度=52.67% 校验通过
+I (55208) CarRobotBoard: 六轴：加速度[g] X=-0.059 Y=-1.004 Z=-0.166 合量=1.019；角速度[度/秒] X=-2.62 Y=-4.41 Z=0.84
+I (55508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (55508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (56508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (56508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (56648) SystemInfo: free sram: 92787 minimal sram: 33468
+I (57228) CarRobotBoard: 温湿度：温度=16.27℃ 湿度=52.68% 校验通过
+I (57228) CarRobotBoard: 六轴：加速度[g] X=-0.060 Y=-1.003 Z=-0.172 合量=1.020；角速度[度/秒] X=-1.75 Y=-2.92 Z=0.02
+I (57498) FaceView: 眨眼采样：7次更新，历时316ms，最大更新间隔67ms
+I (57508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (57508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (58508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (58508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (59248) CarRobotBoard: 温湿度：温度=16.27℃ 湿度=52.64% 校验通过
+I (59248) CarRobotBoard: 六轴：加速度[g] X=-0.059 Y=-1.000 Z=-0.169 合量=1.016；角速度[度/秒] X=-2.45 Y=-4.50 Z=-0.55
+I (59508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (59508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (60508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (60508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (61268) CarRobotBoard: 温湿度：温度=16.28℃ 湿度=52.67% 校验通过
+I (61268) CarRobotBoard: 六轴：加速度[g] X=-0.060 Y=-1.005 Z=-0.169 合量=1.021；角速度[度/秒] X=-2.72 Y=-4.38 Z=0.31
+I (61508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (61508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (62508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (62508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (62978) FaceView: 眨眼采样：7次更新，历时270ms，最大更新间隔54ms
+I (63288) CarRobotBoard: 温湿度：温度=16.29℃ 湿度=52.69% 校验通过
+I (63288) CarRobotBoard: 六轴：加速度[g] X=-0.060 Y=-1.001 Z=-0.167 合量=1.017；角速度[度/秒] X=-3.31 Y=-4.59 Z=-0.14
+I (63508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (63508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (64508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (64508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (65308) CarRobotBoard: 温湿度：温度=16.29℃ 湿度=52.70% 校验通过
+I (65308) CarRobotBoard: 六轴：加速度[g] X=-0.062 Y=-1.001 Z=-0.169 合量=1.017；角速度[度/秒] X=-3.20 Y=-3.72 Z=-0.05
+I (65508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (65508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (66008) FaceView: 眨眼采样：8次更新，历时320ms，最大更新间隔60ms
+I (66508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (66508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (66528) FaceView: 眨眼采样：8次更新，历时314ms，最大更新间隔61ms
+I (66668) SystemInfo: free sram: 92787 minimal sram: 33468
+I (67328) CarRobotBoard: 温湿度：温度=16.29℃ 湿度=52.72% 校验通过
+I (67328) CarRobotBoard: 六轴：加速度[g] X=-0.057 Y=-1.004 Z=-0.173 合量=1.020；角速度[度/秒] X=-1.73 Y=-4.25 Z=-0.50
+I (67508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (67508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (68508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (68508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (69348) CarRobotBoard: 温湿度：温度=16.31℃ 湿度=52.76% 校验通过
+I (69348) CarRobotBoard: 六轴：加速度[g] X=-0.059 Y=-1.000 Z=-0.169 合量=1.016；角速度[度/秒] X=-1.08 Y=-3.36 Z=-0.88
+I (69508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (69508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (70508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (70508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (71368) CarRobotBoard: 温湿度：温度=16.32℃ 湿度=52.82% 校验通过
+I (71368) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.002 Z=-0.166 合量=1.018；角速度[度/秒] X=-2.14 Y=-4.14 Z=-0.64
+I (71508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (71508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (72188) FaceView: 眨眼采样：8次更新，历时324ms，最大更新间隔60ms
+I (72508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (72508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (73388) CarRobotBoard: 温湿度：温度=16.31℃ 湿度=53.70% 校验通过
+I (73388) CarRobotBoard: 六轴：加速度[g] X=-0.059 Y=-1.000 Z=-0.169 合量=1.016；角速度[度/秒] X=-2.83 Y=-4.50 Z=0.14
+I (73508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (73508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (74508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (74508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (75408) CarRobotBoard: 温湿度：温度=16.31℃ 湿度=53.84% 校验通过
+I (75408) CarRobotBoard: 六轴：加速度[g] X=-0.057 Y=-1.000 Z=-0.172 合量=1.016；角速度[度/秒] X=-2.19 Y=-3.58 Z=3.94
+I (75508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (75508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (75798) FaceView: 眨眼采样：7次更新，历时317ms，最大更新间隔70ms
+I (76508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (76508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (76648) SystemInfo: free sram: 92787 minimal sram: 33468
+I (77428) CarRobotBoard: 温湿度：温度=16.31℃ 湿度=53.65% 校验通过
+I (77428) CarRobotBoard: 六轴：加速度[g] X=-0.060 Y=-1.001 Z=-0.168 合量=1.017；角速度[度/秒] X=-2.06 Y=-3.97 Z=-0.02
+I (77508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (77508) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
