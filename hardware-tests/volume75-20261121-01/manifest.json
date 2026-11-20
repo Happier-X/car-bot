@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-21",
+  "purpose": "Car-robot fixed output volume 75 after 85/100 distorted; WiFi=1 formal behavior",
+  "wifi_enabled": true,
+  "car_robot_output_volume": 75,
+  "child_exit_code": 0,
+  "build_complete_marker": true,
+  "stderr_bytes": 0,
+  "hardware_tested": true,
+  "files": {
+    "xiaozhi.bin": {
+      "bytes": 2628160,
+      "sha256": "a0ded8ca2a687b85399e428f050977b0d51f6b9291a014c628979d5f8e550c34"
+    },
+    "generated_assets.bin": {
+      "bytes": 1578891,
+      "sha256": "070aa0e50b2cf822e91129e3060d87b6946076fb9f5a15572c6ec2b6a4fb0aa0"
+    },
+    "bootloader.bin": {
+      "bytes": 16736,
+      "sha256": "0f53805b2fee489077e6c3c04c60732328c67f1036f817f5c6e17e6dbd928dda"
+    },
+    "partition-table.bin": {
+      "bytes": 3072,
+      "sha256": "4811619cacae08ef2e0e71b7220c6033a346ca5da7ca179082408c963ef530b5"
+    },
+    "ota_data_initial.bin": {
+      "bytes": 8192,
+      "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    "build-stdout.log": {
+      "bytes": 2588,
+      "sha256": "9c95a579a5ed611d62d47718ff8b9c9cee0199ac74fb2f5af50cd3943c2d0056"
+    },
+    "build-stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "build-script.ps1": {
+      "bytes": 2303,
+      "sha256": "188c599376778dce2be7ad58264833e2a2ffd6315d3c0b3a965d79d73f9037aa"
+    },
+    "config.h": {
+      "bytes": 5658,
+      "sha256": "eec958881f22aa2262e7f95788f442fecb27aeb0674bad182246f4916743ec13"
+    },
+    "car_robot_board.cc": {
+      "bytes": 38304,
+      "sha256": "a173d3cd623edc394b036d2cc9216e85a4cade2164d8ce9c2c1f70992e9b2075"
+    }
+  },
+  "test_result": "75 sounded about the same as original 70"
+}

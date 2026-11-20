@@ -1,0 +1,79 @@
+{
+  "date": "2026-11-21",
+  "purpose": "Car-robot output volume tuning: 70 default -> 100/85/75/80, using MAX98357A + NoAudioCodecSimplex",
+  "final_setting": 80,
+  "implementation": "CarRobotAudioCodec::Start() forces output_volume_ to CAR_ROBOT_OUTPUT_VOLUME after AudioCodec::Start() loads NVS; other boards unchanged",
+  "results": {
+    "70": "original; quiet but no distortion",
+    "100": "distortion/noise; first cold boot black, recovered after another 15s",
+    "85": "still severe distortion",
+    "75": "about same as 70",
+    "80": "user accepted as acceptable; no further tuning requested"
+  },
+  "build": {
+    "project_build_complete": true,
+    "child_exit_code": 0,
+    "stderr_bytes": 0
+  },
+  "flash": {
+    "offsets": [
+      "0x0",
+      "0x8000",
+      "0xd000",
+      "0x20000",
+      "0x800000"
+    ],
+    "child_exit_code": 0,
+    "writes": 5,
+    "verified": 5,
+    "stderr_bytes": 111,
+    "full_erase": false
+  },
+  "privacy": "serial copies sanitized: SSID/IP/hostname/MAC and speech text redacted",
+  "files": {
+    "flash-volume100-r1-20261120-205524-stderr.log": {
+      "bytes": 111,
+      "sha256": "152de8a42cfedd891df69f92ae6c170d0156502f8d751f50c9f12439e5173771"
+    },
+    "flash-volume100-r1-20261120-205524-stdout.log": {
+      "bytes": 16738,
+      "sha256": "26332eb9e6a6f2593b8a5b4a6569176e53357df1cdf8c09e760ed152460ed3e8"
+    },
+    "flash-volume75-r1-20261120-211126-stderr.log": {
+      "bytes": 111,
+      "sha256": "152de8a42cfedd891df69f92ae6c170d0156502f8d751f50c9f12439e5173771"
+    },
+    "flash-volume75-r1-20261120-211126-stdout.log": {
+      "bytes": 16734,
+      "sha256": "b7505e116fad483371c5c26926f55af57d4d1a1281d22d6037a025d160829e01"
+    },
+    "flash-volume80-r1-20261120-211750-stderr.log": {
+      "bytes": 111,
+      "sha256": "152de8a42cfedd891df69f92ae6c170d0156502f8d751f50c9f12439e5173771"
+    },
+    "flash-volume80-r1-20261120-211750-stdout.log": {
+      "bytes": 16733,
+      "sha256": "1e0e0d4ec8b22ce601d119374a285c30e1c0e58b98a063c6746b41d2bc2281d1"
+    },
+    "flash-volume85-r1-20261120-210623-stderr.log": {
+      "bytes": 111,
+      "sha256": "152de8a42cfedd891df69f92ae6c170d0156502f8d751f50c9f12439e5173771"
+    },
+    "flash-volume85-r1-20261120-210623-stdout.log": {
+      "bytes": 16734,
+      "sha256": "84b135e5853b3ec8487f38f74767f27a5e7b0ea5fc18af250169ee32ae75392e"
+    },
+    "serial-volume100-recover-20261121.log": {
+      "bytes": 46985,
+      "sha256": "32153293ffb0d5183252e7a914716a77cc4de863e560f331bb8235595238b55b"
+    },
+    "serial-volume80-test-20261121.log": {
+      "bytes": 50882,
+      "sha256": "5a0176d139f7788e6acf5d81594b8ce71b2edd1c8cdfb773084bee52ee26dad4"
+    },
+    "serial-volume85-test-20261121.log": {
+      "bytes": 49406,
+      "sha256": "73a344947029d9dcda7099e94e4474c121afbfc42b276a460043e2a68cef2933"
+    }
+  }
+}
