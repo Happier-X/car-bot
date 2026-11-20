@@ -1,0 +1,1080 @@
+
+=== RESILIENT CAPTURE START 2026-11-20T20:03:44.003540 port=COM6 duration=330.0 ===
+
+=== SESSION 1 OPEN 2026-11-20T20:03:44.004311 ===
+I (213488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (213488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (213528) FaceView: 眨眼采样：8次更新，历时285ms，最大更新间隔50ms
+W (213658) Display: System time not set (tm_year=70)
+I (214488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (214488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+W (214648) Display: System time not set (tm_year=70)
+I (215208) CarRobotBoard: 温湿度：温度=16.04℃ 湿度=53.37% 校验通过
+I (215208) CarRobotBoard: 六轴：加速度[g] X=-0.059 Y=-1.001 Z=-0.168 合量=1.017；角速度[度/秒] X=-2.19 Y=-4.22 Z=0.06
+I (215488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (215488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+W (215648) Display: System time not set (tm_year=70)
+I (216488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (216488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+W (216648) Display: System time not set (tm_year=70)
+I (217228) CarRobotBoard: 温湿度：温度=16.01℃ 湿度=53.18% 校验通过
+I (217228) CarRobotBoard: 六轴：加速度[g] X=-0.059 Y=-0.939 Z=-0.172 合量=0.957；角速度[度/秒] X=-1.69 Y=-3.98 Z=0.02
+I (217488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (217488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+W (217648) Display: System time not set (tm_year=70)
+I (218368) FaceView: 眨眼采样：8次更新，历时300ms，最大更新间隔60ms
+I (218488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (218488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+W (218658) Display: System time not set (tm_year=70)
+I (219258) CarRobotBoard: 温湿度：温度=16.04℃ 湿度=53.11% 校验通过
+I (219258) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-1.003 Z=-0.172 合量=1.019；角速度[度/秒] X=-2.53 Y=-4.55 Z=0.30
+I (219488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (219488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+W (219648) Display: System time not set (tm_year=70)
+I (220488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (220488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+W (220648) Display: System time not set (tm_year=70)
+I (221278) CarRobotBoard: 温湿度：温度=16.03℃ 湿度=53.15% 校验通过
+I (221278) CarRobotBoard: 六轴：加速度[g] X=-0.061 Y=-1.003 Z=-0.169 合量=1.019；角速度[度/秒] X=-2.91 Y=-4.09 Z=0.38
+I (221488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (221488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+W (221648) Display: System time not set (tm_year=70)
+I (221648) SystemInfo: free sram: 154971 minimal sram: 53204
+I (221888) FaceView: 眨眼采样：9次更新，历时310ms，最大更新间隔50ms
+I (222488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (222488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+W (222648) Display: System time not set (tm_year=70)
+I (223298) CarRobotBoard: 温湿度：温度=16.03℃ 湿度=53.15% 校验通过
+I (223298) CarRobotBoard: 六轴：加速度[g] X=-0.059 Y=-1.000 Z=-0.170 合量=1.016；角速度[度/秒] X=-1.48 Y=-4.55 Z=0.22
+I (223488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (223488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+W (223648) Display: System time not set (tm_year=70)
+I (224488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (224488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+W (224648) Display: System time not set (tm_year=70)
+I (225328) CarRobotBoard: 温湿度：温度=16.03℃ 湿度=53.17% 校验通过
+I (225328) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.003 Z=-0.169 合量=1.019；角速度[度/秒] X=-3.22 Y=-0.97 Z=0.53
+I (225488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (225488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+W (225668) Display: System time not set (tm_year=70)
+I (226008) FaceView: 眨眼采样：8次更新，历时290ms，最大更新间隔50ms
+I (226488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (226488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+W (226648) Display: System time not set (tm_year=70)
+I (227358) CarRobotBoard: 温湿度：温度=16.03℃ 湿度=53.16% 校验通过
+I (227358) CarRobotBoard: 六轴：加速度[g] X=-0.061 Y=-1.002 Z=-0.170 合量=1.019；角速度[度/秒] X=-2.92 Y=-3.91 Z=0.36
+I (227488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (227488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+W (227648) Display: System time not set (tm_year=70)
+I (228488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (228488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+W (228648) Display: System time not set (tm_year=70)
+I (228968) FaceView: 眨眼采样：8次更新，历时300ms，最大更新间隔60ms
+I (229378) CarRobotBoard: 温湿度：温度=16.01℃ 湿度=53.21% 校验通过
+I (229378) CarRobotBoard: 六轴：加速度[g] X=-0.060 Y=-1.006 Z=-0.172 合量=1.022；角速度[度/秒] X=-1.88 Y=-4.28 Z=-0.44
+I (229488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (229488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+W (229648) Display: System time not set (tm_year=70)
+I (230488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (230488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+W (230648) Display: System time not set (tm_year=70)
+I (231408) CarRobotBoard: 温湿度：温度=16.01℃ 湿度=53.18% 校验通过
+I (231408) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.001 Z=-0.172 合量=1.017；角速度[度/秒] X=-1.48 Y=-4.47 Z=0.23
+I (231488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (231488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+W (231678) Display: System time not set (tm_year=70)
+I (231678) SystemInfo: free sram: 154971 minimal sram: 53204
+I (232488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (232488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+W (232648) Display: System time not set (tm_year=70)
+I (233428) CarRobotBoard: 温湿度：温度=16.01℃ 湿度=53.18% 校验通过
+I (233428) CarRobotBoard: 六轴：加速度[g] X=-0.060 Y=-1.002 Z=-0.170 合量=1.018；角速度[度/秒] X=-2.42 Y=-4.17 Z=0.25
+I (233488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (233488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+W (233648) Display: System time not set (tm_year=70)
+I (234488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (234488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+W (234688) Display: System time not set (tm_year=70)
+I (234698) FaceView: 眨眼采样：8次更新，历时295ms，最大更新间隔50ms
+I (235168) FaceView: 眨眼采样：8次更新，历时290ms，最大更新间隔50ms
+I (235458) CarRobotBoard: 温湿度：温度=16.03℃ 湿度=53.23% 校验通过
+I (235458) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.003 Z=-0.173 合量=1.020；角速度[度/秒] X=-1.94 Y=-4.50 Z=0.22
+I (235488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (235488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+W (235648) Display: System time not set (tm_year=70)
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:07.486856 SerialException: GetOverlappedResult failed (PermissionError(13, '拒绝访问。', None, 5)) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:07.737474 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:07.987977 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:08.238213 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:08.488815 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:08.739230 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:08.990057 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:09.240578 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:09.491116 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:09.741507 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:09.992244 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:10.242861 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:10.493333 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:10.743665 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:10.994415 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:11.244996 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:11.495544 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:11.745851 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:11.996756 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:12.247054 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:12.497391 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:12.748067 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:12.998616 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:13.249127 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:13.499593 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:13.749908 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:14.000629 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:14.251701 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:14.502533 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:14.753043 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:15.003761 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:15.254389 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:15.504933 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:15.755257 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:16.006309 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:16.256963 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:16.507557 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:16.757924 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:17.008384 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:17.258826 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:17.509252 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:17.759951 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:18.010782 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:18.261338 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:18.512019 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:18.762386 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:19.012870 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:19.263444 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:19.514156 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:19.764684 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:20.015688 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:20.267054 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:20.517542 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:20.768227 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:21.018693 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:21.269397 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:21.520082 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:21.770449 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:22.021142 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:22.271552 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:22.522004 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:22.772735 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:23.023315 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:23.273933 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:23.524383 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:23.775035 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:24.025487 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:24.275829 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:24.526079 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:24.776600 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:25.026863 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:25.277471 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:25.527957 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:25.778638 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:26.028935 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:26.279388 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:26.529963 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:26.780578 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:27.031251 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:27.281646 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:27.532086 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:27.782545 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:28.033695 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:28.283980 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:28.534539 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:28.785273 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:29.035583 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:29.286177 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:29.536586 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:29.787347 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:30.037773 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:30.288142 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:30.538856 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:30.789210 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:31.039585 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:31.290149 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:31.541413 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:31.791865 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:32.042208 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:32.292610 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:32.542919 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:32.793190 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:33.043911 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:33.294470 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:33.544792 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:33.795317 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:34.046082 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:34.296340 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:34.546888 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:34.797441 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:35.048145 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:35.298774 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:35.549625 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:35.800184 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:36.050972 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:36.301337 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:36.551812 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:36.802259 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:37.052885 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:37.303316 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:37.554152 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:37.804755 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:38.055251 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:38.305730 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:38.556376 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:38.806711 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:39.057388 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:39.307600 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:39.558114 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:39.808525 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:40.058951 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:40.309383 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:40.559625 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:40.810424 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:41.060654 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:41.311120 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:41.561371 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:41.811855 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:42.062214 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:42.312884 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:42.563336 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:42.814125 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:43.064834 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:43.315394 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:43.566226 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:43.816625 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:44.066850 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:44.317396 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:44.568081 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:44.818487 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:45.068771 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:45.319221 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:45.569682 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:45.820065 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:46.070374 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:46.320995 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:46.571450 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:46.822346 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:47.072961 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:47.323253 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:47.573748 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:47.824282 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:48.075012 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:48.325328 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:48.575681 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:48.826095 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:49.076242 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:49.326944 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:49.577611 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:49.827903 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:50.078168 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:50.328753 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:50.579345 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:50.829789 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:51.080419 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:51.331115 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:51.581474 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:51.831812 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:52.082529 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:52.333403 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:52.583882 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:52.834434 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:53.085150 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:53.335767 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:53.586008 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:53.836684 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:54.087347 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:54.337526 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:54.588299 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:54.838832 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:55.089250 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:55.339947 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:55.590316 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:55.841278 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:56.091948 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:56.342629 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:56.592870 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:56.843643 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:57.094089 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:57.344433 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:57.595022 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:57.845926 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:58.096433 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:58.346747 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:58.597395 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:58.848081 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:59.098522 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:59.348971 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:59.599548 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:04:59.850488 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:00.101350 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:00.352208 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:00.602915 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:00.853471 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:01.103959 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:01.354340 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:01.604732 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:01.855204 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:02.105904 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:02.356921 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:02.607283 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:02.857821 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:03.108460 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:03.358962 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:03.609380 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:03.860119 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:04.110527 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:04.361047 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:04.611474 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:04.861768 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:05.112177 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:05.362859 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:05.613446 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:05.864097 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:06.114418 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:06.365152 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:06.615767 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:06.866560 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:07.117697 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:07.368527 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:07.619227 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:07.869632 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:08.120188 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:08.370641 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:08.621485 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:08.872318 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:09.122637 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:09.373208 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:09.623874 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:09.875019 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:10.125704 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:10.376005 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:10.626498 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:10.877447 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:11.127680 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:11.378048 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:11.628454 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:11.879177 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:12.129556 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:12.380355 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:12.630937 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:12.881466 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:13.132086 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:13.382429 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:13.632837 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:13.883445 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:14.134016 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:14.384740 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:14.635661 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:14.885909 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:15.136469 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:15.386858 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:15.637358 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:15.887611 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:16.138199 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:16.388894 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:16.639573 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:16.890251 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:17.140809 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:17.391201 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:17.641709 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:17.891960 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:18.142422 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:18.393087 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:18.643387 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:18.893656 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:19.144118 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:19.394372 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:19.644722 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:19.895108 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:20.145636 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:20.396248 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:20.646556 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:20.897001 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:21.147772 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:21.398046 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:21.648581 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:21.898936 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:22.149157 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:22.399923 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:22.650604 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:22.900893 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:23.151472 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:23.401796 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:23.652568 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:23.902980 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:24.153345 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:24.403946 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:24.654370 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:24.904973 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:25.155783 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:25.406542 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:25.657057 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:25.907545 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:26.157979 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:26.408382 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:26.659066 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:26.909453 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:27.159801 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:27.410346 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:27.661227 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:27.911996 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:28.162436 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:28.413260 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:28.663910 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:28.914274 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:29.164684 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:29.415127 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:29.665454 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:29.915928 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:30.166491 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:30.417286 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:30.668745 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:30.919472 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:31.169851 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:31.420397 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:31.670826 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:31.921203 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:32.171583 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:32.421851 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:32.672156 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:32.922931 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:33.173716 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:33.424332 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:33.674882 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:33.925486 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:34.176170 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:34.426728 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:34.677287 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:34.927985 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:35.178477 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:35.429173 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:35.679872 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:35.930781 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:36.181301 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:36.431983 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:36.682538 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:36.933144 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:37.184272 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:37.434860 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:37.685642 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:37.935969 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:38.186310 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:38.436941 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:38.687426 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:38.938298 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:39.188824 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:39.439510 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:39.690101 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:39.940325 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:40.190684 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:40.441182 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:40.691839 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:40.942138 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:41.192789 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:41.443558 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:41.694113 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:41.945114 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:42.195742 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:42.446446 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:42.697246 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:42.948001 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:43.198384 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:43.449012 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:43.699550 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:43.949960 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:44.200445 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:44.450837 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:44.701551 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:44.952013 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:45.202471 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:45.453079 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:45.703588 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:45.954042 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:46.204248 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:46.455073 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:46.705735 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:46.956178 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:47.206606 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:47.456917 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:47.707456 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:47.958173 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:48.208745 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:48.459030 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:48.709599 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:48.960569 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:49.210881 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:49.461682 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:49.712245 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:49.963838 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:50.214611 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:50.465340 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:50.715694 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:50.966176 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:51.216508 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:51.467236 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:51.717891 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:51.968358 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:52.218888 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:52.469157 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:52.719619 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:52.970228 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:53.220776 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:53.471291 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:53.721516 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:53.972383 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:54.222875 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:54.473296 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 1 CLOSED 2026-11-20T20:05:54.723911 SerialException: could not open port 'COM6': FileNotFoundError(2, '系统找不到指定的文件。', None, 2) ===
+
+=== SESSION 2 OPEN 2026-11-20T20:05:54.975420 ===
+��j́一采，温湿度每 2 秒
+I (448) CarRobotBoard: 温湿度：温度=16.01℃ 湿度=53.18% 校验通过
+I (448) CarRobotBoard: 六轴：加速度[g] X=-0.061 Y=-1.005 Z=-0.174 合量=1.022；角速度[度/秒] X=7.75 Y=-4.34 Z=0.20
+W (1088) co5300_spi: The 3Ah command has been used and will be overwritten by external initialization sequence
+W (1088) co5300_spi: The 34h command has been used and will be overwritten by external initialization sequence
+I (1208) Display: Power management not supported
+I (1348) LcdDisplay: Turning display on
+I (1348) LcdDisplay: Initialize LVGL library
+I (1348) LcdDisplay: Added 2560KB LVGL pool in PSRAM
+I (1348) LcdDisplay: Use 2MB of PSRAM for image cache
+I (1358) LcdDisplay: Initialize LVGL port
+I (1358) LcdDisplay: Adding LCD display
+I (1358) LVGL: Starting LVGL task
+I (1368) CarRobotBoard: CO5300局部刷新已启用2像素对齐
+I (1368) CarRobotBoard: 转置 flush 已接管：逻辑 502x410 → 原生 410x502，gap=22,0，ORIENT=0 MIRROR=0
+I (1448) CST9217: Checkcode: 0x204ECACA
+I (1448) CST9217: Resolution X: 410, Y: 502
+I (1448) CST9217: Chip Type: 0x9217, ProjectID: 0x5115
+I (1448) CarRobotBoard: 触摸坐标验证：SDA=38 SCL=39 RST=47 INT=21 地址=0x5a 100000Hz；不触发对话
+I (1458) CarRobotBoard: 舵机控制就绪：偏航=17 俯仰=18，50Hz，默认无脉冲
+I (1468) Backlight: Set brightness to 75
+I (1468) StateMachine: State: unknown -> starting
+I (1488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (1488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (1508) NoAudioCodec: Simplex channels created，麦克风双声道
+I (1508) FaceView: 矢量表情已启动：双眼、瞳孔、眨眼与注视，局部刷新
+I (1648) AudioCodec: Audio codec started
+I (1648) Application: After board/audio init
+I (1648) SystemInfo: free sram: 158431 minimal sram: 56904
+I (1648) MCP: Add tool: self.get_device_status
+I (1658) MCP: Add tool: self.audio_speaker.set_volume
+I (1658) MCP: Add tool: self.screen.set_brightness
+I (1668) MCP: Add tool: self.screen.set_theme
+I (1668) MCP: Add tool: self.get_system_info [user]
+I (1668) MCP: Add tool: self.reboot [user]
+I (1678) MCP: Add tool: self.upgrade_firmware [user]
+I (1678) MCP: Add tool: self.screen.get_info [user]
+I (1688) MCP: Add tool: self.screen.snapshot [user]
+I (1688) MCP: Add tool: self.screen.preview_image [user]
+I (1698) MCP: Add tool: self.assets.set_download_url [user]
+I (1698) MCP: 11 tools registered: 4 visible to the model, 7 user-only
+I (1708) AudioCodec: Set input enable to true
+I (1708) Application: 诊断镜像 A：保留 WiFi=1 代码，跳过 StartNetwork
+I (1718) StateMachine: State: starting -> idle
+I (1718) Application: 诊断镜像 A 就绪：无线未启动
+W (1728) Display: System time not set (tm_year=70)
+I (1738) FaceView: 表情请求：neutral
+I (1738) Application: 待机表情：显示已提交
+I (2478) CarRobotBoard: 温湿度：温度=16.01℃ 湿度=53.25% 校验通过
+I (2478) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.006 Z=-0.174 合量=1.022；角速度[度/秒] X=-2.33 Y=-3.94 Z=0.48
+I (2488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (2488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+W (2678) Display: System time not set (tm_year=70)
+I (3488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (3488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+W (3648) Display: System time not set (tm_year=70)
+I (4448) FaceView: 眨眼采样：8次更新，历时290ms，最大更新间隔50ms
+I (4488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (4488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (4498) CarRobotBoard: 温湿度：温度=16.00℃ 湿度=53.23% 校验通过
+I (4498) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-1.001 Z=-0.171 合量=1.017；角速度[度/秒] X=-2.94 Y=-4.12 Z=0.06
+W (4648) Display: System time not set (tm_year=70)
+I (4918) FaceView: 眨眼采样：8次更新，历时290ms，最大更新间隔50ms
+I (5388) FaceView: 眨眼采样：8次更新，历时290ms，最大更新间隔50ms
+I (5488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (5488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+W (5648) Display: System time not set (tm_year=70)
+I (6488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (6488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (6528) CarRobotBoard: 温湿度：温度=16.00℃ 湿度=53.22% 校验通过
+I (6528) CarRobotBoard: 六轴：加速度[g] X=-0.063 Y=-1.003 Z=-0.168 合量=1.019；角速度[度/秒] X=-2.38 Y=-4.19 Z=0.20
+W (6648) Display: System time not set (tm_year=70)
+I (7488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (7488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+W (7648) Display: System time not set (tm_year=70)
+I (8488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (8488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (8548) CarRobotBoard: 温湿度：温度=16.04℃ 湿度=53.21% 校验通过
+I (8548) CarRobotBoard: 六轴：加速度[g] X=-0.060 Y=-1.004 Z=-0.171 合量=1.020；角速度[度/秒] X=-2.47 Y=-4.41 Z=0.86
+W (8648) Display: System time not set (tm_year=70)
+I (9198) FaceView: 声源换向：能量差 0.40 → 看向右
+I (9488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (9488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+W (9648) Display: System time not set (tm_year=70)
+I (9818) FaceView: 眨眼采样：8次更新，历时290ms，最大更新间隔50ms
+I (10488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (10488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (10568) CarRobotBoard: 温湿度：温度=16.00℃ 湿度=53.22% 校验通过
+I (10568) CarRobotBoard: 六轴：加速度[g] X=-0.062 Y=-1.001 Z=-0.170 合量=1.017；角速度[度/秒] X=-2.09 Y=-3.95 Z=0.06
+W (10648) Display: System time not set (tm_year=70)
+I (11488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (11488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+W (11648) Display: System time not set (tm_year=70)
+I (11648) SystemInfo: free sram: 154971 minimal sram: 53204
+I (12488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (12488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (12598) CarRobotBoard: 温湿度：温度=16.03℃ 湿度=53.23% 校验通过
+I (12598) CarRobotBoard: 六轴：加速度[g] X=-0.061 Y=-1.003 Z=-0.168 合量=1.018；角速度[度/秒] X=-2.25 Y=-3.38 Z=0.27
+W (12648) Display: System time not set (tm_year=70)
+I (13488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (13488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (13488) FaceView: 眨眼采样：8次更新，历时290ms，最大更新间隔50ms
+W (13648) Display: System time not set (tm_year=70)
+I (14488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (14488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (14618) CarRobotBoard: 温湿度：温度=16.03℃ 湿度=53.28% 校验通过
+I (14618) CarRobotBoard: 六轴：加速度[g] X=-0.060 Y=-1.003 Z=-0.170 合量=1.019；角速度[度/秒] X=-1.84 Y=-4.23 Z=0.02
+W (14678) Display: System time not set (tm_year=70)
+I (15488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (15488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+W (15648) Display: System time not set (tm_year=70)
+I (16488) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (16488) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (16648) CarRobotBoard: 温湿度：温度=16.03℃ 湿度=53.35% 校验通过
+I (16648) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.003 Z=-0.170 合量=1.019；角速度[度/秒] X=-2.00 Y=-3.84 Z=0.09
+W (16648) Display: System time not set (tm_year=70)

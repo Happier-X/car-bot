@@ -1,0 +1,70 @@
+{
+  "date": "2026-11-19",
+  "purpose": "E3/E4 combination confirmation: E3 status+clear (wake off), E4 full original idle (wake on), two cold boots each",
+  "result": "E3 2/2 bright, E4 2/2 bright. Full original idle behavior did not reproduce the earlier Diag A 2/2 blackout under the 15s power-off protocol; binary/layout/timing or earlier protocol difference remains.",
+  "images": {
+    "diagE3": {
+      "dir": "hardware-tests/diagE3-display-combo-20261119-01",
+      "xiaozhi_sha256": "4715d3a731d39c911bc8b9c28ecc46853a4e209deba05caac2163fa7e53f4b50",
+      "size": 2628224
+    },
+    "diagE4": {
+      "dir": "hardware-tests/diagE4-original-idle-20261119-01",
+      "xiaozhi_sha256": "3833191fc4330cf68207a3ec4df1444acddbc3962727cccb2c725428df5ca5dc",
+      "size": 2628240
+    }
+  },
+  "build": {
+    "project_build_complete": true,
+    "child_exit_code": 0,
+    "stderr_bytes": 0
+  },
+  "flash": {
+    "offsets": [
+      "0x0",
+      "0x8000",
+      "0xd000",
+      "0x20000",
+      "0x800000"
+    ],
+    "child_exit_code": 0,
+    "writes": 5,
+    "verified": 5,
+    "stderr_bytes": 111,
+    "full_erase": false
+  },
+  "files": {
+    "serial-diagE3-r1-postpower-watch-20261119.log": {
+      "bytes": 100204,
+      "sha256": "9bfa1952546a28baa188f4ca531f3f690b481dd17b84eee8d37050dad29038d9"
+    },
+    "serial-diagE3-r2-postpower-watch-20261119.log": {
+      "bytes": 85684,
+      "sha256": "482764262294dc8fa15f1e94af6a0ed6c5d42ec2ecdda01f1fa650ad0ec7de98"
+    },
+    "serial-diagE4-r1-postpower-watch-20261119.log": {
+      "bytes": 66938,
+      "sha256": "3873b45f98ba9b664671ba1c333509757358a285706dfd0f20f4d2922ba8f998"
+    },
+    "serial-diagE4-r2-postpower-watch-20261119.log": {
+      "bytes": 11292,
+      "sha256": "1333f82c0b1416159670496202193d6fa3fbf2e4fa4400754ebab0e8d0fe4603"
+    },
+    "flash-diagE3-r1-20261120-195728-stdout.log": {
+      "bytes": 16794,
+      "sha256": "ed15de1dbb67e638f638b4bd1a614a5f27ccf8b8d306c6ae1514548bae6d30e4"
+    },
+    "flash-diagE3-r1-20261120-195728-stderr.log": {
+      "bytes": 111,
+      "sha256": "152de8a42cfedd891df69f92ae6c170d0156502f8d751f50c9f12439e5173771"
+    },
+    "flash-diagE4-r1-20261120-200727-stdout.log": {
+      "bytes": 16794,
+      "sha256": "1f6831bf3571adbe35fd619399c2365f2227ff803d3239b98e8081da4820d387"
+    },
+    "flash-diagE4-r1-20261120-200727-stderr.log": {
+      "bytes": 111,
+      "sha256": "152de8a42cfedd891df69f92ae6c170d0156502f8d751f50c9f12439e5173771"
+    }
+  }
+}
