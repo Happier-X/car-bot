@@ -1,0 +1,63 @@
+{
+  "date": "2026-11-20",
+  "purpose": "Wake word and BOOT conversation on the formal WiFi=1 image with output volume fixed at 80",
+  "wifi_enabled": true,
+  "car_robot_output_volume": 80,
+  "build_or_flash": false,
+  "image_source": "hardware-tests/volume80-20261121-01",
+  "image": {
+    "xiaozhi.bin": {
+      "bytes": 2628160,
+      "sha256": "8d8b4b8b3951f806e6a2aa6b1ddddf8439a04e863999e46c84430dd429cb2f03"
+    },
+    "generated_assets.bin": {
+      "bytes": 1578891,
+      "sha256": "070aa0e50b2cf822e91129e3060d87b6946076fb9f5a15572c6ec2b6a4fb0aa0"
+    }
+  },
+  "capture": {
+    "port": "COM6",
+    "baudrate": 115200,
+    "reset": "RTS pulse; boot log rst:0x1 (POWERON)",
+    "sanitized": true
+  },
+  "results": {
+    "model_loaded": true,
+    "wakenet_model": "wn9_nihaoxiaozhi_tts",
+    "wakenet_not_found_warning": false,
+    "wake_word_attempts": 3,
+    "wake_word_successes": 3,
+    "wake_word_entered_listening": true,
+    "wake_word_direct_conversation": true,
+    "boot_conversation": true,
+    "boot_conversation_heard": true,
+    "volume_80_no_distortion": true,
+    "brownout": false,
+    "backtrace": false,
+    "esp_error": false
+  },
+  "user_confirmation": {
+    "wake_word": "三次都唤醒成功，且唤醒后能直接对话",
+    "boot_conversation": "听到了，音量合适，没有破音"
+  },
+  "files": {
+    "serial-wakeword-02.sanitized.log": {
+      "bytes": 73310,
+      "sha256": "c0b1f761cddcede082e3897f78ebfb80a3a1c4dc8843bf1e930f98fd91a42ce7"
+    },
+    "serial-boot-voice-03.sanitized.log": {
+      "bytes": 42136,
+      "sha256": "5a5f3dba777d96387ac348bdbd621fac1d5af1cb80975e85a33ddbd551123b29"
+    },
+    "capture-script.py": {
+      "bytes": 2126,
+      "sha256": "253d959b1898b4d1ae60b6ce3440d2613bb8a351ec5d8071d3d51d4076257a53"
+    }
+  },
+  "notes": [
+    "Three wake detections occurred in one boot; the user pressed BOOT between attempts to return from listening to idle.",
+    "CONFIG_WAKE_WORD_DETECTION_IN_LISTENING is not set, so wake word detection is intentionally off while listening.",
+    "The BOOT conversation log also contains a later spoken follow-up in the same listening session.",
+    "Raw logs remain in tmp/; this record contains sanitized copies only."
+  ]
+}
