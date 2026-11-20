@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-19",
+  "purpose": "E2: C baseline plus ClearChatMessages() only; status stays blank, wake word off",
+  "wifi_enabled": true,
+  "diag_skip_network": true,
+  "diag_skip_clock": false,
+  "diag_wifi0_idle": true,
+  "diag_wake_word": false,
+  "diag_standby_status": false,
+  "diag_clear_chat": true,
+  "child_exit_code": 0,
+  "build_complete_marker": true,
+  "stderr_bytes": 0,
+  "hardware_tested": true,
+  "source_sha256": {
+    "main/boards/car-robot/config.h": "3224aa67ef4d147729d7b08be71949d8ec1845c33737f441dcaa7fd5761fe250",
+    "main/boards/car-robot/car_robot_board.cc": "e66b25e5cc63c310a27d3f905e55151b194f024466ab417a9a1667788659153d",
+    "main/application.cc": "25691e3cbf5bdfca35a3e04652a6ee817b6942fc8a93f53fb0fc09657dc9528e",
+    "main/audio/codecs/no_audio_codec.cc": "af816374e8ea9813e1524f99fe849439c2c7e68a53ba0371288f9805ecd898fa"
+  },
+  "files": {
+    "xiaozhi.bin": {
+      "bytes": 2628224,
+      "sha256": "d71f542d734accca044b7023d6d58e120699985d2889e18b930344ae5a060983"
+    },
+    "generated_assets.bin": {
+      "bytes": 1578891,
+      "sha256": "070aa0e50b2cf822e91129e3060d87b6946076fb9f5a15572c6ec2b6a4fb0aa0"
+    },
+    "bootloader.bin": {
+      "bytes": 16736,
+      "sha256": "0f53805b2fee489077e6c3c04c60732328c67f1036f817f5c6e17e6dbd928dda"
+    },
+    "partition-table.bin": {
+      "bytes": 3072,
+      "sha256": "4811619cacae08ef2e0e71b7220c6033a346ca5da7ca179082408c963ef530b5"
+    },
+    "ota_data_initial.bin": {
+      "bytes": 8192,
+      "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    "build-stdout.log": {
+      "bytes": 2588,
+      "sha256": "ed20b0a296b4226540e3c69681e347e08999bb3550b18eaebc05fd05e7532917"
+    },
+    "build-stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "build-script.ps1": {
+      "bytes": 2550,
+      "sha256": "e3079cf05b54c95a6e2dc7d8b601fcaafbb3f85c0e38aebfbe56b1b58bb09602"
+    },
+    "config.h": {
+      "bytes": 5527,
+      "sha256": "3224aa67ef4d147729d7b08be71949d8ec1845c33737f441dcaa7fd5761fe250"
+    }
+  },
+  "test_result": "screen stayed on for 190s; ClearChatMessages() alone did not black out"
+}
