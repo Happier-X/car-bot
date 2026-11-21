@@ -234,3 +234,31 @@ I (1498) MCP: Add tool: self.alarm.stop
 ```
 
 - 无 `Alarm` / `NVS` 错误
+
+## 恢复为当前正式镜像（2026-11-21 23:03）
+
+- 背景：板子此前停在 `periph-selftest-20261121-01`（每次开机摆舵机、不接管亮度）。
+- 操作：直接烧冻结的 `bh1750-auto-brightness-20261121-01` 五区，不重建。
+- 烧录前核对 `xiaozhi.bin` SHA256 = `8514e64d72293c1a76f575891b6f7c2db987790bcf64a5d8db009e33a8397b3c`，与冻结记录一致。
+- 5 区全部 `Hash of data verified`，`CHILD_EXIT_CODE=0`，stderr 0 B；未全片擦除，未碰 NVS/eFuse。
+- 烧录日志：`flash-restore-01-stdout.log` / `flash-restore-01-stderr.log`。
+- 串口 30 秒：`serial-restore-01.log`。
+
+```text
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+I (318) CarRobotBoard: I2C scan: 0x23
+I (318) CarRobotBoard: I2C scan: 0x44
+I (328) CarRobotBoard: I2C scan: 0x5A
+I (328) CarRobotBoard: I2C scan: 0x6B
+I (328) CarRobotBoard: I2C scan done: 4 device(s)
+I (338) CarRobotBoard: BH1750 探测：0x23 命中
+I (1498) CarRobotBoard: 舵机控制就绪：偏航=17 俯仰=18，50Hz，默认无脉冲
+I (1508) Backlight: Set brightness to 75
+I (2018) CarRobotBoard: BH1750 首次读数：0.0 lx，当前亮度 1%
+I (6638) Backlight: Set brightness to 5
+I (6638) CarRobotBoard: 自动亮度：0.0 lx → 5%（原 75%）
+```
+
+- 无 `舵机自检` / `1400` / `1600` 行，只有 `默认无脉冲`，确认不是自检镜像。
+- 无 Brownout / BOD / ESP_ERROR / Backtrace / Guru Meditation。
+- 结论：正式镜像已恢复；当前板子运行 `8514e64d...8397b3c`。以本镜像作为当前正式版，宏=0 回归镜像不再重建。

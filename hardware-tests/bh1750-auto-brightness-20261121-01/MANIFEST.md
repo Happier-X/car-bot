@@ -7,6 +7,7 @@
 - 开关：`CAR_ROBOT_ENABLE_WIFI=1`、`CAR_ROBOT_HOLIDAY_TEST_DAY=0`、`CAR_ROBOT_HOLIDAY_TEST_CYCLE=0`、音量固定 80
 - 自检宏 `CAR_ROBOT_SELFTEST_PERIPH` 已移除；本版不含舵机自检
 - 状态：**已烧录并完成冷启动 + 60 秒稳态 + 复烧后 150 秒上电 + 120 秒遮挡采集**；详细结果见 VERIFICATION.md
+- 当前状态：**当前正式版**；2026-11-21 23:03 已从自检镜像烧回本冻结镜像，串口确认无舵机自检、自动亮度接管
 
 ## 构建证据
 
@@ -67,13 +68,15 @@
 ## 附文件
 
 - `config.h`：构建时开关快照
-- `car_robot_board.cc`：本轮源码快照
+- `car_robot_board.cc`：源码快照
 - `BH1750_AUTO_BRIGHTNESS.md`：接线、映射、防抖与验收
 - `build-stdout.log` / `build-stderr.log`：真实构建日志
-- `flash-stdout.log` / `flash-stderr.log`：真实烧录日志
+- `flash-stdout.log` / `flash-stderr.log`：首次烧录日志
 - `serial-boot-01.log`：冷启动串口日志（38.5 秒后 PermissionError）
 - `serial-steady-02.log`：第二次 60 秒稳态串口日志
 - `serial-reflash-03.log`：复烧后 150 秒串口日志（含上电与 I2C 扫描）
 - `serial-cover-04.log`：120 秒遮挡采集日志
+- `serial-restore-01.log`：烧回正式镜像后的 30 秒串口日志
+- `flash-restore-01-stdout.log` / `flash-restore-01-stderr.log`：烧回正式镜像的烧录日志
 - `flash-reflash-02-stdout.log` / `flash-reflash-02-stderr.log`：复烧日志
 - `git-commit.txt` / `git-status.txt`：冻结时提交与工作区快照
