@@ -6,7 +6,7 @@
 - 目标板：car-robot（ESP32-S3-N16R8，16MB Flash）
 - 开关：`CAR_ROBOT_ENABLE_WIFI=1`、`CAR_ROBOT_HOLIDAY_TEST_DAY=0`、`CAR_ROBOT_HOLIDAY_TEST_CYCLE=0`、音量固定 80
 - 自检宏 `CAR_ROBOT_SELFTEST_PERIPH` 已移除；本版不含舵机自检
-- 状态：构建完成，**未烧录**；等待单独烧录授权
+- 状态：**已烧录并完成冷启动 + 60 秒串口观察**；详细结果见 VERIFICATION.md
 
 ## 构建证据
 
@@ -53,10 +53,21 @@
 - 新增 MCP 工具 `self.sensor.get_light`，返回 valid/lux/brightness/saturated。
 - 不碰表情、触摸、驾驶反馈、音量、WiFi 激活逻辑；只写 0x51 背光寄存器。
 
+## 实测结果
+
+- 5 区烧录全部 `Hash of data verified`，未全片擦除
+- 冷启动 `rst:0x1 (POWERON)`；I2C 扫描到 0x23 / 0x44 / 0x5A / 0x6B
+- BH1750 0x23 命中；41.7 lx 时自动亮度从 75% 调到 43%
+- 无 Brownout / BOD / ESP_ERROR / Backtrace；扫描期 1 条 I2C probe 超时
+- 冷启动采集 38.5 秒后遇到串口 PermissionError；另做 60 秒稳态采集完整通过
+
 ## 附文件
 
 - `config.h`：构建时开关快照
 - `car_robot_board.cc`：本轮源码快照
 - `BH1750_AUTO_BRIGHTNESS.md`：接线、映射、防抖与验收
 - `build-stdout.log` / `build-stderr.log`：真实构建日志
+- `flash-stdout.log` / `flash-stderr.log`：真实烧录日志
+- `serial-boot-01.log`：冷启动串口日志（38.5 秒后 PermissionError）
+- `serial-steady-02.log`：第二次 60 秒稳态串口日志
 - `git-commit.txt` / `git-status.txt`：冻结时提交与工作区快照
