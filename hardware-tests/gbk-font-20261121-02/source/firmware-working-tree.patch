@@ -1,0 +1,334 @@
+diff --git a/main/CMakeLists.txt b/main/CMakeLists.txt
+index ce96dfb..46c5776 100644
+--- a/main/CMakeLists.txt
++++ b/main/CMakeLists.txt
+@@ -98,6 +98,7 @@ if(CONFIG_BOARD_TYPE_BREAD_COMPACT_WIFI)
+ elseif(CONFIG_BOARD_TYPE_CAR_ROBOT)
+     set(BOARD_DIR "car-robot")
+     set(BUILTIN_TEXT_FONT font_noto_sans_basic_20_4)
++    set(ASSET_TEXT_FONT font_noto_sans_gbk_20_4)
+     set(BUILTIN_ICON_FONT font_material_symbols_20_4)
+     set(DEFAULT_EMOJI_COLLECTION twemoji_64)
+ elseif(CONFIG_BOARD_TYPE_BREAD_COMPACT_ML307)
+@@ -1402,7 +1403,14 @@ function(build_default_assets_bin)
+     )
+ 
+     # Add builtin text font if defined
+-    if(BUILTIN_TEXT_FONT)
++    if(ASSET_TEXT_FONT)
++        set(ASSET_TEXT_FONT_FILE "${PROJECT_DIR}/main/assets/fonts/${ASSET_TEXT_FONT}.bin")
++        if(NOT EXISTS "${ASSET_TEXT_FONT_FILE}")
++            message(FATAL_ERROR "Asset text font not found: ${ASSET_TEXT_FONT_FILE}")
++        endif()
++        list(APPEND BUILD_ARGS "--text_font_path" "${ASSET_TEXT_FONT_FILE}" "--text_font_bundle" "gbk-local")
++        list(APPEND DEFAULT_ASSETS_DEPENDENCIES "${ASSET_TEXT_FONT_FILE}")
++    elseif(BUILTIN_TEXT_FONT)
+         list(APPEND BUILD_ARGS "--builtin_text_font" "${BUILTIN_TEXT_FONT}")
+         string(REPLACE "_basic_" "_common_" COMMON_TEXT_FONT "${BUILTIN_TEXT_FONT}")
+         set(COMMON_TEXT_FONT_FILE "${NOTO_FONTS_PATH}/cbin/${COMMON_TEXT_FONT}.bin")
+diff --git a/main/application.cc b/main/application.cc
+index 93b9db5..97650d0 100644
+--- a/main/application.cc
++++ b/main/application.cc
+@@ -74,6 +74,7 @@ void Application::Initialize() {
+     // Setup the display
+     auto display = board.GetDisplay();
+     display->SetupUI();
++    Assets::GetInstance().ApplyTextFont();
+     // Print board name/version info
+     display->SetChatMessage("system", SystemInfo::GetUserAgent().c_str());
+ 
+diff --git a/main/assets.cc b/main/assets.cc
+index aff9540..f89b302 100644
+--- a/main/assets.cc
++++ b/main/assets.cc
+@@ -54,6 +54,10 @@ bool Assets::Apply(bool refresh_display_theme) {
+     return strategy_ ? strategy_->Apply(this, refresh_display_theme) : false;
+ }
+ 
++bool Assets::ApplyTextFont() {
++    return strategy_ ? strategy_->ApplyTextFont(this) : false;
++}
++
+ bool Assets::InitializePartition() {
+     return strategy_ ? strategy_->InitializePartition(this) : false;
+ }
+@@ -255,6 +259,75 @@ bool Assets::LvglStrategy::GetAssetData(Assets* assets, const std::string& name,
+     return true;
+ }
+ 
++bool Assets::LvglStrategy::ApplyTextFontFromIndex(Assets* assets, cJSON* root) {
++    auto display = Board::GetInstance().GetDisplay();
++    if (display == nullptr || !display->SupportsGuiOperations() || !lv_is_initialized()) {
++        return false;
++    }
++
++    cJSON* font = cJSON_GetObjectItem(root, "text_font");
++    if (!cJSON_IsString(font)) {
++        return false;
++    }
++
++    void* ptr = nullptr;
++    size_t size = 0;
++    std::string font_file = font->valuestring;
++    if (!assets->GetAssetData(font_file, ptr, size)) {
++        ESP_LOGE(TAG, "The font file %s is not found", font_file.c_str());
++        return false;
++    }
++
++    auto text_font = std::make_shared<LvglCBinFont>(ptr);
++    if (text_font->font() == nullptr || !display->SetTextFont(text_font)) {
++        ESP_LOGW(TAG, "Ignoring invalid text font asset %s", font_file.c_str());
++        return false;
++    }
++
++    assets->DisableTextFontGlyphPush();
++    cJSON* metadata = cJSON_GetObjectItem(root, "text_font_meta");
++    cJSON* charset = cJSON_GetObjectItem(metadata, "charset");
++    cJSON* font_size = cJSON_GetObjectItem(metadata, "size");
++    cJSON* font_bpp = cJSON_GetObjectItem(metadata, "bpp");
++    cJSON* bundle = cJSON_GetObjectItem(metadata, "bundle");
++    bool supports_glyph_push =
++        cJSON_IsString(charset) &&
++        (std::strcmp(charset->valuestring, "basic") == 0 ||
++         std::strcmp(charset->valuestring, "common") == 0) &&
++        cJSON_IsNumber(font_size) && font_size->valueint > 0 &&
++        font_size->valuedouble == font_size->valueint && cJSON_IsNumber(font_bpp) &&
++        font_bpp->valuedouble == font_bpp->valueint &&
++        (font_bpp->valueint == 1 || font_bpp->valueint == 4) &&
++        font_bpp->valueint == text_font->bpp() && cJSON_IsString(bundle) &&
++        bundle->valuestring[0] != '\0' && std::strlen(bundle->valuestring) <= 64;
++    if (supports_glyph_push) {
++        assets->text_font_capability_ = {
++            .glyph_push = true,
++            .bundle = bundle->valuestring,
++            .charset = charset->valuestring,
++            .size = font_size->valueint,
++            .bpp = font_bpp->valueint,
++        };
++    } else {
++        ESP_LOGI(TAG, "Loaded local text font %s (glyph push disabled)", font_file.c_str());
++    }
++    return true;
++}
++
++bool Assets::LvglStrategy::ApplyTextFont(Assets* assets) {
++    void* ptr = nullptr;
++    size_t size = 0;
++    if (!assets->GetAssetData("index.json", ptr, size)) {
++        return false;
++    }
++
++    CJsonUniquePtr root(cJSON_ParseWithLength(static_cast<char*>(ptr), size));
++    if (root == nullptr) {
++        return false;
++    }
++    return ApplyTextFontFromIndex(assets, root.get());
++}
++
+ bool Assets::LvglStrategy::Apply(Assets* assets, bool refresh_display_theme) {
+     void* ptr = nullptr;
+     size_t size = 0;
+@@ -293,47 +366,7 @@ bool Assets::LvglStrategy::Apply(Assets* assets, bool refresh_display_theme) {
+     auto light_theme = theme_manager.GetTheme("light");
+     auto dark_theme = theme_manager.GetTheme("dark");
+ 
+-    cJSON* font = cJSON_GetObjectItem(root.get(), "text_font");
+-    if (cJSON_IsString(font)) {
+-        std::string fonts_text_file = font->valuestring;
+-        if (assets->GetAssetData(fonts_text_file, ptr, size)) {
+-            auto text_font = std::make_shared<LvglCBinFont>(ptr);
+-            if (text_font->font() == nullptr || !display->SetTextFont(text_font)) {
+-                ESP_LOGW(TAG, "Ignoring invalid text font asset %s", fonts_text_file.c_str());
+-            } else {
+-                assets->DisableTextFontGlyphPush();
+-
+-                cJSON* metadata = cJSON_GetObjectItem(root.get(), "text_font_meta");
+-                cJSON* charset = cJSON_GetObjectItem(metadata, "charset");
+-                cJSON* font_size = cJSON_GetObjectItem(metadata, "size");
+-                cJSON* font_bpp = cJSON_GetObjectItem(metadata, "bpp");
+-                cJSON* bundle = cJSON_GetObjectItem(metadata, "bundle");
+-                bool supports_glyph_push =
+-                    cJSON_IsString(charset) &&
+-                    (std::strcmp(charset->valuestring, "basic") == 0 ||
+-                     std::strcmp(charset->valuestring, "common") == 0) &&
+-                    cJSON_IsNumber(font_size) && font_size->valueint > 0 &&
+-                    font_size->valuedouble == font_size->valueint && cJSON_IsNumber(font_bpp) &&
+-                    font_bpp->valuedouble == font_bpp->valueint &&
+-                    (font_bpp->valueint == 1 || font_bpp->valueint == 4) &&
+-                    font_bpp->valueint == text_font->bpp() && cJSON_IsString(bundle) &&
+-                    bundle->valuestring[0] != '\0' && std::strlen(bundle->valuestring) <= 64;
+-                if (supports_glyph_push) {
+-                    assets->text_font_capability_ = {
+-                        .glyph_push = true,
+-                        .bundle = bundle->valuestring,
+-                        .charset = charset->valuestring,
+-                        .size = font_size->valueint,
+-                        .bpp = font_bpp->valueint,
+-                    };
+-                } else {
+-                    ESP_LOGW(TAG, "Loaded custom text font without compatible glyph push metadata");
+-                }
+-            }
+-        } else {
+-            ESP_LOGE(TAG, "The font file %s is not found", fonts_text_file.c_str());
+-        }
+-    }
++    ApplyTextFontFromIndex(assets, root.get());
+ 
+     cJSON* emoji_collection = cJSON_GetObjectItem(root.get(), "emoji_collection");
+     if (cJSON_IsArray(emoji_collection)) {
+@@ -438,6 +471,10 @@ bool Assets::LvglStrategy::Apply(Assets* assets, bool refresh_display_theme) {
+ }
+ #endif  // HAVE_LVGL
+ 
++bool Assets::EmoteStrategy::ApplyTextFont(Assets*) {
++    return false;
++}
++
+ bool Assets::EmoteStrategy::InitializePartition(Assets* assets) {
+     assets->DisableTextFontGlyphPush();
+     assets->partition_valid_ = false;
+diff --git a/main/assets.h b/main/assets.h
+index 7b8a2e8..72bf053 100644
+--- a/main/assets.h
++++ b/main/assets.h
+@@ -39,6 +39,7 @@ public:
+     bool Download(std::string url,
+                   std::function<void(int progress, size_t speed)> progress_callback);
+     bool Apply(bool refresh_display_theme = true);
++    bool ApplyTextFont();
+     bool GetAssetData(const std::string& name, void*& ptr, size_t& size);
+ 
+     inline bool partition_valid() const { return partition_valid_; }
+@@ -61,6 +62,7 @@ private:
+     public:
+         virtual ~AssetStrategy() = default;
+         virtual bool Apply(Assets* assets, bool refresh_display_theme = true) = 0;
++        virtual bool ApplyTextFont(Assets* assets) { return false; }
+         virtual bool InitializePartition(Assets* assets) = 0;
+         virtual void UnApplyPartition(Assets* assets) = 0;
+         virtual bool GetAssetData(Assets* assets, const std::string& name, void*& ptr,
+@@ -70,6 +72,7 @@ private:
+     class LvglStrategy : public AssetStrategy {
+     public:
+         bool Apply(Assets* assets, bool refresh_display_theme = true) override;
++        bool ApplyTextFont(Assets* assets) override;
+         bool InitializePartition(Assets* assets) override;
+         void UnApplyPartition(Assets* assets) override;
+         bool GetAssetData(Assets* assets, const std::string& name, void*& ptr,
+@@ -77,6 +80,7 @@ private:
+ 
+     private:
+         static uint32_t CalculateChecksum(const char* data, uint32_t length);
++        static bool ApplyTextFontFromIndex(Assets* assets, cJSON* root);
+         std::map<std::string, Asset> assets_;
+         esp_partition_mmap_handle_t mmap_handle_ = 0;
+         const char* mmap_root_ = nullptr;
+@@ -86,6 +90,7 @@ private:
+     class EmoteStrategy : public AssetStrategy {
+     public:
+         bool Apply(Assets* assets, bool refresh_display_theme = true) override;
++        bool ApplyTextFont(Assets* assets) override;
+         bool InitializePartition(Assets* assets) override;
+         void UnApplyPartition(Assets* assets) override;
+         bool GetAssetData(Assets* assets, const std::string& name, void*& ptr,
+diff --git a/main/boards/car-robot/car_robot_board.cc b/main/boards/car-robot/car_robot_board.cc
+index 6ee5769..4c4c903 100644
+--- a/main/boards/car-robot/car_robot_board.cc
++++ b/main/boards/car-robot/car_robot_board.cc
+@@ -150,6 +150,14 @@ public:
+         return face_->SetEmotion(emotion);
+     }
+ 
++    void SetTheme(Theme* theme) override {
++        SpiLcdDisplay::SetTheme(theme);
++        auto* lvgl_theme = static_cast<LvglTheme*>(theme);
++        if (lvgl_theme != nullptr && lvgl_theme->text_font() != nullptr) {
++            lvgl_theme->text_font()->SetFallback(&font_car_robot_20);
++        }
++    }
++
+     // 由板子在构造时注入，避免在显示层直接依赖 Board 的具体类型
+     std::function<void()> on_long_press;
+ 
+@@ -201,8 +209,6 @@ public:
+         lv_obj_align(top_bar_, LV_ALIGN_TOP_MID, 0, 28);
+         lv_obj_set_size(status_bar_, DISPLAY_WIDTH - 120, 48);
+         lv_obj_align(status_bar_, LV_ALIGN_TOP_MID, 0, 28);
+-        lv_obj_set_style_text_font(status_label_, &font_car_robot_20, 0);
+-        lv_obj_set_style_text_font(notification_label_, &font_car_robot_20, 0);
+         lv_obj_add_flag(top_bar_, LV_OBJ_FLAG_HIDDEN);
+         lv_obj_set_style_text_color(status_label_, lv_color_hex(0x707780), 0);
+         lv_obj_add_flag(emoji_box_, LV_OBJ_FLAG_HIDDEN);
+@@ -210,7 +216,6 @@ public:
+         lv_obj_set_style_pad_all(bottom_bar_, 6, 0);
+         lv_obj_remove_flag(bottom_bar_, LV_OBJ_FLAG_SCROLLABLE);
+         lv_obj_align(bottom_bar_, LV_ALIGN_BOTTOM_MID, 0, -32);
+-        lv_obj_set_style_text_font(chat_message_label_, &font_car_robot_20, 0);
+         lv_obj_set_width(chat_message_label_, DISPLAY_WIDTH - 150);
+         lv_label_set_long_mode(chat_message_label_, LV_LABEL_LONG_WRAP);
+         lv_obj_center(chat_message_label_);
+diff --git a/scripts/build_default_assets.py b/scripts/build_default_assets.py
+index 0bd5027..b15d263 100755
+--- a/scripts/build_default_assets.py
++++ b/scripts/build_default_assets.py
+@@ -347,18 +347,16 @@ def generate_index_json(assets_dir, srmodels, text_font, emoji_collection, extra
+             raise ValueError("font_bundle_id is required when packaging a text font")
+         index_data["text_font"] = text_font
+         stem = os.path.splitext(text_font)[0]
+-        marker = '_common_'
+-        if marker in stem:
+-            match = re.fullmatch(r"(\d+)_(\d+)", stem.split(marker, 1)[1])
+-            if not match:
+-                raise ValueError(f"invalid Noto text font name: {text_font}")
+-            text_font_meta = {
+-                "charset": "common",
+-                "size": int(match.group(1)),
+-                "bpp": int(match.group(2)),
+-                "bundle": font_bundle_id,
+-            }
+-            index_data["text_font_meta"] = text_font_meta
++        match = re.fullmatch(r"font_noto_sans_([a-z0-9]+)_(\d+)_(\d+)", stem)
++        if not match:
++            raise ValueError(f"invalid Noto text font name: {text_font}")
++        text_font_meta = {
++            "charset": match.group(1),
++            "size": int(match.group(2)),
++            "bpp": int(match.group(3)),
++            "bundle": font_bundle_id,
++        }
++        index_data["text_font_meta"] = text_font_meta
+     
+     if emoji_collection:
+         index_data["emoji_collection"] = emoji_collection
+@@ -964,6 +962,8 @@ def main():
+     parser = argparse.ArgumentParser(description='Build default assets based on configuration')
+     parser.add_argument('--sdkconfig', required=True, help='Path to sdkconfig file')
+     parser.add_argument('--builtin_text_font', help='Builtin text font name (e.g., font_noto_sans_basic_16_4)')
++    parser.add_argument('--text_font_path', help='Explicit text font .bin file to package in assets')
++    parser.add_argument('--text_font_bundle', help='Bundle id for an explicit text font')
+     parser.add_argument('--emoji_collection', help='Default emoji collection name (e.g., noto-color-emoji_32)')
+     parser.add_argument('--output', required=True, help='Output path for assets.bin')
+     parser.add_argument('--esp_sr_model_path', help='Path to ESP-SR model directory')
+@@ -991,6 +991,7 @@ def main():
+     print("Building default assets...")
+     print(f"  sdkconfig: {args.sdkconfig}")
+     print(f"  builtin_text_font: {args.builtin_text_font}")
++    print(f"  text_font_path: {args.text_font_path}")
+     print(f"  emoji_collection: {args.emoji_collection}")
+     print(f"  output: {args.output}")
+     
+@@ -1036,9 +1037,9 @@ def main():
+         print(f"  multinet models: {', '.join(multinet_model_names)} (will be packaged)")
+     
+     # Get text font path if needed
+-    text_font_path = get_text_font_path(args.builtin_text_font, args.noto_fonts_path)
+-    font_bundle_id = None
+-    if text_font_path:
++    text_font_path = args.text_font_path or get_text_font_path(args.builtin_text_font, args.noto_fonts_path)
++    font_bundle_id = args.text_font_bundle if text_font_path else None
++    if text_font_path and not font_bundle_id:
+         manifest_path = os.path.join(args.noto_fonts_path, "manifest.json")
+         with open(manifest_path, 'r', encoding='utf-8') as f:
+             font_bundle_id = json.load(f).get("bundle_id")

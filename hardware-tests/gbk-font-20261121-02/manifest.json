@@ -1,0 +1,71 @@
+{
+  "name": "gbk-font-20261121-02",
+  "created": "2026-11-21",
+  "purpose": "20px 4bpp GBK full font in assets partition for car-robot",
+  "firmware_head": "a80a6952e0e1480b35904027d4a58a64189a56af",
+  "top_head": "145cc76cef4a0c06f521c5afdcf03b988f43c2da",
+  "build": {
+    "project_build_complete": true,
+    "child_exit_code": 0,
+    "stderr_bytes": 0,
+    "stderr_lines": 0,
+    "stderr_error_matches": 0,
+    "stderr_note_lines": 0,
+    "stderr_cmake_warning_lines": 0
+  },
+  "images": [
+    {
+      "file": "images/bootloader.bin",
+      "offset": "0x0",
+      "bytes": 16736,
+      "sha256": "0f53805b2fee489077e6c3c04c60732328c67f1036f817f5c6e17e6dbd928dda"
+    },
+    {
+      "file": "images/partition-table.bin",
+      "offset": "0x8000",
+      "bytes": 3072,
+      "sha256": "4811619cacae08ef2e0e71b7220c6033a346ca5da7ca179082408c963ef530b5"
+    },
+    {
+      "file": "images/ota_data_initial.bin",
+      "offset": "0xd000",
+      "bytes": 8192,
+      "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    {
+      "file": "images/xiaozhi.bin",
+      "offset": "0x20000",
+      "bytes": 2629184,
+      "sha256": "69df330604feb375850f94d801f4dc980b4588a2a10695735abb9463d3a537bc"
+    },
+    {
+      "file": "images/generated_assets.bin",
+      "offset": "0x800000",
+      "bytes": 4793655,
+      "sha256": "7347648d36a26f379ca143037f6ff84a9104d68dec289db2ff4d6d9bfdafced9"
+    }
+  ],
+  "artifacts": {
+    "xiaozhi_bin_bytes": 2629184,
+    "assets_bin_bytes": 4793655,
+    "app_partition_bytes": 4128768,
+    "app_partition_free_bytes": 1499584,
+    "assets_partition_bytes": 8388608,
+    "assets_partition_free_bytes": 3594953
+  },
+  "font": {
+    "cbin_bytes": 4502228,
+    "gbk_codepoints": 21791,
+    "gbk_cjk": 20902,
+    "gbk_non_cjk": 889,
+    "source_font": "managed_components/lvgl__lvgl/scripts/built_in_font/SourceHanSansSC-Normal.otf",
+    "source_cmap_selected": 22398,
+    "cbin_cmap_total": 22411,
+    "cbin_gbk_coverage": 21791,
+    "size": 20,
+    "bpp": 4
+  },
+  "source_patch_sha256": "b309e3da5df2fdbe7dac4d14878a04092c0c407a6c3305305f5c07d1e23609de",
+  "firmware_commit": "1eb7d3a6dd336c2e332457398855071f17f6b80d",
+  "firmware_base_head": "a80a6952e0e1480b35904027d4a58a64189a56af"
+}
