@@ -5,7 +5,7 @@
 - 上一提交：`94a57a3`（BH1750 自动亮度）
 - 目标板：car-robot（ESP32-S3-N16R8，16MB Flash）
 - 开关：`CAR_ROBOT_ENABLE_WIFI=1`、`CAR_ROBOT_HOLIDAY_TEST_DAY=0`、`CAR_ROBOT_HOLIDAY_TEST_CYCLE=0`、音量固定 80
-- 状态：**已构建并冻结，未烧录**；烧录等待单独授权
+- 状态：**已烧录并完成 240 秒冷启动采集**；低光映射通过，亮光回升、尖峰与闹钟 5 项待补测
 
 ## 本轮改动
 
@@ -30,15 +30,22 @@
 - assets `generated_assets.bin`：4,793,655 B；assets 分区 8,388,608 B，余 3,594,953 B
 - bootloader：16,736 B（0x4160）；余 16,032 B（49%）
 
-## 烧录偏移（本轮未执行）
+## 烧录记录
 
-| 偏移 | 文件 |
-|---|---|
-| `0x0` | `bootloader.bin` |
-| `0x8000` | `partition-table.bin` |
-| `0xd000` | `ota_data_initial.bin` |
-| `0x20000` | `xiaozhi.bin` |
-| `0x800000` | `generated_assets.bin` |
+- 烧录前核对 `xiaozhi.bin` SHA256 = `41be3864d7725187368718116dba54517ebf676196b7a771f4e4b028241b4345`，与冻结记录一致。
+- 五区全部 `Hash of data verified`；烧录子进程 `CHILD_EXIT_CODE=0`，stderr 0 B。
+- 烧完断电 ≥15 秒再上电，冷启动 `rst:0x1 (POWERON)`。
+- 串口日志：`serial-lightcycle-240s.log`（78,197 B，240 秒）。
+- 结果摘要：I2C 扫描到 `0x23 / 0x44 / 0x5A / 0x6B`；BH1750 `0x23` 命中；窗口 `2/5 → 3/5 → 4/5 → 5/5`；5 个 0.0 lx 样本后亮度 75% → 5%；之后 117 条读数仍全部 0.0 lx，光照未变化。
+- 无 Brownout / BOD / ESP_ERROR / Backtrace；开机扫描有 1 条 `i2c.master: probe device timeout`，扫描继续完成，后续无 I2C 读错误。
+
+| 偏移 | 文件 | 校验 |
+|---|---|---|
+| `0x0` | `bootloader.bin` | `Hash of data verified` |
+| `0x8000` | `partition-table.bin` | `Hash of data verified` |
+| `0xd000` | `ota_data_initial.bin` | `Hash of data verified` |
+| `0x20000` | `xiaozhi.bin` | `Hash of data verified` |
+| `0x800000` | `generated_assets.bin` | `Hash of data verified` |
 
 不做全片擦除；不碰 NVS 凭据 / eFuse。
 
@@ -53,5 +60,7 @@
 
 - `config.h` / `car_robot_board.cc`：构建时源码快照
 - `build-stdout.log` / `build-stderr.log`：真实构建日志
-- `git-commit.txt` / `git-status.txt`：冻结时提交与工作区快照
-- `VERIFICATION.md`：构建与验证记录
+- `flash-stdout.log` / `flash-stderr.log`：真实烧录日志
+- `serial-lightcycle-240s.log`：240 秒冷启动与光照采集
+- `git-commit.txt`：冻结时提交
+- `VERIFICATION.md`：构建、烧录与验证记录
