@@ -60,6 +60,7 @@
 - BH1750 0x23 命中；41.7 lx 时自动亮度从 75% 调到 43%
 - 无 Brownout / BOD / ESP_ERROR / Backtrace；扫描期 1 条 I2C probe 超时
 - 冷启动采集 38.5 秒后遇到串口 PermissionError；另做 60 秒稳态采集完整通过
+- 镜像内容等价于 324cab0（含闹钟）+ BH1750；启动日志确认 4 个 alarm 工具注册，无 Alarm 错误
 
 ## 附文件
 

@@ -113,6 +113,30 @@ I (79878) CarRobotBoard: 自动亮度：41.7 lx → 43%（原 57%）
 - 第二次单独采集 60 秒完整结束（`CAPTURE_DONE`），无异常。
 - 两次日志分别保存为 `serial-boot-01.log` 和 `serial-steady-02.log`，没有覆盖。
 
+## 与闹钟镜像合并
+
+本镜像提交为 `94a57a3`，父提交 `768ec86`；但 `git diff 324cab0 94a57a3` 只有 4 个文件、294 行新增，全部是 BH1750 + 文档，舵机自检代码已全部移除。也就是说，镜像内容等价于「324cab0（含闹钟）+ BH1750」，没有丢失闹钟能力。
+
+启动日志中 alarm 相关原始行：
+
+```
+I (1488) MCP: Add tool: self.alarm.set
+I (1488) MCP: Add tool: self.alarm.list
+I (1488) MCP: Add tool: self.alarm.cancel
+I (1498) MCP: Add tool: self.alarm.stop
+```
+
+- 没有 `Alarm:` 错误或警告
+- 没有 `Alarm: loaded N alarm(s)`：NVS 里当前没有保存的闹钟，`Load()` 在空状态直接返回，属正常
+
+## 前 3 次实际映射决策
+
+1. 6648ms：41.7 lx → 43%（原 75%）
+2. 77838ms：153.1 lx（4 次均值）→ 57%（原 45%）
+3. 79878ms：41.7 lx（4 次均值）→ 43%（原 57%）
+
+首次读数 41.7 lx 时打印的 1% 是开机亮度渐变中间值，不计入映射决策。
+
 ## 未实测项
 
 - 语音问“现在多亮”触发 `self.sensor.get_light`
