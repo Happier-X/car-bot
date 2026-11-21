@@ -6,7 +6,7 @@
 - 上一提交：`324cab0`（本地闹钟）
 - 目标板：car-robot（ESP32-S3-N16R8，16MB Flash）
 - 开关：`CAR_ROBOT_ENABLE_WIFI=1`、`CAR_ROBOT_HOLIDAY_TEST_DAY=0`、`CAR_ROBOT_HOLIDAY_TEST_CYCLE=0`、`CAR_ROBOT_SELFTEST_PERIPH=1`、音量固定 80
-- 状态：构建完成，**未烧录**；等待单独烧录授权
+- 状态：**已烧录并完成 150 秒自检观察**；结论见 VERIFICATION.md
 
 ## 构建证据
 
@@ -62,6 +62,17 @@
 - app SHA256：`15fbb21baae51c65124308099e16ece75c6a7ed23581f49162f065a7021ff483`
 - 与闹钟镜像同为 2,645,680 B，但 hash 不同；两次独立构建内嵌的构建信息不同，不能互相替代或据此宣称等价
 
+## 实测结果
+
+- 5 区烧录全部 `Hash of data verified`，未全片擦除
+- I2C 扫描到 0x23 / 0x44 / 0x5A / 0x6B；0x5C 无；0x23 在位
+- BH1750 就绪 0x23；150 秒读数 0.0 lx，用户确认关灯，不是读失败
+- 舵机三轮 1400→1600→1500us 完成，最后保持 1500us PWM，无报错
+- BOD / Brownout / ESP_ERROR / Backtrace / 重启：无
+- 扫描期 1 条 I2C probe 超时（328ms），比首次舵机动作（1668ms）早 1340ms
+- 闹钟 4 个工具注册，无 Alarm 错误
+- 默认宏=0 镜像 15fbb21b 未冻结，重建 SHA 会变；板子暂时停留在自检镜像
+
 ## 附文件
 
 - `config.h`：构建时宏=1 的开关快照
@@ -70,3 +81,6 @@
 - `build-stdout.log` / `build-stderr.log`：宏=1 的真实构建日志
 - `default-build-stdout.log` / `default-build-stderr.log`：宏=0 回归构建日志
 - `git-commit.txt` / `git-status.txt`：冻结时提交与工作区快照
+- `flash-stdout.log` / `flash-stderr.log`：真实烧录日志
+- `serial-selftest-01.log`：150 秒冷启动/自检串口日志
+- `serial-lightcheck-02.log`：40 秒光照确认日志
