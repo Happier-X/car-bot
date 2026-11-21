@@ -6,7 +6,7 @@
 - 目标板：car-robot（ESP32-S3-N16R8，16MB Flash）
 - 开关：`CAR_ROBOT_ENABLE_WIFI=1`、`CAR_ROBOT_HOLIDAY_TEST_DAY=0`、`CAR_ROBOT_HOLIDAY_TEST_CYCLE=0`、音量固定 80
 - 自检宏 `CAR_ROBOT_SELFTEST_PERIPH` 已移除；本版不含舵机自检
-- 状态：**已烧录并完成冷启动 + 60 秒串口观察**；详细结果见 VERIFICATION.md
+- 状态：**已烧录并完成冷启动 + 60 秒稳态 + 复烧后 150 秒上电 + 120 秒遮挡采集**；详细结果见 VERIFICATION.md
 
 ## 构建证据
 
@@ -61,6 +61,8 @@
 - 无 Brownout / BOD / ESP_ERROR / Backtrace；扫描期 1 条 I2C probe 超时
 - 冷启动采集 38.5 秒后遇到串口 PermissionError；另做 60 秒稳态采集完整通过
 - 镜像内容等价于 324cab0（含闹钟）+ BH1750；启动日志确认 4 个 alarm 工具注册，无 Alarm 错误
+- 复烧后 I2C 扫描 0x23 / 0x44 / 0x5A / 0x6B 全部命中，无 probe 超时；120 秒遮挡期间 59 条读数全为 0.0 lx，无第二次亮度调整
+- 已知缺陷：4 次滑动平均窗口装满后写入下标固定为 0，均值冻结（0 lx 时仍为 11.2），遮挡后亮度不跟随；详见 VERIFICATION.md
 
 ## 附文件
 
@@ -71,4 +73,7 @@
 - `flash-stdout.log` / `flash-stderr.log`：真实烧录日志
 - `serial-boot-01.log`：冷启动串口日志（38.5 秒后 PermissionError）
 - `serial-steady-02.log`：第二次 60 秒稳态串口日志
+- `serial-reflash-03.log`：复烧后 150 秒串口日志（含上电与 I2C 扫描）
+- `serial-cover-04.log`：120 秒遮挡采集日志
+- `flash-reflash-02-stdout.log` / `flash-reflash-02-stderr.log`：复烧日志
 - `git-commit.txt` / `git-status.txt`：冻结时提交与工作区快照

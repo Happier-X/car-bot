@@ -1,0 +1,774 @@
+# capture COM6 for 150s, started 2026-11-21 22:37:48
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x544
+load:0x403c8700,len:0xd14
+load:0x403cb700,len:0x2eb4
+entry 0x403c88f4
+I (34) octal_psram: vendor id    : 0x0d (AP)
+I (34) octal_psram: dev id       : 0x02 (generation 3)
+I (34) octal_psram: density      : 0x03 (64 Mbit)
+I (36) octal_psram: good-die     : 0x01 (Pass)
+I (40) octal_psram: Latency      : 0x01 (Fixed)
+I (45) octal_psram: VCC          : 0x01 (3V)
+I (49) octal_psram: SRF          : 0x01 (Fast Refresh)
+I (54) octal_psram: BurstType    : 0x01 (Hybrid Wrap)
+I (58) octal_psram: BurstLen     : 0x01 (32 Byte)
+I (63) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)
+I (68) octal_psram: DriveStrength: 0x00 (1/1)
+I (72) MSPI Timing: Enter psram timing tuning
+I (77) esp_psram: Found 8MB PSRAM device
+I (80) esp_psram: Speed: 80MHz
+I (83) cpu_start: Multicore app
+I (97) cpu_start: GPIO 44 and 43 are used as console UART I/O pins
+I (97) cpu_start: Pro cpu start user code
+I (97) cpu_start: cpu freq: 240000000 Hz
+I (99) app_init: Application information:
+I (102) app_init: Project name:     xiaozhi
+I (106) app_init: App version:      2.5.3
+I (110) app_init: Compile time:     Nov 21 2026 21:19:15
+I (115) app_init: ELF file SHA256:  b5c3b57e6...
+I (119) app_init: ESP-IDF:          v6.1
+I (123) efuse_init: Min chip rev:     v0.0
+I (127) efuse_init: Max chip rev:     v0.99 
+I (131) efuse_init: Chip rev:         v0.2
+I (135) heap_init: Initializing. RAM available for dynamic allocation:
+I (141) heap_init: At 3FCAE360 len 0003B3B0 (236 KiB): RAM
+I (146) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (151) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+I (157) heap_init: At 600FE000 len 00001FD8 (7 KiB): RTCRAM
+I (162) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator
+I (169) spi_flash: detected chip: generic
+I (172) spi_flash: flash io: qio
+I (176) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (181) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (188) main_task: Started on CPU0
+I (208) esp_psram: Reserving pool of 100K of internal memory for DMA/internal allocations
+I (208) main_task: Calling app_main()
+I (218) Board: UUID=209c98b6-c6b6-451b-af6b-ef8515973ef9 SKU=car-robot
+I (218) button: IoT Button Version: 4.2.3
+I (318) CarRobotBoard: I2C scan: 0x23
+I (318) CarRobotBoard: I2C scan: 0x44
+E (328) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+I (328) CarRobotBoard: I2C scan: 0x5A
+I (328) CarRobotBoard: I2C scan: 0x6B
+I (328) CarRobotBoard: I2C scan done: 4 device(s)
+I (338) CarRobotBoard: BH1750 探测：0x23 命中
+I (338) co5300: version: 2.2.0
+I (338) co5300_spi: LCD panel create success, version: 2.2.0
+I (438) CarRobotBoard: 传感器读取启动：六轴 50ms 一采，温湿度每 2 秒
+I (458) CarRobotBoard: 温湿度：温度=16.49℃ 湿度=57.92% 校验通过
+I (458) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.000 Z=-0.194 合量=1.021；角速度[度/秒] X=-2.22 Y=-4.50 Z=-0.45
+W (1108) co5300_spi: The 3Ah command has been used and will be overwritten by external initialization sequence
+W (1108) co5300_spi: The 34h command has been used and will be overwritten by external initialization sequence
+I (1228) Display: Power management not supported
+I (1368) LcdDisplay: Turning display on
+I (1368) LcdDisplay: Initialize LVGL library
+I (1368) LcdDisplay: Added 2560KB LVGL pool in PSRAM
+I (1368) LcdDisplay: Use 2MB of PSRAM for image cache
+I (1378) LcdDisplay: Initialize LVGL port
+I (1378) LcdDisplay: Adding LCD display
+I (1378) LVGL: Starting LVGL task
+I (1388) CarRobotBoard: CO5300局部刷新已启用2像素对齐
+I (1388) CarRobotBoard: 转置 flush 已接管：逻辑 502x410 → 原生 410x502，gap=22,0，ORIENT=0 MIRROR=0
+I (1468) CST9217: Checkcode: 0x204ECACA
+I (1468) CST9217: Resolution X: 410, Y: 502
+I (1468) CST9217: Chip Type: 0x9217, ProjectID: 0x5115
+I (1468) CarRobotBoard: 触摸坐标验证：SDA=38 SCL=39 RST=47 INT=21 地址=0x5a 100000Hz；不触发对话
+I (1478) MCP: Add tool: self.sensor.get_climate
+I (1478) MCP: Add tool: self.sensor.get_light
+I (1488) MCP: Add tool: self.alarm.set
+I (1488) MCP: Add tool: self.alarm.list
+I (1488) MCP: Add tool: self.alarm.cancel
+I (1498) MCP: Add tool: self.alarm.stop
+I (1498) CarRobotBoard: 舵机控制就绪：偏航=17 俯仰=18，50Hz，默认无脉冲
+I (1508) Backlight: Set brightness to 75
+I (1508) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (1518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (2018) CarRobotBoard: BH1750 首次读数：15.0 lx，当前亮度 1%
+I (2018) CarRobotBoard: BH1750 就绪：地址 0x23，连续高分辨率模式（1 lx，约 120ms）
+I (2018) StateMachine: State: unknown -> starting
+I (2158) NoAudioCodec: Simplex channels created，麦克风双声道
+I (2158) FaceView: 矢量表情已启动：双眼、瞳孔、眨眼与注视，局部刷新
+I (2168) Assets: The storage free size is 22080 KB
+I (2168) Assets: The assets map size is 4736 KB (partition 8192 KB)
+I (2468) Assets: The checksum calculation time is 296 ms
+I (2478) Assets: Loaded local text font font_noto_sans_gbk_20_4.bin (glyph push disabled)
+I (2488) CarRobotBoard: 温湿度：温度=16.48℃ 湿度=57.90% 校验通过
+I (2488) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (2488) CarRobotBoard: 六轴：加速度[g] X=-0.057 Y=-1.000 Z=-0.194 合量=1.020；角速度[度/秒] X=-2.61 Y=-4.14 Z=-0.83
+I (2518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (2518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (2618) AudioCodec: Audio codec started
+I (2618) CarRobotBoard: Car robot output volume fixed to 80
+I (2618) Application: After board/audio init
+I (2618) SystemInfo: free sram: 155103 minimal sram: 53576
+I (2618) MCP: Add tool: self.get_device_status
+I (2628) MCP: Add tool: self.audio_speaker.set_volume
+I (2628) MCP: Add tool: self.screen.set_brightness
+I (2638) MCP: Add tool: self.screen.set_theme
+I (2638) MCP: Add tool: self.get_system_info [user]
+I (2648) MCP: Add tool: self.reboot [user]
+I (2648) MCP: Add tool: self.upgrade_firmware [user]
+I (2658) MCP: Add tool: self.screen.get_info [user]
+I (2658) MCP: Add tool: self.screen.snapshot [user]
+I (2658) MCP: Add tool: self.screen.preview_image [user]
+I (2668) MCP: Add tool: self.assets.set_download_url [user]
+I (2668) MCP: 17 tools registered: 10 visible to the model, 7 user-only
+I (2678) AudioCodec: Set input enable to true
+I (2688) WifiManager: Initializing...
+I (2688) pp: pp rom version: e7ae62f
+I (2688) net80211: net80211 rom version: e7ae62f
+I (2708) wifi:wifi driver task: 3fcb6a14, prio:23, stack:6656, core=0
+I (2708) wifi:wifi firmware version: e12a754
+I (2708) wifi:wifi certification version: v7.0
+I (2708) wifi:config NVS flash: disabled
+I (2708) wifi:config nano formatting: disabled
+I (2718) wifi:Init data frame dynamic rx buffer num: 6
+I (2718) wifi:Init dynamic rx mgmt buffer num: 5
+I (2728) wifi:Init management short buffer num: 32
+I (2728) wifi:Init dynamic tx buffer num: 32
+I (2738) wifi:Init static tx FG buffer num: 2
+I (2738) wifi:Init static rx buffer size: 1600
+I (2738) wifi:Init static rx buffer num: 3
+I (2748) wifi:Init dynamic rx buffer num: 6
+I (2748) wifi_init: rx ba win: 3
+I (2758) wifi_init: accept mbox: 6
+I (2758) wifi_init: tcpip mbox: 16
+I (2758) wifi_init: udp mbox: 6
+I (2758) wifi_init: tcp mbox: 6
+I (2768) wifi_init: tcp tx win: 5760
+I (2768) wifi_init: tcp rx win: 5760
+I (2768) wifi_init: tcp mss: 1440
+I (2778) WifiManager: Initialized
+I (2778) WifiBoard: Starting WiFi connection attempt
+I (2778) WifiManager: Starting station
+I (2788) WifiStation: Station DHCP hostname: Xiaozhi-F73C
+I (2788) phy_init: phy_version 712,87e8c20e,Apr 13 2026,18:51:10
+I (2828) wifi:mode : sta (3c:0d:0d:8d:f7:3c)
+I (2828) wifi:enable tsf
+I (2838) WifiStation: Scanning saved channel 6
+I (2838) WifiBoard: WiFi scanning
+I (2958) WifiStation: Found AP: CMCC-301, BSSID: 18:69:da:45:4f:d3, RSSI: -69, Channel: 6, Authmode: 4
+I (2958) WifiBoard: WiFi connecting to CMCC-301
+W (2958) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2
+I (3048) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0
+I (3048) wifi:state: init -> auth (0xb0)
+I (3048) wifi:state: auth -> assoc (0x0)
+I (3058) wifi:state: assoc -> run (0x10)
+I (3118) wifi:connected with CMCC-301, aid = 79, channel 6, BW20, bssid = 18:69:da:45:4f:d3
+I (3118) wifi:security: WPA2-PSK, phy: bgn, rssi: -80, cipher(pairwise:0x3, group:0x1), pmf:0
+I (3118) wifi:pm start, type: 1
+
+I (3128) wifi:dp: 1, bi: 102400, li: 10, scale listen interval from 1024000 us to 1024000 us
+I (3128) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000
+I (3198) wifi:AP's beacon interval = 102400 us, DTIM period = 1
+I (3518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (3518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (4258) esp_netif_handlers: sta ip: 192.168.1.121, mask: 255.255.255.0, gw: 192.168.1.1
+I (4258) WifiStation: Got IP: 192.168.1.121
+I (4258) WifiBoard: Connected to WiFi: CMCC-301
+I (4258) Application: Network connected
+I (4258) StateMachine: State: starting -> activating
+I (4268) MODEL_LOADER: Successfully load srmodels
+I (4278) Assets: Loaded local text font font_noto_sans_gbk_20_4.bin (glyph push disabled)
+I (4278) Assets: Refreshing display theme...
+I (4288) FaceView: 表情请求：neutral
+I (4288) Ota: Current version: 2.5.3
+I (4518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (4518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (4568) CarRobotBoard: 温湿度：温度=16.49℃ 湿度=57.87% 校验通过
+I (4568) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (4568) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.002 Z=-0.197 合量=1.023；角速度[度/秒] X=-2.30 Y=-4.23 Z=0.83
+I (4878) wifi:<ba-add>idx:0 (ifx:0, 18:69:da:45:4f:d3), tid:0, ssn:734, winSize:64
+I (5508) FaceView: 眨眼采样：8次更新，历时690ms，最大更新间隔440ms
+I (5518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (5518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (6518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (6518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (6598) CarRobotBoard: 温湿度：温度=16.48℃ 湿度=57.85% 校验通过
+I (6598) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (6598) Backlight: Set brightness to 33
+I (6598) CarRobotBoard: 自动亮度：15.0 lx → 33%（原 75%）
+I (6608) CarRobotBoard: 六轴：加速度[g] X=-0.059 Y=-0.938 Z=-0.197 合量=0.960；角速度[度/秒] X=-2.59 Y=-4.84 Z=0.48
+I (6718) HttpClient: Established new connection to api.tenclass.net:443 protocol=https cost=2420
+I (7348) HttpClient: HTTP connection closed
+I (7348) Ota: Current is the latest version
+I (7358) Ota: Running partition: ota_0
+I (7358) MQTT: Connecting to endpoint api.tenclass.net:8883
+I (7358) MQTT: Resolved MQTT host api.tenclass.net -> 47.112.110.152
+I (7518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (7518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (8518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (8518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (8528) FaceView: 眨眼采样：5次更新，历时426ms，最大更新间隔256ms
+I (8718) CarRobotBoard: 温湿度：温度=16.47℃ 湿度=57.86% 校验通过
+I (8718) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (8718) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.000 Z=-0.196 合量=1.020；角速度[度/秒] X=-2.86 Y=-3.75 Z=0.31
+I (9518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (9518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (10518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (10518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (10748) CarRobotBoard: 温湿度：温度=16.47℃ 湿度=57.87% 校验通过
+I (10748) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (10748) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-0.998 Z=-0.194 合量=1.019；角速度[度/秒] X=-2.52 Y=-4.48 Z=-1.03
+I (11298) MQTT: Connected to endpoint
+I (11298) Application: Activation done
+I (11298) SystemInfo: free sram: 102723 minimal sram: 39812
+I (11308) StateMachine: State: activating -> idle
+I (11308) WifiStation: Setting WiFi power save level: LOW_POWER (MAX_MODEM)
+I (11318) wifi:Set ps type: 2, coexist: 0
+
+I (11318) FaceView: 表情请求：neutral
+I (11318) AfeAudioEngine: Model 0: wn9_nihaoxiaozhi_tts
+I (11328) WakeWordCache: Allocated 64000 bytes in PSRAM
+I (11328) AFE_CONFIG: Set WakeNet Model: wn9_nihaoxiaozhi_tts
+I (11338) AfeAudioEngine: Before AFE create: free=111899 min=39812 largest=59392
+MC Quantized wakenet9: wakenet9l_tts1h8_你好小智_3_0.631_0.635, tigger:v4, mode:0, p:0, (May 25 2026 15:51:00)
+I (11388) AFE: AFE Version: (1MIC_V251128)
+I (11388) AFE: Input PCM Config: total 1 channels(1 microphone, 0 playback), sample rate:16000
+I (11398) AFE: AFE Pipeline: [input] -> |VAD(WebRTC)| -> |WakeNet(wn9_nihaoxiaozhi_tts,)| -> [output]
+I (11408) AFE: AFE Version: (1MIC_V251128)
+I (11408) AFE: Input PCM Config: total 1 channels(1 microphone, 0 playback), sample rate:16000
+I (11418) AFE: AFE Pipeline: [input] -> |VAD(WebRTC)| -> [output]
+I (11428) AfeAudioEngine: Initialized FD AFE, detector: WakeNet, NS: off, feed: 512, fetch: 512
+I (11438) AfeAudioEngine: After AFE create: free=90671 min=33468 largest=49152
+I (11448) AudioCodec: Set output enable to true
+I (11448) Application: Startup wake word hint: 说「你好小智」就能唤醒我。
+I (11448) AudioService: Resampling audio from 16000 to 24000
+I (11518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (11518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (11648) FaceView: 声源换向：能量差 0.86 → 看向右
+I (12518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (12518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (12928) CarRobotBoard: 温湿度：温度=16.47℃ 湿度=57.87% 校验通过
+I (12928) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (12928) CarRobotBoard: 六轴：加速度[g] X=-0.057 Y=-1.000 Z=-0.193 合量=1.020；角速度[度/秒] X=-3.14 Y=-5.02 Z=0.50
+I (13518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (13518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (14248) FaceView: 眨眼采样：7次更新，历时310ms，最大更新间隔60ms
+I (14518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (14518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (14968) CarRobotBoard: 温湿度：温度=16.47℃ 湿度=57.86% 校验通过
+I (14968) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (14968) CarRobotBoard: 六轴：加速度[g] X=-0.057 Y=-0.999 Z=-0.197 合量=1.020；角速度[度/秒] X=-2.42 Y=-4.16 Z=-0.27
+I (15518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (15518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (16518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (16518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (16998) CarRobotBoard: 温湿度：温度=16.47℃ 湿度=57.87% 校验通过
+I (16998) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (16998) CarRobotBoard: 六轴：加速度[g] X=-0.057 Y=-1.000 Z=-0.197 合量=1.021；角速度[度/秒] X=-2.78 Y=-3.75 Z=-0.11
+I (17518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (17518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (18378) FaceView: 眨眼采样：7次更新，历时320ms，最大更新间隔70ms
+I (18518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (18518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (19028) CarRobotBoard: 温湿度：温度=16.47℃ 湿度=57.97% 校验通过
+I (19028) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (19028) CarRobotBoard: 六轴：加速度[g] X=-0.059 Y=-0.999 Z=-0.198 合量=1.020；角速度[度/秒] X=-2.16 Y=-4.20 Z=-0.12
+I (19518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (19518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (20518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (20518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (21058) CarRobotBoard: 温湿度：温度=16.45℃ 湿度=57.99% 校验通过
+I (21058) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (21058) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-0.998 Z=-0.189 合量=1.017；角速度[度/秒] X=-2.94 Y=-3.75 Z=1.20
+I (21518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (21518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (21818) FaceView: 眨眼采样：7次更新，历时310ms，最大更新间隔60ms
+I (22518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (22518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (23088) CarRobotBoard: 温湿度：温度=16.47℃ 湿度=58.07% 校验通过
+I (23088) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (23088) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.002 Z=-0.193 合量=1.022；角速度[度/秒] X=-2.55 Y=-4.06 Z=0.44
+I (23518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (23518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (24518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (24518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (25118) CarRobotBoard: 温湿度：温度=16.44℃ 湿度=58.06% 校验通过
+I (25118) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (25118) CarRobotBoard: 六轴：加速度[g] X=-0.055 Y=-1.001 Z=-0.195 合量=1.021；角速度[度/秒] X=-2.69 Y=-3.45 Z=-0.23
+I (25518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (25518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (25658) SystemInfo: free sram: 89827 minimal sram: 33468
+I (26518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (26518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (26958) FaceView: 眨眼采样：7次更新，历时300ms，最大更新间隔70ms
+I (27148) CarRobotBoard: 温湿度：温度=16.47℃ 湿度=58.10% 校验通过
+I (27148) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (27148) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-0.998 Z=-0.196 合量=1.018；角速度[度/秒] X=-2.28 Y=-4.34 Z=-0.17
+I (27518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (27518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (28438) AudioCodec: Set output enable to false
+I (28518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (28518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (29178) CarRobotBoard: 温湿度：温度=16.45℃ 湿度=58.10% 校验通过
+I (29178) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (29178) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-0.999 Z=-0.197 合量=1.019；角速度[度/秒] X=-2.91 Y=-3.89 Z=0.39
+I (29518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (29518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (30038) FaceView: 眨眼采样：7次更新，历时266ms，最大更新间隔50ms
+I (30518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (30518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (31208) CarRobotBoard: 温湿度：温度=16.45℃ 湿度=58.15% 校验通过
+I (31208) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (31208) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-1.000 Z=-0.192 合量=1.020；角速度[度/秒] X=-3.86 Y=-4.69 Z=0.39
+I (31518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (31518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (32518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (32518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (32718) FaceView: 眨眼采样：6次更新，历时296ms，最大更新间隔66ms
+I (33238) CarRobotBoard: 温湿度：温度=16.47℃ 湿度=58.20% 校验通过
+I (33238) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (33238) CarRobotBoard: 六轴：加速度[g] X=-0.055 Y=-1.001 Z=-0.198 合量=1.022；角速度[度/秒] X=-3.20 Y=-4.55 Z=0.17
+I (33518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (33518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (34518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (34518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (35268) CarRobotBoard: 温湿度：温度=16.47℃ 湿度=58.18% 校验通过
+I (35268) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (35268) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.000 Z=-0.196 合量=1.020；角速度[度/秒] X=-2.67 Y=-3.84 Z=0.30
+I (35518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (35518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (35628) SystemInfo: free sram: 89827 minimal sram: 33468
+I (36518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (36518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (37238) FaceView: 眨眼采样：8次更新，历时320ms，最大更新间隔60ms
+I (37298) CarRobotBoard: 温湿度：温度=16.44℃ 湿度=58.18% 校验通过
+I (37298) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (37298) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.000 Z=-0.197 合量=1.021；角速度[度/秒] X=-2.73 Y=-3.16 Z=-0.12
+I (37518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (37518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (38518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (38518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (39328) CarRobotBoard: 温湿度：温度=16.45℃ 湿度=58.21% 校验通过
+I (39328) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (39328) CarRobotBoard: 六轴：加速度[g] X=-0.057 Y=-0.999 Z=-0.193 合量=1.019；角速度[度/秒] X=-2.77 Y=-4.06 Z=0.30
+I (39518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (39518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (39948) FaceView: 眨眼采样：7次更新，历时300ms，最大更新间隔70ms
+I (40518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (40518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (41358) CarRobotBoard: 温湿度：温度=16.47℃ 湿度=58.20% 校验通过
+I (41358) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (41358) CarRobotBoard: 六轴：加速度[g] X=-0.057 Y=-0.998 Z=-0.196 合量=1.019；角速度[度/秒] X=-2.92 Y=-3.33 Z=0.28
+I (41518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (41518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (42518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (42518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (43388) CarRobotBoard: 温湿度：温度=16.48℃ 湿度=58.21% 校验通过
+I (43388) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (43388) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-0.999 Z=-0.196 合量=1.019；角速度[度/秒] X=-2.55 Y=-3.94 Z=0.22
+I (43518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (43518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (43518) FaceView: 眨眼采样：6次更新，历时290ms，最大更新间隔70ms
+I (44518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (44518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (45418) CarRobotBoard: 温湿度：温度=16.48℃ 湿度=58.21% 校验通过
+I (45418) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (45418) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-1.000 Z=-0.198 合量=1.020；角速度[度/秒] X=-2.42 Y=-3.58 Z=0.17
+I (45518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (45518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (45628) SystemInfo: free sram: 89827 minimal sram: 33468
+I (46518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (46518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (47448) CarRobotBoard: 温湿度：温度=16.44℃ 湿度=58.20% 校验通过
+I (47448) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (47448) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-1.002 Z=-0.192 合量=1.022；角速度[度/秒] X=-1.14 Y=-3.11 Z=-0.36
+I (47518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (47518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (48518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (48518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (48788) FaceView: 眨眼采样：7次更新，历时270ms，最大更新间隔51ms
+I (49478) CarRobotBoard: 温湿度：温度=16.44℃ 湿度=58.25% 校验通过
+I (49478) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (49478) CarRobotBoard: 六轴：加速度[g] X=-0.057 Y=-0.999 Z=-0.196 合量=1.019；角速度[度/秒] X=-3.16 Y=-3.97 Z=0.09
+I (49518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (49518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (50518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (50518) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (51508) CarRobotBoard: 温湿度：温度=16.44℃ 湿度=58.28% 校验通过
+I (51508) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (51508) CarRobotBoard: 六轴：加速度[g] X=-0.057 Y=-1.001 Z=-0.194 合量=1.022；角速度[度/秒] X=-2.56 Y=-3.84 Z=0.22
+I (51518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (51528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (52528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (52528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (53388) FaceView: 眨眼采样：7次更新，历时310ms，最大更新间隔70ms
+I (53528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (53528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (53538) CarRobotBoard: 温湿度：温度=16.44℃ 湿度=58.36% 校验通过
+I (53538) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (53538) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-0.999 Z=-0.192 合量=1.019；角速度[度/秒] X=-2.92 Y=-3.84 Z=0.53
+I (54528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (54528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (55528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (55528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (55568) CarRobotBoard: 温湿度：温度=16.44℃ 湿度=58.36% 校验通过
+I (55568) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (55568) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-0.999 Z=-0.198 合量=1.020；角速度[度/秒] X=-3.50 Y=-4.00 Z=-0.61
+I (55628) SystemInfo: free sram: 89827 minimal sram: 33468
+I (56528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (56528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (57528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (57528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (57598) CarRobotBoard: 温湿度：温度=16.41℃ 湿度=58.36% 校验通过
+I (57598) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (57598) CarRobotBoard: 六轴：加速度[g] X=-0.057 Y=-1.001 Z=-0.195 合量=1.022；角速度[度/秒] X=-3.33 Y=-4.39 Z=-0.52
+I (58528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (58528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (59228) FaceView: 眨眼采样：8次更新，历时320ms，最大更新间隔60ms
+I (59528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (59528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (59628) CarRobotBoard: 温湿度：温度=16.42℃ 湿度=58.37% 校验通过
+I (59628) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (59628) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-0.999 Z=-0.195 合量=1.019；角速度[度/秒] X=-1.97 Y=-3.61 Z=-0.36
+I (60528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (60528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (61528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (61528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (61658) CarRobotBoard: 温湿度：温度=16.42℃ 湿度=58.35% 校验通过
+I (61658) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (61658) CarRobotBoard: 六轴：加速度[g] X=-0.052 Y=-1.001 Z=-0.198 合量=1.021；角速度[度/秒] X=-3.03 Y=-4.62 Z=-0.56
+I (62528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (62528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (62698) FaceView: 眨眼采样：7次更新，历时301ms，最大更新间隔60ms
+I (63528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (63528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (63688) CarRobotBoard: 温湿度：温度=16.42℃ 湿度=58.38% 校验通过
+I (63688) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (63688) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-0.999 Z=-0.196 合量=1.019；角速度[度/秒] X=-2.14 Y=-7.73 Z=0.52
+I (64528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (64528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (65528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (65528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (65628) SystemInfo: free sram: 89827 minimal sram: 33468
+I (65718) CarRobotBoard: 温湿度：温度=16.42℃ 湿度=58.34% 校验通过
+I (65718) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (65718) CarRobotBoard: 六轴：加速度[g] X=-0.060 Y=-1.000 Z=-0.197 合量=1.021；角速度[度/秒] X=-1.97 Y=-4.08 Z=0.12
+I (66528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (66528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (67528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (67528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (67748) CarRobotBoard: 温湿度：温度=16.41℃ 湿度=58.31% 校验通过
+I (67748) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (67748) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.002 Z=-0.195 合量=1.022；角速度[度/秒] X=-3.64 Y=-3.97 Z=-0.03
+I (68018) FaceView: 眨眼采样：7次更新，历时270ms，最大更新间隔50ms
+I (68528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (68528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (69528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (69528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (69778) CarRobotBoard: 温湿度：温度=16.40℃ 湿度=58.33% 校验通过
+I (69778) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (69778) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-1.002 Z=-0.198 合量=1.023；角速度[度/秒] X=-2.39 Y=-4.31 Z=-0.20
+I (70528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (70528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (71318) FaceView: 眨眼采样：7次更新，历时320ms，最大更新间隔60ms
+I (71528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (71528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (71808) CarRobotBoard: 温湿度：温度=16.41℃ 湿度=58.32% 校验通过
+I (71808) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (71808) CarRobotBoard: 六轴：加速度[g] X=-0.055 Y=-1.000 Z=-0.192 合量=1.020；角速度[度/秒] X=-2.48 Y=-4.31 Z=0.34
+I (72528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (72528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (73528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (73528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (73838) CarRobotBoard: 温湿度：温度=16.40℃ 湿度=58.32% 校验通过
+I (73838) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (73838) CarRobotBoard: 六轴：加速度[g] X=-0.059 Y=-0.998 Z=-0.196 合量=1.019；角速度[度/秒] X=-3.61 Y=-4.08 Z=-0.36
+I (74528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (74528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (75528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (75528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (75648) SystemInfo: free sram: 89827 minimal sram: 33468
+I (75868) CarRobotBoard: 温湿度：温度=16.40℃ 湿度=58.31% 校验通过
+I (75868) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (75868) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.000 Z=-0.194 合量=1.020；角速度[度/秒] X=-3.08 Y=-3.64 Z=0.38
+I (76528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (76528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (76828) FaceView: 眨眼采样：7次更新，历时310ms，最大更新间隔63ms
+I (77528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (77528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (77898) CarRobotBoard: 温湿度：温度=16.38℃ 湿度=58.29% 校验通过
+I (77898) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (77898) CarRobotBoard: 六轴：加速度[g] X=-0.054 Y=-0.999 Z=-0.199 合量=1.020；角速度[度/秒] X=-2.58 Y=-3.84 Z=0.16
+I (78528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (78528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (79528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (79528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (79928) CarRobotBoard: 温湿度：温度=16.38℃ 湿度=58.34% 校验通过
+I (79928) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (79928) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-1.001 Z=-0.198 合量=1.022；角速度[度/秒] X=-2.91 Y=-5.88 Z=0.38
+I (80528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (80528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (81528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (81528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (81818) FaceView: 眨眼采样：7次更新，历时270ms，最大更新间隔50ms
+I (81958) CarRobotBoard: 温湿度：温度=16.40℃ 湿度=58.39% 校验通过
+I (81958) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (81958) CarRobotBoard: 六轴：加速度[g] X=-0.059 Y=-0.999 Z=-0.196 合量=1.019；角速度[度/秒] X=-3.03 Y=-4.75 Z=0.34
+I (82528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (82528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (83528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (83528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (83988) CarRobotBoard: 温湿度：温度=16.35℃ 湿度=58.39% 校验通过
+I (83988) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (83988) CarRobotBoard: 六轴：加速度[g] X=-0.057 Y=-1.000 Z=-0.197 合量=1.020；角速度[度/秒] X=-3.12 Y=-3.53 Z=0.06
+I (84528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (84528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (84968) FaceView: 眨眼采样：8次更新，历时309ms，最大更新间隔60ms
+I (85528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (85528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (85628) SystemInfo: free sram: 89827 minimal sram: 33468
+I (86018) CarRobotBoard: 温湿度：温度=16.35℃ 湿度=58.42% 校验通过
+I (86018) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (86018) CarRobotBoard: 六轴：加速度[g] X=-0.054 Y=-1.002 Z=-0.196 合量=1.022；角速度[度/秒] X=-3.72 Y=-4.81 Z=0.23
+I (86528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (86528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (87528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (87528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (88048) CarRobotBoard: 温湿度：温度=16.36℃ 湿度=58.44% 校验通过
+I (88048) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (88048) CarRobotBoard: 六轴：加速度[g] X=-0.059 Y=-1.000 Z=-0.193 合量=1.020；角速度[度/秒] X=-4.06 Y=-4.44 Z=0.38
+I (88528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (88528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (89528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (89528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (89608) FaceView: 眨眼采样：7次更新，历时311ms，最大更新间隔60ms
+I (90078) CarRobotBoard: 温湿度：温度=16.35℃ 湿度=58.45% 校验通过
+I (90078) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (90078) CarRobotBoard: 六轴：加速度[g] X=-0.057 Y=-1.003 Z=-0.196 合量=1.023；角速度[度/秒] X=-3.55 Y=-4.81 Z=0.27
+I (90528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (90528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (91528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (91528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (92108) CarRobotBoard: 温湿度：温度=16.35℃ 湿度=58.45% 校验通过
+I (92108) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (92108) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-0.999 Z=-0.197 合量=1.020；角速度[度/秒] X=-2.95 Y=-3.69 Z=-0.25
+I (92528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (92528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (92798) FaceView: 眨眼采样：7次更新，历时320ms，最大更新间隔60ms
+I (93528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (93528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (94138) CarRobotBoard: 温湿度：温度=16.35℃ 湿度=58.48% 校验通过
+I (94138) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (94138) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.000 Z=-0.193 合量=1.020；角速度[度/秒] X=-3.23 Y=-4.78 Z=-0.31
+I (94528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (94528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (95528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (95528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (95668) SystemInfo: free sram: 89827 minimal sram: 33468
+I (96168) CarRobotBoard: 温湿度：温度=16.34℃ 湿度=58.49% 校验通过
+I (96168) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (96168) CarRobotBoard: 六轴：加速度[g] X=-0.057 Y=-1.002 Z=-0.196 合量=1.022；角速度[度/秒] X=-1.59 Y=-4.25 Z=-0.02
+I (96188) FaceView: 眨眼采样：8次更新，历时320ms，最大更新间隔60ms
+I (96528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (96528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (97528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (97528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (98198) CarRobotBoard: 温湿度：温度=16.34℃ 湿度=58.53% 校验通过
+I (98198) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (98198) CarRobotBoard: 六轴：加速度[g] X=-0.059 Y=-1.000 Z=-0.195 合量=1.021；角速度[度/秒] X=-1.94 Y=-3.00 Z=-0.52
+I (98528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (98528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (99528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (99528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (100228) CarRobotBoard: 温湿度：温度=16.34℃ 湿度=58.53% 校验通过
+I (100228) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (100228) CarRobotBoard: 六轴：加速度[g] X=-0.057 Y=-1.000 Z=-0.198 合量=1.021；角速度[度/秒] X=-2.95 Y=-4.05 Z=-0.61
+I (100528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (100528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (101268) FaceView: 眨眼采样：7次更新，历时306ms，最大更新间隔61ms
+I (101528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (101528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (101788) FaceView: 眨眼采样：7次更新，历时305ms，最大更新间隔63ms
+I (102258) CarRobotBoard: 温湿度：温度=16.34℃ 湿度=58.54% 校验通过
+I (102258) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (102258) CarRobotBoard: 六轴：加速度[g] X=-0.057 Y=-1.000 Z=-0.195 合量=1.020；角速度[度/秒] X=-3.28 Y=-4.14 Z=0.03
+I (102528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (102528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (103528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (103528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (104288) CarRobotBoard: 温湿度：温度=16.34℃ 湿度=58.53% 校验通过
+I (104288) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (104288) CarRobotBoard: 六轴：加速度[g] X=-0.055 Y=-1.000 Z=-0.193 合量=1.020；角速度[度/秒] X=-2.55 Y=-4.47 Z=0.44
+I (104528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (104528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (105528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (105528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (105628) SystemInfo: free sram: 89791 minimal sram: 33468
+I (106318) CarRobotBoard: 温湿度：温度=16.35℃ 湿度=58.54% 校验通过
+I (106318) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (106318) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-1.001 Z=-0.196 合量=1.021；角速度[度/秒] X=-2.86 Y=-5.09 Z=-0.25
+I (106528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (106528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (107178) FaceView: 眨眼采样：7次更新，历时320ms，最大更新间隔70ms
+I (107528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (107528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (107708) FaceView: 眨眼采样：8次更新，历时320ms，最大更新间隔60ms
+I (108348) CarRobotBoard: 温湿度：温度=16.35℃ 湿度=58.53% 校验通过
+I (108348) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (108348) CarRobotBoard: 六轴：加速度[g] X=-0.057 Y=-0.997 Z=-0.194 合量=1.017；角速度[度/秒] X=-2.78 Y=-4.25 Z=-0.02
+I (108528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (108528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (109528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (109528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (110378) CarRobotBoard: 温湿度：温度=16.35℃ 湿度=58.48% 校验通过
+I (110378) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (110378) CarRobotBoard: 六轴：加速度[g] X=-0.055 Y=-1.000 Z=-0.196 合量=1.020；角速度[度/秒] X=-3.03 Y=-4.38 Z=0.98
+I (110528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (110528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (110818) FaceView: 眨眼采样：7次更新，历时300ms，最大更新间隔80ms
+I (111528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (111528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (112408) CarRobotBoard: 温湿度：温度=16.34℃ 湿度=58.45% 校验通过
+I (112408) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (112408) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-1.000 Z=-0.195 合量=1.021；角速度[度/秒] X=-3.20 Y=-3.64 Z=-0.67
+I (112528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (112528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (113528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (113528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (113598) FaceView: 眨眼采样：7次更新，历时270ms，最大更新间隔51ms
+I (114438) CarRobotBoard: 温湿度：温度=16.34℃ 湿度=58.36% 校验通过
+I (114438) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (114438) CarRobotBoard: 六轴：加速度[g] X=-0.057 Y=-1.000 Z=-0.191 合量=1.019；角速度[度/秒] X=-2.73 Y=-3.61 Z=0.69
+I (114528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (114528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (115528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (115528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (115628) SystemInfo: free sram: 89827 minimal sram: 33468
+I (116468) CarRobotBoard: 温湿度：温度=16.32℃ 湿度=58.37% 校验通过
+I (116468) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (116468) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-0.998 Z=-0.197 合量=1.019；角速度[度/秒] X=-2.22 Y=-4.52 Z=0.33
+I (116528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (116528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (117528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (117528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (118498) CarRobotBoard: 温湿度：温度=16.34℃ 湿度=58.41% 校验通过
+I (118498) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (118498) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-1.004 Z=-0.195 合量=1.024；角速度[度/秒] X=-3.09 Y=-4.64 Z=-0.09
+I (118528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (118528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (118648) FaceView: 眨眼采样：8次更新，历时321ms，最大更新间隔57ms
+I (119528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (119528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (120528) CarRobotBoard: 温湿度：温度=16.32℃ 湿度=58.41% 校验通过
+I (120528) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (120528) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.002 Z=-0.192 合量=1.022；角速度[度/秒] X=-1.69 Y=-3.19 Z=-0.27
+I (120528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (120538) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (121468) FaceView: 眨眼采样：8次更新，历时317ms，最大更新间隔57ms
+I (121548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (121548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (122548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (122548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (122558) CarRobotBoard: 温湿度：温度=16.34℃ 湿度=58.43% 校验通过
+I (122558) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (122558) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-1.002 Z=-0.196 合量=1.022；角速度[度/秒] X=-1.98 Y=-3.81 Z=-0.28
+I (123548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (123548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (124548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (124548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (124588) CarRobotBoard: 温湿度：温度=16.31℃ 湿度=58.44% 校验通过
+I (124588) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (124588) CarRobotBoard: 六轴：加速度[g] X=-0.055 Y=-0.999 Z=-0.194 合量=1.019；角速度[度/秒] X=-2.45 Y=-5.33 Z=0.36
+I (124898) FaceView: 眨眼采样：6次更新，历时280ms，最大更新间隔60ms
+I (125428) FaceView: 眨眼采样：8次更新，历时317ms，最大更新间隔56ms
+I (125548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (125548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (125628) SystemInfo: free sram: 89855 minimal sram: 33468
+I (126548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (126548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (126618) CarRobotBoard: 温湿度：温度=16.31℃ 湿度=58.43% 校验通过
+I (126618) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (126618) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.001 Z=-0.198 合量=1.022；角速度[度/秒] X=-3.30 Y=-4.31 Z=0.23
+I (127548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (127548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (128548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (128548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (128648) CarRobotBoard: 温湿度：温度=16.34℃ 湿度=58.43% 校验通过
+I (128648) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (128648) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.001 Z=-0.195 合量=1.022；角速度[度/秒] X=-1.89 Y=-3.47 Z=0.67
+I (129548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (129548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (129658) FaceView: 眨眼采样：7次更新，历时300ms，最大更新间隔60ms
+I (130548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (130548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (130678) CarRobotBoard: 温湿度：温度=16.32℃ 湿度=58.47% 校验通过
+I (130678) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (130678) CarRobotBoard: 六轴：加速度[g] X=-0.055 Y=-0.999 Z=-0.193 合量=1.019；角速度[度/秒] X=-2.48 Y=-4.75 Z=0.16
+I (131548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (131548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (132548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (132548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (132708) CarRobotBoard: 温湿度：温度=16.31℃ 湿度=58.45% 校验通过
+I (132708) CarRobotBoard: BH1750: 15.0 lx（均值 15.0）
+I (132708) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-0.998 Z=-0.196 合量=1.019；角速度[度/秒] X=-4.12 Y=-3.17 Z=-0.36
+I (133548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (133548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (134548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (134548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (134738) CarRobotBoard: 温湿度：温度=16.32℃ 湿度=58.41% 校验通过
+I (134738) CarRobotBoard: BH1750: 14.2 lx（均值 14.8）
+I (134738) CarRobotBoard: 六轴：加速度[g] X=-0.057 Y=-1.000 Z=-0.194 合量=1.021；角速度[度/秒] X=-2.09 Y=-3.70 Z=0.08
+I (135198) FaceView: 眨眼采样：7次更新，历时300ms，最大更新间隔60ms
+I (135548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (135548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (135628) SystemInfo: free sram: 89831 minimal sram: 33468
+I (136548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (136548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (136768) CarRobotBoard: 温湿度：温度=16.32℃ 湿度=58.35% 校验通过
+I (136768) CarRobotBoard: BH1750: 14.2 lx（均值 14.8）
+I (136768) CarRobotBoard: 六轴：加速度[g] X=-0.055 Y=-0.999 Z=-0.197 合量=1.020；角速度[度/秒] X=-2.64 Y=-4.52 Z=0.06
+I (137548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (137548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (138548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (138548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (138798) CarRobotBoard: 温湿度：温度=16.31℃ 湿度=58.36% 校验通过
+I (138798) CarRobotBoard: BH1750: 14.2 lx（均值 14.8）
+I (138798) CarRobotBoard: 六轴：加速度[g] X=-0.059 Y=-0.997 Z=-0.195 合量=1.018；角速度[度/秒] X=-1.95 Y=-4.58 Z=-0.91
+I (139548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (139548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (139658) FaceView: 眨眼采样：7次更新，历时300ms，最大更新间隔60ms
+I (140548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (140548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (140828) CarRobotBoard: 温湿度：温度=16.29℃ 湿度=58.33% 校验通过
+I (140828) CarRobotBoard: BH1750: 14.2 lx（均值 14.8）
+I (140828) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-0.998 Z=-0.196 合量=1.018；角速度[度/秒] X=-2.69 Y=-3.73 Z=0.66
+I (141548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (141548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (142548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (142548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (142858) CarRobotBoard: 温湿度：温度=16.31℃ 湿度=58.33% 校验通过
+I (142858) CarRobotBoard: BH1750: 14.2 lx（均值 14.8）
+I (142858) CarRobotBoard: 六轴：加速度[g] X=-0.059 Y=-1.002 Z=-0.198 合量=1.023；角速度[度/秒] X=-2.47 Y=-4.02 Z=0.39
+I (143548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (143548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (144548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (144548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (144888) CarRobotBoard: 温湿度：温度=16.28℃ 湿度=58.38% 校验通过
+I (144888) CarRobotBoard: BH1750: 0.0 lx（均值 11.2）
+I (144888) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-1.002 Z=-0.193 合量=1.022；角速度[度/秒] X=-2.38 Y=-4.25 Z=0.03
+I (145138) FaceView: 眨眼采样：6次更新，历时281ms，最大更新间隔61ms
+I (145548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (145548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (145628) SystemInfo: free sram: 89819 minimal sram: 33468
+I (146548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (146548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (146918) CarRobotBoard: 温湿度：温度=16.28℃ 湿度=58.42% 校验通过
+I (146918) CarRobotBoard: BH1750: 0.0 lx（均值 11.2）
+I (146918) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-0.997 Z=-0.192 合量=1.017；角速度[度/秒] X=-1.06 Y=-4.23 Z=0.03
+I (147548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (147548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (148548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (148548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (148948) CarRobotBoard: 温湿度：温度=16.29℃ 湿度=58.47% 校验通过
+I (148948) CarRobotBoard: BH1750: 0.0 lx（均值 11.2）
+I (148948) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-0.998 Z=-0.193 合量=1.018；角速度[度/秒] X=-2.84 Y=-3.91 Z=-0.19
+I (149548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (149548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (149608) FaceView: 眨眼采样：8次更新，历时330ms，最大更新间隔70ms
