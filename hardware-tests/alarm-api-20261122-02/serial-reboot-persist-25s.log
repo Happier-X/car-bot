@@ -1,0 +1,305 @@
+# capture COM6 for 25s with reset, started 2026-11-22 10:26:44
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x544
+load:0x403c8700,len:0xd14
+load:0x403cb700,len:0x2eb4
+entry 0x403c88f4
+I (34) octal_psram: vendor id    : 0x0d (AP)
+I (34) octal_psram: dev id       : 0x02 (generation 3)
+I (34) octal_psram: density      : 0x03 (64 Mbit)
+I (36) octal_psram: good-die     : 0x01 (Pass)
+I (40) octal_psram: Latency      : 0x01 (Fixed)
+I (45) octal_psram: VCC          : 0x01 (3V)
+I (49) octal_psram: SRF          : 0x01 (Fast Refresh)
+I (54) octal_psram: BurstType    : 0x01 (Hybrid Wrap)
+I (58) octal_psram: BurstLen     : 0x01 (32 Byte)
+I (63) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)
+I (68) octal_psram: DriveStrength: 0x00 (1/1)
+I (72) MSPI Timing: Enter psram timing tuning
+I (77) esp_psram: Found 8MB PSRAM device
+I (80) esp_psram: Speed: 80MHz
+I (83) cpu_start: Multicore app
+I (97) cpu_start: GPIO 44 and 43 are used as console UART I/O pins
+I (97) cpu_start: Pro cpu start user code
+I (97) cpu_start: cpu freq: 240000000 Hz
+I (99) app_init: Application information:
+I (102) app_init: Project name:     xiaozhi
+I (106) app_init: App version:      2.5.3
+I (110) app_init: Compile time:     Nov 21 2026 21:19:15
+I (115) app_init: ELF file SHA256:  9e3db805c...
+I (119) app_init: ESP-IDF:          v6.1
+I (123) efuse_init: Min chip rev:     v0.0
+I (127) efuse_init: Max chip rev:     v0.99 
+I (131) efuse_init: Chip rev:         v0.2
+I (135) heap_init: Initializing. RAM available for dynamic allocation:
+I (141) heap_init: At 3FCAE380 len 0003B390 (236 KiB): RAM
+I (146) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (151) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+I (157) heap_init: At 600FE000 len 00001FD8 (7 KiB): RTCRAM
+I (162) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator
+I (169) spi_flash: detected chip: generic
+I (172) spi_flash: flash io: qio
+I (176) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (181) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (188) main_task: Started on CPU0
+I (208) esp_psram: Reserving pool of 100K of internal memory for DMA/internal allocations
+I (208) main_task: Calling app_main()
+I (218) Board: UUID=209c98b6-c6b6-451b-af6b-ef8515973ef9 SKU=car-robot
+I (218) button: IoT Button Version: 4.2.3
+I (328) CarRobotBoard: I2C scan: 0x23
+I (328) CarRobotBoard: I2C scan: 0x44
+I (338) CarRobotBoard: I2C scan: 0x5A
+I (338) CarRobotBoard: I2C scan: 0x6B
+I (338) CarRobotBoard: I2C scan done: 4 device(s)
+I (338) CarRobotBoard: BH1750 探测：0x23 命中
+I (338) co5300: version: 2.2.0
+I (338) co5300_spi: LCD panel create success, version: 2.2.0
+I (438) CarRobotBoard: 传感器读取启动：六轴 50ms 一采，温湿度每 2 秒
+I (458) CarRobotBoard: 温湿度：温度=16.27℃ 湿度=57.82% 校验通过
+I (458) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-1.002 Z=-0.195 合量=1.022；角速度[度/秒] X=-1.72 Y=-4.36 Z=0.27
+W (1108) co5300_spi: The 3Ah command has been used and will be overwritten by external initialization sequence
+W (1108) co5300_spi: The 34h command has been used and will be overwritten by external initialization sequence
+I (1228) Display: Power management not supported
+I (1368) LcdDisplay: Turning display on
+I (1368) LcdDisplay: Initialize LVGL library
+I (1368) LcdDisplay: Added 2560KB LVGL pool in PSRAM
+I (1368) LcdDisplay: Use 2MB of PSRAM for image cache
+I (1378) LcdDisplay: Initialize LVGL port
+I (1378) LcdDisplay: Adding LCD display
+I (1378) LVGL: Starting LVGL task
+I (1388) CarRobotBoard: CO5300局部刷新已启用2像素对齐
+I (1388) CarRobotBoard: 转置 flush 已接管：逻辑 502x410 → 原生 410x502，gap=22,0，ORIENT=0 MIRROR=0
+I (1398) Alarm: loaded 5 alarm(s)
+I (1478) CST9217: Checkcode: 0x204ECACA
+I (1478) CST9217: Resolution X: 410, Y: 502
+I (1478) CST9217: Chip Type: 0x9217, ProjectID: 0x5115
+I (1478) CarRobotBoard: 触摸坐标验证：SDA=38 SCL=39 RST=47 INT=21 地址=0x5a 100000Hz；不触发对话
+I (1488) MCP: Add tool: self.sensor.get_climate
+I (1488) MCP: Add tool: self.sensor.get_light
+I (1498) MCP: Add tool: self.alarm.set
+I (1498) MCP: Add tool: self.alarm.list
+I (1498) MCP: Add tool: self.alarm.cancel
+I (1508) MCP: Add tool: self.alarm.stop
+I (1508) CarRobotBoard: 舵机控制就绪：偏航=17 俯仰=18，50Hz，默认无脉冲
+I (1518) Backlight: Set brightness to 75
+I (1518) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (1528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (2028) CarRobotBoard: BH1750 首次读数：44.2 lx，当前亮度 1%
+I (2028) CarRobotBoard: BH1750 就绪：地址 0x23，连续高分辨率模式（1 lx，约 120ms）
+I (2028) StateMachine: State: unknown -> starting
+I (2168) NoAudioCodec: Simplex channels created，麦克风双声道
+I (2168) FaceView: 矢量表情已启动：双眼、瞳孔、眨眼与注视，局部刷新
+I (2178) Assets: The storage free size is 22016 KB
+I (2178) Assets: The assets map size is 4736 KB (partition 8192 KB)
+I (2478) CarRobotBoard: 温湿度：温度=16.29℃ 湿度=57.78% 校验通过
+I (2478) CarRobotBoard: BH1750: 44.2 lx（窗口 2/5）
+I (2478) CarRobotBoard: 六轴：加速度[g] X=-0.057 Y=-1.001 Z=-0.198 合量=1.022；角速度[度/秒] X=-1.81 Y=-4.77 Z=-0.36
+I (2498) Assets: The checksum calculation time is 314 ms
+I (2508) Assets: Loaded local text font font_noto_sans_gbk_20_4.bin (glyph push disabled)
+I (2528) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (2528) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (2648) AudioCodec: Audio codec started
+I (2648) CarRobotBoard: Car robot output volume fixed to 80
+I (2648) Application: After board/audio init
+I (2648) SystemInfo: free sram: 154031 minimal sram: 52504
+I (2648) MCP: Add tool: self.get_device_status
+I (2658) MCP: Add tool: self.audio_speaker.set_volume
+I (2658) MCP: Add tool: self.screen.set_brightness
+I (2668) MCP: Add tool: self.screen.set_theme
+I (2668) MCP: Add tool: self.get_system_info [user]
+I (2678) MCP: Add tool: self.reboot [user]
+I (2678) MCP: Add tool: self.upgrade_firmware [user]
+I (2688) MCP: Add tool: self.screen.get_info [user]
+I (2688) MCP: Add tool: self.screen.snapshot [user]
+I (2688) MCP: Add tool: self.screen.preview_image [user]
+I (2698) MCP: Add tool: self.assets.set_download_url [user]
+I (2698) MCP: 17 tools registered: 10 visible to the model, 7 user-only
+I (2708) AudioCodec: Set input enable to true
+I (2718) WifiManager: Initializing...
+I (2718) pp: pp rom version: e7ae62f
+I (2718) net80211: net80211 rom version: e7ae62f
+I (2738) wifi:wifi driver task: 3fce9304, prio:23, stack:6656, core=0
+I (2738) wifi:wifi firmware version: e12a754
+I (2738) wifi:wifi certification version: v7.0
+I (2738) wifi:config NVS flash: disabled
+I (2738) wifi:config nano formatting: disabled
+I (2748) wifi:Init data frame dynamic rx buffer num: 6
+I (2748) wifi:Init dynamic rx mgmt buffer num: 5
+I (2758) wifi:Init management short buffer num: 32
+I (2758) wifi:Init dynamic tx buffer num: 32
+I (2768) wifi:Init static tx FG buffer num: 2
+I (2768) wifi:Init static rx buffer size: 1600
+I (2768) wifi:Init static rx buffer num: 3
+I (2778) wifi:Init dynamic rx buffer num: 6
+I (2778) wifi_init: rx ba win: 3
+I (2788) wifi_init: accept mbox: 6
+I (2788) wifi_init: tcpip mbox: 16
+I (2788) wifi_init: udp mbox: 6
+I (2788) wifi_init: tcp mbox: 6
+I (2798) wifi_init: tcp tx win: 5760
+I (2798) wifi_init: tcp rx win: 5760
+I (2798) wifi_init: tcp mss: 1440
+I (2808) WifiManager: Initialized
+I (2808) WifiBoard: Starting WiFi connection attempt
+I (2808) WifiManager: Starting station
+I (2818) WifiStation: Station DHCP hostname: Xiaozhi-F73C
+I (2818) phy_init: phy_version 712,87e8c20e,Apr 13 2026,18:51:10
+I (2868) wifi:mode : sta (3c:0d:0d:8d:f7:3c)
+I (2868) wifi:enable tsf
+I (2878) WifiStation: Scanning saved channel 6
+I (2878) WifiBoard: WiFi scanning
+I (2928) Groove: 麦克风数据已接入：16000Hz，1 声道
+I (2998) WifiStation: No AP on saved channels, starting full scan
+I (2998) WifiStation: Scanning all channels
+I (3548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (3548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (4548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (4548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (4598) CarRobotBoard: 温湿度：温度=16.28℃ 湿度=57.70% 校验通过
+I (4598) CarRobotBoard: BH1750: 44.2 lx（窗口 3/5）
+I (4598) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-1.000 Z=-0.199 合量=1.021；角速度[度/秒] X=-2.53 Y=-5.22 Z=3.42
+I (4788) FaceView: 声源换向：能量差 0.40 → 看向右
+I (5098) FaceView: 眨眼采样：8次更新，历时310ms，最大更新间隔60ms
+I (5408) WifiStation: No AP found, next scan in 10 seconds
+I (5548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (5548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (6548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (6548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (6628) CarRobotBoard: 温湿度：温度=16.31℃ 湿度=57.68% 校验通过
+I (6628) CarRobotBoard: BH1750: 44.2 lx（窗口 4/5）
+I (6628) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.001 Z=-0.200 合量=1.023；角速度[度/秒] X=-1.08 Y=-4.30 Z=0.33
+I (7548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (7548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (8548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (8548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (8658) CarRobotBoard: 温湿度：温度=16.28℃ 湿度=57.68% 校验通过
+I (8658) CarRobotBoard: BH1750: 44.2 lx（中位数 44.2）
+I (8658) Backlight: Set brightness to 44
+I (8658) CarRobotBoard: 自动亮度：44.2 lx → 44%（原 75%）
+I (8668) CarRobotBoard: 六轴：加速度[g] X=-0.055 Y=-1.002 Z=-0.198 合量=1.023；角速度[度/秒] X=-1.39 Y=-4.20 Z=0.11
+I (9548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (9548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (10548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (10548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (10678) FaceView: 眨眼采样：8次更新，历时300ms，最大更新间隔60ms
+I (10698) CarRobotBoard: 温湿度：温度=16.31℃ 湿度=57.68% 校验通过
+I (10698) CarRobotBoard: BH1750: 44.2 lx（中位数 44.2）
+I (10698) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.003 Z=-0.198 合量=1.024；角速度[度/秒] X=-1.94 Y=-5.02 Z=0.06
+I (11548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (11548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (12548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (12548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (12668) SystemInfo: free sram: 116795 minimal sram: 39812
+I (12728) CarRobotBoard: 温湿度：温度=16.28℃ 湿度=57.71% 校验通过
+I (12728) CarRobotBoard: BH1750: 44.2 lx（中位数 44.2）
+I (12728) CarRobotBoard: BH1750 窗口自检：连续 6 次 44.2 lx，write=2 count=5 window=[44.2, 44.2, 44.2, 44.2, 44.2] 中位数=44.2
+I (12748) CarRobotBoard: 六轴：加速度[g] X=-0.054 Y=-0.998 Z=-0.196 合量=1.019；角速度[度/秒] X=-2.25 Y=-5.08 Z=-0.33
+I (13548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (13548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (14028) FaceView: 眨眼采样：8次更新，历时300ms，最大更新间隔60ms
+I (14508) FaceView: 眨眼采样：8次更新，历时295ms，最大更新间隔55ms
+I (14548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (14548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (14778) CarRobotBoard: 温湿度：温度=16.28℃ 湿度=57.69% 校验通过
+I (14778) CarRobotBoard: BH1750: 44.2 lx（中位数 44.2）
+I (14778) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-0.999 Z=-0.198 合量=1.020；角速度[度/秒] X=-1.30 Y=-4.56 Z=0.02
+I (15408) WifiStation: Scanning all channels
+I (15548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (15548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (16548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (16548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (16808) CarRobotBoard: 温湿度：温度=16.29℃ 湿度=57.69% 校验通过
+I (16808) CarRobotBoard: BH1750: 42.5 lx（中位数 44.2）
+I (16808) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-0.996 Z=-0.199 合量=1.017；角速度[度/秒] X=-1.61 Y=-3.33 Z=-0.25
+I (17548) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (17548) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (17818) WifiStation: Found AP: CMCC-301, BSSID: 18:69:da:45:4f:d3, RSSI: -65, Channel: 6, Authmode: 4
+I (17818) WifiBoard: WiFi connecting to CMCC-301
+W (17818) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2
+I (17888) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0
+I (17888) wifi:state: init -> auth (0xb0)
+I (17888) wifi:state: auth -> assoc (0x0)
+I (17898) wifi:state: assoc -> run (0x10)
+I (17928) wifi:connected with CMCC-301, aid = 118, channel 6, BW20, bssid = 18:69:da:45:4f:d3
+I (17938) wifi:security: WPA2-PSK, phy: bgn, rssi: -71, cipher(pairwise:0x3, group:0x1), pmf:0
+I (17938) wifi:pm start, type: 1
+
+I (17938) wifi:dp: 1, bi: 102400, li: 10, scale listen interval from 1024000 us to 1024000 us
+I (17948) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000
+I (18118) wifi:AP's beacon interval = 102400 us, DTIM period = 1
+I (18568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (18568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (18958) CarRobotBoard: 温湿度：温度=16.29℃ 湿度=57.71% 校验通过
+I (18958) CarRobotBoard: BH1750: 44.2 lx（中位数 44.2）
+I (18958) CarRobotBoard: 六轴：加速度[g] X=-0.057 Y=-1.001 Z=-0.198 合量=1.022；角速度[度/秒] X=-3.03 Y=-4.47 Z=-0.08
+I (19388) FaceView: 声源换向：能量差 -0.26 → 看向左
+I (19388) FaceView: 眨眼采样：8次更新，历时300ms，最大更新间隔60ms
+I (19458) esp_netif_handlers: sta ip: 192.168.1.121, mask: 255.255.255.0, gw: 192.168.1.1
+I (19458) WifiStation: Got IP: 192.168.1.121
+I (19458) WifiBoard: Connected to WiFi: CMCC-301
+I (19458) Application: Network connected
+I (19458) StateMachine: State: starting -> activating
+I (19468) MODEL_LOADER: Successfully load srmodels
+I (19478) Assets: Loaded local text font font_noto_sans_gbk_20_4.bin (glyph push disabled)
+I (19478) Assets: Refreshing display theme...
+I (19488) FaceView: 表情请求：neutral
+I (19488) Ota: Current version: 2.5.3
+I (19568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (19568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (19878) LanApi: LAN API listening on http://192.168.1.121:9527
+I (19878) LanApi: 仅限可信局域网：无鉴权，不要在公网暴露 9527/9528
+I (19878) LanApi: UDP discovery listening on 9528
+I (20068) wifi:<ba-add>idx:0 (ifx:0, 18:69:da:45:4f:d3), tid:0, ssn:2545, winSize:64
+I (20568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (20568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (20758) FaceView: 声源换向：能量差 0.43 → 看向右
+I (20818) HttpClient: Established new connection to api.tenclass.net:443 protocol=https cost=1320
+I (21008) CarRobotBoard: 温湿度：温度=16.29℃ 湿度=57.72% 校验通过
+I (21008) CarRobotBoard: BH1750: 36.7 lx（中位数 44.2）
+I (21008) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.003 Z=-0.197 合量=1.024；角速度[度/秒] X=-1.84 Y=-4.41 Z=0.33
+I (21238) HttpClient: HTTP connection closed
+I (21238) Ota: Current is the latest version
+I (21238) Ota: Running partition: ota_0
+I (21238) MQTT: Connecting to endpoint api.tenclass.net:8883
+I (21248) MQTT: Resolved MQTT host api.tenclass.net -> 47.112.110.152
+I (21568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (21568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (21658) Alarm: time synced, recomputed 5 alarm(s)
+I (22578) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (22578) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (23228) CarRobotBoard: 温湿度：温度=16.27℃ 湿度=57.71% 校验通过
+I (23228) CarRobotBoard: BH1750: 34.2 lx（中位数 42.5）
+I (23228) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.000 Z=-0.199 合量=1.021；角速度[度/秒] X=-2.42 Y=-3.89 Z=-0.14
+I (23348) MQTT: Connected to endpoint
+I (23348) Application: Activation done
+I (23348) SystemInfo: free sram: 88319 minimal sram: 39812
+I (23348) StateMachine: State: activating -> idle
+I (23378) WifiStation: Setting WiFi power save level: PERFORMANCE (NONE)
+I (23378) wifi:Set ps type: 0, coexist: 0
+
+I (23378) FaceView: 表情请求：neutral
+I (23378) AfeAudioEngine: Model 0: wn9_nihaoxiaozhi_tts
+I (23388) WakeWordCache: Allocated 64000 bytes in PSRAM
+I (23388) AFE_CONFIG: Set WakeNet Model: wn9_nihaoxiaozhi_tts
+I (23398) AfeAudioEngine: Before AFE create: free=98079 min=39812 largest=45056
+MC Quantized wakenet9: wakenet9l_tts1h8_你好小智_3_0.631_0.635, tigger:v4, mode:0, p:0, (May 25 2026 15:51:00)
+I (23438) AFE: AFE Version: (1MIC_V251128)
+I (23448) AFE: Input PCM Config: total 1 channels(1 microphone, 0 playback), sample rate:16000
+I (23458) AFE: AFE Pipeline: [input] -> |VAD(WebRTC)| -> |WakeNet(wn9_nihaoxiaozhi_tts,)| -> [output]
+I (23458) AFE: AFE Version: (1MIC_V251128)
+I (23468) AFE: Input PCM Config: total 1 channels(1 microphone, 0 playback), sample rate:16000
+I (23478) AFE: AFE Pipeline: [input] -> |VAD(WebRTC)| -> [output]
+I (23478) AfeAudioEngine: Initialized FD AFE, detector: WakeNet, NS: off, feed: 512, fetch: 512
+I (23488) AfeAudioEngine: After AFE create: free=76807 min=33468 largest=34816
+I (23498) AudioCodec: Set output enable to true
+I (23498) Application: Startup wake word hint: 说「你好小智」就能唤醒我。
+I (23498) AudioService: Resampling audio from 16000 to 24000
+I (23578) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (23578) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (24578) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (24578) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (24948) FaceView: 眨眼采样：7次更新，历时266ms，最大更新间隔50ms

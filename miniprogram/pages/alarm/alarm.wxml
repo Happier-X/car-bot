@@ -1,0 +1,44 @@
+﻿<view class="page">
+  <view class="card">
+    <view class="card-title">新建闹钟</view>
+    <picker mode="time" value="{{time}}" bindchange="onTime">
+      <view class="time-row">
+        <text class="time-value">{{time}}</text>
+        <text class="time-hint">点击修改</text>
+      </view>
+    </picker>
+
+    <radio-group class="repeat-row" bindchange="onRepeat">
+      <label class="repeat-item" wx:for="{{repeats}}" wx:key="*this">
+        <radio value="{{index}}" checked="{{repeatIndex === index}}" color="#4dd0e1" />
+        <text>{{repeatLabels[index]}}</text>
+      </label>
+    </radio-group>
+
+    <input class="label-input" placeholder="备注（可选）" placeholder-class="ph"
+      maxlength="16" value="{{label}}" bindinput="onLabel" />
+
+    <view class="primary {{timeSynced ? '' : 'disabled'}}" bindtap="create">添加闹钟</view>
+    <view class="tip" wx:if="{{!timeSynced}}">设备时间未同步，新建会失败</view>
+  </view>
+
+  <view class="card">
+    <view class="row">
+      <text class="card-title">我的闹钟（{{alarms.length}}/5）</text>
+      <text class="link" bindtap="stopRing">停止响铃</text>
+    </view>
+    <view wx:if="{{!alarms.length}}" class="empty">还没有闹钟</view>
+    <view class="alarm" wx:for="{{alarms}}" wx:key="id">
+      <view class="alarm-main">
+        <text class="alarm-time">{{item.time}}</text>
+        <text class="alarm-meta">{{item.repeatText}}{{item.label ? ' · ' + item.label : ''}}</text>
+        <text class="alarm-next">下次：{{item.nextText}}</text>
+      </view>
+      <view class="alarm-del" data-id="{{item.id}}" bindtap="remove">取消</view>
+    </view>
+  </view>
+
+  <view class="notice" wx:if="{{notice}}">{{notice}}</view>
+  <view class="tip" wx:if="{{error}}">{{error}}</view>
+  <view class="footer">闹钟存在机器人本地，掉电不丢</view>
+</view>

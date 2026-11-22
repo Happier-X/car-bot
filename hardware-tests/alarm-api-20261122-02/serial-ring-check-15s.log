@@ -1,0 +1,69 @@
+# tail COM6 for 15s started 10:09:41
+I (257293) FaceView: 眨眼采样：7次更新，历时320ms，最大更新间隔60ms
+I (257623) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (257623) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (257953) FaceView: 声源换向：能量差 -0.57 → 看向左
+I (258003) FaceView: 声源换向：能量差 0.75 → 看向右
+I (258623) CarRobotBoard: 温湿度：温度=16.14℃ 湿度=57.74% 校验通过
+I (258623) CarRobotBoard: BH1750: 39.2 lx（中位数 39.2）
+I (258623) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.000 Z=-0.200 合量=1.021；角速度[度/秒] X=-1.20 Y=-3.86 Z=-0.03
+I (258623) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (258633) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (259643) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (259643) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (260643) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (260643) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (260653) CarRobotBoard: 温湿度：温度=16.11℃ 湿度=57.76% 校验通过
+I (260653) CarRobotBoard: BH1750: 39.2 lx（中位数 39.2）
+I (260653) CarRobotBoard: 六轴：加速度[g] X=-0.054 Y=-1.000 Z=-0.197 合量=1.021；角速度[度/秒] X=-1.67 Y=-4.58 Z=0.25
+I (260663) SystemInfo: free sram: 76563 minimal sram: 33468
+I (260783) FaceView: 声源换向：能量差 -0.29 → 看向左
+I (260843) FaceView: 声源换向：能量差 0.52 → 看向右
+I (261643) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (261643) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (262513) FaceView: 眨眼采样：6次更新，历时280ms，最大更新间隔60ms
+I (262643) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (262643) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (262693) CarRobotBoard: 温湿度：温度=16.11℃ 湿度=57.80% 校验通过
+I (262693) CarRobotBoard: BH1750: 39.2 lx（中位数 39.2）
+I (262693) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.001 Z=-0.196 合量=1.022；角速度[度/秒] X=-1.67 Y=-4.98 Z=-0.05
+I (262933) FaceView: 声源换向：能量差 -0.68 → 看向左
+I (262993) FaceView: 声源换向：能量差 0.69 → 看向右
+I (263643) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (263643) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (263883) FaceView: 声源换向：能量差 -0.26 → 看向左
+I (263933) FaceView: 声源换向：能量差 0.92 → 看向右
+I (264643) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (264643) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (264723) CarRobotBoard: 温湿度：温度=16.13℃ 湿度=57.78% 校验通过
+I (264723) CarRobotBoard: BH1750: 39.2 lx（中位数 39.2）
+I (264723) CarRobotBoard: 六轴：加速度[g] X=-0.057 Y=-0.998 Z=-0.196 合量=1.019；角速度[度/秒] X=-2.14 Y=-5.06 Z=0.48
+I (265403) FaceView: 声源换向：能量差 -0.79 → 看向左
+I (265493) FaceView: 声源换向：能量差 0.82 → 看向右
+I (265643) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (265643) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (265923) FaceView: 眨眼采样：7次更新，历时315ms，最大更新间隔66ms
+I (266643) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (266643) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (266753) CarRobotBoard: 温湿度：温度=16.13℃ 湿度=57.79% 校验通过
+I (266753) CarRobotBoard: BH1750: 39.2 lx（中位数 39.2）
+I (266753) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-1.001 Z=-0.197 合量=1.022；角速度[度/秒] X=-1.91 Y=-4.83 Z=0.94
+I (267643) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (267643) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (268643) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (268643) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (268783) CarRobotBoard: 温湿度：温度=16.13℃ 湿度=57.78% 校验通过
+I (268783) CarRobotBoard: BH1750: 39.2 lx（中位数 39.2）
+I (268783) CarRobotBoard: 六轴：加速度[g] X=-0.059 Y=-0.998 Z=-0.202 合量=1.020；角速度[度/秒] X=-2.06 Y=-4.78 Z=-0.16
+I (268823) FaceView: 眨眼采样：6次更新，历时270ms，最大更新间隔65ms
+I (269313) FaceView: 眨眼采样：6次更新，历时280ms，最大更新间隔80ms
+I (269643) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (269643) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (270623) SystemInfo: free sram: 76563 minimal sram: 33468
+I (270643) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (270643) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (270813) CarRobotBoard: 温湿度：温度=16.11℃ 湿度=57.76% 校验通过
+I (270813) CarRobotBoard: BH1750: 39.2 lx（中位数 39.2）
+I (270813) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-0.997 Z=-0.197 合量=1.018；角速度[度/秒] X=-2.58 Y=-4.59 Z=0.14
+I (271643) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (271643) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01

@@ -1,0 +1,105 @@
+<view class="page">
+  <view class="topbar" bindtap="goConnect">
+    <view class="status-dot {{connected ? 'on' : ''}}"></view>
+    <view class="who">
+      <view class="who-name">{{deviceName}}</view>
+      <view class="who-sub">{{deviceIp || '点这里连接机器人'}}</view>
+    </view>
+    <view class="who-action">{{connected ? '切换' : '连接'}}</view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">表情</view>
+    <view class="emo-grid">
+      <view
+        wx:for="{{emotions}}"
+        wx:key="key"
+        class="emo {{emotion === item.key ? 'active' : ''}}"
+        data-key="{{item.key}}"
+        bindtap="pickEmotion">
+        <text class="emo-icon">{{item.icon}}</text>
+        <text class="emo-label">{{item.label}}</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="row">
+      <text class="label">音量</text>
+      <text class="value">{{volume}}</text>
+    </view>
+    <slider class="slider" min="0" max="100" step="5" value="{{volume}}"
+      activeColor="#4dd0e1" backgroundColor="#22303c" block-size="22"
+      bindchange="onVolume" />
+
+    <view class="row mt">
+      <text class="label">屏幕亮度</text>
+      <text class="value">{{brightness}}</text>
+    </view>
+    <slider class="slider" min="5" max="100" step="5" value="{{brightness}}"
+      activeColor="#4dd0e1" backgroundColor="#22303c" block-size="22"
+      bindchange="onBrightness" />
+  </view>
+
+  <view class="card">
+    <view class="card-title">让它说一句</view>
+    <view class="say-row">
+      <input class="say-input" placeholder="输入要说的话" placeholder-class="ph"
+        value="{{text}}" bindinput="onText" confirm-type="send" bindconfirm="sendSay" />
+      <view class="say-btn {{text ? '' : 'disabled'}}" bindtap="sendSay">发送</view>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="row">
+      <text class="card-title">音乐律动</text>
+      <switch checked="{{groove}}" disabled="{{grooveBusy}}" color="#4dd0e1" bindchange="onGroove" />
+    </view>
+    <view class="hint">打开后听到音乐节拍会轻轻摇头，手动转头会自动关掉</view>
+  </view>
+
+  <view class="card">
+    <view class="row">
+      <text class="card-title">天气</text>
+      <text class="who-action" bindtap="loadWeather">刷新</text>
+    </view>
+    <view class="weather-city">
+      <input class="city-input" placeholder="城市，如 济南" placeholder-class="ph"
+        value="{{city}}" bindinput="onCity" confirm-type="done" bindconfirm="saveCity" />
+      <view class="city-btn" bindtap="saveCity">保存</view>
+    </view>
+    <view wx:if="{{weather}}" class="weather-body">
+      <view class="weather-row">
+        <text class="weather-day">今天</text>
+        <text class="weather-text">{{weather.today.weather}}</text>
+        <text class="weather-temp">{{weather.today.tmin}}~{{weather.today.tmax}}℃</text>
+      </view>
+      <view class="weather-row">
+        <text class="weather-day">明天</text>
+        <text class="weather-text">{{weather.tomorrow.weather}}</text>
+        <text class="weather-temp">{{weather.tomorrow.tmin}}~{{weather.tomorrow.tmax}}℃</text>
+      </view>
+    </view>
+    <view wx:if="{{weatherError}}" class="tip">{{weatherError}}</view>
+  </view>
+
+  <view class="card" bindtap="goAlarm">
+    <view class="row">
+      <text class="card-title">闹钟</text>
+      <text class="who-action">管理 ›</text>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">状态</view>
+    <view class="stat-grid">
+      <view class="stat" wx:for="{{stats}}" wx:key="label">
+        <view class="stat-value">{{item.value}}</view>
+        <view class="stat-label">{{item.label}}</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="tip" wx:if="{{error}}">{{error}}</view>
+  <view class="footer">同一 Wi-Fi 下才能直连 · 端口 9527</view>
+</view>
