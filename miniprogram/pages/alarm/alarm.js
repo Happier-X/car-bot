@@ -1,19 +1,18 @@
 ﻿const api = require('../../utils/api');
 
-// 设备时间由 OTA 的 server_time 写入，秒数按“墙上时间 + UTC”存放，
-// 所以这里必须用 getUTC* 解析，直接 new Date(sec*1000) 会多偏一个时区。
+// next_fire 是真实 UTC 秒，按手机本地时区显示。
 function formatFire(sec) {
   if (!sec) return '--';
   const d = new Date(sec * 1000);
   const now = new Date();
   const pad = (n) => (n < 10 ? '0' + n : '' + n);
-  const hh = pad(d.getUTCHours());
-  const mm = pad(d.getUTCMinutes());
+  const hh = pad(d.getHours());
+  const mm = pad(d.getMinutes());
   const sameDay =
-    d.getUTCFullYear() === now.getUTCFullYear() &&
-    d.getUTCMonth() === now.getUTCMonth() &&
-    d.getUTCDate() === now.getUTCDate();
-  const beside = (d.getUTCMonth() + 1) + '/' + d.getUTCDate();
+    d.getFullYear() === now.getFullYear() &&
+    d.getMonth() === now.getMonth() &&
+    d.getDate() === now.getDate();
+  const beside = (d.getMonth() + 1) + '/' + d.getDate();
   return (sameDay ? '今天 ' : beside + ' ') + hh + ':' + mm;
 }
 
