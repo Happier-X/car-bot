@@ -1,0 +1,716 @@
+# tail COM6 for 75s started 09:27:58
+I (77928) CarRobotBoard: 温湿度：温度=15.94℃ 湿度=58.15% 校验通过
+I (77928) CarRobotBoard: BH1750: 35.8 lx（中位数 35.8）
+I (77928) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-1.000 Z=-0.198 合量=1.021；角速度[度/秒] X=-2.30 Y=-5.33 Z=0.31
+I (78558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (78558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (78878) FaceView: 眨眼采样：8次更新，历时322ms，最大更新间隔60ms
+I (79338) FaceView: 声源换向：能量差 -0.35 → 看向左
+I (79448) FaceView: 声源换向：能量差 0.47 → 看向右
+I (79558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (79558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (79958) CarRobotBoard: 温湿度：温度=15.97℃ 湿度=58.15% 校验通过
+I (79958) CarRobotBoard: BH1750: 35.8 lx（中位数 35.8）
+I (79958) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-0.998 Z=-0.196 合量=1.019；角速度[度/秒] X=-2.20 Y=-5.86 Z=0.47
+I (80558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (80558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (80648) SystemInfo: free sram: 77055 minimal sram: 33468
+I (81558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (81558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (81988) CarRobotBoard: 温湿度：温度=15.96℃ 湿度=58.13% 校验通过
+I (81988) CarRobotBoard: BH1750: 35.0 lx（中位数 35.8）
+I (81988) CarRobotBoard: 六轴：加速度[g] X=-0.060 Y=-1.001 Z=-0.195 合量=1.022；角速度[度/秒] X=-2.41 Y=-4.94 Z=0.27
+I (82558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (82558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (82648) FaceView: 眨眼采样：7次更新，历时270ms，最大更新间隔54ms
+I (83558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (83558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (84018) CarRobotBoard: 温湿度：温度=15.97℃ 湿度=58.09% 校验通过
+I (84018) CarRobotBoard: BH1750: 35.0 lx（中位数 35.8）
+I (84018) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-1.001 Z=-0.199 合量=1.022；角速度[度/秒] X=-2.75 Y=-4.84 Z=0.22
+I (84228) FaceView: 声源换向：能量差 -0.50 → 看向左
+I (84288) FaceView: 声源换向：能量差 0.70 → 看向右
+I (84558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (84558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (85378) FaceView: 眨眼采样：7次更新，历时320ms，最大更新间隔90ms
+I (85558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (85558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (86048) CarRobotBoard: 温湿度：温度=15.94℃ 湿度=58.10% 校验通过
+I (86048) CarRobotBoard: BH1750: 35.0 lx（中位数 35.0）
+I (86048) CarRobotBoard: 六轴：加速度[g] X=-0.054 Y=-1.000 Z=-0.196 合量=1.020；角速度[度/秒] X=-0.28 Y=-3.58 Z=1.23
+I (86558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (86558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (87558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (87558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (88078) CarRobotBoard: 温湿度：温度=15.94℃ 湿度=58.10% 校验通过
+I (88078) CarRobotBoard: BH1750: 35.0 lx（中位数 35.0）
+I (88078) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-1.000 Z=-0.193 合量=1.020；角速度[度/秒] X=-2.64 Y=-4.94 Z=0.25
+I (88418) FaceView: 眨眼采样：7次更新，历时310ms，最大更新间隔60ms
+I (88558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (88558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (89558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (89558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (89858) FaceView: 声源换向：能量差 -0.27 → 看向左
+I (90028) FaceView: 声源换向：能量差 0.93 → 看向右
+I (90108) CarRobotBoard: 温湿度：温度=15.97℃ 湿度=58.13% 校验通过
+I (90108) CarRobotBoard: BH1750: 35.0 lx（中位数 35.0）
+I (90108) CarRobotBoard: 六轴：加速度[g] X=-0.057 Y=-0.999 Z=-0.200 合量=1.020；角速度[度/秒] X=-2.75 Y=-3.92 Z=-0.16
+I (90558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (90558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (90648) SystemInfo: free sram: 77055 minimal sram: 33468
+I (91118) FaceView: 声源换向：能量差 -0.37 → 看向左
+I (91178) FaceView: 声源换向：能量差 0.49 → 看向右
+I (91558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (91558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (91578) FaceView: 眨眼采样：6次更新，历时280ms，最大更新间隔80ms
+I (92088) FaceView: 眨眼采样：7次更新，历时299ms，最大更新间隔60ms
+I (92138) CarRobotBoard: 温湿度：温度=15.96℃ 湿度=58.12% 校验通过
+I (92138) CarRobotBoard: BH1750: 35.8 lx（中位数 35.0）
+I (92138) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-0.998 Z=-0.197 合量=1.018；角速度[度/秒] X=-2.09 Y=-6.05 Z=-0.12
+I (92558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (92558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (93558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (93558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (94168) CarRobotBoard: 温湿度：温度=15.94℃ 湿度=58.09% 校验通过
+I (94168) CarRobotBoard: BH1750: 35.8 lx（中位数 35.0）
+I (94168) CarRobotBoard: 六轴：加速度[g] X=-0.054 Y=-0.998 Z=-0.199 合量=1.019；角速度[度/秒] X=-2.31 Y=-4.45 Z=-1.45
+I (94558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (94558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (95558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (95558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (96198) CarRobotBoard: 温湿度：温度=15.97℃ 湿度=58.13% 校验通过
+I (96198) CarRobotBoard: BH1750: 35.0 lx（中位数 35.0）
+I (96198) CarRobotBoard: 六轴：加速度[g] X=-0.057 Y=-0.999 Z=-0.199 合量=1.020；角速度[度/秒] X=-2.14 Y=-4.84 Z=-0.14
+I (96558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (96558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (96818) FaceView: 眨眼采样：7次更新，历时266ms，最大更新间隔50ms
+I (97288) FaceView: 眨眼采样：7次更新，历时270ms，最大更新间隔53ms
+I (97558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (97558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (97778) FaceView: 眨眼采样：7次更新，历时266ms，最大更新间隔60ms
+I (98228) CarRobotBoard: 温湿度：温度=15.93℃ 湿度=58.08% 校验通过
+I (98228) CarRobotBoard: BH1750: 35.0 lx（中位数 35.0）
+I (98228) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-0.999 Z=-0.197 合量=1.020；角速度[度/秒] X=-2.94 Y=-4.70 Z=0.06
+I (98558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (98558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (99558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (99558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (100258) CarRobotBoard: 温湿度：温度=15.94℃ 湿度=58.11% 校验通过
+I (100258) CarRobotBoard: BH1750: 35.0 lx（中位数 35.0）
+I (100258) CarRobotBoard: 六轴：加速度[g] X=-0.054 Y=-1.002 Z=-0.200 合量=1.023；角速度[度/秒] X=-2.80 Y=-4.97 Z=0.22
+I (100558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (100558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (100658) SystemInfo: free sram: 77055 minimal sram: 33468
+I (100988) FaceView: 眨眼采样：7次更新，历时324ms，最大更新间隔76ms
+I (101558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (101558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (102288) CarRobotBoard: 温湿度：温度=15.93℃ 湿度=58.10% 校验通过
+I (102288) CarRobotBoard: BH1750: 35.0 lx（中位数 35.0）
+I (102288) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.002 Z=-0.191 合量=1.022；角速度[度/秒] X=-0.05 Y=-3.02 Z=-0.42
+I (102558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (102558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (103558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (103558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (104318) CarRobotBoard: 温湿度：温度=15.96℃ 湿度=58.13% 校验通过
+I (104318) CarRobotBoard: BH1750: 35.0 lx（中位数 35.0）
+I (104318) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.000 Z=-0.198 合量=1.021；角速度[度/秒] X=-2.45 Y=-4.58 Z=-0.30
+I (104558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (104558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (105068) FaceView: 声源换向：能量差 -0.28 → 看向左
+I (105558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (105558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (105748) FaceView: 眨眼采样：6次更新，历时280ms，最大更新间隔80ms
+I (106348) CarRobotBoard: 温湿度：温度=15.97℃ 湿度=58.11% 校验通过
+I (106348) CarRobotBoard: BH1750: 35.0 lx（中位数 35.0）
+I (106348) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-0.999 Z=-0.197 合量=1.019；角速度[度/秒] X=-2.70 Y=-4.77 Z=1.28
+I (106558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (106558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (107078) FaceView: 声源换向：能量差 0.49 → 看向右
+I (107558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (107558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (108378) CarRobotBoard: 温湿度：温度=15.97℃ 湿度=58.11% 校验通过
+I (108378) CarRobotBoard: BH1750: 35.0 lx（中位数 35.0）
+I (108378) CarRobotBoard: 六轴：加速度[g] X=-0.059 Y=-0.997 Z=-0.196 合量=1.018；角速度[度/秒] X=-1.30 Y=-4.38 Z=-0.14
+I (108558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (108558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (109558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (109558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (110408) CarRobotBoard: 温湿度：温度=15.94℃ 湿度=58.09% 校验通过
+I (110408) CarRobotBoard: BH1750: 35.0 lx（中位数 35.0）
+I (110408) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.000 Z=-0.201 合量=1.021；角速度[度/秒] X=-1.94 Y=-4.91 Z=-0.11
+I (110558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (110558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (110648) SystemInfo: free sram: 77055 minimal sram: 33468
+I (111208) FaceView: 眨眼采样：8次更新，历时330ms，最大更新间隔70ms
+I (111558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (111558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (112438) CarRobotBoard: 温湿度：温度=15.97℃ 湿度=58.03% 校验通过
+I (112438) CarRobotBoard: BH1750: 35.0 lx（中位数 35.0）
+I (112438) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-0.997 Z=-0.202 合量=1.019；角速度[度/秒] X=-1.66 Y=-3.94 Z=-0.66
+I (112558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (112558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (113558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (113558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (114468) CarRobotBoard: 温湿度：温度=15.97℃ 湿度=58.03% 校验通过
+I (114468) CarRobotBoard: BH1750: 35.0 lx（中位数 35.0）
+I (114468) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-0.999 Z=-0.202 合量=1.021；角速度[度/秒] X=-1.50 Y=-4.31 Z=0.11
+I (114558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (114558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (115298) FaceView: 眨眼采样：7次更新，历时280ms，最大更新间隔60ms
+I (115558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (115558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (116498) CarRobotBoard: 温湿度：温度=15.94℃ 湿度=58.02% 校验通过
+I (116498) CarRobotBoard: BH1750: 35.0 lx（中位数 35.0）
+I (116498) CarRobotBoard: 六轴：加速度[g] X=-0.057 Y=-1.001 Z=-0.201 合量=1.023；角速度[度/秒] X=-2.81 Y=-3.31 Z=-1.41
+I (116558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (116558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (117558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (117558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (118528) CarRobotBoard: 温湿度：温度=15.96℃ 湿度=58.03% 校验通过
+I (118528) CarRobotBoard: BH1750: 35.0 lx（中位数 35.0）
+I (118528) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-0.998 Z=-0.195 合量=1.019；角速度[度/秒] X=-2.30 Y=-4.34 Z=-0.39
+I (118558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (118558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (119138) FaceView: 声源换向：能量差 -0.34 → 看向左
+I (119558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (119558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (119938) FaceView: 声源换向：能量差 0.60 → 看向右
+I (119998) FaceView: 眨眼采样：6次更新，历时270ms，最大更新间隔60ms
+I (120558) CarRobotBoard: 温湿度：温度=15.97℃ 湿度=58.01% 校验通过
+I (120558) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (120558) CarRobotBoard: BH1750: 35.0 lx（中位数 35.0）
+I (120558) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (120568) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-0.997 Z=-0.199 合量=1.019；角速度[度/秒] X=-1.23 Y=-4.50 Z=-0.25
+I (120648) SystemInfo: free sram: 77055 minimal sram: 33468
+I (121568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (121568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (122568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (122568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (122598) CarRobotBoard: 温湿度：温度=15.99℃ 湿度=58.02% 校验通过
+I (122598) CarRobotBoard: BH1750: 30.0 lx（中位数 35.0）
+I (122598) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-0.997 Z=-0.199 合量=1.019；角速度[度/秒] X=-1.98 Y=-4.62 Z=-0.11
+I (123568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (123568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (124568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (124568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (124628) CarRobotBoard: 温湿度：温度=15.97℃ 湿度=58.03% 校验通过
+I (124628) CarRobotBoard: BH1750: 35.0 lx（中位数 35.0）
+I (124628) CarRobotBoard: 六轴：加速度[g] X=-0.057 Y=-0.999 Z=-0.197 合量=1.019；角速度[度/秒] X=-2.47 Y=-4.45 Z=-0.20
+I (125528) FaceView: 眨眼采样：7次更新，历时270ms，最大更新间隔52ms
+I (125568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (125568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (126568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (126568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (126658) CarRobotBoard: 温湿度：温度=15.96℃ 湿度=58.01% 校验通过
+I (126658) CarRobotBoard: BH1750: 35.0 lx（中位数 35.0）
+I (126658) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-0.998 Z=-0.200 合量=1.019；角速度[度/秒] X=-0.42 Y=-4.66 Z=0.02
+I (127568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (127568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (128568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (128568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (128688) CarRobotBoard: 温湿度：温度=15.99℃ 湿度=58.08% 校验通过
+I (128688) CarRobotBoard: BH1750: 35.0 lx（中位数 35.0）
+I (128688) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-0.999 Z=-0.197 合量=1.020；角速度[度/秒] X=-2.69 Y=-4.81 Z=-0.05
+I (129018) Groove: 律动开启
+I (129018) LanApi: groove -> on
+I (129118) FaceView: 眨眼采样：7次更新，历时320ms，最大更新间隔60ms
+I (129568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (129568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (130308) Groove: level rms=162 avg=310 low=82 lowavg=218
+I (130498) Groove: energy=383 avg=280 amp=11 low=357 lowavg=198
+I (130518) CarRobotBoard: 律动摆动：pan=-1 yaw=1499us
+I (130518) CarRobotBoard: 头部偏航到位：pan=-1 yaw=1499us
+I (130538) CarRobotBoard: 头部偏航到位：pan=-2 yaw=1497us
+I (130558) CarRobotBoard: 头部偏航到位：pan=-3 yaw=1495us
+I (130568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (130568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (130578) CarRobotBoard: 头部偏航到位：pan=-4 yaw=1494us
+I (130598) CarRobotBoard: 头部偏航到位：pan=-5 yaw=1492us
+I (130648) SystemInfo: free sram: 76631 minimal sram: 33468
+I (130658) CarRobotBoard: 头部偏航到位：pan=-6 yaw=1490us
+I (130718) CarRobotBoard: 温湿度：温度=15.96℃ 湿度=58.03% 校验通过
+I (130718) CarRobotBoard: BH1750: 35.0 lx（中位数 35.0）
+I (130718) CarRobotBoard: 六轴：加速度[g] X=-0.057 Y=-1.000 Z=-0.196 合量=1.020；角速度[度/秒] X=-3.08 Y=-4.16 Z=-0.73
+I (130738) CarRobotBoard: 头部偏航到位：pan=-5 yaw=1492us
+I (130798) CarRobotBoard: 头部偏航到位：pan=-4 yaw=1494us
+I (130858) CarRobotBoard: 头部偏航到位：pan=-3 yaw=1495us
+I (130878) Groove: energy=506 avg=260 amp=15 low=464 lowavg=199
+I (130978) CarRobotBoard: 头部偏航到位：pan=6 yaw=1510us
+I (130998) CarRobotBoard: 头部偏航到位：pan=7 yaw=1511us
+I (131018) CarRobotBoard: 律动摆动：pan=8 yaw=1513us
+I (131018) CarRobotBoard: 头部偏航到位：pan=8 yaw=1513us
+I (131118) CarRobotBoard: 头部偏航到位：pan=7 yaw=1511us
+I (131158) CarRobotBoard: 头部偏航到位：pan=6 yaw=1510us
+I (131198) CarRobotBoard: 头部偏航到位：pan=5 yaw=1508us
+I (131208) Groove: energy=525 avg=308 amp=13 low=517 lowavg=264
+I (131298) CarRobotBoard: 头部偏航到位：pan=-5 yaw=1492us
+I (131298) Groove: level rms=207 avg=299 low=162 lowavg=257
+I (131318) CarRobotBoard: 头部偏航到位：pan=-6 yaw=1490us
+I (131358) CarRobotBoard: 头部偏航到位：pan=-7 yaw=1489us
+I (131458) CarRobotBoard: 头部偏航到位：pan=-6 yaw=1490us
+I (131498) CarRobotBoard: 头部偏航到位：pan=-5 yaw=1492us
+I (131538) CarRobotBoard: 律动摆动：pan=-4 yaw=1494us
+I (131538) CarRobotBoard: 头部偏航到位：pan=-4 yaw=1494us
+I (131568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (131568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (131578) CarRobotBoard: 头部偏航到位：pan=-3 yaw=1495us
+I (131598) Groove: energy=479 avg=282 amp=10 low=383 lowavg=240
+I (131658) CarRobotBoard: 头部偏航到位：pan=3 yaw=1505us
+I (131678) CarRobotBoard: 头部偏航到位：pan=4 yaw=1506us
+I (131718) CarRobotBoard: 头部偏航到位：pan=5 yaw=1508us
+I (131878) CarRobotBoard: 头部偏航到位：pan=4 yaw=1506us
+I (131898) Groove: energy=1006 avg=353 amp=15 low=818 lowavg=265
+I (131998) CarRobotBoard: 头部偏航到位：pan=-6 yaw=1490us
+I (132018) CarRobotBoard: 头部偏航到位：pan=-7 yaw=1489us
+I (132038) CarRobotBoard: 律动摆动：pan=-8 yaw=1487us
+I (132038) CarRobotBoard: 头部偏航到位：pan=-8 yaw=1487us
+I (132138) CarRobotBoard: 头部偏航到位：pan=-7 yaw=1489us
+I (132178) CarRobotBoard: 头部偏航到位：pan=-6 yaw=1490us
+I (132218) CarRobotBoard: 头部偏航到位：pan=-5 yaw=1492us
+I (132258) CarRobotBoard: 头部偏航到位：pan=-4 yaw=1494us
+I (132278) CarRobotBoard: 头部偏航到位：pan=-3 yaw=1495us
+I (132298) Groove: level rms=435 avg=656 low=314 lowavg=536
+I (132318) CarRobotBoard: 头部偏航到位：pan=-2 yaw=1497us
+I (132358) CarRobotBoard: 头部偏航到位：pan=-1 yaw=1499us
+I (132358) FaceView: 声源换向：能量差 -0.30 → 看向左
+I (132398) CarRobotBoard: 头部偏航到位：pan=0 yaw=1500us
+I (132568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (132568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (132588) FaceView: 声源换向：能量差 0.59 → 看向右
+I (132738) FaceView: 眨眼采样：8次更新，历时320ms，最大更新间隔58ms
+I (132748) CarRobotBoard: 温湿度：温度=15.97℃ 湿度=58.11% 校验通过
+I (132748) CarRobotBoard: BH1750: 35.0 lx（中位数 35.0）
+I (132748) CarRobotBoard: 六轴：加速度[g] X=-0.059 Y=-1.000 Z=-0.197 合量=1.020；角速度[度/秒] X=-2.17 Y=-4.95 Z=3.97
+I (133218) FaceView: 眨眼采样：7次更新，历时280ms，最大更新间隔58ms
+I (133278) Groove: energy=519 avg=317 amp=9 low=155 lowavg=222
+I (133298) CarRobotBoard: 律动摆动：pan=1 yaw=1501us
+I (133298) CarRobotBoard: 头部偏航到位：pan=1 yaw=1501us
+I (133308) Groove: level rms=825 avg=330 low=177 lowavg=220
+I (133318) CarRobotBoard: 头部偏航到位：pan=2 yaw=1503us
+I (133338) CarRobotBoard: 头部偏航到位：pan=3 yaw=1505us
+I (133378) CarRobotBoard: 头部偏航到位：pan=4 yaw=1506us
+I (133418) CarRobotBoard: 头部偏航到位：pan=5 yaw=1508us
+I (133518) CarRobotBoard: 头部偏航到位：pan=4 yaw=1506us
+I (133568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (133568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (133598) CarRobotBoard: 头部偏航到位：pan=3 yaw=1505us
+I (133638) CarRobotBoard: 头部偏航到位：pan=2 yaw=1503us
+I (133698) CarRobotBoard: 头部偏航到位：pan=1 yaw=1501us
+I (133728) Groove: energy=410 avg=361 amp=9 low=337 lowavg=200
+I (133738) CarRobotBoard: 头部偏航到位：pan=0 yaw=1500us
+I (133758) CarRobotBoard: 头部偏航到位：pan=-1 yaw=1499us
+I (133778) CarRobotBoard: 头部偏航到位：pan=-2 yaw=1497us
+I (133798) CarRobotBoard: 头部偏航到位：pan=-3 yaw=1495us
+I (133818) CarRobotBoard: 律动摆动：pan=-4 yaw=1494us
+I (133818) CarRobotBoard: 头部偏航到位：pan=-4 yaw=1494us
+I (133878) CarRobotBoard: 头部偏航到位：pan=-5 yaw=1492us
+I (133978) CarRobotBoard: 头部偏航到位：pan=-4 yaw=1494us
+I (134038) CarRobotBoard: 头部偏航到位：pan=-3 yaw=1495us
+I (134058) Groove: energy=405 avg=326 amp=9 low=364 lowavg=218
+I (134118) CarRobotBoard: 头部偏航到位：pan=3 yaw=1505us
+I (134158) CarRobotBoard: 头部偏航到位：pan=4 yaw=1506us
+I (134198) CarRobotBoard: 头部偏航到位：pan=5 yaw=1508us
+I (134298) CarRobotBoard: 头部偏航到位：pan=4 yaw=1506us
+I (134298) Groove: level rms=200 avg=284 low=131 lowavg=199
+I (134378) CarRobotBoard: 律动摆动：pan=3 yaw=1505us
+I (134378) CarRobotBoard: 头部偏航到位：pan=3 yaw=1505us
+I (134418) CarRobotBoard: 头部偏航到位：pan=2 yaw=1503us
+I (134418) Groove: energy=1166 avg=295 amp=15 low=847 lowavg=223
+I (134478) CarRobotBoard: 头部偏航到位：pan=-4 yaw=1494us
+I (134498) CarRobotBoard: 头部偏航到位：pan=-6 yaw=1490us
+I (134538) CarRobotBoard: 头部偏航到位：pan=-7 yaw=1489us
+I (134558) CarRobotBoard: 头部偏航到位：pan=-8 yaw=1487us
+I (134568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (134568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (134658) CarRobotBoard: 头部偏航到位：pan=-7 yaw=1489us
+I (134698) CarRobotBoard: 头部偏航到位：pan=-6 yaw=1490us
+I (134738) CarRobotBoard: 头部偏航到位：pan=-5 yaw=1492us
+I (134778) CarRobotBoard: 温湿度：温度=15.99℃ 湿度=58.06% 校验通过
+I (134778) CarRobotBoard: 头部偏航到位：pan=-4 yaw=1494us
+I (134778) CarRobotBoard: BH1750: 35.0 lx（中位数 35.0）
+I (134788) CarRobotBoard: 六轴：加速度[g] X=-0.055 Y=-1.001 Z=-0.195 合量=1.022；角速度[度/秒] X=-3.34 Y=-5.22 Z=0.28
+I (134798) CarRobotBoard: 头部偏航到位：pan=-3 yaw=1495us
+I (134838) CarRobotBoard: 头部偏航到位：pan=-2 yaw=1497us
+I (134878) CarRobotBoard: 律动摆动：pan=-1 yaw=1499us
+I (134878) CarRobotBoard: 头部偏航到位：pan=-1 yaw=1499us
+I (134918) CarRobotBoard: 头部偏航到位：pan=0 yaw=1500us
+I (135298) Groove: level rms=240 avg=433 low=141 lowavg=320
+I (135568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (135568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (135978) Groove: energy=369 avg=309 amp=9 low=383 lowavg=231
+I (135998) CarRobotBoard: 律动摆动：pan=1 yaw=1501us
+I (135998) CarRobotBoard: 头部偏航到位：pan=1 yaw=1501us
+I (136018) CarRobotBoard: 头部偏航到位：pan=2 yaw=1503us
+I (136038) CarRobotBoard: 头部偏航到位：pan=3 yaw=1505us
+I (136078) CarRobotBoard: 头部偏航到位：pan=4 yaw=1506us
+I (136118) CarRobotBoard: 头部偏航到位：pan=5 yaw=1508us
+I (136218) CarRobotBoard: 头部偏航到位：pan=4 yaw=1506us
+I (136278) Groove: energy=655 avg=368 amp=15 low=646 lowavg=305
+I (136308) Groove: level rms=466 avg=377 low=470 lowavg=317
+I (136378) CarRobotBoard: 头部偏航到位：pan=-6 yaw=1490us
+I (136398) CarRobotBoard: 头部偏航到位：pan=-7 yaw=1489us
+I (136418) CarRobotBoard: 头部偏航到位：pan=-8 yaw=1487us
+I (136518) CarRobotBoard: 律动摆动：pan=-7 yaw=1489us
+I (136518) CarRobotBoard: 头部偏航到位：pan=-7 yaw=1489us
+I (136558) CarRobotBoard: 头部偏航到位：pan=-6 yaw=1490us
+I (136568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (136568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (136598) CarRobotBoard: 头部偏航到位：pan=-5 yaw=1492us
+I (136638) CarRobotBoard: 头部偏航到位：pan=-4 yaw=1494us
+I (136658) CarRobotBoard: 头部偏航到位：pan=-3 yaw=1495us
+I (136698) CarRobotBoard: 头部偏航到位：pan=-2 yaw=1497us
+I (136738) CarRobotBoard: 头部偏航到位：pan=-1 yaw=1499us
+I (136778) CarRobotBoard: 头部偏航到位：pan=0 yaw=1500us
+I (136818) CarRobotBoard: 温湿度：温度=15.96℃ 湿度=58.08% 校验通过
+I (136818) CarRobotBoard: BH1750: 35.0 lx（中位数 35.0）
+I (136818) Groove: energy=730 avg=322 amp=15 low=176 lowavg=266
+I (136828) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.001 Z=-0.195 合量=1.022；角速度[度/秒] X=-2.69 Y=-4.95 Z=-0.25
+I (136838) CarRobotBoard: 头部偏航到位：pan=1 yaw=1501us
+I (136858) CarRobotBoard: 头部偏航到位：pan=3 yaw=1505us
+I (136878) CarRobotBoard: 头部偏航到位：pan=4 yaw=1506us
+I (136898) CarRobotBoard: 头部偏航到位：pan=5 yaw=1508us
+I (136918) CarRobotBoard: 头部偏航到位：pan=6 yaw=1510us
+I (136938) CarRobotBoard: 头部偏航到位：pan=7 yaw=1511us
+I (136958) CarRobotBoard: 头部偏航到位：pan=8 yaw=1513us
+I (137058) CarRobotBoard: 律动摆动：pan=7 yaw=1511us
+I (137058) CarRobotBoard: 头部偏航到位：pan=7 yaw=1511us
+I (137098) CarRobotBoard: 头部偏航到位：pan=6 yaw=1510us
+I (137138) CarRobotBoard: 头部偏航到位：pan=5 yaw=1508us
+I (137178) CarRobotBoard: 头部偏航到位：pan=4 yaw=1506us
+I (137198) CarRobotBoard: 头部偏航到位：pan=3 yaw=1505us
+I (137238) CarRobotBoard: 头部偏航到位：pan=2 yaw=1503us
+I (137238) Groove: energy=1667 avg=394 amp=15 low=1459 lowavg=268
+I (137298) CarRobotBoard: 头部偏航到位：pan=-4 yaw=1494us
+I (137298) Groove: level rms=976 avg=531 low=967 lowavg=420
+I (137318) CarRobotBoard: 头部偏航到位：pan=-6 yaw=1490us
+I (137358) CarRobotBoard: 头部偏航到位：pan=-7 yaw=1489us
+I (137378) CarRobotBoard: 头部偏航到位：pan=-8 yaw=1487us
+I (137478) CarRobotBoard: 头部偏航到位：pan=-7 yaw=1489us
+I (137518) CarRobotBoard: 头部偏航到位：pan=-6 yaw=1490us
+I (137558) CarRobotBoard: 律动摆动：pan=-5 yaw=1492us
+I (137558) CarRobotBoard: 头部偏航到位：pan=-5 yaw=1492us
+I (137568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (137568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (137598) CarRobotBoard: 头部偏航到位：pan=-4 yaw=1494us
+I (137618) CarRobotBoard: 头部偏航到位：pan=-3 yaw=1495us
+I (137658) CarRobotBoard: 头部偏航到位：pan=-2 yaw=1497us
+I (137698) CarRobotBoard: 头部偏航到位：pan=-1 yaw=1499us
+I (137718) CarRobotBoard: 头部偏航到位：pan=0 yaw=1500us
+I (138298) Groove: level rms=235 avg=345 low=137 lowavg=233
+I (138368) FaceView: 眨眼采样：7次更新，历时285ms，最大更新间隔60ms
+I (138438) FaceView: 声源换向：能量差 -0.28 → 看向左
+I (138468) Groove: energy=559 avg=353 amp=8 low=75 lowavg=197
+I (138498) CarRobotBoard: 律动摆动：pan=1 yaw=1501us
+I (138498) CarRobotBoard: 头部偏航到位：pan=1 yaw=1501us
+I (138498) FaceView: 声源换向：能量差 0.39 → 看向右
+I (138518) CarRobotBoard: 头部偏航到位：pan=2 yaw=1503us
+I (138538) CarRobotBoard: 头部偏航到位：pan=3 yaw=1505us
+I (138568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (138568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (138578) CarRobotBoard: 头部偏航到位：pan=4 yaw=1506us
+I (138758) CarRobotBoard: 头部偏航到位：pan=3 yaw=1505us
+I (138818) CarRobotBoard: 头部偏航到位：pan=2 yaw=1503us
+I (138858) CarRobotBoard: 温湿度：温度=15.96℃ 湿度=58.06% 校验通过
+I (138858) CarRobotBoard: BH1750: 35.0 lx（中位数 35.0）
+I (138858) CarRobotBoard: 六轴：加速度[g] X=-0.057 Y=-1.000 Z=-0.196 合量=1.021；角速度[度/秒] X=-2.42 Y=-4.55 Z=0.36
+I (138878) CarRobotBoard: 头部偏航到位：pan=1 yaw=1501us
+I (138938) CarRobotBoard: 头部偏航到位：pan=0 yaw=1500us
+I (139308) Groove: level rms=172 avg=234 low=58 lowavg=119
+I (139568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (139568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (140118) Groove: energy=355 avg=214 amp=9 low=50 lowavg=82
+I (140138) CarRobotBoard: 律动摆动：pan=-1 yaw=1499us
+I (140138) CarRobotBoard: 头部偏航到位：pan=-1 yaw=1499us
+I (140158) CarRobotBoard: 头部偏航到位：pan=-2 yaw=1497us
+I (140178) CarRobotBoard: 头部偏航到位：pan=-3 yaw=1495us
+I (140218) CarRobotBoard: 头部偏航到位：pan=-4 yaw=1494us
+I (140258) CarRobotBoard: 头部偏航到位：pan=-5 yaw=1492us
+I (140298) Groove: level rms=336 avg=248 low=65 lowavg=79
+I (140358) CarRobotBoard: 头部偏航到位：pan=-4 yaw=1494us
+I (140438) CarRobotBoard: 头部偏航到位：pan=-3 yaw=1495us
+I (140478) CarRobotBoard: 头部偏航到位：pan=-2 yaw=1497us
+I (140538) CarRobotBoard: 头部偏航到位：pan=-1 yaw=1499us
+I (140568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (140568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (140598) CarRobotBoard: 头部偏航到位：pan=0 yaw=1500us
+I (140668) SystemInfo: free sram: 77059 minimal sram: 33468
+I (140888) CarRobotBoard: 温湿度：温度=15.94℃ 湿度=58.05% 校验通过
+I (140888) CarRobotBoard: BH1750: 35.0 lx（中位数 35.0）
+I (140888) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.000 Z=-0.196 合量=1.020；角速度[度/秒] X=-1.69 Y=-3.55 Z=-0.70
+I (141148) Groove: energy=501 avg=271 amp=11 low=128 lowavg=86
+I (141178) CarRobotBoard: 律动摆动：pan=1 yaw=1501us
+I (141178) CarRobotBoard: 头部偏航到位：pan=1 yaw=1501us
+I (141198) CarRobotBoard: 头部偏航到位：pan=3 yaw=1505us
+I (141238) CarRobotBoard: 头部偏航到位：pan=4 yaw=1506us
+I (141258) CarRobotBoard: 头部偏航到位：pan=5 yaw=1508us
+I (141298) CarRobotBoard: 头部偏航到位：pan=6 yaw=1510us
+I (141298) Groove: level rms=240 avg=304 low=88 lowavg=85
+I (141398) CarRobotBoard: 头部偏航到位：pan=5 yaw=1508us
+I (141458) CarRobotBoard: 头部偏航到位：pan=4 yaw=1506us
+I (141498) CarRobotBoard: 头部偏航到位：pan=3 yaw=1505us
+I (141538) CarRobotBoard: 头部偏航到位：pan=2 yaw=1503us
+I (141568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (141568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (141578) CarRobotBoard: 头部偏航到位：pan=1 yaw=1501us
+I (141638) CarRobotBoard: 头部偏航到位：pan=0 yaw=1500us
+I (142308) Groove: level rms=155 avg=188 low=124 lowavg=80
+I (142568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (142568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (142918) CarRobotBoard: 温湿度：温度=15.96℃ 湿度=58.10% 校验通过
+I (142918) CarRobotBoard: BH1750: 35.0 lx（中位数 35.0）
+I (142918) CarRobotBoard: 六轴：加速度[g] X=-0.056 Y=-0.998 Z=-0.198 合量=1.019；角速度[度/秒] X=-1.95 Y=-3.94 Z=-0.03
+I (143168) FaceView: 眨眼采样：7次更新，历时275ms，最大更新间隔60ms
+I (143298) Groove: level rms=161 avg=145 low=135 lowavg=76
+I (143568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (143568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (143658) FaceView: 眨眼采样：7次更新，历时288ms，最大更新间隔61ms
+I (143668) Groove: energy=448 avg=142 amp=15 low=339 lowavg=82
+I (143698) CarRobotBoard: 律动摆动：pan=-2 yaw=1497us
+I (143698) CarRobotBoard: 头部偏航到位：pan=-2 yaw=1497us
+I (143718) CarRobotBoard: 头部偏航到位：pan=-4 yaw=1494us
+I (143738) CarRobotBoard: 头部偏航到位：pan=-5 yaw=1492us
+I (143758) CarRobotBoard: 头部偏航到位：pan=-6 yaw=1490us
+I (143778) CarRobotBoard: 头部偏航到位：pan=-7 yaw=1489us
+I (143818) CarRobotBoard: 头部偏航到位：pan=-8 yaw=1487us
+I (143918) CarRobotBoard: 头部偏航到位：pan=-7 yaw=1489us
+I (143958) CarRobotBoard: 头部偏航到位：pan=-6 yaw=1490us
+I (143998) CarRobotBoard: 头部偏航到位：pan=-5 yaw=1492us
+I (144018) CarRobotBoard: 头部偏航到位：pan=-4 yaw=1494us
+I (144058) CarRobotBoard: 头部偏航到位：pan=-3 yaw=1495us
+I (144098) CarRobotBoard: 头部偏航到位：pan=-2 yaw=1497us
+I (144118) CarRobotBoard: 头部偏航到位：pan=-1 yaw=1499us
+I (144158) CarRobotBoard: 头部偏航到位：pan=0 yaw=1500us
+I (144298) Groove: level rms=118 avg=164 low=71 lowavg=112
+I (144568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (144568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (144948) CarRobotBoard: 温湿度：温度=15.96℃ 湿度=58.12% 校验通过
+I (144948) CarRobotBoard: BH1750: 35.0 lx（中位数 35.0）
+I (144948) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.000 Z=-0.198 合量=1.022；角速度[度/秒] X=-2.19 Y=-4.28 Z=-0.28
+I (145308) Groove: level rms=117 avg=137 low=40 lowavg=82
+I (145568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (145568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (145848) Groove: energy=464 avg=139 amp=15 low=264 lowavg=82
+I (145858) CarRobotBoard: 律动摆动：pan=1 yaw=1501us
+I (145858) CarRobotBoard: 头部偏航到位：pan=1 yaw=1501us
+I (145878) CarRobotBoard: 头部偏航到位：pan=2 yaw=1503us
+I (145898) CarRobotBoard: 头部偏航到位：pan=4 yaw=1506us
+I (145918) CarRobotBoard: 头部偏航到位：pan=5 yaw=1508us
+I (145938) CarRobotBoard: 头部偏航到位：pan=6 yaw=1510us
+I (145958) CarRobotBoard: 头部偏航到位：pan=7 yaw=1511us
+I (145998) CarRobotBoard: 头部偏航到位：pan=8 yaw=1513us
+I (146078) CarRobotBoard: 头部偏航到位：pan=7 yaw=1511us
+I (146138) CarRobotBoard: 头部偏航到位：pan=6 yaw=1510us
+I (146178) CarRobotBoard: 头部偏航到位：pan=5 yaw=1508us
+I (146198) CarRobotBoard: 头部偏航到位：pan=4 yaw=1506us
+I (146238) CarRobotBoard: 头部偏航到位：pan=3 yaw=1505us
+I (146258) CarRobotBoard: 头部偏航到位：pan=2 yaw=1503us
+I (146298) CarRobotBoard: 头部偏航到位：pan=1 yaw=1501us
+I (146298) Groove: level rms=163 avg=171 low=119 lowavg=114
+I (146338) CarRobotBoard: 头部偏航到位：pan=0 yaw=1500us
+I (146568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (146568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (146728) Groove: energy=359 avg=169 amp=15 low=376 lowavg=115
+I (146758) CarRobotBoard: 律动摆动：pan=-2 yaw=1497us
+I (146758) CarRobotBoard: 头部偏航到位：pan=-2 yaw=1497us
+I (146778) CarRobotBoard: 头部偏航到位：pan=-4 yaw=1494us
+I (146798) CarRobotBoard: 头部偏航到位：pan=-5 yaw=1492us
+I (146818) CarRobotBoard: 头部偏航到位：pan=-6 yaw=1490us
+I (146818) FaceView: 眨眼采样：7次更新，历时320ms，最大更新间隔90ms
+I (146838) CarRobotBoard: 头部偏航到位：pan=-7 yaw=1489us
+I (146878) CarRobotBoard: 头部偏航到位：pan=-8 yaw=1487us
+I (146978) CarRobotBoard: 温湿度：温度=15.94℃ 湿度=58.09% 校验通过
+I (146978) CarRobotBoard: 头部偏航到位：pan=-7 yaw=1489us
+I (146978) CarRobotBoard: BH1750: 35.0 lx（中位数 35.0）
+I (146988) CarRobotBoard: 六轴：加速度[g] X=-0.058 Y=-1.002 Z=-0.194 合量=1.023；角速度[度/秒] X=-2.02 Y=-4.69 Z=-0.11
+I (147018) CarRobotBoard: 头部偏航到位：pan=-6 yaw=1490us
+I (147058) CarRobotBoard: 头部偏航到位：pan=-5 yaw=1492us
+I (147078) CarRobotBoard: 头部偏航到位：pan=-4 yaw=1494us
+I (147118) CarRobotBoard: 头部偏航到位：pan=-3 yaw=1495us
+I (147158) CarRobotBoard: 头部偏航到位：pan=-2 yaw=1497us
+I (147178) CarRobotBoard: 头部偏航到位：pan=-1 yaw=1499us
+I (147218) CarRobotBoard: 头部偏航到位：pan=0 yaw=1500us
+I (147298) Groove: level rms=122 avg=196 low=50 lowavg=156
+I (147388) Groove: energy=355 avg=203 amp=15 low=360 lowavg=163
+I (147418) CarRobotBoard: 律动摆动：pan=2 yaw=1503us
+I (147418) CarRobotBoard: 头部偏航到位：pan=2 yaw=1503us
+I (147438) CarRobotBoard: 头部偏航到位：pan=4 yaw=1506us
+I (147458) CarRobotBoard: 头部偏航到位：pan=5 yaw=1508us
+I (147478) CarRobotBoard: 头部偏航到位：pan=6 yaw=1510us
+I (147498) CarRobotBoard: 头部偏航到位：pan=7 yaw=1511us
+I (147538) CarRobotBoard: 头部偏航到位：pan=8 yaw=1513us
+I (147568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (147568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (147638) CarRobotBoard: 头部偏航到位：pan=7 yaw=1511us
+I (147678) CarRobotBoard: 头部偏航到位：pan=6 yaw=1510us
+I (147718) CarRobotBoard: 头部偏航到位：pan=5 yaw=1508us
+I (147738) CarRobotBoard: 头部偏航到位：pan=4 yaw=1506us
+I (147768) Groove: energy=1350 avg=300 amp=15 low=1033 lowavg=260
+I (147858) CarRobotBoard: 头部偏航到位：pan=-6 yaw=1490us
+I (147878) CarRobotBoard: 头部偏航到位：pan=-7 yaw=1489us
+I (147918) CarRobotBoard: 律动摆动：pan=-8 yaw=1487us
+I (147918) CarRobotBoard: 头部偏航到位：pan=-8 yaw=1487us
+I (148018) CarRobotBoard: 头部偏航到位：pan=-7 yaw=1489us
+I (148058) CarRobotBoard: 头部偏航到位：pan=-6 yaw=1490us
+I (148098) CarRobotBoard: 头部偏航到位：pan=-5 yaw=1492us
+I (148108) Groove: energy=1101 avg=707 amp=8 low=191 lowavg=554
+I (148178) CarRobotBoard: 头部偏航到位：pan=3 yaw=1505us
+I (148218) CarRobotBoard: 头部偏航到位：pan=4 yaw=1506us
+I (148308) Groove: level rms=1208 avg=679 low=1024 lowavg=452
+I (148398) CarRobotBoard: 头部偏航到位：pan=3 yaw=1505us
+I (148408) Groove: energy=1716 avg=731 amp=15 low=1403 lowavg=505
+I (148438) CarRobotBoard: 律动摆动：pan=-1 yaw=1499us
+I (148458) CarRobotBoard: 头部偏航到位：pan=-3 yaw=1495us
+I (148478) CarRobotBoard: 头部偏航到位：pan=-5 yaw=1492us
+I (148498) CarRobotBoard: 头部偏航到位：pan=-6 yaw=1490us
+I (148518) CarRobotBoard: 头部偏航到位：pan=-7 yaw=1489us
+I (148558) CarRobotBoard: 头部偏航到位：pan=-8 yaw=1487us
+I (148568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (148568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (148658) CarRobotBoard: 头部偏航到位：pan=-7 yaw=1489us
+I (148698) CarRobotBoard: 头部偏航到位：pan=-6 yaw=1490us
+I (148738) CarRobotBoard: 头部偏航到位：pan=-5 yaw=1492us
+I (148758) CarRobotBoard: 头部偏航到位：pan=-4 yaw=1494us
+I (148798) CarRobotBoard: 头部偏航到位：pan=-3 yaw=1495us
+I (148838) CarRobotBoard: 头部偏航到位：pan=-2 yaw=1497us
+I (148858) CarRobotBoard: 头部偏航到位：pan=-1 yaw=1499us
+I (148898) CarRobotBoard: 头部偏航到位：pan=0 yaw=1500us
+I (149018) CarRobotBoard: 温湿度：温度=15.94℃ 湿度=58.14% 校验通过
+I (149018) CarRobotBoard: BH1750: 35.0 lx（中位数 35.0）
+I (149018) CarRobotBoard: 六轴：加速度[g] X=-0.059 Y=-1.000 Z=-0.196 合量=1.020；角速度[度/秒] X=-1.86 Y=-4.27 Z=-0.19
+I (149298) Groove: level rms=333 avg=630 low=87 lowavg=354
+I (149428) Groove: energy=935 avg=586 amp=8 low=247 lowavg=311
+I (149458) CarRobotBoard: 律动摆动：pan=1 yaw=1501us
+I (149458) CarRobotBoard: 头部偏航到位：pan=1 yaw=1501us
+I (149478) CarRobotBoard: 头部偏航到位：pan=2 yaw=1503us
+I (149498) CarRobotBoard: 头部偏航到位：pan=3 yaw=1505us
+I (149538) CarRobotBoard: 头部偏航到位：pan=4 yaw=1506us
+I (149568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (149568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (149718) CarRobotBoard: 头部偏航到位：pan=3 yaw=1505us
+I (149778) CarRobotBoard: 头部偏航到位：pan=2 yaw=1503us
+I (149838) CarRobotBoard: 头部偏航到位：pan=1 yaw=1501us
+I (149898) CarRobotBoard: 头部偏航到位：pan=0 yaw=1500us
+I (149998) FaceView: 眨眼采样：8次更新，历时323ms，最大更新间隔60ms
+I (150298) Groove: level rms=374 avg=302 low=210 lowavg=198
+I (150318) Groove: energy=677 avg=304 amp=15 low=318 lowavg=198
+I (150338) CarRobotBoard: 律动摆动：pan=-2 yaw=1497us
+I (150338) CarRobotBoard: 头部偏航到位：pan=-2 yaw=1497us
+I (150358) CarRobotBoard: 头部偏航到位：pan=-3 yaw=1495us
+I (150378) CarRobotBoard: 头部偏航到位：pan=-4 yaw=1494us
+I (150398) CarRobotBoard: 头部偏航到位：pan=-6 yaw=1490us
+I (150438) CarRobotBoard: 头部偏航到位：pan=-7 yaw=1489us
+I (150458) CarRobotBoard: 头部偏航到位：pan=-8 yaw=1487us
+I (150558) CarRobotBoard: 头部偏航到位：pan=-7 yaw=1489us
+I (150568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (150568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (150598) CarRobotBoard: 头部偏航到位：pan=-6 yaw=1490us
+I (150638) CarRobotBoard: 头部偏航到位：pan=-5 yaw=1492us
+I (150648) SystemInfo: free sram: 77059 minimal sram: 33468
+I (150648) Groove: energy=1178 avg=512 amp=15 low=145 lowavg=220
+I (150758) CarRobotBoard: 头部偏航到位：pan=7 yaw=1511us
+I (150798) CarRobotBoard: 头部偏航到位：pan=8 yaw=1513us
+I (150898) CarRobotBoard: 律动摆动：pan=7 yaw=1511us
+I (150898) CarRobotBoard: 头部偏航到位：pan=7 yaw=1511us
+I (150938) CarRobotBoard: 头部偏航到位：pan=6 yaw=1510us
+I (150978) CarRobotBoard: 头部偏航到位：pan=5 yaw=1508us
+I (150998) CarRobotBoard: 头部偏航到位：pan=4 yaw=1506us
+I (151038) CarRobotBoard: 头部偏航到位：pan=3 yaw=1505us
+I (151038) Groove: energy=1762 avg=601 amp=15 low=1160 lowavg=251
+I (151048) CarRobotBoard: 温湿度：温度=15.94℃ 湿度=58.16% 校验通过
+I (151048) CarRobotBoard: BH1750: 35.0 lx（中位数 35.0）
+I (151048) CarRobotBoard: 六轴：加速度[g] X=-0.055 Y=-1.001 Z=-0.196 合量=1.021；角速度[度/秒] X=-1.95 Y=-4.83 Z=0.39
+I (151138) CarRobotBoard: 头部偏航到位：pan=-6 yaw=1490us
+I (151158) CarRobotBoard: 头部偏航到位：pan=-7 yaw=1489us
+I (151178) CarRobotBoard: 头部偏航到位：pan=-8 yaw=1487us
+I (151278) CarRobotBoard: 头部偏航到位：pan=-7 yaw=1489us
+I (151308) Groove: level rms=638 avg=881 low=618 lowavg=646
+I (151318) CarRobotBoard: 头部偏航到位：pan=-6 yaw=1490us
+I (151358) CarRobotBoard: 头部偏航到位：pan=-5 yaw=1492us
+I (151398) CarRobotBoard: 头部偏航到位：pan=-4 yaw=1494us
+I (151418) CarRobotBoard: 律动摆动：pan=-3 yaw=1495us
+I (151418) CarRobotBoard: 头部偏航到位：pan=-3 yaw=1495us
+I (151458) CarRobotBoard: 头部偏航到位：pan=-2 yaw=1497us
+I (151498) CarRobotBoard: 头部偏航到位：pan=-1 yaw=1499us
+I (151518) CarRobotBoard: 头部偏航到位：pan=0 yaw=1500us
+I (151518) Groove: energy=2012 avg=717 amp=15 low=1786 lowavg=526
+I (151538) CarRobotBoard: 头部偏航到位：pan=2 yaw=1503us
+I (151558) CarRobotBoard: 头部偏航到位：pan=3 yaw=1505us
+I (151568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (151568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (151578) CarRobotBoard: 头部偏航到位：pan=4 yaw=1506us
+I (151598) CarRobotBoard: 头部偏航到位：pan=6 yaw=1510us
+I (151608) FaceView: 声源换向：能量差 -0.33 → 看向左
+I (151638) CarRobotBoard: 头部偏航到位：pan=7 yaw=1511us
+I (151658) CarRobotBoard: 头部偏航到位：pan=8 yaw=1513us
+I (151658) FaceView: 声源换向：能量差 0.85 → 看向右
+I (151758) CarRobotBoard: 头部偏航到位：pan=7 yaw=1511us
+I (151798) CarRobotBoard: 头部偏航到位：pan=6 yaw=1510us
+I (151838) CarRobotBoard: 头部偏航到位：pan=5 yaw=1508us
+I (151878) CarRobotBoard: 头部偏航到位：pan=4 yaw=1506us
+I (151898) CarRobotBoard: 头部偏航到位：pan=3 yaw=1505us
+I (151938) CarRobotBoard: 律动摆动：pan=2 yaw=1503us
+I (151938) CarRobotBoard: 头部偏航到位：pan=2 yaw=1503us
+I (151978) CarRobotBoard: 头部偏航到位：pan=1 yaw=1501us
+I (151998) CarRobotBoard: 头部偏航到位：pan=0 yaw=1500us
+I (152268) Groove: energy=904 avg=599 amp=7 low=482 lowavg=417
+I (152298) CarRobotBoard: 头部偏航到位：pan=-1 yaw=1499us
+I (152298) Groove: level rms=427 avg=611 low=43 lowavg=416
+I (152318) CarRobotBoard: 头部偏航到位：pan=-2 yaw=1497us
+I (152358) CarRobotBoard: 头部偏航到位：pan=-3 yaw=1495us
+I (152418) CarRobotBoard: 头部偏航到位：pan=-4 yaw=1494us
+I (152518) CarRobotBoard: 律动摆动：pan=-3 yaw=1495us
+I (152518) CarRobotBoard: 头部偏航到位：pan=-3 yaw=1495us
+I (152568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (152568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (152598) CarRobotBoard: 头部偏航到位：pan=-2 yaw=1497us
+I (152658) CarRobotBoard: 头部偏航到位：pan=-1 yaw=1499us
+I (152738) CarRobotBoard: 头部偏航到位：pan=0 yaw=1500us
+I (152868) Groove: energy=636 avg=381 amp=9 low=96 lowavg=261
+I (152898) CarRobotBoard: 头部偏航到位：pan=1 yaw=1501us
+I (152918) CarRobotBoard: 头部偏航到位：pan=2 yaw=1503us
+I (152938) CarRobotBoard: 头部偏航到位：pan=3 yaw=1505us
+I (152958) CarRobotBoard: 头部偏航到位：pan=4 yaw=1506us
+I (153018) CarRobotBoard: 律动摆动：pan=5 yaw=1508us
+I (153018) CarRobotBoard: 头部偏航到位：pan=5 yaw=1508us
+I (153078) CarRobotBoard: 温湿度：温度=15.94℃ 湿度=58.18% 校验通过
+I (153078) CarRobotBoard: BH1750: 35.0 lx（中位数 35.0）
+I (153078) CarRobotBoard: 六轴：加速度[g] X=-0.060 Y=-1.001 Z=-0.195 合量=1.021；角速度[度/秒] X=-2.12 Y=-4.53 Z=-0.58
+I (153118) CarRobotBoard: 头部偏航到位：pan=4 yaw=1506us
+I (153178) CarRobotBoard: 头部偏航到位：pan=3 yaw=1505us
+I (153228) FaceView: 声源换向：能量差 -0.44 → 看向左
+I (153238) CarRobotBoard: 头部偏航到位：pan=2 yaw=1503us
+I (153278) CarRobotBoard: 头部偏航到位：pan=1 yaw=1501us
+I (153298) Groove: level rms=382 avg=447 low=111 lowavg=208
+I (153308) FaceView: 声源换向：能量差 0.40 → 看向右
+I (153318) Groove: energy=709 avg=450 amp=8 low=146 lowavg=205
+I (153338) CarRobotBoard: 头部偏航到位：pan=-1 yaw=1499us
+I (153358) CarRobotBoard: 头部偏航到位：pan=-2 yaw=1497us
+I (153398) CarRobotBoard: 头部偏航到位：pan=-3 yaw=1495us
+I (153438) CarRobotBoard: 头部偏航到位：pan=-4 yaw=1494us
+I (153458) FaceView: 眨眼采样：8次更新，历时314ms，最大更新间隔58ms
+I (153568) CarRobotBoard: touch frame rejected=ESP_OK INT=1
+I (153568) CarRobotBoard: ff ff ff ff 09 00 07 00 9a 01
+I (153598) CarRobotBoard: 律动摆动：pan=-3 yaw=1495us
+I (153598) CarRobotBoard: 头部偏航到位：pan=-3 yaw=1495us
+I (153678) CarRobotBoard: 头部偏航到位：pan=-2 yaw=1497us
+I (153718) CarRobotBoard: 头部偏航到位：pan=-1 yaw=1499us
+I (153768) Groove: energy=403 avg=458 amp=10 low=381 lowavg=216
+I (153778) CarRobotBoard: 头部偏航到位：pan=0 yaw=1500us
+I (153798) CarRobotBoard: 头部偏航到位：pan=2 yaw=1503us
+I (153818) CarRobotBoard: 头部偏航到位：pan=3 yaw=1505us
+I (153858) CarRobotBoard: 头部偏航到位：pan=4 yaw=1506us
+I (153878) CarRobotBoard: 头部偏航到位：pan=5 yaw=1508us
+I (154038) CarRobotBoard: 头部偏航到位：pan=4 yaw=1506us
+I (154098) CarRobotBoard: 头部偏航到位：pan=3 yaw=1505us
+I (154108) FaceView: 声源换向：能量差 -0.34 → 看向左
+I (154128) Groove: energy=849 avg=358 amp=15 low=187 lowavg=202
+I (154138) CarRobotBoard: 律动摆动：pan=1 yaw=1501us
+I (154158) FaceView: 声源换向：能量差 0.71 → 看向右
+I (154198) CarRobotBoard: 头部偏航到位：pan=-5 yaw=1492us
+I (154218) CarRobotBoard: 头部偏航到位：pan=-6 yaw=1490us
+I (154238) CarRobotBoard: 头部偏航到位：pan=-7 yaw=1489us
+I (154278) CarRobotBoard: 头部偏航到位：pan=-8 yaw=1487us
+I (154308) Groove: level rms=365 avg=454 low=151 lowavg=209
+I (154378) CarRobotBoard: 头部偏航到位：pan=-7 yaw=1489us
+I (154418) CarRobotBoard: 头部偏航到位：pan=-6 yaw=1490us
+I (154458) CarRobotBoard: 头部偏航到位：pan=-5 yaw=1492
