@@ -63,6 +63,10 @@
       <text class="card-title">天气</text>
       <text class="who-action" bindtap="loadWeather">刷新</text>
     </view>
+    <view class="city-line">
+      <text>当前城市：{{cityLabel || '未定位'}}</text>
+      <text class="who-action" bindtap="restoreAutoCity">恢复自动</text>
+    </view>
     <view class="weather-city">
       <input class="city-input" placeholder="城市，如 济南" placeholder-class="ph"
         value="{{city}}" bindinput="onCity" confirm-type="done" bindconfirm="saveCity" />

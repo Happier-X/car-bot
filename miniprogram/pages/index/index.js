@@ -39,6 +39,7 @@ Page({
     groove: false,
     grooveBusy: false,
     city: '',
+    cityLabel: '',
     weather: null,
     weatherError: '',
     error: ''
@@ -114,6 +115,7 @@ Page({
           this.setData({
             weather: res,
             city: res.city || this.data.city,
+            cityLabel: (res.city || '') + (res.source === 'manual' ? '（手动）' : '（自动）'),
             weatherError: ''
           });
         } else {
@@ -156,6 +158,13 @@ Page({
         this.loadWeather();
       })
       .catch((err) => this.setData({ weatherError: '保存失败：' + err.message }));
+  },
+
+  restoreAutoCity() {
+    this.setData({ weatherError: '' });
+    api.setWeatherCity({ auto: true })
+      .then(() => this.loadWeather())
+      .catch((err) => this.setData({ weatherError: '恢复自动定位失败：' + err.message }));
   },
 
   startPolling() {

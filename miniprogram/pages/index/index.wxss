@@ -83,3 +83,5 @@
 .weather-day { width: 90rpx; font-size: 24rpx; color: #8b98a5; }
 .weather-text { flex: 1; font-size: 26rpx; }
 .weather-temp { font-size: 26rpx; color: #4dd0e1; }
+
+.city-line { display: flex; align-items: center; justify-content: space-between; margin-top: 12rpx; font-size: 24rpx; color: #c7d1da; }

@@ -46,5 +46,5 @@ module.exports = {
   groove: () => request('GET', '/api/groove'),
   setGroove: (on) => request('POST', '/api/groove', { on }),
   weather: () => request('GET', '/api/weather'),
-  setWeatherCity: (city) => request('POST', '/api/weather/city', { city }),
+  setWeatherCity: (payload) => request('POST', '/api/weather/city', typeof payload === 'string' ? { city: payload } : payload),
 };

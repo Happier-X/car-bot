@@ -1,0 +1,1 @@
+38aff57 feat(car-robot): add groove readback and Open-Meteo weather
