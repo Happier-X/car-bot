@@ -1,0 +1,1 @@
+4a9cb76 diagnose(car-robot): log heap before first MQTT publish

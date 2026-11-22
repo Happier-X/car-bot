@@ -26,7 +26,7 @@
 
 - **手机热点 / 运营商出口会把 IP 定位报到运营商所在城市**，比如随身 WiFi 落在省会、车载热点落在运营商机房。这是 IP 定位的固有限制，不是 bug。
 - 解决方式只有**手动覆盖**：小程序天气卡片里填城市并保存，或调 `POST /api/weather/city`。不要指望代码自动“猜”回来。
-- 设备时间来自 OTA 的 `server_time`，epoch 比真实 UTC 快 8 小时（`ota.cc` 把 timezone_offset 加进了 UTC 时间戳）。因此 `resolved_at` / `next_fire` 这类导出的时间戳要按 UTC 解析才能得到正确的墙上时间；小程序已按 UTC 处理。
+- 设备时间自 6ca5c85 起写真实 UTC，`TZ=CST-8`，`localtime()` 为北京时间。`resolved_at` / `next_fire` 是标准 UTC 秒，客户端按本地时区正常解析即可，不需要任何偏移补偿。
 
 ## 天气数据
 
