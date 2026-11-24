@@ -20,6 +20,16 @@ pg_wal/
 .cindy/memory/MEMORY.md
 .cindy/
 
+# 构建产物与工具链（可重建，不入库）
+build/
+managed_components/
+mcp-venv/
+kicad/tools/
+
+# SolidCraft 编辑器锁文件与自动备份
+.~*.sc.lock
+*.sc.bak
+
 # 固件仓库单独管理，测试构建产物与工具链不入库
 firmware/
 hardware-tests/v5.5.6/

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>car-bot 主控板 PCB 方案 v0.1</title>
+<style>
+  :root{--ink:#1a2028;--sub:#5b6675;--line:#dfe5ec;--bg:#f6f8fa;--accent:#0b6b8f;}
+  *{box-sizing:border-box;}
+  body{margin:0;padding:18px;background:var(--bg);color:var(--ink);
+       font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+       font-size:19px;line-height:1.75;}
+  .wrap{max-width:760px;margin:0 auto;}
+  h1{font-size:26px;margin:0 0 6px;letter-spacing:.5px;}
+  .meta{color:var(--sub);font-size:15px;margin-bottom:22px;}
+  h2{font-size:20px;margin:34px 0 10px;padding-left:10px;border-left:4px solid var(--accent);}
+  p{margin:10px 0;}
+  .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;margin:14px 0;}
+  .k{color:var(--sub);}
+  table{width:100%;border-collapse:collapse;font-size:16px;margin:10px 0;background:#fff;}
+  th,td{border:1px solid var(--line);padding:8px 9px;text-align:left;vertical-align:top;}
+  th{background:#eef3f7;font-weight:600;}
+  .warn{border-left:4px solid #d97706;background:#fffbeb;}
+  .ok{border-left:4px solid #0f9d58;background:#f2fbf5;}
+  ul{padding-left:22px;margin:10px 0;}
+  li{margin:6px 0;}
+  .board{width:100%;max-width:600px;margin:8px auto;display:block;}
+  code{background:#eef2f6;padding:1px 6px;border-radius:5px;font-size:16px;}
+  .tag{display:inline-block;font-size:14px;padding:2px 9px;border-radius:20px;background:#e6f0f5;color:#0b6b8f;margin-right:6px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>主控板 PCB 方案 v0.1</h1>
+<div class="meta">2026-11-21 · 基于已上板验证的接线与机械约束 · 尚未画图，先定方案</div>
+
+<div class="card warn">
+<b>先说清楚这是什么。</b>这不是 Gerber，也不是能直接下单的板子。这是“板框 + 器件分区 + 连接网表 + BOM 原则”，用来确定装不装得下、要不要改结构。确认后才会进入实际布线。
+</div>
+
+<h2>一、机械约束（来自已定版的结构）</h2>
+<table>
+<tr><th>项目</th><th>数值</th><th>来源</th></tr>
+<tr><td>主控板可用包络</td><td>54 × 38 mm</td><td>头壳内腔，装在俯仰舵机前方 z=14 平面</td></tr>
+<tr><td>头壳外形</td><td>58 × 44 × 44 mm</td><td>屏上沿以上只露 44 mm 的头</td></tr>
+<tr><td>板面朝向</td><td>竖放（板面平行于屏）</td><td>与 AMOLED 平行，FPC 不弯折受力</td></tr>
+<tr><td>板厚建议</td><td>1.2 mm</td><td>比 1.6 省空间，4 层板强度够</td></tr>
+</table>
+<p class="k">结论：54×38 是硬约束，不是“大概”。板子做大 4 mm 就会顶到俯仰舵机。</p>
+
+<h2>二、板上要放什么</h2>
+<p>按现在的功能倒推，主控板需要承载 7 类器件：</p>
+<ul>
+<li><span class="tag">主控</span>ESP32-S3-WROOM-1（N16R8），自带 USB，不需要 CH343</li>
+<li><span class="tag">显示</span>14P 2.54 排母，插现有的屏转接板（不动转接板）</li>
+<li><span class="tag">电源</span>Type-C 16P + 5→3.3V 降压（MP1584 或更小的 SY8088）</li>
+<li><span class="tag">音频</span>MAX98357A + 3020 喇叭端子 + 2 颗 MEMS 麦（I2S 数字麦）</li>
+<li><span class="tag">运动</span>2 路舵机接口（JST 或 PH2.0，5V 直供）</li>
+<li><span class="tag">传感</span>SHT30、QMI8658、BH1750、TTP223（摸头），全部 I²C</li>
+<li><span class="tag">杂项</span>BOOT/RST 按键、5V 分压采样、若干去耦</li>
+</ul>
+
+<h2>三、分区草案</h2>
+<svg class="board" viewBox="0 0 620 460" xmlns="http://www.w3.org/2000/svg">
+  <rect x="40" y="30" width="540" height="380" fill="#fff" stroke="#1a2028" stroke-width="2"/>
+  <text x="310" y="22" font-size="14" fill="#5b6675" text-anchor="middle">54 mm</text>
+  <text x="24" y="225" font-size="14" fill="#5b6675" text-anchor="middle" transform="rotate(-90 24 225)">38 mm</text>
+
+  <!-- ESP32 module -->
+  <rect x="60" y="150" width="180" height="255" fill="#dbe9f2" stroke="#0b6b8f"/>
+  <text x="150" y="270" font-size="15" fill="#0b6b8f" text-anchor="middle">ESP32-S3</text>
+  <text x="150" y="292" font-size="13" fill="#0b6b8f" text-anchor="middle">WROOM-1</text>
+  <text x="150" y="314" font-size="12" fill="#5b6675" text-anchor="middle">18 × 25.5</text>
+  <!-- antenna keepout -->
+  <rect x="60" y="112" width="180" height="34" fill="#fde7e7" stroke="#c0392b" stroke-dasharray="5 4"/>
+  <text x="150" y="134" font-size="12" fill="#c0392b" text-anchor="middle">天线净空 15mm（禁铺铜）</text>
+
+  <!-- screen header -->
+  <rect x="90" y="392" width="356" height="14" fill="#ffe9c7" stroke="#d68910"/>
+  <text x="268" y="425" font-size="13" fill="#8a5a00" text-anchor="middle">14P 2.54 排母 → 屏转接板（35.5 × 2.5）</text>
+
+  <!-- USB-C -->
+  <rect x="520" y="205" width="58" height="75" fill="#e8e8e8" stroke="#333"/>
+  <text x="549" y="248" font-size="12" text-anchor="middle">USB-C</text>
+
+  <!-- buck -->
+  <rect x="395" y="130" width="105" height="100" fill="#e3f2e1" stroke="#2e7d32"/>
+  <text x="447" y="175" font-size="13" text-anchor="middle" fill="#2e7d32">5→3.3V</text>
+  <text x="447" y="195" font-size="12" text-anchor="middle" fill="#2e7d32">降压</text>
+
+  <!-- amp -->
+  <rect x="395" y="245" width="105" height="70" fill="#f0e6f7" stroke="#6a1b9a"/>
+  <text x="447" y="275" font-size="13" text-anchor="middle" fill="#6a1b9a">MAX98357A</text>
+  <text x="447" y="295" font-size="12" text-anchor="middle" fill="#6a1b9a">+ 喇叭端子</text>
+
+  <!-- sensors -->
+  <rect x="255" y="130" width="125" height="120" fill="#eaf6fb" stroke="#0b6b8f" stroke-dasharray="4 3"/>
+  <text x="317" y="160" font-size="13" text-anchor="middle" fill="#0b6b8f">I²C 传感器</text>
+  <text x="317" y="182" font-size="12" text-anchor="middle" fill="#5b6675">SHT30 / QMI</text>
+  <text x="317" y="200" font-size="12" text-anchor="middle" fill="#5b6675">BH1750</text>
+
+  <!-- servo connectors -->
+  <rect x="395" y="330" width="60" height="30" fill="#fce4ec" stroke="#ad1457"/>
+  <text x="425" y="350" font-size="12" text-anchor="middle" fill="#ad1457">舵机1</text>
+  <rect x="465" y="330" width="60" height="30" fill="#fce4ec" stroke="#ad1457"/>
+  <text x="495" y="350" font-size="12" text-anchor="middle" fill="#ad1457">舵机2</text>
+
+  <!-- mic -->
+  <circle cx="270" cy="290" r="16" fill="#fff" stroke="#0b6b8f"/>
+  <text x="270" y="296" font-size="12" text-anchor="middle">麦1</text>
+  <circle cx="350" cy="290" r="16" fill="#fff" stroke="#0b6b8f"/>
+  <text x="350" y="296" font-size="12" text-anchor="middle">麦2</text>
+
+  <!-- TTP223 -->
+  <rect x="255" y="330" width="110" height="40" fill="#fff4e5" stroke="#b26a00"/>
+  <text x="310" y="356" font-size="12" text-anchor="middle" fill="#b26a00">TTP223 + 触摸铜箔</text>
+
+  <!-- buttons -->
+  <rect x="520" y="120" width="26" height="26" fill="#eceff1" stroke="#546e7a"/>
+  <text x="533" y="112" font-size="11" text-anchor="middle" fill="#546e7a">BOOT</text>
+  <rect x="520" y="300" width="26" height="26" fill="#eceff1" stroke="#546e7a"/>
+  <text x="533" y="342" font-size="11" text-anchor="middle" fill="#546e7a">RST</text>
+</svg>
+<p class="k">示意图，比例近似。实际布线要按封装尺寸和爬电间距重排，不能照抄坐标。</p>
+
+<h2>四、为什么建议 4 层板</h2>
+<p>双面板在 54×38 里要塞下 ESP32 模块、38 个元件的去耦、以及 10MHz QSPI 的四条线，走线会打架。4 层板把电源和地各占一层，信号层宽松很多。</p>
+<table>
+<tr><th>项目</th><th>建议</th></tr>
+<tr><td>层数</td><td>4 层（信号 / GND / PWR / 信号）</td></tr>
+<tr><td>板厚</td><td>1.2 mm</td></tr>
+<tr><td>工艺</td><td>沉金（ENIG），贴片在嘉立创 SMT</td></tr>
+<tr><td>最小线宽/间距</td><td>6/6 mil（嘉立创标准工艺，够用）</td></tr>
+<tr><td>过孔</td><td>0.3/0.6 mm</td></tr>
+</table>
+
+<h2>五、连接网表（已上板验证过，直接沿用）</h2>
+<table>
+<tr><th>功能</th><th>GPIO</th><th>备注</th></tr>
+<tr><td>屏 CLK / CS / RST</td><td>12 / 40 / 41</td><td>QSPI 10MHz</td></tr>
+<tr><td>屏 D0–D3</td><td>11 / 10 / 9 / 8</td><td>转接板 S100–S103</td></tr>
+<tr><td>触摸 SDA / SCL / RST / INT</td><td>38 / 39 / 47 / 21</td><td>与传感器共用 I²C</td></tr>
+<tr><td>麦 WS / SCK / SD</td><td>4 / 5 / 6</td><td>I2S 输入</td></tr>
+<tr><td>功放 BCLK / LRCK / DIN</td><td>7 / 15 / 16</td><td>SD=2 兼低电压关断</td></tr>
+<tr><td>舵机 偏航 / 俯仰</td><td>17 / 18</td><td>5V 直供，PWM</td></tr>
+<tr><td>5V 采样</td><td>1</td><td>ADC1_CH0，分压</td></tr>
+<tr><td>USB D+ / D−</td><td>20 / 19</td><td>原生 USB，免 CH343</td></tr>
+</table>
+
+<h2>六、三个必须你拍板的决定</h2>
+<div class="card">
+<b>1. 屏怎么接</b><br>
+A. 沿用现在的 14P 2.54 排母（零改动，但占掉底部 35.5 mm）<br>
+B. 改 0.5 mm 24P FPC 座，直接插面板排线（省 28 mm，但要确认转接板里有没有电源电路）<br>
+<span class="k">我建议 A。B 省空间但有风险：转接板上可能有 1.8V/3.5V 电源电路，拆掉直接接面板可能不工作。</span>
+</div>
+<div class="card">
+<b>2. 供电芯片</b><br>
+A. 沿用 MP1584（3A，封装大，12×12）<br>
+B. 换 SY8088 或 TPS563201（小很多，3.3V/3A 够 ESP32 峰值）<br>
+<span class="k">我建议 B。板子面积紧张，MP1584 太占地方，而且 3A 用不上。</span>
+</div>
+<div class="card">
+<b>3. 你打算自己画，还是生成 KiCad 工程让你改</b><br>
+这台电脑上没装 KiCad。我可以手工生成工程文件，但**没有 DRC 验证的板子不能直接下单**。<br>
+<span class="k">更稳的路：我先出这份方案 + 网表，你在嘉立创 EDA 里画（它有网页版，免费，元件库现成），我在旁边帮你核对每个连接。</span>
+</div>
+
+<h2>七、下一步</h2>
+<ol>
+<li>你确认上面三个决定（或者告诉我按建议来）</li>
+<li>我出完整的元件清单，每个都标注封装和嘉立创可贴片状态</li>
+<li>你开画，我逐段核对（电源、QSPI、I²S、I²C 四条最容易错）</li>
+<li>打样前我做一遍“能不能装进头壳”的尺寸复核</li>
+</ol>
+
+<div class="card ok">
+<b>一句话总结：</b>54×38 装得下，但要 4 层板，而且必须现在就把“屏用排母还是 FPC”定死——这一条决定了整块板的布局。
+</div>
+
+</div>
+</body>
+</html>

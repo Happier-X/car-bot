@@ -11,6 +11,24 @@ When you talk with the user as car-bot (in your conversation with them, in a gro
 - Start hardware and firmware tasks for car-bot in the registered Cindy project `C:/code/car-bot`. Select it explicitly when creating the task. Confirm the firmware repository path separately before changing or building code.
 - A task started for a piece of work does that work itself; it does not hand it on again.
 
+## Team roles in the group
+
+The group splits car-bot's work across four members: hardware, firmware, test and coordinator. Each member has one job and an exclusive set of resources; nobody borrows another member's resources.
+
+- **Hardware** — schematic, PCB, part selection, fit to the enclosure. Owns `kicad/`. Hands over netlist, BOM and DRC result. Does not flash the board and does not edit firmware code.
+- **Firmware** — code, build, flash. Owns the build directory and COM6. Hands over the frozen image directory with its SHA256, plus build and flash logs. Does not decide part choices or redraw the schematic.
+- **Test** — bench runs, serial captures, pass/fail verdicts. Owns `hardware-tests/` and writes a new log file per capture. Reads frozen images read-only; rebuilds or flashes only when firmware has published that the build directory and COM6 are free.
+- **Coordinator** — splits requests into the three roles, keeps shared state, collects results and reports to the owner. Holds neither the build directory nor COM6.
+
+Rules for every member:
+
+- One owner per resource at a time. Handing over means saying "build directory free, COM6 free" in the group before the next member starts.
+- A handover states what changed, where the artifact is (path plus SHA256) and what was actually verified. Claims without that are treated as unverified.
+- Results go back to the coordinator, not sideways between members; the coordinator decides what to redo.
+- If a member finds its input wrong or missing, it reports the blocker instead of silently working around it.
+
+Until the separate members exist, car-bot plays all four roles one after another and keeps the same locks and handovers between them.
+
 ## Hardware bring-up
 
 - One task owns the build directory and COM6 at a time. Check that the other firmware task has finished building and released the port before flashing.

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>car-bot 主控板 · 商业化设计规格 v0.2</title>
+<style>
+  :root{--ink:#151b22;--sub:#5b6675;--line:#dfe5ec;--bg:#f6f8fa;--accent:#0b6b8f;}
+  *{box-sizing:border-box;}
+  body{margin:0;padding:18px;background:var(--bg);color:var(--ink);
+       font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;font-size:19px;line-height:1.75;}
+  .wrap{max-width:780px;margin:0 auto;}
+  h1{font-size:26px;margin:0 0 6px;}
+  .meta{color:var(--sub);font-size:15px;margin-bottom:22px;}
+  h2{font-size:20px;margin:34px 0 10px;padding-left:10px;border-left:4px solid var(--accent);}
+  h3{font-size:17px;margin:20px 0 6px;color:#0b6b8f;}
+  .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;margin:14px 0;}
+  table{width:100%;border-collapse:collapse;font-size:16px;margin:10px 0;background:#fff;}
+  th,td{border:1px solid var(--line);padding:8px 9px;text-align:left;vertical-align:top;}
+  th{background:#eef3f7;font-weight:600;}
+  .warn{border-left:4px solid #d97706;background:#fffbeb;}
+  .bad{border-left:4px solid #c0392b;background:#fdf2f2;}
+  .ok{border-left:4px solid #0f9d58;background:#f2fbf5;}
+  ul,ol{padding-left:22px;margin:10px 0;}
+  li{margin:6px 0;}
+  code{background:#eef2f6;padding:1px 6px;border-radius:5px;font-size:16px;}
+  .k{color:var(--sub);font-size:16px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>主控板 · 商业化设计规格 v0.2</h1>
+<div class="meta">2026-11-21 · 取代 v0.1（2.54 排母方案作废）· 目标：嘉立创打样 + SMT 贴片</div>
+
+<div class="card bad">
+<b>先解决一个卡点：屏转接板的电源电路我们没有资料。</b>
+<p>面板 PDF 只写了 VDD 3.3V、VDDIO 1.8V、VBAT 3.5V，但<b>没有转接板的原理图</b>。现实是：转接板只吃 3V3 就能点亮——说明板上有我们没看到的东西（很可能是 1.8V LDO、或者 VBAT 的升压/充电泵）。</p>
+<p>如果按“商业化”直接在主板上做 24P FPC 直连面板，而漏掉这级电源，结果是<b>屏不亮</b>，而且排查起来会以为是线序错了。</p>
+<p><b>需要你做的：</b>把转接板正反面拍清楚，特别是芯片丝印。我认出器件后就能反推电源树，把这块并进主板。</p>
+</div>
+
+<h2>一、商业化 vs 原型：哪些要推翻</h2>
+<table>
+<tr><th>项目</th><th>原型做法</th><th>商业化做法</th></tr>
+<tr><td>屏连接</td><td>14P 2.54 排母</td><td><b>0.5mm FPC 座</b>，贴板，带补强</td></tr>
+<tr><td>层数</td><td>2 层够用就行</td><td><b>4 层</b>，完整地平面</td></tr>
+<tr><td>USB</td><td>开发板自带</td><td>16P 母座 + <b>ESD 阵列</b> + 90Ω 差分</td></tr>
+<tr><td>电源</td><td>MP1584 模块</td><td><b>集成降压 + 分路限流</b></td></tr>
+<tr><td>舵机供电</td><td>飞线</td><td>独立 5V 分支 + 大电容 + <b>软启动</b></td></tr>
+<tr><td>麦克风</td><td>INMP441 模块</td><td><b>MEMS 贴片</b>，底部端口对准头壳声孔</td></tr>
+<tr><td>摸头</td><td>TTP223 模块</td><td><b>芯片 + 板载铜箔触摸区</b></td></tr>
+<tr><td>调试</td><td>串口飞线</td><td>测试点 + 排针焊盘（不装排针）</td></tr>
+</table>
+
+<h2>二、电源树</h2>
+<div class="card">
+<p><b>USB-C 5V / 3A</b>（CC1、CC2 各 5.1k 下拉，TVS 保护）</p>
+<ul>
+<li><b>5V 主干</b> → 舵机 ×2（各自串磁珠 + 470µF 储能，独立分支）</li>
+<li><b>5V</b> → MAX98357A（5V 供电，输出功率更高）</li>
+<li><b>5V</b> → 降压 3.3V / 3A → ESP32-S3 + 屏 3V3 + 全部传感器</li>
+<li><b>5V</b> → 分压 1/2 → GPIO1（欠压监测，沿用现有阈值）</li>
+</ul>
+<p class="k">关键：舵机和数字部分必须分叉，中间用磁珠隔离；舵机启动的电流尖峰不能传导到 3.3V。</p>
+</div>
+
+<h2>三、接口清单</h2>
+<table>
+<tr><th>接口</th><th>形式</th><th>数量</th><th>备注</th></tr>
+<tr><td>屏</td><td>0.5mm FPC（待定 14P 或 24P）</td><td>1</td><td>取决于转接板是否可以省掉</td></tr>
+<tr><td>USB-C</td><td>16P 母座，板上贴装</td><td>1</td><td>原生 USB，兼烧录与供电</td></tr>
+<tr><td>喇叭</td><td>2P 螺钉端子或 JST</td><td>1</td><td>3020 8Ω 2W</td></tr>
+<tr><td>舵机</td><td>3P JST / PH2.0</td><td>2</td><td>偏航 + 俯仰</td></tr>
+<tr><td>麦克风</td><td>贴片 MEMS</td><td>2</td><td>左右“耳朵”位置</td></tr>
+<tr><td>调试</td><td>4 个测试点</td><td>1 组</td><td>3V3 / 5V / TX / GND</td></tr>
+</table>
+
+<h2>四、关键器件方向（型号待立创商城核对）</h2>
+<table>
+<tr><th>功能</th><th>候选</th><th>封装</th><th>选它的理由</th></tr>
+<tr><td>主控</td><td>ESP32-S3-WROOM-1-N16R8</td><td>模组 18×25.5</td><td>已验证、带 16MB Flash + 8MB PSRAM</td></tr>
+<tr><td>降压</td><td>SY8088 / TPS563201</td><td>SOT-23-6</td><td>3A 够用，面积只有 MP1584 的 1/4</td></tr>
+<tr><td>功放</td><td>MAX98357A</td><td>QFN-16 3×3</td><td>I²S 直入，无需 DAC</td></tr>
+<tr><td>麦克风</td><td>ICS-43434</td><td>底部端口 MEMS</td><td>数字 I²S，抗干扰好</td></tr>
+<tr><td>温湿度</td><td>SHT30-DIS</td><td>DFN-8 2.5×2.5</td><td>已用惯，精度够</td></tr>
+<tr><td>六轴</td><td>QMI8658</td><td>LGA-14</td><td>已在用</td></tr>
+<tr><td>光照</td><td>BH1750FVI</td><td>贴片 6 脚</td><td>替代现在的 GY-302 模块</td></tr>
+<tr><td>摸头</td><td>TTP223-BA6</td><td>SOT-23-6</td><td>单键电容触摸，配铜箔</td></tr>
+<tr><td>ESD</td><td>USBLC6-2SC6</td><td>SOT-23-6</td><td>USB D+/D− 保护</td></tr>
+</table>
+<p class="k">以上只写“选型方向”，具体立创编号下单前逐个核对，不凭记忆写编号。</p>
+
+<h2>五、布局硬约束（画的时候必须守）</h2>
+<ul>
+<li><b>天线净空</b>：模组天线端 15mm 内不铺铜、不走线、不放元件，最好伸出板边或开槽</li>
+<li><b>QSPI</b>：CLK/CS/D0–D3 六根等长（±3mm 内），全程参考地平面，不跨分割</li>
+<li><b>USB</b>：D+/D− 90Ω 差分，等长，ESD 器件靠近座子</li>
+<li><b>音频</b>：功放输出串 LC 滤波，喇叭线远离麦克风走线</li>
+<li><b>电源</b>：3.3V 大电流路径短而宽（≥0.5mm），每个电源脚配 100nF</li>
+<li><b>触摸</b>：TTP223 的感应脚到铜箔之间不并行其他信号，铜箔背面挖空</li>
+</ul>
+
+<h2>六、生产参数（嘉立创）</h2>
+<table>
+<tr><th>项目</th><th>取值</th></tr>
+<tr><td>层数 / 板厚</td><td>4 层 / 1.2 mm</td></tr>
+<tr><td>表面处理</td><td>沉金 ENIG</td></tr>
+<tr><td>最小线宽/间距</td><td>6/6 mil</td></tr>
+<tr><td>过孔</td><td>0.3/0.6 mm</td></tr>
+<tr><td>贴片</td><td>单面贴装（降成本），另一面只放连接器</td></tr>
+<tr><td>工艺边</td><td>5mm，Mark 点 3 个</td></tr>
+<tr><td>打样数量</td><td>5 片（够两轮迭代）</td></tr>
+</table>
+
+<h2>七、分阶段</h2>
+<ol>
+<li><b>补资料</b>：转接板正反面照片 → 反推电源树（卡点）</li>
+<li><b>原理图</b>：你画 / 我逐段核对（电源、QSPI、I²S、I²C 四条）</li>
+<li><b>布局</b>：按上面的硬约束摆，重点看天线和 FPC</li>
+<li><b>打样</b>：5 片，先只贴电源 + 主控，验证能启动</li>
+<li><b>二版</b>：补全贴片，装机验证</li>
+</ol>
+
+<div class="card warn">
+<b>说实话的部分：</b>商业化标准意味着至少两轮打样。第一版几乎不可能一次全对，尤其是屏的 FPC 和电源。预算上要按两轮准备，不要指望一次成型。
+</div>
+
+</div>
+</body>
+</html>

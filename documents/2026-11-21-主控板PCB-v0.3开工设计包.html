@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>主控板 v0.3 · 开工设计包</title>
+<style>
+:root{--ink:#151b22;--sub:#5b6675;--line:#dfe5ec;--bg:#f6f8fa;--accent:#0b6b8f;}
+*{box-sizing:border-box;}
+body{margin:0;padding:16px;background:var(--bg);color:var(--ink);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;font-size:18px;line-height:1.75;}
+.wrap{max-width:820px;margin:0 auto;}
+h1{font-size:25px;margin:0 0 6px;}
+.meta{color:var(--sub);font-size:15px;margin-bottom:20px;}
+h2{font-size:20px;margin:32px 0 10px;padding-left:10px;border-left:4px solid var(--accent);}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;margin:14px 0;}
+.card p:first-child{margin-top:0;}
+.card p:last-child{margin-bottom:0;}
+.scroll{overflow-x:auto;margin:10px 0;}
+table{width:100%;border-collapse:collapse;font-size:15.5px;background:#fff;min-width:520px;}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top;}
+th{background:#eef3f7;font-weight:600;white-space:nowrap;}
+.ok{border-left:4px solid #0f9d58;background:#f2fbf5;}
+.warn{border-left:4px solid #d97706;background:#fffbeb;}
+.bad{border-left:4px solid #c0392b;background:#fdf2f2;}
+ul,ol{padding-left:22px;margin:10px 0;}
+li{margin:7px 0;}
+code{background:#eef2f6;padding:1px 6px;border-radius:5px;font-size:15.5px;}
+.fig{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px;margin:14px 0;}
+.fig svg{width:100%;height:auto;display:block;}
+.cap{color:var(--sub);font-size:14.5px;margin-top:6px;}
+.k{color:var(--sub);font-size:15px;}
+</style>
+</head>
+<body><div class="wrap">
+<h1>主控板 v0.3 · 开工设计包</h1>
+<div class="meta">2026-11-21 · 54×38 mm · 4 层板 · 嘉立创打样 + SMT 贴片</div>
+<div class="card ok">
+<p><b>现在就能开工，不用等任何资料。</b></p>
+<p>屏的连接方式我改了：<b>这一版仍然用 14P 排针 + 排线，接到你手上那块现成的转接板</b>，不在主板上做 FPC 直插。</p>
+<p>原因很实在：面板那条 24P FPC 的脚序我们没有资料，猜错的结果是屏不亮，而且会误判成“焊接坏了”。转接板是已经在你桌上跑通的成品，先沿用它，把其它 90% 的风险先清掉。</p>
+<p class="k">等拿到转接板正反面照片（或卖家给的资料），v2 再改成 FPC 直插、把转接板彻底省掉。</p>
+</div>
+<h2>一、这版和 v0.2 的差别</h2>
+<div class="scroll"><table><thead><tr><th>项目</th><th>v0.2</th><th>v0.3（本版）</th></tr></thead><tbody><tr><td>屏连接</td><td>0.5mm FPC 直插，省掉转接板</td><td><b>14P 排针 + 排线</b>，沿用转接板</td></tr><tr><td>板子尺寸 / 层数</td><td>54×38 / 4 层</td><td>不变</td></tr><tr><td>其余全部</td><td>电源树、USB、贴片麦、摸头、传感器</td><td>不变</td></tr></tbody></table></div>
+<h2>二、板子规格</h2>
+<div class="scroll"><table><thead><tr><th>项目</th><th>取值</th></tr></thead><tbody><tr><td>外形</td><td>54 × 38 mm。<b>宽度不可再加</b>——再宽 4mm 就顶到俯仰舵机</td></tr><tr><td>层数</td><td>4 层，1.2 mm，沉金（ENIG）</td></tr><tr><td>工艺</td><td>最小线宽/间距 6/6 mil，过孔 0.3/0.6 mm</td></tr><tr><td>贴装</td><td>单面贴装，另一面只放连接器</td></tr><tr><td>供电</td><td>单根 Type-C 5V 进，板上直接出 3.3V / 3A</td></tr></tbody></table></div>
+<h2>三、布局图</h2>
+<div class="fig">
+<svg viewBox="0 0 300 232" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="主控板布局图">
+<rect x="0" y="0" width="300" height="232" fill="#ffffff"/>
+<rect x="15" y="15" width="270" height="190" rx="3" fill="#f8fafc" stroke="#0f172a" stroke-width="1.2"/>
+<rect x="25" y="15" width="90" height="15" fill="url(#hatch)" stroke="#b91c1c" stroke-width="0.5" stroke-dasharray="2 1.5"/>
+<text x="70" y="23" font-size="5.5" text-anchor="middle" fill="#b91c1c">天线区禁铺铜</text>
+<rect x="25" y="15" width="90" height="127.5" rx="1.5" fill="#dbeafe" stroke="#334155" stroke-width="0.6"/><text x="70" y="81.35" font-size="8.5" font-weight="600" text-anchor="middle" fill="#0f172a">U1</text><rect x="135" y="15" width="90" height="30" rx="1.5" fill="#fde68a" stroke="#334155" stroke-width="0.6"/><text x="180" y="32.6" font-size="8.5" font-weight="600" text-anchor="middle" fill="#0f172a">PAD</text><rect x="135" y="50" width="20" height="20" rx="1.5" fill="#dcfce7" stroke="#334155" stroke-width="0.6"/><text x="145" y="62.6" font-size="6.5" font-weight="600" text-anchor="middle" fill="#0f172a">U7</text><rect x="165" y="50" width="20" height="20" rx="1.5" fill="#fef9c3" stroke="#334155" stroke-width="0.6"/><text x="175" y="62.6" font-size="6.5" font-weight="600" text-anchor="middle" fill="#0f172a">U6</text><rect x="195" y="50" width="20" height="20" rx="1.5" fill="#dcfce7" stroke="#334155" stroke-width="0.6"/><text x="205" y="62.6" font-size="6.5" font-weight="600" text-anchor="middle" fill="#0f172a">U5</text><rect x="120" y="80" width="30" height="12.5" rx="1.5" fill="#e5e7eb" stroke="#334155" stroke-width="0.6"/><text x="135" y="88.85" font-size="6.5" font-weight="600" text-anchor="middle" fill="#0f172a">J6</text><rect x="125" y="115" width="35" height="35" rx="1.5" fill="#ffe4e6" stroke="#334155" stroke-width="0.6"/><text x="142.5" y="135.1" font-size="8.5" font-weight="600" text-anchor="middle" fill="#0f172a">U3</text><rect x="165" y="120" width="20" height="25" rx="1.5" fill="#f3f4f6" stroke="#334155" stroke-width="0.6"/><text x="175" y="135.1" font-size="6.5" font-weight="600" text-anchor="middle" fill="#0f172a">L2</text><rect x="245" y="35" width="35" height="25" rx="1.5" fill="#e0f2fe" stroke="#334155" stroke-width="0.6"/><text x="262.5" y="50.1" font-size="6.5" font-weight="600" text-anchor="middle" fill="#0f172a">J5</text><rect x="245" y="75" width="35" height="25" rx="1.5" fill="#e0f2fe" stroke="#334155" stroke-width="0.6"/><text x="262.5" y="90.1" font-size="6.5" font-weight="600" text-anchor="middle" fill="#0f172a">J4</text><rect x="245" y="115" width="35" height="30" rx="1.5" fill="#ffedd5" stroke="#334155" stroke-width="0.6"/><text x="262.5" y="132.6" font-size="8.5" font-weight="600" text-anchor="middle" fill="#0f172a">J3</text><rect x="245" y="155" width="25" height="25" rx="1.5" fill="#ede9fe" stroke="#334155" stroke-width="0.6"/><text x="257.5" y="170.1" font-size="6.5" font-weight="600" text-anchor="middle" fill="#0f172a">M2</text><rect x="30" y="155" width="25" height="25" rx="1.5" fill="#ede9fe" stroke="#334155" stroke-width="0.6"/><text x="42.5" y="170.1" font-size="6.5" font-weight="600" text-anchor="middle" fill="#0f172a">M1</text><rect x="75" y="155" width="25" height="25" rx="1.5" fill="#dcfce7" stroke="#334155" stroke-width="0.6"/><text x="87.5" y="170.1" font-size="6.5" font-weight="600" text-anchor="middle" fill="#0f172a">U4</text><rect x="135" y="150" width="20" height="15" rx="1.5" fill="#f3f4f6" stroke="#334155" stroke-width="0.6"/><text x="145" y="160.1" font-size="6.5" font-weight="600" text-anchor="middle" fill="#0f172a">L1</text><rect x="165" y="145" width="40" height="25" rx="1.5" fill="#fecaca" stroke="#334155" stroke-width="0.6"/><text x="185" y="160.1" font-size="6.5" font-weight="600" text-anchor="middle" fill="#0f172a">U2</text><rect x="215" y="165" width="17.5" height="15" rx="1.5" fill="#fecdd3" stroke="#334155" stroke-width="0.6"/><text x="223.75" y="175.1" font-size="6.5" font-weight="600" text-anchor="middle" fill="#0f172a">U8</text><rect x="225" y="182.5" width="40" height="22.5" rx="1.5" fill="#e0f2fe" stroke="#334155" stroke-width="0.6"/><text x="245" y="196.35" font-size="6.5" font-weight="600" text-anchor="middle" fill="#0f172a">J1</text><rect x="35" y="182.5" width="178" height="13.000000000000007" rx="1.5" fill="#cffafe" stroke="#334155" stroke-width="0.6"/><text x="124" y="191.6" font-size="6.5" font-weight="600" text-anchor="middle" fill="#0f172a">J2</text>
+<text x="150" y="214" font-size="6.5" text-anchor="middle" fill="#475569">54 mm</text>
+<text x="9" y="110" font-size="6.5" text-anchor="middle" fill="#475569" transform="rotate(-90 9 110)">38 mm</text>
+<defs><pattern id="hatch" width="4" height="4" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+<rect width="4" height="4" fill="#fee2e2"/><line x1="0" y1="0" x2="0" y2="4" stroke="#fca5a5" stroke-width="1.4"/></pattern></defs>
+</svg>
+<div class="cap">比例 1:1（图上 1 mm = 5 px）。这张图定的是“谁在哪一块”，具体坐标在 EDA 里微调没问题。</div>
+</div>
+<div class="scroll"><table><thead><tr><th>位号</th><th>器件</th><th>为什么放这儿</th></tr></thead><tbody><tr><td>U1</td><td>ESP32-S3 模组</td><td>左上角，<b>天线朝板上边缘外侧</b>。天线正下方四层都不铺铜、不走线</td></tr><tr><td>PAD</td><td>摸头铜箔</td><td>板顶部一条 40mm 长的感应面，背面挖空，2mm 内不走别的信号</td></tr><tr><td>U7</td><td>TTP223</td><td>紧贴铜箔，感应脚到铜箔一根短线，中间不要夹别的走线</td></tr><tr><td>U6</td><td>BH1750</td><td>对准头壳的通光孔；孔周 2mm 不铺铜、不盖黑油</td></tr><tr><td>U5</td><td>QMI8658</td><td>靠近板子固定点（别贴板边），它要感受整个头的转动</td></tr><tr><td>J6</td><td>调试焊盘</td><td>3V3 / 5V / TX / GND，只留焊盘不装排针，省高度</td></tr><tr><td>U3</td><td>MAX98357A</td><td>靠喇叭接口，<b>离麦克风最远</b>，避免喇叭串进麦</td></tr><tr><td>L2</td><td>功放 LC 滤波</td><td>紧跟 U3 输出</td></tr><tr><td>J5 / J4</td><td>舵机 俯仰 / 偏航</td><td>右边缘，各自独立 5V 分支 + 470µF 储能</td></tr><tr><td>J3</td><td>喇叭</td><td>右边缘</td></tr><tr><td>M2 / M1</td><td>两颗数字麦</td><td><b>板子左右两端，间距约 40mm</b>——声源定位就靠这个间距，别摆到一起</td></tr><tr><td>U4</td><td>SHT30</td><td>远离降压和功放。发热元件贴太近，温度会偏高 3–5℃</td></tr><tr><td>L1 / U2</td><td>降压</td><td>靠 USB 入口，3V3 出线短而宽（≥0.5mm）</td></tr><tr><td>U8</td><td>USB ESD</td><td>紧贴 USB 座</td></tr><tr><td>J1</td><td>USB-C</td><td>右下边缘，需要头壳开对应缺口</td></tr><tr><td>J2</td><td>屏排针 14P</td><td>下边缘，单排 2.54</td></tr></tbody></table></div>
+<h2>四、GPIO 网表</h2>
+<p class="k">按 GPIO 名字连就行，不用管模组上的物理脚号——EDA 里符号的脚名就是 IOxx。</p>
+<div class="scroll"><table><thead><tr><th>GPIO</th><th>网络名</th><th>接到</th><th>备注</th></tr></thead><tbody><tr><td>0</td><td>BOOT</td><td>SW1 → GND</td><td>下载模式按键，保留</td></tr><tr><td>1</td><td>VBAT_SENSE</td><td>5V 经 100k/100k 分压</td><td>ADC1_CH0，并联 100nF</td></tr><tr><td>2</td><td>AMP_SD</td><td>MAX98357A 的 SD</td><td>拉低=关功放</td></tr><tr><td>4</td><td>MIC_WS</td><td>两颗麦的 WS</td><td>两颗麦共用</td></tr><tr><td>5</td><td>MIC_SCK</td><td>两颗麦的 SCK</td><td>两颗麦共用</td></tr><tr><td>6</td><td>MIC1_SD</td><td>左麦 DATA</td><td>已验证</td></tr><tr><td>7</td><td>AMP_BCLK</td><td>MAX98357A BCLK</td><td></td></tr><tr><td>8</td><td>QSPI_D3</td><td>J2 第 8 脚（S103）</td><td></td></tr><tr><td>9</td><td>QSPI_D2</td><td>J2 第 9 脚（S102）</td><td></td></tr><tr><td>10</td><td>QSPI_D1</td><td>J2 第 10 脚（S101）</td><td></td></tr><tr><td>11</td><td>QSPI_D0</td><td>J2 第 11 脚（S100）</td><td></td></tr><tr><td>12</td><td>QSPI_CLK</td><td>J2 第 12 脚</td><td>六根要等长</td></tr><tr><td>13</td><td>PAT_OUT</td><td>TTP223 的 OUT</td><td>摸头输入</td></tr><tr><td>14</td><td>MIC2_SD</td><td>右麦 DATA</td><td>开发板上没引，上板后才有</td></tr><tr><td>15</td><td>AMP_LRCK</td><td>MAX98357A LRCK</td><td></td></tr><tr><td>16</td><td>AMP_DIN</td><td>MAX98357A DIN</td><td></td></tr><tr><td>17</td><td>SERVO_YAW</td><td>偏航舵机信号</td><td>独立 5V 分支供电</td></tr><tr><td>18</td><td>SERVO_PITCH</td><td>俯仰舵机信号</td><td>独立 5V 分支供电</td></tr><tr><td>19</td><td>USB_D-</td><td>J1 与 U8</td><td>90Ω 差分</td></tr><tr><td>20</td><td>USB_D+</td><td>J1 与 U8</td><td>90Ω 差分</td></tr><tr><td>21</td><td>TOUCH_INT</td><td>J2 第 2 脚</td><td>触摸中断</td></tr><tr><td>38</td><td>I2C_SDA</td><td>J2 3 脚 + SHT30 + QMI8658 + BH1750</td><td>4.7k 上拉到 3V3</td></tr><tr><td>39</td><td>I2C_SCL</td><td>J2 4 脚 + 同上四个器件</td><td>4.7k 上拉到 3V3</td></tr><tr><td>40</td><td>LCD_CS</td><td>J2 第 7 脚</td><td></td></tr><tr><td>41</td><td>LCD_RST</td><td>J2 第 6 脚</td><td>别和触摸 RST 接反</td></tr><tr><td>43</td><td>UART_TXD</td><td>J6 调试焊盘</td><td></td></tr><tr><td>44</td><td>UART_RXD</td><td>J6 调试焊盘</td><td></td></tr><tr><td>47</td><td>TOUCH_RST</td><td>J2 第 1 脚</td><td>别和屏 RST 接反</td></tr></tbody></table></div>
+<div class="card warn"><p><b>四个绝对不能用的脚</b>：GPIO 26–32 是内嵌 Flash、GPIO 33–37 是八线 PSRAM，模组根本不引出来；GPIO 45 / 46 是启动配置脚，别接东西。</p></div>
+<h2>五、J2 屏排针脚序</h2>
+<p class="k">以转接板实物丝印为准（从上到下）。<b>两个 RST 是最容易接错的地方</b>：上面那个是触摸 IC 的，下面那个是屏的；接反了表现是“屏不亮”或“触摸没反应”，很像芯片坏了。</p>
+<div class="scroll"><table><thead><tr><th>脚位</th><th>丝印</th><th>接到</th></tr></thead><tbody><tr><td>1</td><td>TOUCH_RST</td><td>GPIO 47</td></tr><tr><td>2</td><td>TOUCH_INT</td><td>GPIO 21</td></tr><tr><td>3</td><td>SDA</td><td>GPIO 38</td></tr><tr><td>4</td><td>SCL</td><td>GPIO 39</td></tr><tr><td>5</td><td>TE</td><td>不接</td></tr><tr><td>6</td><td>LCD_RST</td><td>GPIO 41</td></tr><tr><td>7</td><td>LCD_CS</td><td>GPIO 40</td></tr><tr><td>8</td><td>S103（D3）</td><td>GPIO 11</td></tr><tr><td>9</td><td>S102（D2）</td><td>GPIO 10</td></tr><tr><td>10</td><td>S101（D1）</td><td>GPIO 9</td></tr><tr><td>11</td><td>S100（D0）</td><td>GPIO 8</td></tr><tr><td>12</td><td>CLK</td><td>GPIO 12</td></tr><tr><td>13</td><td>3V3</td><td>3.3V</td></tr><tr><td>14</td><td>GND</td><td>GND</td></tr></tbody></table></div>
+<h2>六、BOM</h2>
+<div class="scroll"><table><thead><tr><th>位号</th><th>功能</th><th>型号</th><th>封装</th><th>立创编号</th></tr></thead><tbody><tr><td>U1</td><td>主控模组</td><td>ESP32-S3-WROOM-1-N16R8</td><td>模组 18×25.5</td><td>C2913202</td></tr><tr><td>U2</td><td>5V→3.3V 降压</td><td>SY8113BADC</td><td>TSOT-23-6</td><td>C78989</td></tr><tr><td>L1</td><td>降压电感</td><td>4.7µH / 3A</td><td>CD32</td><td>待核</td></tr><tr><td>U3</td><td>I²S 功放</td><td>MAX98357AETE+T</td><td>TQFN-16 3×3</td><td>C910544</td></tr><tr><td>MK1,2</td><td>数字麦克风 ×2</td><td>ICS-43434</td><td>LGA-6 3.5×2.7</td><td>C5656610</td></tr><tr><td>U4</td><td>温湿度</td><td>SHT30-DIS-B10KS</td><td>DFN-8 2.5×2.5</td><td>C2687423</td></tr><tr><td>U5</td><td>六轴 IMU</td><td>QMI8658A</td><td>LGA-14</td><td>C3021082</td></tr><tr><td>U6</td><td>环境光</td><td>BH1750FVI-TR</td><td>WSOF6I 2.6×2.6</td><td>C78960</td></tr><tr><td>U7</td><td>摸头触摸</td><td>TTP223-BA6-TD</td><td>SOT-23-6</td><td>C42422127</td></tr><tr><td>U8</td><td>USB ESD</td><td>USBLC6-2SC6</td><td>SOT-23-6</td><td>C7519</td></tr><tr><td>J1</td><td>USB-C 母座 16P</td><td>贴板式</td><td>SMD</td><td>待核</td></tr><tr><td>J2</td><td>屏接口</td><td>2.54 单排 14P 排针</td><td>THT</td><td>通用</td></tr><tr><td>J3</td><td>喇叭</td><td>2P 螺钉端子 / PH2.0</td><td></td><td>待核</td></tr><tr><td>J4,5</td><td>舵机 ×2</td><td>3P PH2.0</td><td></td><td>待核</td></tr><tr><td>J6</td><td>调试焊盘 4P</td><td>不装排针</td><td></td><td>通用</td></tr><tr><td>SW1,2</td><td>轻触 ×2</td><td>3×4 贴片</td><td></td><td>通用</td></tr><tr><td>R1,2</td><td>I²C 上拉</td><td>4.7k</td><td>0402</td><td>通用</td></tr><tr><td>R3,4</td><td>5V 分压</td><td>100k</td><td>0402</td><td>通用</td></tr><tr><td>R5</td><td>EN 上拉</td><td>10k</td><td>0402</td><td>通用</td></tr><tr><td>C</td><td>去耦 / 储能</td><td>100nF×8、10µF×4、470µF×2</td><td>0603 / 电解</td><td>通用</td></tr></tbody></table></div>
+<div class="card warn">
+<p><b>关于编号</b>：标了 C 编号的，是之前已经在立创商城核实过的现货可贴器件，可以直接搜编号下单。标“待核”的必须在下单页搜一次确认有货和封装——我不凭记忆写编号，写错一个就是白等一周。</p>
+<p class="k">TTP223 原厂那颗（C2757936）已停产，改用国产 TTP223-BA6-TD（C42422127），内置稳压，3.3V 直接可用。</p>
+</div>
+<h2>七、嘉立创 EDA 开工步骤</h2>
+<div class="card"><ol>
+<li>开 <code>pro.lceda.cn</code>（专业版网页版，不用装软件），用你买东西那个立创账号登录</li>
+<li>新建 → <b>PCB 工程</b> → 命名 <code>car-bot-main-v1</code></li>
+<li>左侧“元件库”搜索框<b>直接输立创编号</b>（比如 <code>C2913202</code>），符号和封装是配好对的，双击就放到原理图里</li>
+<li>照第四节、第五节两张表连线。一时连不出来的先跳过，最后一起补</li>
+<li>原理图完成 → 转 PCB</li>
+<li>先画板框：矩形 54 × 38 mm</li>
+<li>照第三节的图，把元件拖到对应区域</li>
+<li>布线顺序（按这个顺序最省事）：<b>电源 → QSPI 六根等长 → I²S → I²C → 其余</b></li>
+<li>右上角“设计规则检查”（DRC），把报错清干净再下单</li>
+<li>下单页会自动带出 BOM 和坐标文件，勾 SMT 贴片即可</li>
+</ol></div>
+<div class="card ok">
+<p><b>建议先下一单小板练流程</b>：12×12 mm 麦克风板（2 颗 ICS-43434 + 2.54 排针）。用最便宜的订单把“上传 BOM → 确认封装 → 贴片 → 收货”整套走一遍，再下 54×38 的主板。</p>
+<p class="k">这一步能省掉大量第一次下单的坑：封装对不上、库里没货、坐标文件报错。</p>
+</div>
+<h2>八、打样参数</h2>
+<div class="scroll"><table><thead><tr><th>项目</th><th>取值</th></tr></thead><tbody><tr><td>层数 / 板厚</td><td>4 层 / 1.2 mm</td></tr><tr><td>表面处理</td><td>沉金 ENIG</td></tr><tr><td>最小线宽 / 间距</td><td>6 / 6 mil</td></tr><tr><td>过孔</td><td>0.3 / 0.6 mm</td></tr><tr><td>贴片</td><td>单面贴装（另一面只放连接器，降成本）</td></tr><tr><td>工艺边</td><td>5 mm，Mark 点 3 个</td></tr><tr><td>数量</td><td>5 片（够两轮迭代）</td></tr></tbody></table></div>
+<h2>九、我做不到的部分</h2>
+<div class="card bad">
+<p>这台电脑没装 KiCad，也没有能直接操作嘉立创 EDA 画布的自动化。<b>板子必须你在网页里画</b>，我不能替你点。</p>
+<p>我能做的是：你把原理图截图或者导出 PDF 发我，<b>我逐段核对四条最容易错的线</b>——电源树、QSPI、I²S、I²C。这四条对了，板子基本就能亮。</p>
+<p class="k">另外按两轮打样的预算准备，第一版几乎不可能一次全对。</p>
+</div>
+<h2>还需要你一件事（不影响现在开工）</h2>
+<div class="card warn">
+<p>把<b>屏转接板正反面拍清楚</b>，尤其是板上的芯片丝印。这是我反推 24P FPC 定义、v2 去掉转接板的唯一前提。</p>
+<p class="k">拍不到也没关系，v1 用排针一样能出货验证。</p>
+</div>
+</div></body></html>
