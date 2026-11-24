@@ -45,7 +45,6 @@ kicad/*
 !kicad/*.kicad_pcb
 !kicad/*.kicad_pro
 !kicad/*.kicad_sch
-!kicad/*.kicad_prl
 !kicad/README.md
 !kicad/gerbers/
 !kicad/external-mic-candidate/
