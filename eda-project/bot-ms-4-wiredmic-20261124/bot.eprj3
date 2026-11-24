@@ -1,0 +1,96 @@
+{
+  "name": "bot",
+  "owner_uuid": "049cb8a2e8bd4ff18d23e5e2ea26bd76",
+  "creator_uuid": "049cb8a2e8bd4ff18d23e5e2ea26bd76",
+  "created_at": "2026-11-23 14:19:21",
+  "updated_at": "2026-11-23 14:19:21",
+  "modifier_uuid": "049cb8a2e8bd4ff18d23e5e2ea26bd76",
+  "content": "",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "3bbd764139c74b5b",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "da96f956d58bbbc9": {
+        "uuid": "da96f956d58bbbc9",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "8971fc8fa4ac369a": {
+        "uuid": "8971fc8fa4ac369a",
+        "name": "Schematic1",
+        "board": "da96f956d58bbbc9",
+        "source": "",
+        "version": "1795480333016",
+        "updateTime": 1795480333016
+      }
+    },
+    "sheets": {
+      "3a37dd75f3891554": {
+        "uuid": "3a37dd75f3891554",
+        "title": "主控板总原理图",
+        "schematic_uuid": "8971fc8fa4ac369a",
+        "zIndex": 7,
+        "source": "",
+        "version": "1795480333016",
+        "updateTime": 1795480333016
+      }
+    },
+    "pcbs": {
+      "48339909dc065e1a": {
+        "uuid": "48339909dc065e1a",
+        "title": "PCB1",
+        "board": "da96f956d58bbbc9",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1795414763728",
+        "updateTime": 1795414763728
+      }
+    },
+    "panels": {
+      "972e1097e024f5d5": {
+        "uuid": "972e1097e024f5d5",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "049cb8a2e8bd4ff18d23e5e2ea26bd76"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "3bbd764139c74b5b",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  }
+}

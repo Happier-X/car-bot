@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 610" role="img" aria-labelledby="title desc">
+  <title id="title">外置双麦候选尺寸图</title>
+  <desc id="desc">从外壳正面看左右麦板对称安装。两块板都是16乘15.6毫米，使用相同朝向，拾音孔位于板背面。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#164a65"/>
+    </marker>
+    <g id="board">
+      <rect x="-72" y="-44" width="144" height="140.4" rx="1" fill="#e5f0f1" stroke="#24505d" stroke-width="2"/>
+      <circle cx="-48.15" cy="-17" r="9.9" fill="white" stroke="#24505d"/>
+      <circle cx="48.15" cy="-17" r="9.9" fill="white" stroke="#24505d"/>
+      <circle r="16" fill="none" stroke="#137887" stroke-dasharray="4 3"/>
+      <circle cy="0.01" r="2.25" fill="#24505d"/>
+      <path d="M-7 0H7M0 -7V7" stroke="#24505d" stroke-width="1"/>
+      <rect x="-45" y="45" width="90" height="38" rx="3" fill="none" stroke="#607e8a" stroke-dasharray="4 3"/>
+      <path d="M0 83V107" stroke="#24505d" stroke-width="2" marker-end="url(#arrow)"/>
+    </g>
+  </defs>
+  <rect width="760" height="610" fill="#fff"/>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#173543">
+    <text x="32" y="41" font-size="25" font-weight="700">外置双麦候选尺寸图</text>
+    <text x="32" y="66" font-size="15">单位 mm · 壳体正面视图（从车外看）· 结构尺寸待核</text>
+    <path d="M380 85V319" stroke="#67818d" stroke-dasharray="6 5"/>
+    <path d="M91 193H669" stroke="#67818d" stroke-dasharray="6 5"/>
+    <use href="#board" x="200" y="193"/>
+    <use href="#board" x="560" y="193"/>
+    <path d="M200 107V149M380 107V149M560 107V149" stroke="#164a65"/>
+    <path d="M205 117H375M385 117H555" stroke="#164a65" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+    <g text-anchor="middle">
+      <text x="290" y="105" font-size="15">20（候选）</text>
+      <text x="470" y="105" font-size="15">20（候选）</text>
+      <text x="200" y="324" font-size="15" font-weight="700">左 · J6 / MIC1_SD</text>
+      <text x="560" y="324" font-size="15" font-weight="700">右 · J7 / MIC2_SD</text>
+      <text x="380" y="173" font-size="13">壳体中线</text>
+      <text x="380" y="215" font-size="13">两孔同高，实际高度待核</text>
+      <text x="380" y="249" font-size="13">虚线接座在麦板内侧</text>
+      <text x="380" y="268" font-size="13">两边均向下出线</text>
+    </g>
+    <path d="M32 351H728" stroke="#b7c4ca"/>
+    <text x="32" y="380" font-size="17" font-weight="700">单板正投影尺寸</text>
+    <text x="32" y="410" font-size="15">板框 16.00 × 15.60 × 1.00</text>
+    <text x="32" y="436" font-size="15">以板框左上为 (0, 0)，向右 / 向下为正</text>
+    <text x="32" y="462" font-size="15">拾音孔 Ø0.50 NPTH · (8.00, 4.89)</text>
+    <text x="32" y="488" font-size="15">固定孔 2 × Ø2.20 NPTH · Y = 3.00</text>
+    <text x="32" y="514" font-size="15">固定孔 X = 2.65、13.35 · 中距 10.70</text>
+    <text x="32" y="540" font-size="15">两板同向 · 接座与元件朝壳内</text>
+    <text x="405" y="380" font-size="17" font-weight="700">声道剖面（示意）</text>
+    <text x="405" y="411" font-size="14">环境侧</text>
+    <text x="660" y="411" font-size="14">壳内</text>
+    <path d="M415 461H675" stroke="#137887" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+    <path d="M485 419V451M485 471V503" stroke="#4b6570" stroke-width="16"/>
+    <path d="M502 439H528M502 483H528" stroke="#137887" stroke-width="12"/>
+    <path d="M542 418V456M542 466V504" stroke="#24505d" stroke-width="10"/>
+    <path d="M552 440H585V482H552" fill="#e5f0f1" stroke="#24505d" stroke-width="2"/>
+    <text x="484" y="522" text-anchor="middle" font-size="13">壳壁</text>
+    <text x="515" y="542" text-anchor="middle" font-size="13">密封圈</text>
+    <text x="547" y="522" text-anchor="middle" font-size="13">PCB</text>
+    <text x="590" y="506" font-size="13">MEMS</text>
+    <text x="32" y="578" font-size="14">待核：壳孔直径及高度、开孔中心距、柱长与紧固件、密封压缩量、接头与弯线净空。</text>
+  </g>
+</svg>

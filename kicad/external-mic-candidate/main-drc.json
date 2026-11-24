@@ -1,0 +1,905 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-23T13:42:29",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "car-bot-main-external-mic.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "间距违规 ( 间距 0.1500 mm; 实际 0.1002 mm)",
+            "items": [
+                {
+                    "description": "F.Cu 上 J1 的焊盘 A4B9 [+5V]",
+                    "pos": {
+                        "x": 45.1,
+                        "y": 31.53
+                    },
+                    "uuid": "34c65f12-36f5-4efb-a82a-4bcd89d4b19d"
+                },
+                {
+                    "description": "F.Cu 上 J1 的焊盘 A1B12 [GND]",
+                    "pos": {
+                        "x": 44.3,
+                        "y": 31.53
+                    },
+                    "uuid": "7a8086a2-de5d-4f2f-a200-2bd3f66edc12"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "间距违规 ( 间距 0.1500 mm; 实际 0.1000 mm)",
+            "items": [
+                {
+                    "description": "F.Cu 上 J1 的焊盘 B1A12 [GND]",
+                    "pos": {
+                        "x": 50.7,
+                        "y": 31.53
+                    },
+                    "uuid": "3ccbacb4-a1b0-47cb-99be-4d892a8c2f49"
+                },
+                {
+                    "description": "F.Cu 上 J1 的焊盘 B4A9 [+5V]",
+                    "pos": {
+                        "x": 49.9,
+                        "y": 31.53
+                    },
+                    "uuid": "52a71620-a82c-4502-a2dc-ce7556b3576a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "封装 'C0402' 与库 'MainFootprints' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C1",
+                    "pos": {
+                        "x": 35.0,
+                        "y": 11.5
+                    },
+                    "uuid": "23c65f31-2f9b-4ae4-9697-b75e6b15a49c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C0402' 与库 'MainFootprints' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C4",
+                    "pos": {
+                        "x": 35.0,
+                        "y": 18.5
+                    },
+                    "uuid": "25bd7349-8f52-4f3b-8754-a049b737f409"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R0402' 与库 'MainFootprints' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R1",
+                    "pos": {
+                        "x": 30.5,
+                        "y": 17.0
+                    },
+                    "uuid": "2f9cdfe6-55a3-4283-9cc1-b15199487942"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C0402' 与库 'MainFootprints' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C6",
+                    "pos": {
+                        "x": 28.5,
+                        "y": 16.5
+                    },
+                    "uuid": "31b99eb5-bc49-4417-a592-5c2c9796c9bf"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'IND-SMD_L4.0-W4.0_LQH44PN2R2MP0L' 与库 'MainFootprints' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 L1",
+                    "pos": {
+                        "x": 28.0,
+                        "y": 11.0
+                    },
+                    "uuid": "3f88f6ce-1b69-4b49-8b15-426fdbc33858"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C0402' 与库 'MainFootprints' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C7",
+                    "pos": {
+                        "x": 37.5,
+                        "y": 13.5
+                    },
+                    "uuid": "53707fdf-246b-4c06-8293-1bebed78bb0b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C0402' 与库 'MainFootprints' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C2",
+                    "pos": {
+                        "x": 37.5,
+                        "y": 16.5
+                    },
+                    "uuid": "664b17c3-697d-4eda-8f0d-71d4c58ca3a5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'USB-C_SMD-TYPE-C-31-M-12_1' 与库 'MainFootprints' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 J1",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 34.0
+                    },
+                    "uuid": "6992de1c-8682-47b1-a4ac-1e5895be3eba"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R0402' 与库 'MainFootprints' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R6",
+                    "pos": {
+                        "x": 35.5,
+                        "y": 13.0
+                    },
+                    "uuid": "764cc449-0107-4c76-876f-469d01fc392d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R0402' 与库 'MainFootprints' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R2",
+                    "pos": {
+                        "x": 35.5,
+                        "y": 17.0
+                    },
+                    "uuid": "809e9bcf-8e6f-4038-8481-adf88304e176"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C0402' 与库 'MainFootprints' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C3",
+                    "pos": {
+                        "x": 34.5,
+                        "y": 20.0
+                    },
+                    "uuid": "82a031fc-a572-4361-b774-01cc923b0e55"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C0402' 与库 'MainFootprints' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C8",
+                    "pos": {
+                        "x": 37.0,
+                        "y": 11.5
+                    },
+                    "uuid": "a03390e6-4e75-4616-aa0c-8a6f743cac89"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R0402' 与库 'MainFootprints' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R3",
+                    "pos": {
+                        "x": 33.0,
+                        "y": 11.5
+                    },
+                    "uuid": "a773c90c-8147-4c75-8d4d-4bfd49cfa20c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C0402' 与库 'MainFootprints' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C5",
+                    "pos": {
+                        "x": 37.0,
+                        "y": 18.5
+                    },
+                    "uuid": "c7576800-76e3-43e4-9c05-131b4264e6ba"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R0402' 与库 'MainFootprints' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R5",
+                    "pos": {
+                        "x": 33.0,
+                        "y": 18.5
+                    },
+                    "uuid": "d2103fb8-3701-4881-bd9a-5f2eb732fbae"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R0402' 与库 'MainFootprints' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R4",
+                    "pos": {
+                        "x": 36.5,
+                        "y": 15.0
+                    },
+                    "uuid": "d86e4dec-c00f-4b7a-9efb-16713986152b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C0402' 与库 'MainFootprints' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C0",
+                    "pos": {
+                        "x": 28.5,
+                        "y": 18.0
+                    },
+                    "uuid": "de1aa672-7357-4613-8792-07ac4d61a584"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R0402' 与库 'MainFootprints' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R7",
+                    "pos": {
+                        "x": 30.5,
+                        "y": 18.5
+                    },
+                    "uuid": "e17161fb-e8fe-4bdc-a303-6e349d904c2b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "R2 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 34.56,
+                        "y": 16.5
+                    },
+                    "uuid": "2fa63eb9-c45d-43c2-80d3-1dfa7f9c3bfd"
+                },
+                {
+                    "description": "C9 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 34.39,
+                        "y": 16.6
+                    },
+                    "uuid": "7738f6f9-1225-4209-bcc5-46b7af0b2506"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "R2 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 34.56,
+                        "y": 17.5
+                    },
+                    "uuid": "2308ff56-b830-4b3e-838b-a2496821f072"
+                },
+                {
+                    "description": "C9 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 34.39,
+                        "y": 16.6
+                    },
+                    "uuid": "7738f6f9-1225-4209-bcc5-46b7af0b2506"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "R2 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 35.27,
+                        "y": 17.5
+                    },
+                    "uuid": "1159f696-a8ee-4079-afad-0cdb30450d67"
+                },
+                {
+                    "description": "C9 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 34.39,
+                        "y": 16.6
+                    },
+                    "uuid": "7738f6f9-1225-4209-bcc5-46b7af0b2506"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "C9 的 弧线, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 34.08,
+                        "y": 16.6
+                    },
+                    "uuid": "2e3b8cba-55fe-4792-adb1-e737ad54f693"
+                },
+                {
+                    "description": "R2 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 34.56,
+                        "y": 16.5
+                    },
+                    "uuid": "2fa63eb9-c45d-43c2-80d3-1dfa7f9c3bfd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "R2 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 34.56,
+                        "y": 17.5
+                    },
+                    "uuid": "2308ff56-b830-4b3e-838b-a2496821f072"
+                },
+                {
+                    "description": "C9 的 弧线, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 34.08,
+                        "y": 16.6
+                    },
+                    "uuid": "2e3b8cba-55fe-4792-adb1-e737ad54f693"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "R2 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 34.56,
+                        "y": 17.5
+                    },
+                    "uuid": "2308ff56-b830-4b3e-838b-a2496821f072"
+                },
+                {
+                    "description": "C9 的 弧线, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 34.08,
+                        "y": 17.4
+                    },
+                    "uuid": "7d7ad210-2ba1-43ac-a933-954ff2c8df42"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "R2 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 35.27,
+                        "y": 17.5
+                    },
+                    "uuid": "1159f696-a8ee-4079-afad-0cdb30450d67"
+                },
+                {
+                    "description": "C9 的 弧线, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 34.08,
+                        "y": 17.4
+                    },
+                    "uuid": "7d7ad210-2ba1-43ac-a933-954ff2c8df42"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "C10 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 34.39,
+                        "y": 12.6
+                    },
+                    "uuid": "291dca67-7325-4537-9235-0285dd1a226f"
+                },
+                {
+                    "description": "R6 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 35.27,
+                        "y": 13.5
+                    },
+                    "uuid": "af08e011-9a2b-4e29-a6ee-06d0c2317fc8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "R6 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 35.27,
+                        "y": 13.5
+                    },
+                    "uuid": "af08e011-9a2b-4e29-a6ee-06d0c2317fc8"
+                },
+                {
+                    "description": "C10 的 弧线, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 34.08,
+                        "y": 13.4
+                    },
+                    "uuid": "c8336d6a-4c58-40b7-b52d-98fadccad81a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "R1 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 30.73,
+                        "y": 17.5
+                    },
+                    "uuid": "48e5f2bd-ad39-4836-9f85-ba0d4fe59793"
+                },
+                {
+                    "description": "C9 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 31.61,
+                        "y": 17.4
+                    },
+                    "uuid": "acd249c3-c06d-4f81-b3ed-eebab6c07eed"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "C9 的 弧线, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 31.92,
+                        "y": 17.4
+                    },
+                    "uuid": "422214ba-b4a2-4b7d-a432-c8f391085cc5"
+                },
+                {
+                    "description": "R1 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 30.73,
+                        "y": 17.5
+                    },
+                    "uuid": "48e5f2bd-ad39-4836-9f85-ba0d4fe59793"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "C9 的 弧线, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 31.92,
+                        "y": 16.6
+                    },
+                    "uuid": "258bf3d9-d26e-4cb6-9345-49f5b007f679"
+                },
+                {
+                    "description": "R1 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 31.44,
+                        "y": 16.5
+                    },
+                    "uuid": "4205c9e4-3fd5-48a5-be02-01bd00cd7898"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "R1 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 31.44,
+                        "y": 16.5
+                    },
+                    "uuid": "4205c9e4-3fd5-48a5-be02-01bd00cd7898"
+                },
+                {
+                    "description": "C9 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 31.61,
+                        "y": 17.4
+                    },
+                    "uuid": "acd249c3-c06d-4f81-b3ed-eebab6c07eed"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "C9 的 弧线, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 31.92,
+                        "y": 16.6
+                    },
+                    "uuid": "258bf3d9-d26e-4cb6-9345-49f5b007f679"
+                },
+                {
+                    "description": "R1 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 31.44,
+                        "y": 17.5
+                    },
+                    "uuid": "a9a7ee23-9a96-4885-a813-a30c70cdc05e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "R1 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 31.44,
+                        "y": 17.5
+                    },
+                    "uuid": "a9a7ee23-9a96-4885-a813-a30c70cdc05e"
+                },
+                {
+                    "description": "C9 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 31.61,
+                        "y": 17.4
+                    },
+                    "uuid": "acd249c3-c06d-4f81-b3ed-eebab6c07eed"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "C9 的 弧线, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 31.92,
+                        "y": 17.4
+                    },
+                    "uuid": "422214ba-b4a2-4b7d-a432-c8f391085cc5"
+                },
+                {
+                    "description": "R1 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 31.44,
+                        "y": 17.5
+                    },
+                    "uuid": "a9a7ee23-9a96-4885-a813-a30c70cdc05e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "C12 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 31.04,
+                        "y": 15.75
+                    },
+                    "uuid": "488141e4-394c-4525-bbd8-6fb3555df01f"
+                },
+                {
+                    "description": "C11 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 30.89,
+                        "y": 14.6
+                    },
+                    "uuid": "55b41836-1c5d-41d7-b17a-56c8493f0e50"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "C12 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 31.04,
+                        "y": 15.75
+                    },
+                    "uuid": "488141e4-394c-4525-bbd8-6fb3555df01f"
+                },
+                {
+                    "description": "C11 的 弧线, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 30.58,
+                        "y": 14.6
+                    },
+                    "uuid": "555cd53c-0b6d-411a-b385-1ab891403ea1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "C12 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 31.04,
+                        "y": 15.75
+                    },
+                    "uuid": "488141e4-394c-4525-bbd8-6fb3555df01f"
+                },
+                {
+                    "description": "C11 的 弧线, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 30.58,
+                        "y": 15.4
+                    },
+                    "uuid": "a7460db0-7ed0-4032-8b43-30a99fb35254"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "C10 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 34.39,
+                        "y": 12.6
+                    },
+                    "uuid": "291dca67-7325-4537-9235-0285dd1a226f"
+                },
+                {
+                    "description": "R6 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 34.56,
+                        "y": 13.5
+                    },
+                    "uuid": "b868e2b5-4255-4f1c-9b4e-0590a6982f95"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "C10 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 34.39,
+                        "y": 12.6
+                    },
+                    "uuid": "291dca67-7325-4537-9235-0285dd1a226f"
+                },
+                {
+                    "description": "R6 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 34.56,
+                        "y": 12.5
+                    },
+                    "uuid": "2ffefed4-a8a2-47bf-ac09-849dcbf4903a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "C10 的 弧线, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 34.08,
+                        "y": 12.6
+                    },
+                    "uuid": "1fca4324-8047-43a1-bd6c-05f1f46860ec"
+                },
+                {
+                    "description": "R6 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 34.56,
+                        "y": 13.5
+                    },
+                    "uuid": "b868e2b5-4255-4f1c-9b4e-0590a6982f95"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "C10 的 弧线, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 34.08,
+                        "y": 12.6
+                    },
+                    "uuid": "1fca4324-8047-43a1-bd6c-05f1f46860ec"
+                },
+                {
+                    "description": "R6 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 34.56,
+                        "y": 12.5
+                    },
+                    "uuid": "2ffefed4-a8a2-47bf-ac09-849dcbf4903a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "R6 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 34.56,
+                        "y": 13.5
+                    },
+                    "uuid": "b868e2b5-4255-4f1c-9b4e-0590a6982f95"
+                },
+                {
+                    "description": "C10 的 弧线, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 34.08,
+                        "y": 13.4
+                    },
+                    "uuid": "c8336d6a-4c58-40b7-b52d-98fadccad81a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        }
+    ]
+}
