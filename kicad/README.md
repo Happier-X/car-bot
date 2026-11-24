@@ -489,6 +489,10 @@ DRC 违规      147      （2 USB-C 封装内部几何例外 + 2 USB_DP 贴边 +
 | `car-bot-main-smt-20261123.zip` | `BOM.csv`（23 种 39 个，带立创编号）、`car-bot-main-BOM.xlsx`、`car-bot-main-CPL-JLC.csv`、`car-bot-main-pos.csv` |
 | `car-bot-main.final-20261123.kicad_pcb` | 这版板文件快照 |
 
+以上 `car-bot-main-gerbers-20261123.zip`、`car-bot-main-smt-20261123.zip`、`BOM.csv`、
+`car-bot-main-BOM.xlsx` 是**下单用文件**，包含当前制造基线，已用 `git add -f` 入库
+（它们会被 `.gitignore` 的 `*.zip` 规则拦住，改这几件时请同样 `git add -f`）。
+
 CPL 的 Y 已经取正（等价于嘉立创上传页勾"Y 轴镜像"）。**上传后一定看预览**：器件如果整体上下翻，
 就改传 `car-bot-main-pos.csv` 并在页面勾 Y 轴镜像。
 
