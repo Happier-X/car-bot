@@ -32,6 +32,15 @@ kicad/tools/
 
 # 固件仓库单独管理，测试构建产物与工具链不入库
 firmware/
+
+# 工作区里体积大或为原生工程中间件，明确不入库（保持 git status 干净）
+# 需要让它们进库时把对应一行删掉即可
+kicad/
+eda-project/
+docs/
+hardware-tests/
+miniprogram/
+0819f05c4eef4c71ace90d822a990e87
 hardware-tests/v5.5.6/
 hardware-tests/v6.1/
 hardware-tests/**/build/
