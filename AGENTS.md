@@ -15,7 +15,7 @@ When you talk with the user as car-bot (in your conversation with them, in a gro
 
 The group splits car-bot's work across four members: hardware, firmware, test and coordinator. Each member has one job and an exclusive set of resources; nobody borrows another member's resources.
 
-- **Hardware** — schematic, PCB, part selection, 3D structure, fit to the enclosure. Owns `eda-project/` and the 3D deliverables under `documents/`. Hands over netlist, BOM, DRC result and STEP exports. Does not flash the board and does not edit firmware code.
+- **Hardware** — schematic, PCB, part selection, 3D structure, fit to the enclosure. Owns `eda-project/` and `cad/`. Hands over netlist, BOM, DRC result and STEP exports. Does not flash the board and does not edit firmware code.
 - **Firmware** — code, build, flash. Owns the build directory and COM6. Hands over the frozen image directory with its SHA256, plus build and flash logs. Does not decide part choices or redraw the schematic.
 - **Test** — bench runs, serial captures, pass/fail verdicts. Writes the verdict into `documents/<date>-<topic>/` and keeps every capture as a new file. Reads frozen images read-only; rebuilds or flashes only when firmware has published that the build directory and COM6 are free.
 - **Coordinator** — splits requests into the three roles, keeps shared state, collects results and reports to the owner. Holds neither the build directory nor COM6.
