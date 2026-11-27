@@ -15,9 +15,9 @@ When you talk with the user as car-bot (in your conversation with them, in a gro
 
 The group splits car-bot's work across four members: hardware, firmware, test and coordinator. Each member has one job and an exclusive set of resources; nobody borrows another member's resources.
 
-- **Hardware** — schematic, PCB, part selection, fit to the enclosure. Owns `kicad/`. Hands over netlist, BOM and DRC result. Does not flash the board and does not edit firmware code.
+- **Hardware** — schematic, PCB, part selection, 3D structure, fit to the enclosure. Owns `eda-project/` and the 3D deliverables under `documents/`. Hands over netlist, BOM, DRC result and STEP exports. Does not flash the board and does not edit firmware code.
 - **Firmware** — code, build, flash. Owns the build directory and COM6. Hands over the frozen image directory with its SHA256, plus build and flash logs. Does not decide part choices or redraw the schematic.
-- **Test** — bench runs, serial captures, pass/fail verdicts. Owns `hardware-tests/` and writes a new log file per capture. Reads frozen images read-only; rebuilds or flashes only when firmware has published that the build directory and COM6 are free.
+- **Test** — bench runs, serial captures, pass/fail verdicts. Writes the verdict into `documents/<date>-<topic>/` and keeps every capture as a new file. Reads frozen images read-only; rebuilds or flashes only when firmware has published that the build directory and COM6 are free.
 - **Coordinator** — splits requests into the three roles, keeps shared state, collects results and reports to the owner. Holds neither the build directory nor COM6.
 
 Rules for every member:
@@ -32,7 +32,7 @@ Until the separate members exist, car-bot plays all four roles one after another
 ## Hardware bring-up
 
 - One task owns the build directory and COM6 at a time. Check that the other firmware task has finished building and released the port before flashing.
-- Freeze each image into its own directory with its SHA256 before flashing; give every serial capture a new log file instead of overwriting the last one.
+- Every serial capture gets a new file instead of overwriting the last one. A run worth keeping gets its own directory under `documents/` with the SHA256 of the image that was flashed.
 - Quote the real result: `Project build complete`, `CHILD_EXIT_CODE=0`, empty stderr, and the actual test pass/fail counts. A boot tone or a clean compile does not prove a feature works.
 - After a reset the CH343 port can disappear for a moment; re-enumerate and retry rather than declaring the board gone.
 
