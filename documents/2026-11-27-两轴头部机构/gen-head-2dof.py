@@ -56,6 +56,8 @@ DISC_TOP, DISC_BOT = -3.0, -7.0
 NECK_D, DISC_D = 20.0, 44.0
 ARM_X0, ARM_X1 = -31.0, -27.5
 ARM_Y, ARM_TOP = 8.0, 25.0
+SUP_D, SUP_T = 18.0, 2.0      # 支撑凸台 Ø18 x 2.0（从左壁外表面 -27 向外伸）
+SUP_CLR = 0.3                 # 凸台与凹坑的单边间隙
 BW, BD, BH = 56.0, 44.0, 26.0
 BASE_TOP = DISC_BOT
 BASE_BOT = BASE_TOP - BH
@@ -77,6 +79,9 @@ box(44.3, 8, 36.1, (-22.15, -HD/2-4, 24.15-18.05), body="win")
 fillet("win", [[22.15, -HD/2-4, 24.15+18.05-3], [22.15, -HD/2-4, 24.15-18.05+3],
                [-22.15, -HD/2-4, 24.15+18.05-3], [-22.15, -HD/2-4, 24.15-18.05+3]], 3)
 cut("head", ["win"])
+# 左壁外侧支撑凸台 Ø18（环形，内孔 Ø14 让舵机 Ø12 轴凸台穿过）
+cyl(SUP_D, SUP_T, (AX_X-SUP_T, AXY, AXZ), axis="X", op="join", targets=["head"])
+cyl(14.0, SUP_T+1.1, (AX_X-SUP_T-1.0, AXY, AXZ), axis="X", op="cut", targets=["head"])
 # 左壁轴孔 Ø13（穿过舵机轴凸台 Ø12）
 cyl(13, 8, (AX_X-4, AXY, AXZ), axis="X", op="cut", targets=["head"])
 # 左壁内表面 Ø13.6 凹 1mm（舵机顶面嵌入）
@@ -105,6 +110,10 @@ box(70, 40, 20, (-35, -46, DISC_BOT-3), op="cut", targets=["tt"])
 cyl(8.2, 8, (ARM_X0-2, AXY, AXZ), axis="X", op="cut", targets=["tt"])
 # 转台中心花键孔 Ø5
 cyl(5.0, 8, (0, 0, DISC_BOT-2), axis="Z", op="cut", targets=["tt"])
+# 立臂环坑 Ø13.4~18.6：容纳头壳支撑凸台，咬合 1.5，Ø13.4 内保留完整花键孔壁
+cyl(SUP_D+2*SUP_CLR, 1.8, (AX_X-SUP_T-0.1, AXY, AXZ), axis="X", body="supA")
+cyl(SUP_D-4.6, 2.2, (AX_X-SUP_T-0.3, AXY, AXZ), axis="X", op="cut", targets=["supA"])
+cut("tt", ["supA"])
 
 # 限位槽：环带 R10.5~14，|φ|<=27°，圆心 A
 cyl(30.0, 8, (ARM_X0-2, AXY, AXZ), axis="X", body="slot")
@@ -146,6 +155,6 @@ cyl(4.9, 4, (0, 0, YB_TOP+4), axis="Z", op="join", targets=["servo_y"])
 C.append({"command": "inspect.interference",
           "params": {"bodies": ["head", "tt", "base", "servo_p", "servo_y"]}})
 out = {"commands": C}
-with open("gen1.json", "w", encoding="utf-8") as f:
+with open("build.json", "w", encoding="utf-8") as f:
     json.dump(out, f, ensure_ascii=False, indent=1)
 print("commands:", len(C))

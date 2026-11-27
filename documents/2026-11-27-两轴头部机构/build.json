@@ -195,6 +195,40 @@
   {
    "command": "solid.cylinder",
    "params": {
+    "diameter": 18.0,
+    "height": 2.0,
+    "base": [
+     -29.0,
+     0.0,
+     22.0
+    ],
+    "axis": "X",
+    "operation": "join",
+    "targets": [
+     "head"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 14.0,
+    "height": 3.1,
+    "base": [
+     -30.0,
+     0.0,
+     22.0
+    ],
+    "axis": "X",
+    "operation": "cut",
+    "targets": [
+     "head"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
     "diameter": 13,
     "height": 8,
     "base": [
@@ -439,6 +473,47 @@
     "targets": [
      "tt"
     ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 18.6,
+    "height": 1.8,
+    "base": [
+     -29.1,
+     0.0,
+     22.0
+    ],
+    "axis": "X",
+    "body_name": "supA"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 13.4,
+    "height": 2.2,
+    "base": [
+     -29.3,
+     0.0,
+     22.0
+    ],
+    "axis": "X",
+    "operation": "cut",
+    "targets": [
+     "supA"
+    ]
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "tt",
+    "tools": [
+     "supA"
+    ],
+    "operation": "cut"
    }
   },
   {
