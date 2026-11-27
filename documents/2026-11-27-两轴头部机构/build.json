@@ -1,0 +1,838 @@
+{
+ "commands": [
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 54.0,
+    "width": 40.0,
+    "height": 48.0,
+    "corner": [
+     -27.0,
+     -20.0,
+     0
+    ],
+    "body_name": "head"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "body": "head",
+    "edges": [
+     [
+      27.0,
+      20.0,
+      24
+     ],
+     [
+      -27.0,
+      20.0,
+      24
+     ],
+     [
+      27.0,
+      -20.0,
+      24
+     ],
+     [
+      -27.0,
+      -20.0,
+      24
+     ]
+    ],
+    "radius": 9,
+    "tangent_chain": false
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "body": "head",
+    "edges": [
+     [
+      0,
+      20.0,
+      48.0
+     ],
+     [
+      0,
+      20.0,
+      0
+     ]
+    ],
+    "radius": 5,
+    "tangent_chain": true
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 49.0,
+    "width": 35.0,
+    "height": 43.0,
+    "corner": [
+     -24.5,
+     -17.5,
+     2.5
+    ],
+    "body_name": "head_in"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "body": "head_in",
+    "edges": [
+     [
+      24.5,
+      17.5,
+      24
+     ],
+     [
+      -24.5,
+      17.5,
+      24
+     ],
+     [
+      24.5,
+      -17.5,
+      24
+     ],
+     [
+      -24.5,
+      -17.5,
+      24
+     ]
+    ],
+    "radius": 6.5,
+    "tangent_chain": false
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "body": "head_in",
+    "edges": [
+     [
+      0,
+      17.5,
+      45.5
+     ],
+     [
+      0,
+      17.5,
+      2.5
+     ]
+    ],
+    "radius": 2.5,
+    "tangent_chain": true
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "head",
+    "tools": [
+     "head_in"
+    ],
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 44.3,
+    "width": 8,
+    "height": 36.1,
+    "corner": [
+     -22.15,
+     -24.0,
+     6.099999999999998
+    ],
+    "body_name": "win"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "body": "win",
+    "edges": [
+     [
+      22.15,
+      -24.0,
+      39.2
+     ],
+     [
+      22.15,
+      -24.0,
+      9.099999999999998
+     ],
+     [
+      -22.15,
+      -24.0,
+      39.2
+     ],
+     [
+      -22.15,
+      -24.0,
+      9.099999999999998
+     ]
+    ],
+    "radius": 3,
+    "tangent_chain": false
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "head",
+    "tools": [
+     "win"
+    ],
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 13,
+    "height": 8,
+    "base": [
+     -31.0,
+     0.0,
+     22.0
+    ],
+    "axis": "X",
+    "operation": "cut",
+    "targets": [
+     "head"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 13.6,
+    "height": 1,
+    "base": [
+     -25.5,
+     0.0,
+     22.0
+    ],
+    "axis": "X",
+    "operation": "cut",
+    "targets": [
+     "head"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 10,
+    "height": 8,
+    "base": [
+     0,
+     16.0,
+     9
+    ],
+    "axis": "Y",
+    "operation": "cut",
+    "targets": [
+     "head"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 10,
+    "height": 8,
+    "base": [
+     -14,
+     16.0,
+     9
+    ],
+    "axis": "Y",
+    "operation": "cut",
+    "targets": [
+     "head"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 22.5,
+    "width": 22.8,
+    "height": 12.2,
+    "corner": [
+     -23.5,
+     -11.4,
+     15.9
+    ],
+    "body_name": "servo_p"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 12,
+    "height": 4,
+    "base": [
+     -27.5,
+     0.0,
+     22.0
+    ],
+    "axis": "X",
+    "operation": "join",
+    "targets": [
+     "servo_p"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 4.9,
+    "height": 4.5,
+    "base": [
+     -32.0,
+     0.0,
+     22.0
+    ],
+    "axis": "X",
+    "operation": "join",
+    "targets": [
+     "servo_p"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 44.0,
+    "height": 4.0,
+    "base": [
+     0,
+     0,
+     -7.0
+    ],
+    "axis": "Z",
+    "body_name": "tt"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 20.0,
+    "height": 3.0,
+    "base": [
+     0,
+     0,
+     -3.0
+    ],
+    "axis": "Z",
+    "operation": "join",
+    "targets": [
+     "tt"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 34.0,
+    "height": 3.5,
+    "base": [
+     -31.0,
+     0.0,
+     22.0
+    ],
+    "axis": "X",
+    "operation": "join",
+    "targets": [
+     "tt"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 3.5,
+    "width": 10,
+    "height": 9.0,
+    "corner": [
+     -31.0,
+     -5,
+     -3.0
+    ],
+    "operation": "join",
+    "targets": [
+     "tt"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 11.5,
+    "width": 10,
+    "height": 2.5,
+    "corner": [
+     -27.5,
+     -5,
+     -3.0
+    ],
+    "operation": "join",
+    "targets": [
+     "tt"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 70,
+    "width": 40,
+    "height": 20,
+    "corner": [
+     -35,
+     -46,
+     -10.0
+    ],
+    "operation": "cut",
+    "targets": [
+     "tt"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 8.2,
+    "height": 8,
+    "base": [
+     -33.0,
+     0.0,
+     22.0
+    ],
+    "axis": "X",
+    "operation": "cut",
+    "targets": [
+     "tt"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 5.0,
+    "height": 8,
+    "base": [
+     0,
+     0,
+     -9.0
+    ],
+    "axis": "Z",
+    "operation": "cut",
+    "targets": [
+     "tt"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 30.0,
+    "height": 8,
+    "base": [
+     -33.0,
+     0.0,
+     22.0
+    ],
+    "axis": "X",
+    "body_name": "slot"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 21.0,
+    "height": 8,
+    "base": [
+     -33.0,
+     0.0,
+     22.0
+    ],
+    "axis": "X",
+    "operation": "cut",
+    "targets": [
+     "slot"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 8,
+    "width": 80,
+    "height": 160,
+    "corner": [
+     -33.0,
+     0,
+     -58.0
+    ],
+    "body_name": "slA"
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "slA"
+    ],
+    "origin": [
+     -29.25,
+     0.0,
+     22.0
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "angle": 27
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "slot",
+    "tools": [
+     "slA"
+    ],
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 8,
+    "width": 80,
+    "height": 160,
+    "corner": [
+     -33.0,
+     -80,
+     -58.0
+    ],
+    "body_name": "slB"
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "slB"
+    ],
+    "origin": [
+     -29.25,
+     0.0,
+     22.0
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "angle": -27
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "slot",
+    "tools": [
+     "slB"
+    ],
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "tt",
+    "tools": [
+     "slot"
+    ],
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 2.5,
+    "height": 5,
+    "base": [
+     -30.0,
+     0,
+     8.75
+    ],
+    "axis": "X",
+    "operation": "join",
+    "targets": [
+     "head"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 56.0,
+    "width": 44.0,
+    "height": 26.0,
+    "corner": [
+     -28.0,
+     -22.0,
+     -33.0
+    ],
+    "body_name": "base"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "body": "base",
+    "edges": [
+     [
+      28.0,
+      22.0,
+      -20.0
+     ],
+     [
+      -28.0,
+      22.0,
+      -20.0
+     ],
+     [
+      28.0,
+      -22.0,
+      -20.0
+     ],
+     [
+      -28.0,
+      -22.0,
+      -20.0
+     ]
+    ],
+    "radius": 10,
+    "tangent_chain": false
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "body": "base",
+    "edges": [
+     [
+      0,
+      22.0,
+      -7.0
+     ],
+     [
+      0,
+      22.0,
+      -33.0
+     ]
+    ],
+    "radius": 5,
+    "tangent_chain": true
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 51.0,
+    "width": 39.0,
+    "height": 21.0,
+    "corner": [
+     -25.5,
+     -19.5,
+     -30.5
+    ],
+    "body_name": "base_in"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "body": "base_in",
+    "edges": [
+     [
+      25.5,
+      19.5,
+      -20.0
+     ],
+     [
+      -25.5,
+      19.5,
+      -20.0
+     ],
+     [
+      25.5,
+      -19.5,
+      -20.0
+     ],
+     [
+      -25.5,
+      -19.5,
+      -20.0
+     ]
+    ],
+    "radius": 7.5,
+    "tangent_chain": false
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "body": "base_in",
+    "edges": [
+     [
+      0,
+      19.5,
+      -9.5
+     ],
+     [
+      0,
+      19.5,
+      -30.5
+     ]
+    ],
+    "radius": 2.5,
+    "tangent_chain": true
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "base",
+    "tools": [
+     "base_in"
+    ],
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 26,
+    "height": 3,
+    "base": [
+     0,
+     0,
+     -33.0
+    ],
+    "axis": "Z",
+    "operation": "cut",
+    "targets": [
+     "base"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 13,
+    "height": 5,
+    "base": [
+     0,
+     0,
+     -10.0
+    ],
+    "axis": "Z",
+    "operation": "cut",
+    "targets": [
+     "base"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 12,
+    "height": 8,
+    "base": [
+     0,
+     18.0,
+     -23.0
+    ],
+    "axis": "Y",
+    "operation": "cut",
+    "targets": [
+     "base"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 12.2,
+    "width": 22.5,
+    "height": 22.5,
+    "corner": [
+     -6.1,
+     -11.25,
+     -33.5
+    ],
+    "body_name": "servo_y"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 12,
+    "height": 4,
+    "base": [
+     0,
+     0,
+     -11.0
+    ],
+    "axis": "Z",
+    "operation": "join",
+    "targets": [
+     "servo_y"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 4.9,
+    "height": 4,
+    "base": [
+     0,
+     0,
+     -7.0
+    ],
+    "axis": "Z",
+    "operation": "join",
+    "targets": [
+     "servo_y"
+    ]
+   }
+  },
+  {
+   "command": "inspect.interference",
+   "params": {
+    "bodies": [
+     "head",
+     "tt",
+     "base",
+     "servo_p",
+     "servo_y"
+    ]
+   }
+  }
+ ]
+}

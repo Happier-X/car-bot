@@ -1,4 +1,0 @@
-(fp_lib_table
-(version 7)
-(lib (name "MainFootprints") (type "KiCad") (uri "${KIPRJMOD}/MainFootprints.pretty") (options "") (descr ""))
-)

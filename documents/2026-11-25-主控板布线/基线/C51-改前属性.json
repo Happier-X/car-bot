@@ -1,0 +1,9 @@
+{
+ "designator": "C51",
+ "device_uuid": "6b6c337e5d36898e",
+ "device_name": "CL21A226KOQNNNE",
+ "footprint_uuid": "3cf3b6a7bdb6f0c6",
+ "footprint_name": "C0805",
+ "value": "22uF",
+ "lcsc": "C296720"
+}

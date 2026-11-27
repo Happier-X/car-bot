@@ -1,0 +1,9 @@
+{
+ "total": 359,
+ "byType": {
+  "Connection Error / SMD Pad": 331,
+  "Connection Error / TH Pad": 28
+ },
+ "clearance": [],
+ "connection": 359
+}

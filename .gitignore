@@ -14,6 +14,8 @@ tmp/
 *-wal
 *-shm
 pg_wal/
+
+# 记忆由 Cindy 管理，只有 md 入库
 .cindy/memory/*
 !.cindy/memory/*.md
 !.cindy/memory/.cindy-memory-migration-v1.json
@@ -24,37 +26,16 @@ pg_wal/
 build/
 managed_components/
 mcp-venv/
-kicad/tools/
+__pycache__/
+*.lck
+~*
 
 # SolidCraft 编辑器锁文件与自动备份
 .~*.sc.lock
 *.sc.bak
 
-# 固件仓库单独管理，测试构建产物与工具链不入库
+# 固件仓库单独管理：firmware/xiaozhi-esp32 自带 git
 firmware/
 
-# 工作区里体积大或为原生工程中间件，明确不入库（保持 git status 干净）
-# 需要让它们进库时把对应一行删掉即可
-docs/
-hardware-tests/
+# 小程序原生工程
 miniprogram/
-
-# kicad/ 只入库设计成果：板文件、工程文件、gerbers、README 与选型目录
-# 其余脚本、日志、dsn/ses 中间件、renders、libs 继续忽略
-kicad/*
-!kicad/*.kicad_pcb
-!kicad/*.kicad_pro
-!kicad/*.kicad_sch
-!kicad/README.md
-!kicad/gerbers/
-!kicad/external-mic-candidate/
-__pycache__/
-*.lck
-~*
-
-hardware-tests/v5.5.6/
-hardware-tests/v6.1/
-hardware-tests/**/build/
-hardware-tests/**/managed_components/
-hardware-tests/**/components/
-hardware-tests/**/sdkconfig

@@ -1,7 +1,0 @@
- M main/CMakeLists.txt
- M main/boards/car-robot/car_robot_board.cc
- M main/boards/car-robot/lan_api.cc
- M main/boards/car-robot/lan_api.h
- M main/boards/common/board.h
-?? main/boards/car-robot/weather.cc
-?? main/boards/car-robot/weather.h

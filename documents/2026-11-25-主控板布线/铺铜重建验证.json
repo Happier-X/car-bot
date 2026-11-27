@@ -1,0 +1,9 @@
+{
+ "pour_test": "复制的工程上执行 pour.rebuildCopperRegion() 后",
+ "poured_records": 3,
+ "pour_records": 3,
+ "gnd_unconnected_before": 101,
+ "gnd_unconnected_after": 85,
+ "total_unconnected_before": 174,
+ "total_unconnected_after": 153
+}

@@ -1,5 +1,0 @@
-(sym_lib_table
-(version 7)
-(lib (name "MainSymbols") (type "KiCad") (uri "${KIPRJMOD}/MainSymbols.kicad_sym") (options "") (descr ""))
-(lib (name "MicSymbols") (type "KiCad") (uri "${KIPRJMOD}/MicSymbols.kicad_sym") (options "") (descr ""))
-)
