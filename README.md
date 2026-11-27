@@ -52,13 +52,25 @@ documents/                   交付物：规格书、接线图、屏幕调试记
   ├─ 2026-11-27-两轴头部机构/      偏航/俯仰机构（现行）
   └─ materials/                    屏幕供应商资料与评审记录
 eda-project/                 嘉立创 EDA 工程（原理图 + PCB）
-firmware/                    固件：firmware/xiaozhi-esp32（小智固件，独立 git）
+firmware/                    固件：firmware/xiaozhi-esp32（小智固件，主仓库跟踪源码）
+  └─ xiaozhi-esp32-history.bundle   并入前的 28 个提交与上游历史（8 MB）
 miniprogram/                 微信小程序
 迁移记录-20261118.md          目录重组记录
 ```
 
 3D 结构用 SolidCraft 建模，每个交付目录里同时放 `.sc` 原生工程、`.step` 导出、
 渲染图，以及 `gen-*.py` 参数化脚本——改数字重跑就能出新版。
+
+## 固件版本管理
+
+固件源码和 `sdkconfig`、`dependencies.lock` 都由主仓库跟踪，改固件走主仓库的提交。
+
+`firmware/xiaozhi-esp32/managed_components/`（748 MB 乐鑫依赖缓存）、`build/`、`*.bin`
+不入库；换机器时首次编译会重新拉取。
+
+并入前的 28 个提交和上游历史存在 `firmware/xiaozhi-esp32-history.bundle`，
+需要查旧提交时：`git clone firmware/xiaozhi-esp32-history.bundle /tmp/xz`。
+那个仓库的 remote 指向上游 `78/xiaozhi-esp32`，只能拉不能推。
 
 ## 状态
 
