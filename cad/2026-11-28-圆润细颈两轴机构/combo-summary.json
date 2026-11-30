@@ -1,5 +1,5 @@
 {
- "note": "yaw -90..90 step15 x pitch -26,-13,0,13,25; 12-body proxy; cable/pipe geometry excluded from motion build",
+ "note": "yaw -90..90 step15 x pitch -26,-13,0,13,25; 12-body proxy; cable/pipe geometry excluded from motion build; compliant neck_boot and cable proxy excluded from rigid motion",
  "results": [
   {
    "yaw": -90,

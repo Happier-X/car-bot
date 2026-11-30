@@ -1,5 +1,5 @@
 {
- "note": "1 deg pitch, -26..+25 C; 12-body proxy; cable/pipe geometry excluded from motion build",
+ "note": "1 deg pitch; 12-body proxy; cable/pipe geometry excluded from motion build; compliant neck_boot and cable proxy excluded from rigid motion",
  "results": [
   {
    "yaw": 0,

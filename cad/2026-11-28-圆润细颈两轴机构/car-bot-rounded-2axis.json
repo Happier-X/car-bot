@@ -1808,20 +1808,6 @@
   {
    "command": "solid.cylinder",
    "params": {
-    "body_name": "base_cable_port",
-    "diameter": 8.0,
-    "height": 4,
-    "base": [
-     20,
-     0,
-     -12
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
     "body_name": "yaw_flange_seat",
     "diameter": 30.2,
     "height": 2.2,
@@ -1868,11 +1854,25 @@
    }
   },
   {
+   "command": "solid.box",
+   "params": {
+    "body_name": "yaw_pulley_clearance",
+    "length": 40,
+    "width": 22,
+    "height": 3.8,
+    "corner": [
+     -30,
+     -11,
+     -12.8
+    ]
+   }
+  },
+  {
    "command": "solid.combine",
    "params": {
     "target": "base",
     "tools": [
-     "base_cable_port"
+     "yaw_pulley_clearance"
     ],
     "operation": "cut"
    }
@@ -2210,11 +2210,11 @@
    "params": {
     "body_name": "yaw_shaft",
     "diameter": 8,
-    "height": 42,
+    "height": 48,
     "base": [
      0,
      0,
-     -12
+     -18
     ],
     "axis": "Z"
    }
@@ -2223,12 +2223,12 @@
    "command": "solid.cylinder",
    "params": {
     "body_name": "yaw_shaft_bore",
-    "diameter": 4.5,
-    "height": 42,
+    "diameter": 6.0,
+    "height": 48,
     "base": [
      0,
      0,
-     -12
+     -18
     ],
     "axis": "Z"
    }
@@ -2683,46 +2683,22 @@
     "width": 22.8,
     "height": 22.8,
     "corner": [
-     -11.25,
+     -32.5,
      -11.4,
-     -34
+     -35.5
     ]
    }
   },
   {
    "command": "solid.cylinder",
    "params": {
-    "body_name": "yaw_servo_boss",
+    "body_name": "yaw_servo_pulley",
     "diameter": 12,
-    "height": 4,
+    "height": 3.7,
     "base": [
+     -21.25,
      0,
-     0,
-     -11.5
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.combine",
-   "params": {
-    "target": "yaw_servo",
-    "tools": [
-     "yaw_servo_boss"
-    ],
-    "operation": "join"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "yaw_coupler",
-    "diameter": 12,
-    "height": 4,
-    "base": [
-     0,
-     0,
-     -12
+     -12.7
     ],
     "axis": "Z"
    }
@@ -2730,13 +2706,13 @@
   {
    "command": "solid.cylinder",
    "params": {
-    "body_name": "yaw_coupler_bore",
-    "diameter": 8.2,
-    "height": 4,
+    "body_name": "yaw_servo_pulley_bore",
+    "diameter": 5.0,
+    "height": 3.7,
     "base": [
+     -21.25,
      0,
-     0,
-     -12
+     -12.7
     ],
     "axis": "Z"
    }
@@ -2744,9 +2720,9 @@
   {
    "command": "solid.combine",
    "params": {
-    "target": "yaw_coupler",
+    "target": "yaw_servo_pulley",
     "tools": [
-     "yaw_coupler_bore"
+     "yaw_servo_pulley_bore"
     ],
     "operation": "cut"
    }
@@ -2754,13 +2730,51 @@
   {
    "command": "solid.cylinder",
    "params": {
-    "body_name": "yaw_coupler_set",
+    "body_name": "yaw_shaft_pulley",
+    "diameter": 12,
+    "height": 3.7,
+    "base": [
+     0,
+     0,
+     -12.7
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "body_name": "yaw_shaft_pulley_bore",
+    "diameter": 8.2,
+    "height": 3.7,
+    "base": [
+     0,
+     0,
+     -12.7
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "yaw_shaft_pulley",
+    "tools": [
+     "yaw_shaft_pulley_bore"
+    ],
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "body_name": "yaw_pulley_set",
     "diameter": 2.5,
-    "height": 5,
+    "height": 7,
     "base": [
      0,
      -6,
-     -10
+     -12.7
     ],
     "axis": "Y"
    }
@@ -2768,11 +2782,39 @@
   {
    "command": "solid.combine",
    "params": {
-    "target": "yaw_coupler",
+    "target": "yaw_shaft_pulley",
     "tools": [
-     "yaw_coupler_set"
+     "yaw_pulley_set"
     ],
     "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "body_name": "yaw_belt_front",
+    "length": 21.25,
+    "width": 1.0,
+    "height": 3.7,
+    "corner": [
+     -21.25,
+     -7.2,
+     -12.7
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "body_name": "yaw_belt_back",
+    "length": 21.25,
+    "width": 1.0,
+    "height": 3.7,
+    "corner": [
+     -21.25,
+     6.2,
+     -12.7
+    ]
    }
   },
   {
@@ -2787,135 +2829,6 @@
      -24.5,
      -38
     ]
-   }
-  },
-  {
-   "command": "solid.box",
-   "params": {
-    "body_name": "servo_rail_l",
-    "length": 4,
-    "width": 22.8,
-    "height": 3,
-    "corner": [
-     -15.5,
-     -11.4,
-     -34
-    ]
-   }
-  },
-  {
-   "command": "solid.box",
-   "params": {
-    "body_name": "servo_rail_r",
-    "length": 4,
-    "width": 22.8,
-    "height": 3,
-    "corner": [
-     11.5,
-     -11.4,
-     -34
-    ]
-   }
-  },
-  {
-   "command": "solid.box",
-   "params": {
-    "body_name": "servo_rail_f",
-    "length": 31,
-    "width": 3,
-    "height": 3,
-    "corner": [
-     -15.5,
-     -14.4,
-     -34
-    ]
-   }
-  },
-  {
-   "command": "solid.box",
-   "params": {
-    "body_name": "servo_rail_b",
-    "length": 31,
-    "width": 3,
-    "height": 3,
-    "corner": [
-     -15.5,
-     11.4,
-     -34
-    ]
-   }
-  },
-  {
-   "command": "solid.box",
-   "params": {
-    "body_name": "servo_leg_0",
-    "length": 2,
-    "width": 2,
-    "height": 2.5,
-    "corner": [
-     -15.5,
-     -12.4,
-     -36
-    ]
-   }
-  },
-  {
-   "command": "solid.box",
-   "params": {
-    "body_name": "servo_leg_1",
-    "length": 2,
-    "width": 2,
-    "height": 2.5,
-    "corner": [
-     -15.5,
-     10.4,
-     -36
-    ]
-   }
-  },
-  {
-   "command": "solid.box",
-   "params": {
-    "body_name": "servo_leg_2",
-    "length": 2,
-    "width": 2,
-    "height": 2.5,
-    "corner": [
-     13.5,
-     -12.4,
-     -36
-    ]
-   }
-  },
-  {
-   "command": "solid.box",
-   "params": {
-    "body_name": "servo_leg_3",
-    "length": 2,
-    "width": 2,
-    "height": 2.5,
-    "corner": [
-     13.5,
-     10.4,
-     -36
-    ]
-   }
-  },
-  {
-   "command": "solid.combine",
-   "params": {
-    "target": "base_cover",
-    "tools": [
-     "servo_rail_l",
-     "servo_rail_r",
-     "servo_rail_f",
-     "servo_rail_b",
-     "servo_leg_0",
-     "servo_leg_1",
-     "servo_leg_2",
-     "servo_leg_3"
-    ],
-    "operation": "join"
    }
   },
   {
@@ -3048,166 +2961,220 @@
    }
   },
   {
-   "command": "sketch.create3d",
+   "command": "solid.cylinder",
    "params": {
-    "name": "base_cable_path"
-   }
-  },
-  {
-   "command": "sketch.line3d",
-   "params": {
-    "points": [
-     [
-      15,
-      15,
-      -24
-     ],
-     [
-      19,
-      11,
-      -20
-     ],
-     [
-      20,
-      4,
-      -15
-     ],
-     [
-      20,
-      0,
-      -12
-     ],
-     [
-      20,
-      0,
-      -8
-     ]
-    ]
-   }
-  },
-  {
-   "command": "solid.pipe",
-   "params": {
-    "path_sketch": "base_cable_path",
-    "path": [
-     "w1",
-     "w2",
-     "w3",
-     "w4"
+    "body_name": "neck_guide",
+    "diameter": 8,
+    "height": 4,
+    "base": [
+     0,
+     0,
+     30
     ],
-    "diameter": 7.0,
-    "body_name": "cable_conduit_base",
-    "wall": 1.4
+    "axis": "Z"
    }
   },
   {
-   "command": "sketch.create3d",
+   "command": "solid.cylinder",
    "params": {
-    "name": "head_cable_path"
-   }
-  },
-  {
-   "command": "sketch.line3d",
-   "params": {
-    "points": [
-     [
-      20,
-      0,
-      30
-     ],
-     [
-      19,
-      -5,
-      31.5
-     ],
-     [
-      19,
-      -9,
-      32.5
-     ],
-     [
-      20,
-      -13,
-      33.2
-     ]
-    ]
-   }
-  },
-  {
-   "command": "solid.pipe",
-   "params": {
-    "path_sketch": "head_cable_path",
-    "path": [
-     "w1",
-     "w2",
-     "w3"
+    "body_name": "neck_guide_bore",
+    "diameter": 4.5,
+    "height": 4,
+    "base": [
+     0,
+     0,
+     30
     ],
-    "diameter": 7.0,
-    "body_name": "cable_conduit_head",
-    "wall": 1.4
+    "axis": "Z"
    }
   },
   {
-   "command": "sketch.create3d",
+   "command": "solid.combine",
    "params": {
-    "name": "service_loop_path"
-   }
-  },
-  {
-   "command": "sketch.spline3d",
-   "params": {
-    "points": [
-     [
-      20,
-      0,
-      -8
-     ],
-     [
-      29,
-      0,
-      -2
-     ],
-     [
-      32,
-      0,
-      10
-     ],
-     [
-      30,
-      0,
-      22
-     ],
-     [
-      20,
-      0,
-      30
-     ]
-    ]
-   }
-  },
-  {
-   "command": "solid.pipe",
-   "params": {
-    "path_sketch": "service_loop_path",
-    "path": [
-     "w1"
+    "target": "neck_guide",
+    "tools": [
+     "neck_guide_bore"
     ],
-    "diameter": 4.0,
-    "body_name": "cable_loop"
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "yaw_carrier",
+    "tools": [
+     "neck_guide"
+    ],
+    "operation": "join"
+   }
+  },
+  {
+   "command": "solid.cone",
+   "params": {
+    "body_name": "neck_boot",
+    "base": [
+     0,
+     0,
+     34.2
+    ],
+    "radius": 10.5,
+    "top_radius": 15,
+    "height": 5.2,
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cone",
+   "params": {
+    "radius": 9.7,
+    "top_radius": 14.2,
+    "base": [
+     0,
+     0,
+     34.2
+    ],
+    "height": 5.2,
+    "axis": "Z",
+    "operation": "cut",
+    "targets": [
+     "neck_boot"
+    ]
    }
   },
   {
    "command": "solid.box",
    "params": {
-    "body_name": "base_wiring_bay",
-    "length": 55,
-    "width": 12,
-    "height": 12,
+    "body_name": "neck_boot_trim",
+    "length": 60,
+    "width": 20,
+    "height": 20,
     "corner": [
-     -27.5,
-     6,
-     -32
+     -30,
+     -32.6,
+     30
     ]
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "neck_boot",
+    "tools": [
+     "neck_boot_trim"
+    ],
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "sketch.create3d",
+   "params": {
+    "name": "cable_bundle_path"
+   }
+  },
+  {
+   "command": "sketch.line3d",
+   "params": {
+    "points": [
+     [
+      14,
+      8,
+      -32
+     ],
+     [
+      8,
+      4,
+      -29
+     ],
+     [
+      3,
+      1,
+      -25
+     ],
+     [
+      0,
+      0,
+      -21
+     ],
+     [
+      0,
+      0,
+      -18
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      20
+     ],
+     [
+      0,
+      0,
+      30
+     ],
+     [
+      0,
+      0,
+      35.5
+     ],
+     [
+      0,
+      -2,
+      36.2
+     ],
+     [
+      2,
+      -5,
+      37
+     ],
+     [
+      5,
+      -7.5,
+      38
+     ],
+     [
+      7,
+      -8,
+      39.2
+     ],
+     [
+      8,
+      -8,
+      40.5
+     ],
+     [
+      8,
+      -8,
+      43
+     ]
+    ]
+   }
+  },
+  {
+   "command": "solid.pipe",
+   "params": {
+    "path_sketch": "cable_bundle_path",
+    "path": [
+     "w1",
+     "w2",
+     "w3",
+     "w4",
+     "w5",
+     "w6",
+     "w7",
+     "w8",
+     "w9",
+     "w10",
+     "w11",
+     "w12",
+     "w13",
+     "w14"
+    ],
+    "diameter": 4.0,
+    "body_name": "cable_bundle"
    }
   },
   {
@@ -3243,11 +3210,11 @@
    "params": {
     "body_name": "stop_mount_l",
     "length": 3,
-    "width": 2.9,
+    "width": 2.8,
     "height": 6,
     "corner": [
      -22,
-     7.1,
+     7.0,
      40
     ]
    }
@@ -3257,11 +3224,11 @@
    "params": {
     "body_name": "stop_mount_r",
     "length": 3,
-    "width": 2.9,
+    "width": 2.8,
     "height": 6,
     "corner": [
      19,
-     7.1,
+     7.0,
      40
     ]
    }
@@ -3284,15 +3251,34 @@
      "head",
      "screen",
      "pcb",
+     "screen_bezel",
      "yaw_carrier",
      "pitch_servo",
      "base",
      "base_cover",
      "yaw_servo",
      "yaw_cap_top",
+     "yaw_cap_bottom",
      "yaw_housing",
-     "stop_upper_l",
-     "stop_upper_r"
+     "yaw_shaft",
+     "neck_boot",
+     "cable_bundle"
+    ]
+   }
+  },
+  {
+   "command": "inspect.interference",
+   "params": {
+    "bodies": [
+     "cable_bundle",
+     "head",
+     "base",
+     "yaw_carrier",
+     "yaw_shaft",
+     "yaw_housing",
+     "yaw_cap_top",
+     "yaw_cap_bottom",
+     "neck_boot"
     ]
    }
   }

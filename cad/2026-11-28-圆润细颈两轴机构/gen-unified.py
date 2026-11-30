@@ -7,8 +7,11 @@ origin at head-shell bottom centre. Dimensions are mm.
 
 This is still a geometry/space model, not a print or strength certificate.
 Bearings, screws, bearing seats and the screen bezel are modelled as explicit
-parts with clearance or press-fit interfaces. Cable routing is modelled as a
-service loop and a hollow shaft, but flexible-cable deformation is not solved.
+parts with clearance or press-fit interfaces. The cable route is fully internal:
+base cavity -> hollow yaw shaft -> neck guide and flexible boot -> head cavity.
+The external
+shell has no side cable port or exposed conduit. Flexible-cable deformation is
+still not solved.
 """
 import json
 from pathlib import Path
@@ -131,11 +134,12 @@ box('upright',30,30,30,[-15,-15,-8])
 fillet('upright',[[15,15,8.5],[-15,15,8.5],[15,-15,8.5],[-15,-15,8.5]],6)
 join('base',['upright'])
 # Central bore accepts the yaw bearing cartridge; 1.9 mm wall remains in the neck.
+# There is no side cable port: the harness goes up through the hollow shaft.
 cyl('yaw_housing_bore',25.2,34,[0,0,-12],'Z'); cut('base',['yaw_housing_bore'])
-# Side cable port, clear of the central bearing tube.
-cyl('base_cable_port',8.0,4,[20,0,-12],'Z')
 cyl('yaw_flange_seat',30.2,2.2,[0,0,-6.1],'Z'); cut('base',['yaw_flange_seat'])
-cyl('yaw_bottom_cap_seat',30.2,2.2,[0,0,-8.1],'Z'); cut('base',['yaw_bottom_cap_seat']); cut('base',['base_cable_port'])
+cyl('yaw_bottom_cap_seat',30.2,2.2,[0,0,-8.1],'Z'); cut('base',['yaw_bottom_cap_seat'])
+# Internal clearance for the two yaw pulleys and belt; the top skin stays closed.
+box('yaw_pulley_clearance',40,22,3.8,[-30,-11,-12.8]); cut('base',['yaw_pulley_clearance'])
 # Four cover bosses, kept inside the cavity corners.
 for i,(x,y) in enumerate([(-28,-21),(28,-21),(-28,21),(28,21)]):
     cyl('cover_boss_%d'%i,5,8,[x,y,-35.5],'Z')
@@ -152,7 +156,10 @@ cyl('yaw_flange_bore',22.1,8,[0,0,-6]); cut('yaw_housing',['yaw_flange_bore'])
 cyl('yaw_bearing_bottom',22,7,[0,0,-4]); cyl('yaw_bearing_top',22,7,[0,0,11])
 cyl('yaw_spacer',22,8,[0,0,3]); cyl('yaw_spacer_bore',8.4,8,[0,0,3]); cut('yaw_spacer',['yaw_spacer_bore'])
 cyl('yaw_top_spacer',22,4,[0,0,18]); cyl('yaw_top_spacer_bore',8.4,4,[0,0,18]); cut('yaw_top_spacer',['yaw_top_spacer_bore'])
-cyl('yaw_shaft',8,42,[0,0,-12]); cyl('yaw_shaft_bore',4.5,42,[0,0,-12]); cut('yaw_shaft',['yaw_shaft_bore'])
+# Hollow yaw shaft: Ø6 through-bore carries the 4.0 mm cable bundle from the
+# base cavity to the neck. It extends below the pulley so the bundle exits
+# inside the base cavity, never through an outer wall.
+cyl('yaw_shaft',8,48,[0,0,-18]); cyl('yaw_shaft_bore',6.0,48,[0,0,-18]); cut('yaw_shaft',['yaw_shaft_bore'])
 cyl('yaw_shaft_collar',12,2,[0,0,18]); cyl('yaw_shaft_collar_bore',8.2,2,[0,0,18]); cut('yaw_shaft_collar',['yaw_shaft_collar_bore'])
 # Bottom cap sits below the flange; its screws go up into the flange.
 cyl('yaw_cap_bottom',30,2,[0,0,-8]); cyl('yaw_cap_bottom_bore',8.5,2,[0,0,-8])
@@ -172,27 +179,27 @@ for i,(x,y) in enumerate([(-8.5,-8.5),(8.5,-8.5),(-8.5,8.5),(8.5,8.5)]):
     cyl('yaw_bottom_pilot_%d'%i,1.6,2,[x,y,-6],'Z')
 cut('yaw_housing',[f'yaw_bottom_pilot_{i}' for i in range(4)])
 
-# ---------------- yaw servo, coupler, base cover ----------------
-box('yaw_servo',22.5,22.8,22.8,[-11.25,-11.4,-34])
-cyl('yaw_servo_boss',12,4,[0,0,-11.5]); join('yaw_servo',['yaw_servo_boss'])
-cyl('yaw_coupler',12,4,[0,0,-12]); cyl('yaw_coupler_bore',8.2,4,[0,0,-12]); cut('yaw_coupler',['yaw_coupler_bore'])
-cyl('yaw_coupler_set',2.5,5,[0,-6,-10],'Y'); cut('yaw_coupler',['yaw_coupler_set'])
+# ---------------- yaw drive: offset servo, belt, hollow shaft pulley ----------------
+# The servo is moved off the yaw axis so the hollow shaft is open all the way
+# into the base cavity. A 1:1 belt around two Ø16 pulleys drives the shaft.
+box('yaw_servo',22.5,22.8,22.8,[-32.5,-11.4,-35.5])
+cyl('yaw_servo_pulley',12,3.7,[-21.25,0,-12.7]); cyl('yaw_servo_pulley_bore',5.0,3.7,[-21.25,0,-12.7]); cut('yaw_servo_pulley',['yaw_servo_pulley_bore'])
+cyl('yaw_shaft_pulley',12,3.7,[0,0,-12.7]); cyl('yaw_shaft_pulley_bore',8.2,3.7,[0,0,-12.7]); cut('yaw_shaft_pulley',['yaw_shaft_pulley_bore'])
+cyl('yaw_pulley_set',2.5,7,[0,-6,-12.7],'Y'); cut('yaw_shaft_pulley',['yaw_pulley_set'])
+box('yaw_belt_front',21.25,1.0,3.7,[-21.25,-7.2,-12.7]); box('yaw_belt_back',21.25,1.0,3.7,[-21.25,6.2,-12.7])
 
 box('base_cover',65,49,2.5,[-32.5,-24.5,-38])
-box('servo_rail_l',4,22.8,3,[-15.5,-11.4,-34]); box('servo_rail_r',4,22.8,3,[11.5,-11.4,-34])
-box('servo_rail_f',31,3,3,[-15.5,-14.4,-34]); box('servo_rail_b',31,3,3,[-15.5,11.4,-34])
-for i,(x,y) in enumerate([(-15.5,-12.4),(-15.5,10.4),(13.5,-12.4),(13.5,10.4)]):
-    box('servo_leg_%d'%i,2,2,2.5,[x,y,-36])
-join('base_cover',['servo_rail_l','servo_rail_r','servo_rail_f','servo_rail_b','servo_leg_0','servo_leg_1','servo_leg_2','servo_leg_3'])
 for i,(x,y) in enumerate([(-28,-21),(28,-21),(-28,21),(28,21)]):
     cyl('cover_hole_%d'%i,2.4,3,[x,y,-38.2],'Z')
     cyl('cover_cb_%d'%i,4.3,1.2,[x,y,-38.2],'Z')
 cut('base_cover',[f'cover_hole_{i}' for i in range(4)]+[f'cover_cb_{i}' for i in range(4)])
 
-# ---------------- cable route: printed conduits + flexible service loop ----------------
+# ---------------- fully internal cable route ----------------
 # 6 x 28 AWG silicone leads are one 4.0 mm bundle; minimum bend radius 8 mm.
-# The printed conduits are Ø7.0/Ø1.4 wall, ID 4.2 mm. The loop is a route proxy,
-# not a solved flexible-body simulation; see README for the untested items.
+# Route: base service loop -> hollow yaw shaft (Ø6) -> neck guide (Ø4.5 bore)
+# -> flexible neck boot -> head cavity -> PCB bottom-rear connector. The boot is
+# a flexible sealing sleeve (shown at zero pitch); it hides the bend at the
+# head/neck gap. The bundle is a route proxy, not a solved flexible-body result.
 def pipe_path(name, pts, dia, wall, body, spline=False):
     C.append({'command':'sketch.create3d','params':{'name':name}})
     if spline:
@@ -204,23 +211,37 @@ def pipe_path(name, pts, dia, wall, body, spline=False):
     pr={'path_sketch':name,'path':curves,'diameter':dia,'body_name':body}
     if wall: pr['wall']=wall
     C.append({'command':'solid.pipe','params':pr})
-pipe_path('base_cable_path', [[15,15,-24],[19,11,-20],[20,4,-15],[20,0,-12],[20,0,-8]], 7.0, 1.4, 'cable_conduit_base')
-pipe_path('head_cable_path', [[20,0,30],[19,-5,31.5],[19,-9,32.5],[20,-13,33.2]], 7.0, 1.4, 'cable_conduit_head')
-pipe_path('service_loop_path', [[20,0,-8],[29,0,-2],[32,0,10],[30,0,22],[20,0,30]], 4.0, 0, 'cable_loop', True)
 
-# Rear service bay keep-out inside the base; not a selected connector.
-box('base_wiring_bay',55,12,12,[-27.5,6,-32])
+# Thin fixed neck guide above the hollow shaft. It keeps the bundle centred at
+# the head/neck gap without blocking the screen's bottom edge at full pitch.
+cyl('neck_guide',8,4,[0,0,30]); cyl('neck_guide_bore',4.5,4,[0,0,30]); cut('neck_guide',['neck_guide_bore'])
+join('yaw_carrier',['neck_guide'])
+# Flexible neck boot: outer and inner cone frusta leave an open annular sleeve.
+# It closes the rear sightline into the head/neck gap without touching the cable.
+C.append({'command':'solid.cone','params':{'body_name':'neck_boot','base':[0,0,34.2],'radius':10.5,'top_radius':15,'height':5.2,'axis':'Z'}})
+C.append({'command':'solid.cone','params':{'radius':9.7,'top_radius':14.2,'base':[0,0,34.2],'height':5.2,'axis':'Z','operation':'cut','targets':['neck_boot']}})
+# Trim the boot's front sector so it stays behind the PCB back face.
+box('neck_boot_trim',60,20,20,[-30,-32.6,30]); cut('neck_boot',['neck_boot_trim'])
+pipe_path('cable_bundle_path',
+          [[14,8,-32],[8,4,-29],[3,1,-25],[0,0,-21],[0,0,-18],
+           [0,0,0],[0,0,20],[0,0,30],[0,0,35.5],[0,-2,36.2],
+           [2,-5,37],[5,-7.5,38],[7,-8,39.2],[8,-8,40.5],[8,-8,43]],
+          4.0, 0, 'cable_bundle')
+
+# Explicitly include the cable in both the moving-shell check and a dedicated
+# shell-route check; omitting it would allow an exposed route to pass unnoticed.
 
 # ---------------- hard stops ----------------
 box('stop_upper_l',3,4,6,[-22,10,40]); box('stop_upper_r',3,4,6,[19,10,40])
 # Bumper mounts belong to the yaw carrier; the bumpers stay separate for replacement.
-box('stop_mount_l',3,2.9,6,[-22,7.1,40]); box('stop_mount_r',3,2.9,6,[19,7.1,40])
+box('stop_mount_l',3,2.8,6,[-22,7.0,40]); box('stop_mount_r',3,2.8,6,[19,7.0,40])
 join('yaw_carrier',['stop_mount_l','stop_mount_r'])
 
-# Interference check: moving group and fixed shells. Bearings, caps, screws and
-# cable clips are intentionally in contact/press fit and are not in this list.
-B=['head','screen','pcb','yaw_carrier','pitch_servo','base','base_cover','yaw_servo','yaw_cap_top','yaw_housing','stop_upper_l','stop_upper_r']
+# Interference check includes cable_bundle explicitly; the second check isolates
+# cable versus all shells and routing hardware.
+B=['head','screen','pcb','screen_bezel','yaw_carrier','pitch_servo','base','base_cover','yaw_servo','yaw_cap_top','yaw_cap_bottom','yaw_housing','yaw_shaft','neck_boot','cable_bundle']
 C.append({'command':'inspect.interference','params':{'bodies':B}})
+C.append({'command':'inspect.interference','params':{'bodies':['cable_bundle','head','base','yaw_carrier','yaw_shaft','yaw_housing','yaw_cap_top','yaw_cap_bottom','neck_boot']}})
 payload=json.dumps({'commands':C},ensure_ascii=False,indent=1)
 Path('car-bot-rounded-2axis.json').write_text(payload,encoding='utf8')
 print('commands',len(C))

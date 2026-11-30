@@ -1,5 +1,5 @@
 {
- "note": "design pose set; 12-body proxy; -28 C stop contact 0.0023 mm3; +28 C head/screen vs carrier 5.587/5.411 mm3 outside working envelope",
+ "note": "design pose set; 12-body rigid proxy, excluding the compliant neck_boot and the flexible cable proxy. Working envelope yaw -90..+90, pitch -26..+25 all count=0; -28 stop contact and +28 interference are outside working envelope. Rigid boot would touch the head beyond ±13°; it is treated as compliant and is not a rigid-motion member.",
  "results": [
   {
    "yaw": -90,
@@ -159,7 +159,7 @@
   {
    "yaw": 0,
    "pitch": 28,
-   "count": 2,
+   "count": 3,
    "checked": 12,
    "unchecked": [],
    "interferences": [
@@ -170,7 +170,7 @@
       "path": [],
       "path_ids": []
      },
-     "area_mm2": 35.00579637265319,
+     "area_mm2": 35.005796372653165,
      "b": "yaw_carrier",
      "b_part": {
       "component": "",
@@ -181,20 +181,20 @@
       "max": [
        27.499959979917158,
        -0.2669967330175275,
-       27.696218140141454
+       27.696218140141447
       ],
       "min": [
-       -27.499959979917136,
-       -1.2000000000000042,
+       -27.499959979917133,
+       -1.200000000000003,
        25.445407566847344
       ]
      },
      "center": [
-      -8.461958143595101e-14,
-      -0.9252757069380988,
+      -8.842910050365417e-14,
+      -0.9252757069380989,
       26.51678214514374
      ],
-     "volume_mm3": 5.587369911679022
+     "volume_mm3": 5.587369911679019
     },
     {
      "a": "screen",
@@ -203,7 +203,7 @@
       "path": [],
       "path_ids": []
      },
-     "area_mm2": 29.26936385755919,
+     "area_mm2": 29.269363857559178,
      "b": "yaw_carrier",
      "b_part": {
       "component": "",
@@ -218,16 +218,49 @@
       ],
       "min": [
        -4.377717582533219,
-       -7.999999999999999,
+       -8.0,
        25.675944547101707
       ]
      },
      "center": [
-      6.258237286689771e-15,
+      4.4749000874119156e-15,
       -7.338837189753763,
-      26.618870172458404
+      26.6188701724584
      ],
-     "volume_mm3": 5.411146929122381
+     "volume_mm3": 5.411146929122367
+    },
+    {
+     "a": "pcb",
+     "a_part": {
+      "component": "",
+      "path": [],
+      "path_ids": []
+     },
+     "area_mm2": 12.879819585662254,
+     "b": "yaw_carrier",
+     "b_part": {
+      "component": "",
+      "path": [],
+      "path_ids": []
+     },
+     "bbox": {
+      "max": [
+       2.3761605862561552,
+       -3.2177415788597425,
+       31.47121411537852
+      ],
+      "min": [
+       -2.3761605862561583,
+       -4.0,
+       30.0
+      ]
+     },
+     "center": [
+      -5.262527507687155e-16,
+      -3.6669221853191565,
+      30.422392927144262
+     ],
+     "volume_mm3": 1.5028582121644813
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "note": "Zero-pose fit checks at 238-command model. These are discrete solid checks, not assembly or print validation.",
+ "note": "Zero-pose fit checks at the 234-command model (231 features). These are discrete solid checks, not assembly, flexible-cable or print validation.",
  "checks": [
   {
    "name": "static_interference",
@@ -100,21 +100,64 @@
    "unchecked": []
   },
   {
-   "name": "printed_cable_conduits",
+   "name": "internal_cable_route_15",
    "bodies": [
-    "base",
-    "yaw_servo",
-    "cable_conduit_base",
     "head",
-    "cable_conduit_head"
+    "screen",
+    "pcb",
+    "screen_bezel",
+    "yaw_carrier",
+    "pitch_servo",
+    "base",
+    "base_cover",
+    "yaw_servo",
+    "yaw_cap_top",
+    "yaw_cap_bottom",
+    "yaw_housing",
+    "yaw_shaft",
+    "neck_boot",
+    "cable_bundle"
    ],
    "count": 0,
-   "checked": 5,
-   "unchecked": []
+   "checked": 15,
+   "unchecked": [],
+   "method": "SolidCraft MCP call_command inspect.interference on the saved .sc"
   }
  ],
+ "cable_bundle_bbox": {
+  "min": [
+   -2.0,
+   -9.999999999999941,
+   -33.84657414299393
+  ],
+  "max": [
+   15.28036879932896,
+   9.717795002941607,
+   43.00000000000001
+  ]
+ },
+ "neck_boot_bbox": {
+  "min": [
+   -15.0,
+   -12.600000000000003,
+   34.19999999999999
+  ],
+  "max": [
+   15.0,
+   15.0,
+   39.400000000000034
+  ]
+ },
+ "external_visibility": {
+  "method": "Render the saved .sc twice per view, once normally and once with cable_bundle highlighted red, then byte-compare the PNGs.",
+  "views": ["iso", "front", "left", "right", "back", "top", "bottom"],
+  "identical_views": 7,
+  "result": "all 7 views pixel-identical; no cable pixels visible outside the shell",
+  "caveat": "Rendering evidence only. It does not prove flexible-cable behaviour or continuous-motion safety."
+ },
  "excluded_intentional_contacts": [
-  "cable_loop enters cable_conduit_base/head by design; a flexible cable in a printed tube is not an interference.",
-  "bearings, snap rings, set screws and axles are in press/contact fits and are not all included in the 12-body moving proxy."
+  "Bearings, snap rings, set screws and axles are in press/contact fits and are not all included in the moving proxy.",
+  "neck_boot is a compliant silicone sleeve, not a rigid body. It is included in the zero-pose 15-body check but excluded from rigid motion checks; at pitch it is expected to compress against the head instead of blocking motion.",
+  "cable_bundle is a flexible-route proxy, not a solved flexible body; the 15-body check is zero-pose only."
  ]
 }
