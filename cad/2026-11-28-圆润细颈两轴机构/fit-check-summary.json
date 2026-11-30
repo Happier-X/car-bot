@@ -1,106 +1,22 @@
 {
- "note": "Zero-pose fit checks at the 234-command model (231 features). These are discrete solid checks, not assembly, flexible-cable or print validation.",
- "checks": [
+ "generated": "2026-11-30",
+ "note": "All numbers below come from SolidCraft exact booleans on the saved design, or from PNG byte comparison. They are discrete rigid-body geometry results, not continuous motion, assembly, printability, strength or flexible-cable validation.",
+ "model": {
+  "commands": 303,
+  "geometry_commands": 298,
+  "inspection_commands": 5,
+  "bodies": 63,
+  "total_volume_mm3": 110348.621,
+  "sc_vs_json": "identical: 63 bodies, 0 per-body volume differences, total 110348.621 mm3 (solidcraft-cli eval on both)",
+  "revision_note": "Four fit revisions since the hidden-ear build (total volume 110390.51 -> 110440.37 -> 110330.198 -> 110348.621 mm3): (1) post_axle_hole_l/r D6.4 -> D6.0 H7, so the D5.98 pitch pin has a 0.02 radial location fit instead of 0.42 mm of play; (2) yaw_bearing_bottom/top_bore D8.2 -> D8.05 and yaw_spacer/yaw_top_spacer OD D22 -> D21.6 (the old D22 spacer touched the D22.1 seat and scraped); (3) pitch_collar_l/r bore D6.2 -> D6.0; (4) pitch_snap_l/r bore D13.2 -> D12.6, because a 13.2 ID circlip clears the 13 mm 686ZZ outer ring and would retain nothing - at 12.6 it actually bears on the outer-ring face. Axial retention of the pitch pin itself is still not solved in the model."
+ },
+ "zero_pose_checks": [
   {
-   "name": "static_interference",
-   "bodies": [
-    "head",
-    "screen",
-    "pcb",
-    "yaw_carrier",
-    "pitch_servo",
-    "base",
-    "base_cover",
-    "yaw_servo",
-    "yaw_cap_top",
-    "yaw_housing",
-    "stop_upper_l",
-    "stop_upper_r"
-   ],
+   "id": "structure_27",
+   "checked": 27,
    "count": 0,
-   "checked": 12,
-   "unchecked": []
-  },
-  {
-   "name": "bezel_to_head",
-   "bodies": [
-    "head",
-    "screen_bezel"
-   ],
-   "count": 0,
-   "checked": 2,
-   "unchecked": []
-  },
-  {
-   "name": "bezel_to_screen",
-   "bodies": [
-    "screen",
-    "screen_bezel"
-   ],
-   "count": 0,
-   "checked": 2,
-   "unchecked": []
-  },
-  {
-   "name": "bezel_to_pcb",
-   "bodies": [
-    "pcb",
-    "screen_bezel"
-   ],
-   "count": 0,
-   "checked": 2,
-   "unchecked": []
-  },
-  {
-   "name": "screen_to_pcb",
-   "bodies": [
-    "screen",
-    "pcb"
-   ],
-   "count": 0,
-   "checked": 2,
-   "unchecked": []
-  },
-  {
-   "name": "pitch_axles_to_head_and_carrier",
-   "bodies": [
-    "head",
-    "yaw_carrier",
-    "pitch_axle_l",
-    "pitch_axle_r"
-   ],
-   "count": 0,
-   "checked": 4,
-   "unchecked": []
-  },
-  {
-   "name": "yaw_shaft_cartridge",
-   "bodies": [
-    "yaw_shaft",
-    "yaw_carrier",
-    "yaw_cap_top",
-    "yaw_cap_bottom",
-    "base"
-   ],
-   "count": 0,
-   "checked": 5,
-   "unchecked": []
-  },
-  {
-   "name": "yaw_bearing_stack",
-   "bodies": [
-    "yaw_housing",
-    "yaw_bearing_bottom",
-    "yaw_bearing_top",
-    "yaw_spacer",
-    "yaw_top_spacer"
-   ],
-   "count": 0,
-   "checked": 5,
-   "unchecked": []
-  },
-  {
-   "name": "internal_cable_route_15",
+   "pairs_candidate": 71,
+   "unchecked": [],
    "bodies": [
     "head",
     "screen",
@@ -115,49 +31,412 @@
     "yaw_cap_bottom",
     "yaw_housing",
     "yaw_shaft",
+    "pitch_bearing_cap_l",
+    "pitch_bearing_cap_r",
+    "pitch_bearing_l",
+    "pitch_bearing_r",
+    "pitch_axle_l",
+    "pitch_axle_r",
+    "pitch_collar_l",
+    "pitch_collar_r",
+    "pitch_snap_l",
+    "pitch_snap_r",
+    "stop_upper_l",
+    "stop_upper_r",
     "neck_boot",
     "cable_bundle"
-   ],
+   ]
+  },
+  {
+   "id": "cable_vs_shell_route",
+   "checked": 9,
    "count": 0,
-   "checked": 15,
+   "pairs_candidate": 22,
    "unchecked": [],
-   "method": "SolidCraft MCP call_command inspect.interference on the saved .sc"
+   "bodies": [
+    "cable_bundle",
+    "head",
+    "base",
+    "yaw_carrier",
+    "yaw_shaft",
+    "yaw_housing",
+    "yaw_cap_top",
+    "yaw_cap_bottom",
+    "neck_boot"
+   ]
+  },
+  {
+   "id": "bezel_fasteners",
+   "checked": 14,
+   "count": 0,
+   "pairs_candidate": 27,
+   "unchecked": [],
+   "bodies": [
+    "screen_bezel",
+    "head",
+    "bezel_insert_0..3",
+    "bezel_screw_shank_0..3",
+    "bezel_screw_head_0..3"
+   ]
+  },
+  {
+   "id": "keepout_usb_c",
+   "checked": 17,
+   "count": 0,
+   "pairs_candidate": 32,
+   "unchecked": [],
+   "bodies": [
+    "usb_keepout",
+    "head",
+    "screen",
+    "pcb",
+    "screen_bezel",
+    "yaw_carrier",
+    "pitch_servo",
+    "pitch_bearing_cap_l",
+    "pitch_bearing_l",
+    "pitch_axle_l",
+    "pitch_collar_l",
+    "pitch_snap_l",
+    "neck_boot",
+    "base",
+    "base_cover",
+    "yaw_shaft",
+    "yaw_housing"
+   ]
+  },
+  {
+   "id": "keepout_screen_flex",
+   "checked": 5,
+   "count": 0,
+   "pairs_candidate": 4,
+   "unchecked": [],
+   "bodies": [
+    "screen_flex_keepout",
+    "head",
+    "screen",
+    "pcb",
+    "screen_bezel"
+   ]
   }
  ],
- "cable_bundle_bbox": {
-  "min": [
-   -2.0,
-   -9.999999999999941,
-   -33.84657414299393
-  ],
-  "max": [
-   15.28036879932896,
-   9.717795002941607,
-   43.00000000000001
-  ]
+ "keepout_history": {
+  "before": "usb_keepout was 10x7x8 at [-30,-12.3,42] and overlapped head by 311.4 mm2 / 157.6 mm3; screen_flex_keepout was 9x5x12 at [13,-19,28] and overlapped screen by 187.65 mm2 / 103.275 mm3 and pcb by 129.6356 mm2 / 17.778 mm3",
+  "fix": "usb_keepout rebuilt to the real overmold envelope 7.4x6.5x12.35; head got usb_port_window (7.8x6.9x12.75) and usb_receptacle_notch (4.0x3.0x9.2); screen_flex_keepout narrowed to 6x2.9x12 inside the 3.2 mm panel/board gap; fixed posts thinned 0.4 mm in -Y",
+  "after": "0 mm3 in both keepout checks. A reservation that a real part enters is treated as a defect, not filtered out."
  },
- "neck_boot_bbox": {
-  "min": [
-   -15.0,
-   -12.600000000000003,
-   34.19999999999999
+ "cable_containment": {
+  "cable_volume_mm3": 1166.7769430137012,
+  "cable_equivalent_length_mm_at_cyl4": 92.83,
+  "internal_route_volume_mm3": 203913.76298486744,
+  "cable_intersect_internal_route_mm3": 1166.7769430137012,
+  "containment_percent": 100.0,
+  "internal_route_built_from": [
+   "base_cavity 65x49x25 z-35.5",
+   "base_bottom_open 65x49x4 z-38.5",
+   "yaw_housing_bore D25.2x34 z-12",
+   "yaw_shaft_bore D6.0x48 z-18",
+   "yaw_cap_top_bore D8.5x2 z22",
+   "bottom_slot 56x40x17 z28",
+   "head_cavity 59x35x41.5 z32"
   ],
-  "max": [
-   15.0,
-   15.0,
-   39.400000000000034
-  ]
+  "cable_intersect_shells": "empty: solid.combine intersect refused with 'the intersection is empty: nothing of head would remain' for cable_bundle against head+base+base_cover+yaw_carrier+yaw_shaft+yaw_housing+yaw_cap_top+yaw_cap_bottom+neck_boot",
+  "note": "The internal route was rebuilt from the actual cavities. It is an explicit union of cutter volumes, not a bounding box minus shells: a bbox-minus-shell test cannot prove hidden routing."
  },
  "external_visibility": {
-  "method": "Render the saved .sc twice per view, once normally and once with cable_bundle highlighted red, then byte-compare the PNGs.",
-  "views": ["iso", "front", "left", "right", "back", "top", "bottom"],
-  "identical_views": 7,
-  "result": "all 7 views pixel-identical; no cable pixels visible outside the shell",
-  "caveat": "Rendering evidence only. It does not prove flexible-cable behaviour or continuous-motion safety."
+  "method": "render each view twice (plain, and cable_bundle colored #e01b1b) and compare PNG bytes",
+  "views": {
+   "front": {
+    "plain_sha256": "562102e9fe2e9edc1fb7224d5bf8fb31ff8c8db548f6470d5f1c0ebdd2a11bd5",
+    "cable_red_sha256": "562102e9fe2e9edc1fb7224d5bf8fb31ff8c8db548f6470d5f1c0ebdd2a11bd5",
+    "identical": true
+   },
+   "back": {
+    "plain_sha256": "8820b44be51dafc94fd66e0212df6b25728d65b507ec7629d7adac0cf0df4c93",
+    "cable_red_sha256": "8820b44be51dafc94fd66e0212df6b25728d65b507ec7629d7adac0cf0df4c93",
+    "identical": true
+   },
+   "left": {
+    "plain_sha256": "825673962865fd7f400380cc5ad30eb55b1bd9c5ccce125764a1a2cbcf164a03",
+    "cable_red_sha256": "825673962865fd7f400380cc5ad30eb55b1bd9c5ccce125764a1a2cbcf164a03",
+    "identical": true
+   },
+   "right": {
+    "plain_sha256": "13907c0d6aa656a3e84438038dffc62058cfb7dcdb3162fe5453e3fc949c50fd",
+    "cable_red_sha256": "13907c0d6aa656a3e84438038dffc62058cfb7dcdb3162fe5453e3fc949c50fd",
+    "identical": true
+   },
+   "top": {
+    "plain_sha256": "c453256e452b7fef010d5c730ba91c0ef87c07fc9586f6a59e0e7d6b303fc339",
+    "cable_red_sha256": "c453256e452b7fef010d5c730ba91c0ef87c07fc9586f6a59e0e7d6b303fc339",
+    "identical": true
+   },
+   "bottom": {
+    "plain_sha256": "f0d7c96233706a308a240b28d9216857535cc4b2e29beb16ce0d08a7264c3827",
+    "cable_red_sha256": "f0d7c96233706a308a240b28d9216857535cc4b2e29beb16ce0d08a7264c3827",
+    "identical": true
+   }
+  },
+  "result": "all 6 orthographic views identical; the harness has no pixel outside the shell",
+  "pair": "car-bot-rounded-2axis-hidden-front.png (34477 B, no red) vs car-bot-rounded-2axis-cable-inside.png (52338 B, red route through translucent shells): different files, same camera",
+  "note": "Re-rendered after the post_axle_hole revision; all six views still byte-identical plain vs red."
  },
- "excluded_intentional_contacts": [
-  "Bearings, snap rings, set screws and axles are in press/contact fits and are not all included in the moving proxy.",
-  "neck_boot is a compliant silicone sleeve, not a rigid body. It is included in the zero-pose 15-body check but excluded from rigid motion checks; at pitch it is expected to compress against the head instead of blocking motion.",
-  "cable_bundle is a flexible-route proxy, not a solved flexible body; the 15-body check is zero-pose only."
- ]
+ "pose_envelope": {
+  "proxy_bodies": 25,
+  "poses": [
+   {
+    "yaw": 0,
+    "pitch": -28,
+    "count": 2,
+    "unchecked": [],
+    "interferences": [
+     {
+      "a": "head",
+      "b": "stop_upper_l",
+      "v": 0.002
+     },
+     {
+      "a": "head",
+      "b": "stop_upper_r",
+      "v": 0.002
+     }
+    ]
+   },
+   {
+    "yaw": 0,
+    "pitch": -26,
+    "count": 0,
+    "unchecked": []
+   },
+   {
+    "yaw": 0,
+    "pitch": -13,
+    "count": 0,
+    "unchecked": []
+   },
+   {
+    "yaw": 0,
+    "pitch": 0,
+    "count": 0,
+    "unchecked": []
+   },
+   {
+    "yaw": 0,
+    "pitch": 13,
+    "count": 0,
+    "unchecked": []
+   },
+   {
+    "yaw": 0,
+    "pitch": 25,
+    "count": 0,
+    "unchecked": []
+   },
+   {
+    "yaw": 0,
+    "pitch": 28,
+    "count": 3,
+    "unchecked": [],
+    "interferences": [
+     {
+      "a": "screen",
+      "b": "yaw_carrier",
+      "v": 5.411
+     },
+     {
+      "a": "pcb",
+      "b": "yaw_carrier",
+      "v": 1.503
+     },
+     {
+      "a": "pcb",
+      "b": "yaw_shaft",
+      "v": 3.152
+     }
+    ]
+   },
+   {
+    "yaw": -90,
+    "pitch": 0,
+    "count": 0,
+    "unchecked": []
+   },
+   {
+    "yaw": -45,
+    "pitch": 0,
+    "count": 0,
+    "unchecked": []
+   },
+   {
+    "yaw": 0,
+    "pitch": 0,
+    "count": 0,
+    "unchecked": []
+   },
+   {
+    "yaw": 45,
+    "pitch": 0,
+    "count": 0,
+    "unchecked": []
+   },
+   {
+    "yaw": 90,
+    "pitch": 0,
+    "count": 0,
+    "unchecked": []
+   },
+   {
+    "yaw": -90,
+    "pitch": -26,
+    "count": 0,
+    "unchecked": []
+   },
+   {
+    "yaw": -90,
+    "pitch": 25,
+    "count": 0,
+    "unchecked": []
+   },
+   {
+    "yaw": 90,
+    "pitch": -26,
+    "count": 0,
+    "unchecked": []
+   },
+   {
+    "yaw": 90,
+    "pitch": 25,
+    "count": 0,
+    "unchecked": []
+   }
+  ],
+  "work_envelope": {
+   "pitch": [
+    -26,
+    25
+   ],
+   "yaw": [
+    -90,
+    90
+   ],
+   "all_zero": true
+  },
+  "out_of_envelope": {
+   "pitch_-28": "head touches stop_upper_l/r at 0.002 mm3 each (the negative hard stop begins)",
+   "pitch_+28": "screen/yaw_carrier 5.411, pcb/yaw_carrier 1.503, pcb/yaw_shaft 3.152 mm3; no positive hard stop exists"
+  },
+  "not_checked_at_poses": [
+   "neck_boot (flexible, excluded by design)",
+   "cable_bundle (flexible, excluded by design)",
+   "bezel screws and inserts (rigidly carried by the head; relative position cannot change)"
+  ]
+ },
+ "files": {
+  "images": [
+   "car-bot-rounded-2axis-back.png",
+   "car-bot-rounded-2axis-bearing-section.png",
+   "car-bot-rounded-2axis-cable-inside.png",
+   "car-bot-rounded-2axis-front.png",
+   "car-bot-rounded-2axis-hidden-front.png",
+   "car-bot-rounded-2axis-hidden-section.png",
+   "car-bot-rounded-2axis-iso.png",
+   "car-bot-rounded-2axis-left.png",
+   "car-bot-rounded-2axis-pose-neg.png",
+   "car-bot-rounded-2axis-pose-pos.png",
+   "car-bot-rounded-2axis-section.png"
+  ],
+  "docs": [
+   "README.md",
+   "BOM-装配说明.md",
+   "fit-check-summary.json",
+   "pose-final.json",
+   "SHA256SUMS",
+   "preview.html",
+   "gen-unified.py",
+   "gen-preview.py"
+  ]
+ },
+ "fits": {
+  "note": "Nominal geometry values are printed here together with their mechanical intent; FDM holes come out 0.05-0.15 mm small, so these are targets to measure, not print-and-hope numbers.",
+  "revised_this_round": [
+   {
+    "part": "post_axle_hole_l/r",
+    "was": 6.4,
+    "now": 6.0,
+    "intent": "H7 location fit for the D5.98 pin; 0.02 radial play replaces 0.42 mm of free travel"
+   },
+   {
+    "part": "yaw_bearing_bottom_bore / yaw_bearing_top_bore",
+    "was": 8.2,
+    "now": 8.05,
+    "intent": "608ZZ riding on a printed D8 shaft: sliding fit instead of a sloppy one"
+   },
+   {
+    "part": "yaw_spacer / yaw_top_spacer OD",
+    "was": 22.0,
+    "now": 21.6,
+    "intent": "0.25 mm radial clearance to the D22.1 seat; the old D22 touched the seat wall"
+   },
+   {
+    "part": "pitch_collar_l/r bore",
+    "was": 6.2,
+    "now": 6.0,
+    "intent": "collars seat on the pin without radial rock"
+   },
+   {
+    "part": "pitch_snap_l/r bore",
+    "was": 13.2,
+    "now": 12.6,
+    "intent": "an internal circlip that really presses the 13 mm 686ZZ outer ring face (13.2 retained nothing)"
+   }
+  ],
+  "unchanged_reference": [
+   {
+    "fit": "608ZZ outer ring in yaw_housing",
+    "nominal": 22.0,
+    "model": 22.1,
+    "target": "0-0.05 light press; first article 22.05-22.15, ream if tight"
+   },
+   {
+    "fit": "686ZZ outer ring in head bearing bay",
+    "nominal": 13.0,
+    "model": 13.2,
+    "target": "first article 13.05-13.15 press fit"
+   },
+   {
+    "fit": "686ZZ inner ring on pitch pin",
+    "nominal": 6.0,
+    "pin": 5.98,
+    "target": "0.02 sliding fit"
+   },
+   {
+    "fit": "M2 heat-set insert seat",
+    "nominal": 3.2,
+    "model": "3.2 x 4 deep",
+    "target": "insert OD 3.15, iron at 260-280 C, flush"
+   },
+   {
+    "fit": "screen to bezel",
+    "nominal": 0.1,
+    "model": 0.1,
+    "target": "plus 0.4 mm foam; never a hard interference clamp"
+   },
+   {
+    "fit": "bezel lip over screen edge",
+    "nominal": 0.6,
+    "model": 0.6,
+    "target": "lip presses the screen gasket only"
+   }
+  ],
+  "known_thin": [
+   "yaw_housing bearing-seat wall is (25 - 22.1)/2 = 1.45 mm; pressing a 608ZZ will stress it. Consider PETG or OD 26 next round.",
+   "pitch pin axial retention is unresolved (no shoulder, no circlip on the pin itself)."
+  ],
+  "not_computed": [
+   "tolerance stack-up",
+   "thread engagement / insert pull-out",
+   "bearing preload",
+   "thermal growth"
+  ]
+ }
 }

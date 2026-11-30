@@ -1,300 +1,176 @@
 {
- "note": "design pose set; 12-body rigid proxy, excluding the compliant neck_boot and the flexible cable proxy. Working envelope yaw -90..+90, pitch -26..+25 all count=0; -28 stop contact and +28 interference are outside working envelope. Rigid boot would touch the head beyond ±13°; it is treated as compliant and is not a rigid-motion member.",
+ "generated": "2026-11-30",
+ "pitch_axis": {
+  "origin": [
+   0,
+   0,
+   51
+  ],
+  "axis": "X"
+ },
+ "yaw_axis": {
+  "origin": [
+   0,
+   0,
+   0
+  ],
+  "axis": "Z"
+ },
+ "work_envelope": {
+  "pitch_deg": [
+   -26,
+   25
+  ],
+  "yaw_deg": [
+   -90,
+   90
+  ]
+ },
+ "checked_bodies": 25,
+ "excluded": [
+  "neck_boot",
+  "cable_bundle"
+ ],
  "results": [
   {
-   "yaw": -90,
-   "pitch": -26,
-   "count": 0,
-   "checked": 12,
-   "unchecked": [],
-   "interferences": []
-  },
-  {
-   "yaw": -90,
-   "pitch": 0,
-   "count": 0,
-   "checked": 12,
-   "unchecked": [],
-   "interferences": []
-  },
-  {
-   "yaw": -90,
-   "pitch": 25,
-   "count": 0,
-   "checked": 12,
-   "unchecked": [],
-   "interferences": []
-  },
-  {
-   "yaw": -45,
-   "pitch": 0,
-   "count": 0,
-   "checked": 12,
-   "unchecked": [],
-   "interferences": []
-  },
-  {
-   "yaw": 0,
-   "pitch": -28,
-   "count": 2,
-   "checked": 12,
-   "unchecked": [],
-   "interferences": [
+   "group": "pitch only (yaw 0)",
+   "poses": [
     {
-     "a": "head",
-     "a_part": {
-      "component": "",
-      "path": [],
-      "path_ids": []
-     },
-     "area_mm2": 0.43491326145923226,
-     "b": "stop_upper_l",
-     "b_part": {
-      "component": "",
-      "path": [],
-      "path_ids": []
-     },
-     "bbox": {
-      "max": [
-       -19.0,
-       14.0,
-       40.05421732153217
-      ],
-      "min": [
-       -22.0,
-       13.971172138781919,
-       40.0
-      ]
-     },
-     "center": [
-      -20.5,
-      13.990390712927306,
-      40.01807244051072
-     ],
-     "volume_mm3": 0.0023444541311183407
+     "yaw": 0,
+     "pitch": -28,
+     "count": 2,
+     "unchecked": [],
+     "interferences": [
+      {
+       "a": "head",
+       "b": "stop_upper_l",
+       "v": 0.002
+      },
+      {
+       "a": "head",
+       "b": "stop_upper_r",
+       "v": 0.002
+      }
+     ]
     },
     {
-     "a": "head",
-     "a_part": {
-      "component": "",
-      "path": [],
-      "path_ids": []
-     },
-     "area_mm2": 0.4349132614592376,
-     "b": "stop_upper_r",
-     "b_part": {
-      "component": "",
-      "path": [],
-      "path_ids": []
-     },
-     "bbox": {
-      "max": [
-       22.0,
-       14.0,
-       40.05421732153217
-      ],
-      "min": [
-       19.0,
-       13.971172138781919,
-       40.0
-      ]
-     },
-     "center": [
-      20.5,
-      13.990390712927306,
-      40.01807244051072
-     ],
-     "volume_mm3": 0.002344454131118419
+     "yaw": 0,
+     "pitch": -26,
+     "count": 0,
+     "unchecked": []
+    },
+    {
+     "yaw": 0,
+     "pitch": -13,
+     "count": 0,
+     "unchecked": []
+    },
+    {
+     "yaw": 0,
+     "pitch": 0,
+     "count": 0,
+     "unchecked": []
+    },
+    {
+     "yaw": 0,
+     "pitch": 13,
+     "count": 0,
+     "unchecked": []
+    },
+    {
+     "yaw": 0,
+     "pitch": 25,
+     "count": 0,
+     "unchecked": []
+    },
+    {
+     "yaw": 0,
+     "pitch": 28,
+     "count": 3,
+     "unchecked": [],
+     "interferences": [
+      {
+       "a": "screen",
+       "b": "yaw_carrier",
+       "v": 5.411
+      },
+      {
+       "a": "pcb",
+       "b": "yaw_carrier",
+       "v": 1.503
+      },
+      {
+       "a": "pcb",
+       "b": "yaw_shaft",
+       "v": 3.152
+      }
+     ]
+    },
+    {
+     "yaw": 0,
+     "pitch": 0,
+     "count": 0,
+     "unchecked": []
     }
    ]
   },
   {
-   "yaw": 0,
-   "pitch": -26,
-   "count": 0,
-   "checked": 12,
-   "unchecked": [],
-   "interferences": []
-  },
-  {
-   "yaw": 0,
-   "pitch": -13,
-   "count": 0,
-   "checked": 12,
-   "unchecked": [],
-   "interferences": []
-  },
-  {
-   "yaw": 0,
-   "pitch": 0,
-   "count": 0,
-   "checked": 12,
-   "unchecked": [],
-   "interferences": []
-  },
-  {
-   "yaw": 0,
-   "pitch": 0,
-   "count": 0,
-   "checked": 12,
-   "unchecked": [],
-   "interferences": []
-  },
-  {
-   "yaw": 0,
-   "pitch": 13,
-   "count": 0,
-   "checked": 12,
-   "unchecked": [],
-   "interferences": []
-  },
-  {
-   "yaw": 0,
-   "pitch": 25,
-   "count": 0,
-   "checked": 12,
-   "unchecked": [],
-   "interferences": []
-  },
-  {
-   "yaw": 0,
-   "pitch": 28,
-   "count": 3,
-   "checked": 12,
-   "unchecked": [],
-   "interferences": [
+   "group": "yaw only (pitch 0)",
+   "poses": [
     {
-     "a": "head",
-     "a_part": {
-      "component": "",
-      "path": [],
-      "path_ids": []
-     },
-     "area_mm2": 35.005796372653165,
-     "b": "yaw_carrier",
-     "b_part": {
-      "component": "",
-      "path": [],
-      "path_ids": []
-     },
-     "bbox": {
-      "max": [
-       27.499959979917158,
-       -0.2669967330175275,
-       27.696218140141447
-      ],
-      "min": [
-       -27.499959979917133,
-       -1.200000000000003,
-       25.445407566847344
-      ]
-     },
-     "center": [
-      -8.842910050365417e-14,
-      -0.9252757069380989,
-      26.51678214514374
-     ],
-     "volume_mm3": 5.587369911679019
+     "yaw": -90,
+     "pitch": 0,
+     "count": 0,
+     "unchecked": []
     },
     {
-     "a": "screen",
-     "a_part": {
-      "component": "",
-      "path": [],
-      "path_ids": []
-     },
-     "area_mm2": 29.269363857559178,
-     "b": "yaw_carrier",
-     "b_part": {
-      "component": "",
-      "path": [],
-      "path_ids": []
-     },
-     "bbox": {
-      "max": [
-       4.3777175825332195,
-       -6.695938229074361,
-       27.200000000000003
-      ],
-      "min": [
-       -4.377717582533219,
-       -8.0,
-       25.675944547101707
-      ]
-     },
-     "center": [
-      4.4749000874119156e-15,
-      -7.338837189753763,
-      26.6188701724584
-     ],
-     "volume_mm3": 5.411146929122367
+     "yaw": -45,
+     "pitch": 0,
+     "count": 0,
+     "unchecked": []
     },
     {
-     "a": "pcb",
-     "a_part": {
-      "component": "",
-      "path": [],
-      "path_ids": []
-     },
-     "area_mm2": 12.879819585662254,
-     "b": "yaw_carrier",
-     "b_part": {
-      "component": "",
-      "path": [],
-      "path_ids": []
-     },
-     "bbox": {
-      "max": [
-       2.3761605862561552,
-       -3.2177415788597425,
-       31.47121411537852
-      ],
-      "min": [
-       -2.3761605862561583,
-       -4.0,
-       30.0
-      ]
-     },
-     "center": [
-      -5.262527507687155e-16,
-      -3.6669221853191565,
-      30.422392927144262
-     ],
-     "volume_mm3": 1.5028582121644813
+     "yaw": 45,
+     "pitch": 0,
+     "count": 0,
+     "unchecked": []
+    },
+    {
+     "yaw": 90,
+     "pitch": 0,
+     "count": 0,
+     "unchecked": []
     }
    ]
   },
   {
-   "yaw": 45,
-   "pitch": 0,
-   "count": 0,
-   "checked": 12,
-   "unchecked": [],
-   "interferences": []
-  },
-  {
-   "yaw": 90,
-   "pitch": -26,
-   "count": 0,
-   "checked": 12,
-   "unchecked": [],
-   "interferences": []
-  },
-  {
-   "yaw": 90,
-   "pitch": 0,
-   "count": 0,
-   "checked": 12,
-   "unchecked": [],
-   "interferences": []
-  },
-  {
-   "yaw": 90,
-   "pitch": 25,
-   "count": 0,
-   "checked": 12,
-   "unchecked": [],
-   "interferences": []
+   "group": "yaw +-90 x pitch -26/+25",
+   "poses": [
+    {
+     "yaw": -90,
+     "pitch": -26,
+     "count": 0,
+     "unchecked": []
+    },
+    {
+     "yaw": -90,
+     "pitch": 25,
+     "count": 0,
+     "unchecked": []
+    },
+    {
+     "yaw": 90,
+     "pitch": -26,
+     "count": 0,
+     "unchecked": []
+    },
+    {
+     "yaw": 90,
+     "pitch": 25,
+     "count": 0,
+     "unchecked": []
+    }
+   ]
   }
  ]
 }
