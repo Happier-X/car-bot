@@ -1,0 +1,120 @@
+{
+ "note": "Zero-pose fit checks at 238-command model. These are discrete solid checks, not assembly or print validation.",
+ "checks": [
+  {
+   "name": "static_interference",
+   "bodies": [
+    "head",
+    "screen",
+    "pcb",
+    "yaw_carrier",
+    "pitch_servo",
+    "base",
+    "base_cover",
+    "yaw_servo",
+    "yaw_cap_top",
+    "yaw_housing",
+    "stop_upper_l",
+    "stop_upper_r"
+   ],
+   "count": 0,
+   "checked": 12,
+   "unchecked": []
+  },
+  {
+   "name": "bezel_to_head",
+   "bodies": [
+    "head",
+    "screen_bezel"
+   ],
+   "count": 0,
+   "checked": 2,
+   "unchecked": []
+  },
+  {
+   "name": "bezel_to_screen",
+   "bodies": [
+    "screen",
+    "screen_bezel"
+   ],
+   "count": 0,
+   "checked": 2,
+   "unchecked": []
+  },
+  {
+   "name": "bezel_to_pcb",
+   "bodies": [
+    "pcb",
+    "screen_bezel"
+   ],
+   "count": 0,
+   "checked": 2,
+   "unchecked": []
+  },
+  {
+   "name": "screen_to_pcb",
+   "bodies": [
+    "screen",
+    "pcb"
+   ],
+   "count": 0,
+   "checked": 2,
+   "unchecked": []
+  },
+  {
+   "name": "pitch_axles_to_head_and_carrier",
+   "bodies": [
+    "head",
+    "yaw_carrier",
+    "pitch_axle_l",
+    "pitch_axle_r"
+   ],
+   "count": 0,
+   "checked": 4,
+   "unchecked": []
+  },
+  {
+   "name": "yaw_shaft_cartridge",
+   "bodies": [
+    "yaw_shaft",
+    "yaw_carrier",
+    "yaw_cap_top",
+    "yaw_cap_bottom",
+    "base"
+   ],
+   "count": 0,
+   "checked": 5,
+   "unchecked": []
+  },
+  {
+   "name": "yaw_bearing_stack",
+   "bodies": [
+    "yaw_housing",
+    "yaw_bearing_bottom",
+    "yaw_bearing_top",
+    "yaw_spacer",
+    "yaw_top_spacer"
+   ],
+   "count": 0,
+   "checked": 5,
+   "unchecked": []
+  },
+  {
+   "name": "printed_cable_conduits",
+   "bodies": [
+    "base",
+    "yaw_servo",
+    "cable_conduit_base",
+    "head",
+    "cable_conduit_head"
+   ],
+   "count": 0,
+   "checked": 5,
+   "unchecked": []
+  }
+ ],
+ "excluded_intentional_contacts": [
+  "cable_loop enters cable_conduit_base/head by design; a flexible cable in a printed tube is not an interference.",
+  "bearings, snap rings, set screws and axles are in press/contact fits and are not all included in the 12-body moving proxy."
+ ]
+}
