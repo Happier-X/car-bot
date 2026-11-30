@@ -8,7 +8,7 @@
       "head"
     ],
     "feature": 1,
-    "ms": 9.478399999999999,
+    "ms": 13.4236,
     "name": "Box1",
     "removed_bodies": [],
     "warning": null
@@ -22,7 +22,7 @@
     ],
     "created_bodies": [],
     "feature": 2,
-    "ms": 43.3419,
+    "ms": 48.3925,
     "name": "Fillet1",
     "removed_bodies": [],
     "warning": null
@@ -36,7 +36,7 @@
     ],
     "created_bodies": [],
     "feature": 3,
-    "ms": 462.2665,
+    "ms": 523.4839999999999,
     "name": "Fillet2",
     "removed_bodies": [],
     "warning": null
@@ -51,7 +51,7 @@
       "head_cavity"
     ],
     "feature": 4,
-    "ms": 6.2109000000000005,
+    "ms": 7.008900000000001,
     "name": "Box2",
     "removed_bodies": [],
     "warning": null
@@ -65,7 +65,7 @@
     ],
     "created_bodies": [],
     "feature": 5,
-    "ms": 70.79639999999999,
+    "ms": 79.6639,
     "name": "Combine1",
     "removed_bodies": [
       "head_cavity"
@@ -82,7 +82,7 @@
       "window_tool"
     ],
     "feature": 6,
-    "ms": 6.5018,
+    "ms": 7.0999,
     "name": "Box3",
     "removed_bodies": [],
     "warning": null
@@ -97,7 +97,7 @@
     ],
     "created_bodies": [],
     "feature": 7,
-    "ms": 28.8931,
+    "ms": 22.706799999999998,
     "name": "Fillet3",
     "removed_bodies": [],
     "warning": null
@@ -111,7 +111,7 @@
     ],
     "created_bodies": [],
     "feature": 8,
-    "ms": 89.00529999999999,
+    "ms": 69.9354,
     "name": "Combine2",
     "removed_bodies": [
       "window_tool"
@@ -128,7 +128,7 @@
       "bottom_slot"
     ],
     "feature": 9,
-    "ms": 6.1646,
+    "ms": 7.1136,
     "name": "Box4",
     "removed_bodies": [],
     "warning": null
@@ -142,7 +142,7 @@
     ],
     "created_bodies": [],
     "feature": 10,
-    "ms": 598.8602,
+    "ms": 645.4789,
     "name": "Combine3",
     "removed_bodies": [
       "bottom_slot"
@@ -159,7 +159,7 @@
       "screen"
     ],
     "feature": 11,
-    "ms": 7.0532,
+    "ms": 6.2884,
     "name": "Box5",
     "removed_bodies": [],
     "warning": null
@@ -175,7 +175,7 @@
       "pcb"
     ],
     "feature": 12,
-    "ms": 6.0862,
+    "ms": 6.5363,
     "name": "Box6",
     "removed_bodies": [],
     "warning": null
@@ -192,7 +192,7 @@
       "pcb_hole_0"
     ],
     "feature": 13,
-    "ms": 25.785800000000002,
+    "ms": 26.6041,
     "name": "Cylinder1",
     "removed_bodies": [],
     "warning": null
@@ -210,7 +210,7 @@
       "pcb_hole_1"
     ],
     "feature": 14,
-    "ms": 20.5547,
+    "ms": 22.8418,
     "name": "Cylinder2",
     "removed_bodies": [],
     "warning": null
@@ -229,7 +229,7 @@
       "pcb_hole_2"
     ],
     "feature": 15,
-    "ms": 21.6549,
+    "ms": 22.1402,
     "name": "Cylinder3",
     "removed_bodies": [],
     "warning": null
@@ -249,7 +249,7 @@
       "pcb_hole_3"
     ],
     "feature": 16,
-    "ms": 20.5526,
+    "ms": 21.5895,
     "name": "Cylinder4",
     "removed_bodies": [],
     "warning": null
@@ -265,7 +265,7 @@
     ],
     "created_bodies": [],
     "feature": 17,
-    "ms": 52.855399999999996,
+    "ms": 50.711600000000004,
     "name": "Combine4",
     "removed_bodies": [
       "pcb_hole_0",
@@ -287,7 +287,7 @@
       "pcb_tray"
     ],
     "feature": 18,
-    "ms": 6.3429,
+    "ms": 6.5760000000000005,
     "name": "Box7",
     "removed_bodies": [],
     "warning": null
@@ -305,7 +305,7 @@
       "pcb_rail_l"
     ],
     "feature": 19,
-    "ms": 6.831799999999999,
+    "ms": 6.326499999999999,
     "name": "Box8",
     "removed_bodies": [],
     "warning": null
@@ -324,7 +324,7 @@
       "pcb_rail_r"
     ],
     "feature": 20,
-    "ms": 6.4755,
+    "ms": 5.7936000000000005,
     "name": "Box9",
     "removed_bodies": [],
     "warning": null
@@ -344,7 +344,7 @@
       "pcb_boss_0"
     ],
     "feature": 21,
-    "ms": 5.7941,
+    "ms": 6.3188,
     "name": "Box10",
     "removed_bodies": [],
     "warning": null
@@ -365,7 +365,7 @@
       "pcb_boss_1"
     ],
     "feature": 22,
-    "ms": 6.0223,
+    "ms": 6.139600000000001,
     "name": "Box11",
     "removed_bodies": [],
     "warning": null
@@ -387,7 +387,7 @@
       "pcb_boss_2"
     ],
     "feature": 23,
-    "ms": 5.631200000000001,
+    "ms": 6.3052,
     "name": "Box12",
     "removed_bodies": [],
     "warning": null
@@ -410,7 +410,7 @@
       "pcb_boss_3"
     ],
     "feature": 24,
-    "ms": 6.5265,
+    "ms": 6.2764,
     "name": "Box13",
     "removed_bodies": [],
     "warning": null
@@ -426,7 +426,7 @@
     ],
     "created_bodies": [],
     "feature": 25,
-    "ms": 89.4509,
+    "ms": 94.02380000000001,
     "name": "Combine5",
     "removed_bodies": [
       "pcb_tray",
@@ -451,7 +451,7 @@
       "usb_keepout"
     ],
     "feature": 26,
-    "ms": 6.2944,
+    "ms": 6.6752,
     "name": "Box14",
     "removed_bodies": [],
     "warning": null
@@ -469,7 +469,7 @@
       "servo_connector_keepout"
     ],
     "feature": 27,
-    "ms": 7.2071000000000005,
+    "ms": 8.0856,
     "name": "Box15",
     "removed_bodies": [],
     "warning": null
@@ -488,7 +488,7 @@
       "screen_flex_keepout"
     ],
     "feature": 28,
-    "ms": 5.784400000000001,
+    "ms": 7.260800000000001,
     "name": "Box16",
     "removed_bodies": [],
     "warning": null
@@ -508,7 +508,7 @@
       "head_yoke_l"
     ],
     "feature": 29,
-    "ms": 6.2725,
+    "ms": 7.3508000000000004,
     "name": "Box17",
     "removed_bodies": [],
     "warning": null
@@ -529,7 +529,7 @@
       "head_yoke_r"
     ],
     "feature": 30,
-    "ms": 5.6736,
+    "ms": 6.2482,
     "name": "Box18",
     "removed_bodies": [],
     "warning": null
@@ -551,7 +551,7 @@
       "yoke_bridge_l"
     ],
     "feature": 31,
-    "ms": 6.5053,
+    "ms": 6.308,
     "name": "Box19",
     "removed_bodies": [],
     "warning": null
@@ -574,7 +574,7 @@
       "yoke_bridge_r"
     ],
     "feature": 32,
-    "ms": 6.3994,
+    "ms": 6.776,
     "name": "Box20",
     "removed_bodies": [],
     "warning": null
@@ -598,7 +598,7 @@
       "pivot_l"
     ],
     "feature": 33,
-    "ms": 20.6357,
+    "ms": 24.1418,
     "name": "Cylinder5",
     "removed_bodies": [],
     "warning": null
@@ -623,7 +623,7 @@
       "pivot_r"
     ],
     "feature": 34,
-    "ms": 19.6715,
+    "ms": 21.8167,
     "name": "Cylinder6",
     "removed_bodies": [],
     "warning": null
@@ -649,7 +649,7 @@
       "pitch_horn"
     ],
     "feature": 35,
-    "ms": 6.195,
+    "ms": 6.4089,
     "name": "Box21",
     "removed_bodies": [],
     "warning": null
@@ -676,7 +676,7 @@
       "horn_riser"
     ],
     "feature": 36,
-    "ms": 6.4963,
+    "ms": 6.4313,
     "name": "Box22",
     "removed_bodies": [],
     "warning": null
@@ -704,7 +704,7 @@
       "horn_bridge"
     ],
     "feature": 37,
-    "ms": 6.099600000000001,
+    "ms": 6.747000000000001,
     "name": "Box23",
     "removed_bodies": [],
     "warning": null
@@ -733,7 +733,7 @@
       "ear_riser_r"
     ],
     "feature": 38,
-    "ms": 6.2197,
+    "ms": 6.8298,
     "name": "Box24",
     "removed_bodies": [],
     "warning": null
@@ -752,7 +752,7 @@
     ],
     "created_bodies": [],
     "feature": 39,
-    "ms": 108.7394,
+    "ms": 114.18879999999999,
     "name": "Combine6",
     "removed_bodies": [
       "head_yoke_l",
@@ -783,7 +783,7 @@
       "yaw_carrier"
     ],
     "feature": 40,
-    "ms": 31.886900000000004,
+    "ms": 34.9196,
     "name": "Cylinder7",
     "removed_bodies": [],
     "warning": null
@@ -804,7 +804,7 @@
       "yaw_bore"
     ],
     "feature": 41,
-    "ms": 32.861000000000004,
+    "ms": 48.0424,
     "name": "Cylinder8",
     "removed_bodies": [],
     "warning": null
@@ -824,7 +824,7 @@
     ],
     "created_bodies": [],
     "feature": 42,
-    "ms": 20.6736,
+    "ms": 37.9437,
     "name": "Combine7",
     "removed_bodies": [
       "yaw_bore"
@@ -847,7 +847,7 @@
       "crossbar_l"
     ],
     "feature": 43,
-    "ms": 6.0119,
+    "ms": 12.0195,
     "name": "Box25",
     "removed_bodies": [],
     "warning": null
@@ -869,7 +869,7 @@
       "crossbar_r"
     ],
     "feature": 44,
-    "ms": 6.9537,
+    "ms": 12.7969,
     "name": "Box26",
     "removed_bodies": [],
     "warning": null
@@ -892,7 +892,7 @@
       "post_l"
     ],
     "feature": 45,
-    "ms": 5.8866,
+    "ms": 16.0307,
     "name": "Box27",
     "removed_bodies": [],
     "warning": null
@@ -916,7 +916,7 @@
       "post_r"
     ],
     "feature": 46,
-    "ms": 7.4899,
+    "ms": 10.321399999999999,
     "name": "Box28",
     "removed_bodies": [],
     "warning": null
@@ -936,7 +936,7 @@
     ],
     "created_bodies": [],
     "feature": 47,
-    "ms": 20.4749,
+    "ms": 35.4798,
     "name": "Combine8",
     "removed_bodies": [
       "crossbar_l",
@@ -962,7 +962,7 @@
       "post_bore_l"
     ],
     "feature": 48,
-    "ms": 25.348699999999997,
+    "ms": 31.225099999999998,
     "name": "Cylinder9",
     "removed_bodies": [],
     "warning": null
@@ -984,7 +984,7 @@
       "post_bore_r"
     ],
     "feature": 49,
-    "ms": 24.7277,
+    "ms": 30.6126,
     "name": "Cylinder10",
     "removed_bodies": [],
     "warning": null
@@ -1004,7 +1004,7 @@
     ],
     "created_bodies": [],
     "feature": 50,
-    "ms": 34.8269,
+    "ms": 41.031,
     "name": "Combine9",
     "removed_bodies": [
       "post_bore_l",
@@ -1028,7 +1028,7 @@
       "post_notch_l"
     ],
     "feature": 51,
-    "ms": 7.3799,
+    "ms": 8.2699,
     "name": "Box29",
     "removed_bodies": [],
     "warning": null
@@ -1050,7 +1050,7 @@
       "post_notch_r"
     ],
     "feature": 52,
-    "ms": 6.2407,
+    "ms": 9.3694,
     "name": "Box30",
     "removed_bodies": [],
     "warning": null
@@ -1070,7 +1070,7 @@
     ],
     "created_bodies": [],
     "feature": 53,
-    "ms": 23.9834,
+    "ms": 34.8742,
     "name": "Combine10",
     "removed_bodies": [
       "post_notch_l",
@@ -1094,7 +1094,7 @@
       "pitch_mount_l"
     ],
     "feature": 54,
-    "ms": 6.0806000000000004,
+    "ms": 7.136799999999999,
     "name": "Box31",
     "removed_bodies": [],
     "warning": null
@@ -1116,7 +1116,7 @@
       "pitch_mount_r"
     ],
     "feature": 55,
-    "ms": 6.198,
+    "ms": 6.4824,
     "name": "Box32",
     "removed_bodies": [],
     "warning": null
@@ -1136,7 +1136,7 @@
     ],
     "created_bodies": [],
     "feature": 56,
-    "ms": 66.2013,
+    "ms": 74.40679999999999,
     "name": "Combine11",
     "removed_bodies": [
       "pitch_mount_l",
@@ -1160,7 +1160,7 @@
       "pitch_servo"
     ],
     "feature": 57,
-    "ms": 6.1804,
+    "ms": 7.896200000000001,
     "name": "Box33",
     "removed_bodies": [],
     "warning": null
@@ -1182,7 +1182,7 @@
       "base"
     ],
     "feature": 58,
-    "ms": 6.1046,
+    "ms": 6.9676,
     "name": "Box34",
     "removed_bodies": [],
     "warning": null
@@ -1204,7 +1204,7 @@
     ],
     "created_bodies": [],
     "feature": 59,
-    "ms": 40.186899999999994,
+    "ms": 49.8336,
     "name": "Fillet4",
     "removed_bodies": [],
     "warning": null
@@ -1227,7 +1227,7 @@
       "base_cavity"
     ],
     "feature": 60,
-    "ms": 6.1351,
+    "ms": 8.731900000000001,
     "name": "Box35",
     "removed_bodies": [],
     "warning": null
@@ -1249,7 +1249,7 @@
     ],
     "created_bodies": [],
     "feature": 61,
-    "ms": 11.492600000000001,
+    "ms": 16.370099999999997,
     "name": "Combine12",
     "removed_bodies": [
       "base_cavity"
@@ -1274,7 +1274,7 @@
       "base_bottom_open"
     ],
     "feature": 62,
-    "ms": 6.600499999999999,
+    "ms": 7.3576,
     "name": "Box36",
     "removed_bodies": [],
     "warning": null
@@ -1296,7 +1296,7 @@
     ],
     "created_bodies": [],
     "feature": 63,
-    "ms": 16.8218,
+    "ms": 20.3246,
     "name": "Combine13",
     "removed_bodies": [
       "base_bottom_open"
@@ -1321,7 +1321,7 @@
       "base_shaft_bore"
     ],
     "feature": 64,
-    "ms": 33.048899999999996,
+    "ms": 38.6628,
     "name": "Cylinder11",
     "removed_bodies": [],
     "warning": null
@@ -1343,7 +1343,7 @@
     ],
     "created_bodies": [],
     "feature": 65,
-    "ms": 15.1315,
+    "ms": 16.7227,
     "name": "Combine14",
     "removed_bodies": [
       "base_shaft_bore"
@@ -1368,7 +1368,7 @@
       "base_cable_grommet"
     ],
     "feature": 66,
-    "ms": 35.9101,
+    "ms": 39.6018,
     "name": "Cylinder12",
     "removed_bodies": [],
     "warning": null
@@ -1390,7 +1390,7 @@
     ],
     "created_bodies": [],
     "feature": 67,
-    "ms": 15.947,
+    "ms": 20.3291,
     "name": "Combine15",
     "removed_bodies": [
       "base_cable_grommet"
@@ -1415,7 +1415,7 @@
       "upright"
     ],
     "feature": 68,
-    "ms": 6.2036,
+    "ms": 8.5024,
     "name": "Box37",
     "removed_bodies": [],
     "warning": null
@@ -1438,7 +1438,7 @@
     ],
     "created_bodies": [],
     "feature": 69,
-    "ms": 41.782,
+    "ms": 50.3227,
     "name": "Fillet5",
     "removed_bodies": [],
     "warning": null
@@ -1462,7 +1462,7 @@
       "upright_cavity"
     ],
     "feature": 70,
-    "ms": 6.9912,
+    "ms": 6.7869,
     "name": "Box38",
     "removed_bodies": [],
     "warning": null
@@ -1486,7 +1486,7 @@
     ],
     "created_bodies": [],
     "feature": 71,
-    "ms": 39.5852,
+    "ms": 50.499700000000004,
     "name": "Fillet6",
     "removed_bodies": [],
     "warning": null
@@ -1509,7 +1509,7 @@
     ],
     "created_bodies": [],
     "feature": 72,
-    "ms": 14.287799999999999,
+    "ms": 16.970200000000002,
     "name": "Combine16",
     "removed_bodies": [
       "upright_cavity"
@@ -1535,7 +1535,7 @@
       "upright_shaft_bore"
     ],
     "feature": 73,
-    "ms": 34.434,
+    "ms": 40.4238,
     "name": "Cylinder13",
     "removed_bodies": [],
     "warning": null
@@ -1558,7 +1558,7 @@
     ],
     "created_bodies": [],
     "feature": 74,
-    "ms": 17.3956,
+    "ms": 23.2779,
     "name": "Combine17",
     "removed_bodies": [
       "upright_shaft_bore"
@@ -1584,7 +1584,7 @@
       "yaw_seat"
     ],
     "feature": 75,
-    "ms": 34.708200000000005,
+    "ms": 42.675900000000006,
     "name": "Cylinder14",
     "removed_bodies": [],
     "warning": null
@@ -1607,7 +1607,7 @@
     ],
     "created_bodies": [],
     "feature": 76,
-    "ms": 19.1875,
+    "ms": 21.4497,
     "name": "Combine18",
     "removed_bodies": [
       "yaw_seat"
@@ -1631,7 +1631,7 @@
     ],
     "created_bodies": [],
     "feature": 77,
-    "ms": 34.2642,
+    "ms": 38.200199999999995,
     "name": "Combine19",
     "removed_bodies": [
       "upright"
@@ -1656,7 +1656,7 @@
       "base_cover"
     ],
     "feature": 78,
-    "ms": 7.3602,
+    "ms": 7.5226,
     "name": "Box39",
     "removed_bodies": [],
     "warning": null
@@ -1680,7 +1680,7 @@
       "servo_rail_l"
     ],
     "feature": 79,
-    "ms": 7.2734000000000005,
+    "ms": 6.9769000000000005,
     "name": "Box40",
     "removed_bodies": [],
     "warning": null
@@ -1705,7 +1705,7 @@
       "servo_rail_r"
     ],
     "feature": 80,
-    "ms": 6.0291,
+    "ms": 7.9527,
     "name": "Box41",
     "removed_bodies": [],
     "warning": null
@@ -1731,7 +1731,7 @@
       "servo_rail_f"
     ],
     "feature": 81,
-    "ms": 6.1334,
+    "ms": 7.7669999999999995,
     "name": "Box42",
     "removed_bodies": [],
     "warning": null
@@ -1758,7 +1758,7 @@
       "servo_rail_b"
     ],
     "feature": 82,
-    "ms": 6.1370000000000005,
+    "ms": 7.5366,
     "name": "Box43",
     "removed_bodies": [],
     "warning": null
@@ -1786,7 +1786,7 @@
       "servo_leg_0"
     ],
     "feature": 83,
-    "ms": 6.1604,
+    "ms": 7.1383,
     "name": "Box44",
     "removed_bodies": [],
     "warning": null
@@ -1815,7 +1815,7 @@
       "servo_leg_1"
     ],
     "feature": 84,
-    "ms": 6.322900000000001,
+    "ms": 7.4014,
     "name": "Box45",
     "removed_bodies": [],
     "warning": null
@@ -1845,7 +1845,7 @@
       "servo_leg_2"
     ],
     "feature": 85,
-    "ms": 5.9709,
+    "ms": 8.5205,
     "name": "Box46",
     "removed_bodies": [],
     "warning": null
@@ -1876,7 +1876,7 @@
       "servo_leg_3"
     ],
     "feature": 86,
-    "ms": 6.8834,
+    "ms": 7.402,
     "name": "Box47",
     "removed_bodies": [],
     "warning": null
@@ -1899,7 +1899,7 @@
     ],
     "created_bodies": [],
     "feature": 87,
-    "ms": 33.9554,
+    "ms": 41.608,
     "name": "Combine20",
     "removed_bodies": [
       "servo_rail_l",
@@ -1932,7 +1932,7 @@
       "yaw_servo"
     ],
     "feature": 88,
-    "ms": 6.2746,
+    "ms": 7.4394,
     "name": "Box48",
     "removed_bodies": [],
     "warning": null
@@ -1957,7 +1957,7 @@
       "yaw_servo_boss"
     ],
     "feature": 89,
-    "ms": 34.253699999999995,
+    "ms": 40.389799999999994,
     "name": "Cylinder15",
     "removed_bodies": [],
     "warning": null
@@ -1981,7 +1981,7 @@
     ],
     "created_bodies": [],
     "feature": 90,
-    "ms": 6.3191999999999995,
+    "ms": 13.4389,
     "name": "Combine21",
     "removed_bodies": [
       "yaw_servo_boss"
@@ -2008,7 +2008,7 @@
       "yaw_shaft"
     ],
     "feature": 91,
-    "ms": 33.5701,
+    "ms": 48.717200000000005,
     "name": "Cylinder16",
     "removed_bodies": [],
     "warning": null
@@ -2034,7 +2034,7 @@
       "yaw_coupler"
     ],
     "feature": 92,
-    "ms": 34.023900000000005,
+    "ms": 47.8945,
     "name": "Cylinder17",
     "removed_bodies": [],
     "warning": null
@@ -2059,7 +2059,7 @@
     ],
     "created_bodies": [],
     "feature": 93,
-    "ms": 7.858199999999999,
+    "ms": 9.1147,
     "name": "Combine22",
     "removed_bodies": [
       "yaw_shaft"
@@ -2087,7 +2087,7 @@
       "base_wiring_bay"
     ],
     "feature": 94,
-    "ms": 6.1095999999999995,
+    "ms": 6.9605,
     "name": "Box49",
     "removed_bodies": [],
     "warning": null
@@ -2114,7 +2114,7 @@
       "stop_upper_l"
     ],
     "feature": 95,
-    "ms": 6.3263,
+    "ms": 7.5793,
     "name": "Box50",
     "removed_bodies": [],
     "warning": null
@@ -2142,7 +2142,7 @@
       "stop_upper_r"
     ],
     "feature": 96,
-    "ms": 6.1507000000000005,
+    "ms": 7.7678,
     "name": "Box51",
     "removed_bodies": [],
     "warning": null
@@ -2171,7 +2171,7 @@
       "stop_lower_l"
     ],
     "feature": 97,
-    "ms": 5.9792,
+    "ms": 7.1516,
     "name": "Box52",
     "removed_bodies": [],
     "warning": null
@@ -2201,19 +2201,19 @@
       "stop_lower_r"
     ],
     "feature": 98,
-    "ms": 6.133900000000001,
+    "ms": 6.9596,
     "name": "Box53",
     "removed_bodies": [],
     "warning": null
   },
   {
-    "boolean_ms": 462.799,
+    "boolean_ms": 489.945,
     "budget_exceeded": false,
     "budget_s": 240.0,
     "checked": 13,
     "count": 0,
     "interferences": [],
-    "ms": 491.515,
+    "ms": 549.029,
     "pairs_candidate": 16,
     "pairs_cleared": 9,
     "pairs_excluded": 0,
@@ -2224,50 +2224,50 @@
       {
         "a": "head",
         "b": "pcb",
-        "boolean_ms": 254.507,
-        "ms": 254.51,
+        "boolean_ms": 297.789,
+        "ms": 297.793,
         "tessellate_ms": 0.0
       },
       {
         "a": "yaw_carrier",
         "b": "base",
-        "boolean_ms": 55.96,
-        "ms": 55.999,
+        "boolean_ms": 55.621,
+        "ms": 55.647,
         "tessellate_ms": 0.0
       },
       {
         "a": "head",
         "b": "pitch_servo",
-        "boolean_ms": 47.819,
-        "ms": 47.823,
+        "boolean_ms": 43.85,
+        "ms": 43.859,
         "tessellate_ms": 0.0
       },
       {
         "a": "base",
         "b": "base_cover",
-        "boolean_ms": 44.696,
-        "ms": 44.7,
+        "boolean_ms": 41.402,
+        "ms": 41.406,
         "tessellate_ms": 0.0
       },
       {
         "a": "yaw_carrier",
         "b": "pitch_servo",
-        "boolean_ms": 28.932,
-        "ms": 28.936,
+        "boolean_ms": 23.216,
+        "ms": 23.222,
         "tessellate_ms": 0.0
       },
       {
         "a": "base_cover",
         "b": "yaw_servo",
-        "boolean_ms": 20.636,
-        "ms": 20.64,
+        "boolean_ms": 20.777,
+        "ms": 20.782,
         "tessellate_ms": 0.0
       },
       {
         "a": "yaw_servo",
         "b": "yaw_coupler",
-        "boolean_ms": 10.249,
-        "ms": 10.253,
+        "boolean_ms": 7.291,
+        "ms": 7.295,
         "tessellate_ms": 0.0
       }
     ],
