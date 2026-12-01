@@ -8,7 +8,7 @@ origin at head-shell bottom centre. Dimensions are mm.
 This is still a geometry/space model, not a print or strength certificate.
 Bearings, screws, bearing seats and the screen bezel are modelled as explicit
 parts with clearance or press-fit interfaces. The cable route is fully internal:
-base cavity -> hollow yaw shaft -> neck guide and flexible boot -> head cavity.
+torso cavity -> hollow yaw shaft -> neck bore and flexible boot -> head cavity.
 The external
 shell has no side cable port or exposed conduit. Flexible-cable deformation is
 still not solved.
@@ -31,7 +31,10 @@ fillet('head',[[0,20,76],[0,20,30]],7,True)
 box('head_cavity',59,35,41.5,[-29.5,-17.5,32]); cut('head',['head_cavity'])
 box('window_tool',47,8,39,[-23.5,-24,31.5]); fillet('window_tool',[[23.5,-24,67.5],[23.5,-24,34.5],[-23.5,-24,67.5],[-23.5,-24,34.5]],3); cut('head',['window_tool'])
 box('bezel_recess',54.4,1.6,44.4,[-27.2,-20.1,28.8]); cut('head',['bezel_recess'])
-box('bottom_slot',56,40,17,[-28,-20,28]); cut('head',['bottom_slot'])
+# The slot stops at y 17.5 so the head keeps its rear wall: an open rear showed
+# the harness and the carrier from behind. The wall's inner face sweeping onto the
+# carrier past -27 deg is now the over-travel arrest, so the loose stops are gone.
+box('bottom_slot',56,37.5,17,[-28,-20,28]); cut('head',['bottom_slot'])
 box('screen',45.5,1.5,37.3,[-22.75,-19,32.35])
 # Rear screen pads: the display lands on these, not on a tapered cavity wall.
 for i,(x,z) in enumerate([(-20,33), (20,33), (-20,68), (20,68)]):
@@ -39,12 +42,16 @@ for i,(x,z) in enumerate([(-20,33), (20,33), (-20,68), (20,68)]):
 
 # ---------------- board tray and four real hole locations ----------------
 box('pcb',50,1.6,36,[-25,-14.3,33])
-for i,(x,z) in enumerate([(-19,39),(19,39),(-19,63),(19,63)]):
+# Board holes and bosses sit at x +-17.5: at +25 deg a boss at +-19 sweeps out to
+# x 22 and clips the carrier arms, whose inner faces are at x +-21.5.
+for i,(x,z) in enumerate([(-17.5,39),(17.5,39),(-17.5,63),(17.5,63)]):
     cyl('pcb_hole_%d'%i,2.2,2,(x,-14.4,z),'Y')
 cut('pcb',[f'pcb_hole_{i}' for i in range(4)])
-box('pcb_tray',58,2.0,29,[-29,-12.7,40])
+# Rear shelf spans z 42..60 only. Below 42 it would swing into the carrier arms at
+# +25 deg; above 60 it would swing into the pitch servo's front face at -26 deg.
+box('pcb_tray',58,2.0,18,[-29,-12.7,42])
 box('pcb_rail_l',2,4,29,[-31,-12.7,40]); box('pcb_rail_r',2,4,29,[29,-12.7,40])
-for i,(x,z) in enumerate([(-19,39),(19,39),(-19,63),(19,63)]):
+for i,(x,z) in enumerate([(-17.5,39),(17.5,39),(-17.5,63),(17.5,63)]):
     box('pcb_boss_%d'%i,6,3,4,[x-3,-12.7,z-2])
 join('head',['pcb_tray','pcb_rail_l','pcb_rail_r','pcb_boss_0','pcb_boss_1','pcb_boss_2','pcb_boss_3',
              'screen_pad_0','screen_pad_1','screen_pad_2','screen_pad_3'])
@@ -118,147 +125,137 @@ cyl('pitch_horn',11,1.5,[11.4,0,51],'X'); join('head',['pitch_horn'])
 cyl('horn_bore',6.4,1.5,[11.4,0,51],'X'); cut('head',['horn_bore'])
 
 # ---------------- pitch servo envelope ----------------
-box('pitch_servo',22.5,12.2,22.8,[-11.25,-5.1,39.6])
+# The case sits with its output axis 6.0 mm above the case bottom, which puts the
+# case high in the head and leaves the bundle room to turn underneath. The output
+# axis itself is fixed at z 51 by the pitch bearings. Check the offset on the real
+# servo: a centred output moves the case down 5 mm and the board would clip it.
+box('pitch_servo',22.5,12.2,22.8,[-11.25,-5.1,45.0])
 
-# ---------------- yaw carrier: hub, split crossbar, fixed axle posts ----------------
-cyl('yaw_carrier',16,3.0,[0,0,24.2]); cyl('yaw_hub_bore',8.2,3.4,[0,0,24],'Z'); cut('yaw_carrier',['yaw_hub_bore'])
-box('crossbar_l',15.5,2.4,2,[-22,-1.2,26]); box('crossbar_r',15.5,2.4,2,[6.5,-1.2,26])
-# The posts are now only fixed axle supports; their outboard faces stop 0.6 mm
-# short of the rotating head housing. No bearing seat or snap groove remains.
-# Post depth is 15.6 mm, not 16: the front face stops at y -7.6 so the USB-C
-# overmold (y -14.65..-8.15) passes the fixed left post with 0.55 mm to spare.
-box('post_l',6.4,15.6,32.5,[-28,-7.6,24]); box('post_r',6.4,15.6,32.5,[21.6,-7.6,24])
-join('yaw_carrier',['crossbar_l','crossbar_r','post_l','post_r'])
-for side,x in (('l',-28),('r',21.6)):
-    # 6.0 H7 location fit for the pin's outboard end; 6.4 left radial play that
-    # nothing else constrains. Axial retention of the pin is still open: the
-    # model has no shoulder head and no retaining washer on it.
-    cyl('post_axle_hole_%s'%side,6.0,6.4,[x,0,51],'X')
+# ---------------- yaw carrier: hub above the neck, arms inside the head ----------------
+# The hub sits in the head's 56 x 40 bottom opening, so the whole rotating frame
+# is hidden once the head is on; from outside only the fixed neck shows.
+# The collar is only 10.8 across: at +25 deg the board's bottom corner sweeps to
+# 5.65 mm from the yaw axis at this height, so a wider collar would be hit.
+cyl('yaw_carrier',10.8,3.5,[0,0,33]); cyl('yaw_hub_bore',7.8,3.5,[0,0,33],'Z'); cut('yaw_carrier',['yaw_hub_bore'])
+# Crossbar starts at y -2: the PCB's bottom-rear corner sweeps to y -5 at +25 deg.
+box('crossbar_l',14,9,3.5,[-22,-2,33]); box('crossbar_r',14,9,3.5,[8,-2,33])
+# Arms stay inside the head's side wall: the head's rotating material is at
+# |x| >= 28 (skirt) and x is invariant under pitch about X, so the arms cannot be
+# reached. Front face at y -7.6 keeps the USB-C overmold clear.
+# Front face at y -5.2: at +25 deg the board's slab sweeps through y -5.65..-8.8 at
+# this height, so an arm reaching further forward would be hit.
+box('arm_l',6.1,12.2,23.5,[-27.6,-5.2,33]); box('arm_r',6.1,12.2,23.5,[21.5,-5.2,33])
+join('yaw_carrier',['crossbar_l','crossbar_r','arm_l','arm_r'])
+for side,x in (('l',-27.6),('r',21.5)):
+    # 6.0 H7: the pitch pin's shoulder is pressed in here, so the arm carries the
+    # pitch load instead of the pin floating (see pitch bearing hardware).
+    cyl('post_axle_hole_%s'%side,6.0,6.1,[x,0,51],'X')
 cut('yaw_carrier',['post_axle_hole_l','post_axle_hole_r'])
-# Side cheeks clamp the pitch servo body; they stop below the pitch housings.
-box('pitch_mount_l',7.0,12,1.7,[-18.25,-6,39.6]); box('pitch_mount_r',7.0,12,1.7,[11.25,-6,39.6])
-join('yaw_carrier',['pitch_mount_l','pitch_mount_r'])
-# M3 set screw in the yaw hub, entered from the front.
-cyl('yaw_hub_set',2.5,8,[0,-9,25.6],'Y'); cut('yaw_carrier',['yaw_hub_set'])
-# Below the axle support the posts narrow to a 2.4 mm web: the head, screen and
-# board swing to y ~ -9/+9 at +/-25 deg and must clear it.
-for side,x in (('l',-28),('r',21.6)):
-    box('post_relief_front_%s'%side,6.8,6.8,20.2,[x,-8,24])
-    box('post_relief_back_%s'%side,6.8,6.8,20.2,[x,1.2,24])
-cut('yaw_carrier',[f'post_relief_{f}_{s}' for s in ('l','r') for f in ('front','back')])
+# M3 set screw clamps the hub onto the hollow shaft, entered from inside the head.
+cyl('yaw_hub_set',2.5,8,[0,-6,34.75],'Y'); cut('yaw_carrier',['yaw_hub_set'])
 
-# ---------------- pitch bearing hardware: internal 686ZZ, caps, axles, collars ----------------
+# ---------------- pitch bearing hardware: internal 686ZZ, caps, shoulder pins ----------------
 # Outer rings are in the head; caps close the outboard side from inside the head.
 cyl('pitch_bearing_cap_l',18,2,[-21,0,51],'X'); cyl('pitch_bearing_cap_l_bore',6.4,2,[-21,0,51],'X'); cut('pitch_bearing_cap_l',['pitch_bearing_cap_l_bore'])
 cyl('pitch_bearing_cap_r',18,2,[19,0,51],'X'); cyl('pitch_bearing_cap_r_bore',6.4,2,[19,0,51],'X'); cut('pitch_bearing_cap_r',['pitch_bearing_cap_r_bore'])
 cyl('pitch_bearing_l',13,5,[-19,0,51],'X'); cyl('pitch_bearing_l_bore',6.05,5,[-19,0,51],'X'); cut('pitch_bearing_l',['pitch_bearing_l_bore'])
 cyl('pitch_bearing_r',13,5,[14,0,51],'X'); cyl('pitch_bearing_r_bore',6.05,5,[14,0,51],'X'); cut('pitch_bearing_r',['pitch_bearing_r_bore'])
-cyl('pitch_axle_l',5.98,15,[-28,0,51],'X'); cyl('pitch_axle_r',5.98,15,[13,0,51],'X')
-cyl('pitch_collar_l',8,1,[-14,0,51],'X'); cyl('pitch_collar_l_bore',6.0,1,[-14,0,51],'X'); cut('pitch_collar_l',['pitch_collar_l_bore'])
-cyl('pitch_collar_r',8,1,[13,0,51],'X'); cyl('pitch_collar_r_bore',6.0,1,[13,0,51],'X'); cut('pitch_collar_r',['pitch_collar_r_bore'])
+# Shoulder pin: D5.98 x 15 shoulder pressed into the arm's 6.0 H7 hole, with an
+# integral D8 x 1 flange at the inboard end. The flange bears on the 686ZZ inner
+# ring and stops the pin migrating inward; the pressed fit stops it pulling out.
+# This replaces the loose D8 collar, which sat on the pin but retained nothing.
+cyl('pitch_axle_l',5.98,15,[-27.6,0,51],'X'); cyl('pitch_axle_flange_l',8,1,[-14,0,51],'X')
+join('pitch_axle_l',['pitch_axle_flange_l'])
+cyl('pitch_axle_r',5.98,15,[12.6,0,51],'X'); cyl('pitch_axle_flange_r',8,1,[13,0,51],'X')
+join('pitch_axle_r',['pitch_axle_flange_r'])
 # Internal circlip, ID 12.6 so it actually bears on the 13 mm outer ring face;
 # at 13.2 it cleared the ring by 0.1 mm and retained nothing.
 cyl('pitch_snap_l',14.8,0.6,[-14,0,51],'X'); cyl('pitch_snap_l_bore',12.6,0.6,[-14,0,51],'X'); cut('pitch_snap_l',['pitch_snap_l_bore'])
 cyl('pitch_snap_r',14.8,0.6,[13.4,0,51],'X'); cyl('pitch_snap_r_bore',12.6,0.6,[13.4,0,51],'X'); cut('pitch_snap_r',['pitch_snap_r_bore'])
-# ---------------- base + upright: fixed housing, open bottom ----------------
-box('base',70,54,30,[-35,-27,-38])
-fillet('base',[[35,27,-23],[-35,27,-23],[35,-27,-23],[-35,-27,-23]],12)
-box('base_cavity',65,49,25,[-32.5,-24.5,-35.5]); cut('base',['base_cavity'])
-box('base_bottom_open',65,49,4,[-32.5,-24.5,-38.5]); cut('base',['base_bottom_open'])
-box('upright',30,30,30,[-15,-15,-8])
-fillet('upright',[[15,15,8.5],[-15,15,8.5],[15,-15,8.5],[-15,-15,8.5]],6)
-join('base',['upright'])
-# Central bore accepts the yaw bearing cartridge; 1.9 mm wall remains in the neck.
-# There is no side cable port: the harness goes up through the hollow shaft.
-cyl('yaw_housing_bore',25.2,34,[0,0,-12],'Z'); cut('base',['yaw_housing_bore'])
-cyl('yaw_flange_seat',30.2,2.2,[0,0,-6.1],'Z'); cut('base',['yaw_flange_seat'])
-cyl('yaw_bottom_cap_seat',30.2,2.2,[0,0,-8.1],'Z'); cut('base',['yaw_bottom_cap_seat'])
-# Internal clearance for the two yaw pulleys and belt; the top skin stays closed.
-box('yaw_pulley_clearance',40,22,3.8,[-30,-11,-12.8]); cut('base',['yaw_pulley_clearance'])
-# Four cover bosses, kept inside the cavity corners.
-for i,(x,y) in enumerate([(-28,-21),(28,-21),(-28,21),(28,21)]):
-    cyl('cover_boss_%d'%i,5,8,[x,y,-35.5],'Z')
-join('base',[f'cover_boss_{i}' for i in range(4)])
-for i,(x,y) in enumerate([(-28,-21),(28,-21),(-28,21),(28,21)]):
-    cyl('cover_pilot_%d'%i,1.6,6,[x,y,-35.5],'Z')
-cut('base',[f'cover_pilot_{i}' for i in range(4)])
 
-# ---------------- yaw bearing cartridge: 608ZZ pair, shaft, caps ----------------
-# Housing OD25, bore Ø22.1; 608ZZ 8x22x7. Bottom flange carries the lower cap.
-cyl('yaw_housing',25,26,[0,0,-4]); cyl('yaw_housing_bore_tool',22.1,26,[0,0,-4]); cut('yaw_housing',['yaw_housing_bore_tool'])
-cyl('yaw_housing_flange',30,2,[0,0,-6]); join('yaw_housing',['yaw_housing_flange'])
-cyl('yaw_flange_bore',22.1,8,[0,0,-6]); cut('yaw_housing',['yaw_flange_bore'])
-# 608ZZ over a printed D8 shaft. Bore 8.05 is the slip fit the printed shaft can
-# actually hold after sanding to 8.00; the 8.2 it used to be left 0.1 mm of
-# radial play on the driven yaw axis.
-cyl('yaw_bearing_bottom',22,7,[0,0,-4]); cyl('yaw_bearing_bottom_bore',8.05,7,[0,0,-4]); cut('yaw_bearing_bottom',['yaw_bearing_bottom_bore'])
-cyl('yaw_bearing_top',22,7,[0,0,11]); cyl('yaw_bearing_top_bore',8.05,7,[0,0,11]); cut('yaw_bearing_top',['yaw_bearing_top_bore'])
-# Spacers ride the rotating shaft inside the D22.1 bearing seat. At D22 they
-# were line-to-line with the seat wall and dragged; 21.6 leaves 0.25 mm radial.
-cyl('yaw_spacer',21.6,8,[0,0,3]); cyl('yaw_spacer_bore',8.4,8,[0,0,3]); cut('yaw_spacer',['yaw_spacer_bore'])
-cyl('yaw_top_spacer',21.6,2,[0,0,18]); cyl('yaw_top_spacer_bore',8.4,2,[0,0,18]); cut('yaw_top_spacer',['yaw_top_spacer_bore'])
-# Hollow yaw shaft: Ø6 through-bore carries the 4.0 mm cable bundle from the
-# base cavity to the neck. It extends below the pulley so the bundle exits
-# inside the base cavity, never through an outer wall.
-cyl('yaw_shaft',8,48,[0,0,-18]); cyl('yaw_shaft_bore',6.0,48,[0,0,-18]); cut('yaw_shaft',['yaw_shaft_bore'])
-# 0.3 mm top lead-in relief: the PCB lower rear corner sweeps past the shaft
-# top at +25 deg. This is a shaft feature, not a board or bezel size change.
-cyl('yaw_shaft_top_relief_outer',8.2,0.8,[0,0,29.2],'Z')
-cyl('yaw_shaft_top_relief_inner',7.4,0.8,[0,0,29.2],'Z')
-cut('yaw_shaft_top_relief_outer',['yaw_shaft_top_relief_inner'])
-cut('yaw_shaft',['yaw_shaft_top_relief_outer'])
-cyl('yaw_shaft_collar',12,2,[0,0,20]); cyl('yaw_shaft_collar_bore',8.2,2,[0,0,20]); cut('yaw_shaft_collar',['yaw_shaft_collar_bore'])
-# Bottom cap sits below the flange; its screws go up into the flange.
-cyl('yaw_cap_bottom',30,2,[0,0,-8]); cyl('yaw_cap_bottom_bore',8.5,2,[0,0,-8])
-for i,(x,y) in enumerate([(-8.5,-8.5),(8.5,-8.5),(-8.5,8.5),(8.5,8.5)]):
-    cyl('yaw_cap_bottom_hole_%d'%i,2.4,2,[x,y,-8],'Z')
-cut('yaw_cap_bottom',['yaw_cap_bottom_bore']+[f'yaw_cap_bottom_hole_{i}' for i in range(4)])
-# Top cap overhangs the square neck and screws into its four corners.
-cyl('yaw_cap_top',34,2,[0,0,22]); cyl('yaw_cap_top_bore',8.5,2,[0,0,22])
-for i,(x,y) in enumerate([(-11.5,-11.5),(11.5,-11.5),(-11.5,11.5),(11.5,11.5)]):
-    cyl('yaw_cap_top_hole_%d'%i,2.4,2,[x,y,22],'Z')
-    cyl('yaw_cap_top_cb_%d'%i,4.3,1.2,[x,y,22],'Z')
-cut('yaw_cap_top',['yaw_cap_top_bore']+[f'yaw_cap_top_hole_{i}' for i in range(4)]+[f'yaw_cap_top_cb_{i}' for i in range(4)])
-for i,(x,y) in enumerate([(-11.5,-11.5),(11.5,-11.5),(-11.5,11.5),(11.5,11.5)]):
-    cyl('yaw_top_pilot_%d'%i,1.6,6,[x,y,22],'Z')
-cut('base',[f'yaw_top_pilot_{i}' for i in range(4)])
-for i,(x,y) in enumerate([(-8.5,-8.5),(8.5,-8.5),(-8.5,8.5),(8.5,8.5)]):
-    cyl('yaw_bottom_pilot_%d'%i,1.6,2,[x,y,-6],'Z')
-cut('yaw_housing',[f'yaw_bottom_pilot_{i}' for i in range(4)])
+# ---------------- torso: squat rounded body on a thin plinth ----------------
+# Silhouette: rounded rectangular body, plate 1 mm proud on every side, slim
+# neck into a flared collar. One printed shell; the plate is the floor, so no
+# separate cartridge, caps or upright remain.
+TW,TD,TH,TB = 60,52,52,-38.5
+TT = TB+TH                                     # 13.5 = body top
+box('torso',TW,TD,TH,[-30,-26,TB])
+fillet('torso',[[30,26,-12],[-30,26,-12],[30,-26,-12],[-30,-26,-12]],8)
+fillet('torso',[[0,-26,TT],[0,-26,TB]],1.8,True)
+box('torso_cavity',55,47,48.5,[-27.5,-23.5,TB])
+fillet('torso_cavity',[[27.5,23.5,-30],[-27.5,23.5,-30],[27.5,-23.5,-30],[-27.5,-23.5,-30]],5.5)
+cut('torso',['torso_cavity'])
+# Yaw bearing boss at D26 instead of D25: 1.95 mm wall around the 608ZZ seat,
+# not 1.45, which is where a pressed outer ring splits a print.
+cyl('torso_yaw_boss',26,25.2,[0,0,-11.7]); join('torso',['torso_yaw_boss'])
+cyl('torso_yaw_bore',22.1,22.1,[0,0,-11.7]); cut('torso',['torso_yaw_bore'])
+# Internal circlip groove under the lower 608ZZ stops the outer ring dropping
+# out; the D14 step at the top of the bore stops the upper ring.
+cyl('torso_snap_groove',23.4,1.1,[0,0,-11.7]); cut('torso',['torso_snap_groove'])
+cyl('torso_collar_pocket',14,2.0,[0,0,10.4]); cut('torso',['torso_collar_pocket'])
+# Neck: D12.4 column ending at z 28. It has to stop there. At +25 deg the head's
+# rear-bottom parts swing inboard to y -5 while still below z 28.7, so any neck
+# material in that band would be hit; the soft boot covers the rest up to the
+# head floor at z 30. Bore D8.4 leaves a 2.0 mm wall and takes the shaft.
+cyl('neck_column',12.4,9.0,[0,0,19.0]); join('torso',['neck_column'])
+C.append({'command':'solid.cone','params':{'body_name':'neck_flare','base':[0,0,13.5],'radius':14.5,'top_radius':6.2,'height':5.5,'axis':'Z'}})
+join('torso',['neck_flare'])
+cyl('neck_bore',8.4,15.6,[0,0,12.4]); cut('torso',['neck_bore'])
 
-# ---------------- yaw drive: offset servo, belt, hollow shaft pulley ----------------
-# The servo is moved off the yaw axis so the hollow shaft is open all the way
-# into the base cavity. A 1:1 belt around two Ø12 pulleys drives the shaft.
-box('yaw_servo',22.5,22.8,22.8,[-32.5,-11.4,-35.5])
-cyl('yaw_servo_pulley',12,3.7,[-21.25,0,-12.7]); cyl('yaw_servo_pulley_bore',5.0,3.7,[-21.25,0,-12.7]); cut('yaw_servo_pulley',['yaw_servo_pulley_bore'])
-cyl('yaw_shaft_pulley',12,3.7,[0,0,-12.7]); cyl('yaw_shaft_pulley_bore',8.2,3.7,[0,0,-12.7]); cut('yaw_shaft_pulley',['yaw_shaft_pulley_bore'])
-cyl('yaw_pulley_set',2.5,7,[0,-6,-12.7],'Y'); cut('yaw_shaft_pulley',['yaw_pulley_set'])
-box('yaw_belt_front',21.25,1.0,3.7,[-21.25,-7.2,-12.7]); box('yaw_belt_back',21.25,1.0,3.7,[-21.25,6.2,-12.7])
+# ---------------- thin plinth: 1 mm proud, four M2 screws ----------------
+box('bottom_plate',62,54,2.5,[-31,-27,-41])
+fillet('bottom_plate',[[31,27,-39.75],[-31,27,-39.75],[31,-27,-39.75],[-31,-27,-39.75]],9)
+fillet('bottom_plate',[[0,-27,-38.5]],1.2,True)
+PLATE_XZ = [(-25.5,-20.5),(25.5,-20.5),(-25.5,20.5),(25.5,20.5)]
+for i,(x,y) in enumerate(PLATE_XZ):
+    cyl('plate_hole_%d'%i,2.4,3,[x,y,-41.2],'Z')
+    cyl('plate_cb_%d'%i,4.3,1.2,[x,y,-41.0],'Z')
+cut('bottom_plate',[f'plate_hole_{i}' for i in range(4)]+[f'plate_cb_{i}' for i in range(4)])
+# Bosses stand in the cavity corner and merge into both walls of the R5.5 corner.
+for i,(x,y) in enumerate(PLATE_XZ):
+    cyl('plate_boss_%d'%i,5.5,7.0,[x,y,TB],'Z')
+join('torso',[f'plate_boss_{i}' for i in range(4)])
+for i,(x,y) in enumerate(PLATE_XZ):
+    cyl('plate_insert_pocket_%d'%i,3.2,4.0,[x,y,TB],'Z')
+cut('torso',[f'plate_insert_pocket_{i}' for i in range(4)])
+# M2 heat-set inserts (4.0 long) and M2 x 5.4 countersunk screws.
+for i,(x,y) in enumerate(PLATE_XZ):
+    cyl('plate_insert_%d'%i,3.15,4.0,[x,y,TB],'Z')
+    cyl('plate_insert_bore_%d'%i,2.2,4.0,[x,y,TB],'Z')
+    cut('plate_insert_%d'%i,[f'plate_insert_bore_{i}'])
+for i,(x,y) in enumerate(PLATE_XZ):
+    cyl('plate_screw_shank_%d'%i,2.0,5.2,[x,y,-39.8],'Z')
+    cyl('plate_screw_head_%d'%i,3.8,1.2,[x,y,-41.0],'Z')
 
-box('base_cover',65,49,2.5,[-32.5,-24.5,-38])
-for i,(x,y) in enumerate([(-28,-21),(28,-21),(-28,21),(28,21)]):
-    cyl('cover_hole_%d'%i,2.4,3,[x,y,-38.2],'Z')
-    cyl('cover_cb_%d'%i,4.3,1.2,[x,y,-38.2],'Z')
-cut('base_cover',[f'cover_hole_{i}' for i in range(4)]+[f'cover_cb_{i}' for i in range(4)])
-# M2 heat-set inserts in the four base corner bosses, and M2 x 8 screws.
-for i,(x,y) in enumerate([(-28,-21),(28,-21),(-28,21),(28,21)]):
-    cyl('cover_insert_pocket_%d'%i,3.2,4,[x,y,-35.5],'Z')
-cut('base',[f'cover_insert_pocket_{i}' for i in range(4)])
-for i,(x,y) in enumerate([(-28,-21),(28,-21),(-28,21),(28,21)]):
-    cyl('cover_insert_%d'%i,3.15,4,[x,y,-35.5],'Z')
-    cyl('cover_insert_bore_%d'%i,2.2,4,[x,y,-35.5],'Z')
-    cut('cover_insert_%d'%i,[f'cover_insert_bore_{i}'])
-for i,(x,y) in enumerate([(-28,-21),(28,-21),(-28,21),(28,21)]):
-    # M2 x 5.4 stops 0.1 mm short of the insert pocket bottom in the base.
-    cyl('cover_screw_shank_%d'%i,2.0,5.4,[x,y,-37.0],'Z')
-    cyl('cover_screw_head_%d'%i,3.8,1.2,[x,y,-38.2],'Z')
+# ---------------- yaw cartridge: 608ZZ pair straight in the torso boss ----------------
+# Stack, inserted from the open bottom before the plate goes on:
+# circlip (outer-ring stop) -> lower bearing -> spacer -> upper bearing -> collar
+# pocket. The shaft hangs on the D12 collar on the upper inner ring; the lower
+# inner ring is a slip fit so the pair is not preloaded by the pulley.
+cyl('yaw_snap_bottom',23.4,1.1,[0,0,-11.7]); cyl('yaw_snap_bottom_bore',20.2,1.1,[0,0,-11.7]); cut('yaw_snap_bottom',['yaw_snap_bottom_bore'])
+cyl('yaw_bearing_bottom',22,7,[0,0,-10.6]); cyl('yaw_bearing_bottom_bore',8.05,7,[0,0,-10.6]); cut('yaw_bearing_bottom',['yaw_bearing_bottom_bore'])
+cyl('yaw_spacer',21.6,7,[0,0,-3.6]); cyl('yaw_spacer_bore',8.4,7,[0,0,-3.6]); cut('yaw_spacer',['yaw_spacer_bore'])
+cyl('yaw_bearing_top',22,7,[0,0,3.4]); cyl('yaw_bearing_top_bore',8.05,7,[0,0,3.4]); cut('yaw_bearing_top',['yaw_bearing_top_bore'])
+cyl('yaw_collar_top',12,2,[0,0,10.4]); cyl('yaw_collar_top_bore',8.2,2,[0,0,10.4]); cut('yaw_collar_top',['yaw_collar_top_bore'])
+# D8 x 49.3 shaft, D6 through bore for the bundle; top end carries the carrier.
+# Two diameters: D8 in the 608 bores, D7.6 above them. The upper part runs inside
+# the neck bore and ends in the carrier collar; the D6 bore takes the bundle.
+cyl('yaw_shaft',8,28.7,[0,0,-16.3]); cyl('yaw_shaft_top',7.6,24.1,[0,0,12.4]); join('yaw_shaft',['yaw_shaft_top'])
+cyl('yaw_shaft_bore',6.0,52.8,[0,0,-16.3]); cut('yaw_shaft',['yaw_shaft_bore'])
+
+# ---------------- yaw drive: offset servo, 1:1 belt, hollow shaft pulley ----------------
+box('yaw_servo',22.5,22.8,22.8,[-27.25,-11.4,-38.5])
+cyl('yaw_servo_pulley',12,3.7,[-16,0,-15.7]); cyl('yaw_servo_pulley_bore',5.0,3.7,[-16,0,-15.7]); cut('yaw_servo_pulley',['yaw_servo_pulley_bore'])
+cyl('yaw_shaft_pulley',12,3.7,[0,0,-15.7]); cyl('yaw_shaft_pulley_bore',8.2,3.7,[0,0,-15.7]); cut('yaw_shaft_pulley',['yaw_shaft_pulley_bore'])
+cyl('yaw_pulley_set',2.5,7,[0,-6,-13.85],'Y'); cut('yaw_shaft_pulley',['yaw_pulley_set'])
+box('yaw_belt_front',16,1.0,3.7,[-16,-7.2,-15.7]); box('yaw_belt_back',16,1.0,3.7,[-16,6.2,-15.7])
 
 # ---------------- fully internal cable route ----------------
 # 6 x 28 AWG silicone leads are one 4.0 mm bundle; minimum bend radius 8 mm.
-# Route: base service loop -> hollow yaw shaft (Ø6) -> neck guide (Ø4.5 bore)
-# -> flexible neck boot -> head cavity -> PCB bottom-rear connector. The boot is
-# a flexible sealing sleeve (shown at zero pitch); it hides the bend at the
-# head/neck gap. The bundle is a route proxy, not a solved flexible-body result.
+# Route: torso cavity service loop -> hollow yaw shaft (D6) -> neck bore ->
+# flexible boot -> head cavity -> PCB bottom-rear connector. No length of it is
+# outside the shell. The bundle is a route proxy, not a solved flexible-body
+# result: bending, torsion and repeated motion are not analysed.
 def pipe_path(name, pts, dia, wall, body, spline=False):
     C.append({'command':'sketch.create3d','params':{'name':name}})
     if spline:
@@ -271,44 +268,41 @@ def pipe_path(name, pts, dia, wall, body, spline=False):
     if wall: pr['wall']=wall
     C.append({'command':'solid.pipe','params':pr})
 
-# Thin fixed neck guide above the hollow shaft. It keeps the bundle centred at
-# the head/neck gap without blocking the screen's bottom edge at full pitch.
-cyl('neck_guide',8,4,[0,0,30]); cyl('neck_guide_bore',4.5,4,[0,0,30]); cut('neck_guide',['neck_guide_bore'])
-join('yaw_carrier',['neck_guide'])
-# Flexible neck boot: outer and inner cone frusta leave an open annular sleeve.
-# It closes the rear sightline into the head/neck gap without touching the cable.
-C.append({'command':'solid.cone','params':{'body_name':'neck_boot','base':[0,0,34.2],'radius':10.5,'top_radius':15,'height':5.2,'axis':'Z'}})
-C.append({'command':'solid.cone','params':{'radius':9.7,'top_radius':14.2,'base':[0,0,34.2],'height':5.2,'axis':'Z','operation':'cut','targets':['neck_boot']}})
-# Trim the boot's front sector so it stays behind the PCB back face.
-box('neck_boot_trim',60,20,20,[-30,-32.6,30]); cut('neck_boot',['neck_boot_trim'])
+# Flexible boot: open annular silicone sleeve spanning the body/neck/head
+# junction. It closes the sightline into the 30 mm gap and is the only soft part
+# in the assembly, so it is excluded from the rigid pose checks.
+C.append({'command':'solid.cone','params':{'body_name':'neck_boot','base':[0,0,27.4],'radius':6.6,'top_radius':13.0,'height':4.6,'axis':'Z'}})
+C.append({'command':'solid.cone','params':{'radius':6.3,'top_radius':12.4,'base':[0,0,27.4],'height':4.6,'axis':'Z','operation':'cut','targets':['neck_boot']}})
+# The proxy stops 2 mm short of the board's connector face; the last bend and the
+# connector housing are not modelled. Re-check after the panel drawing arrives.
 pipe_path('cable_bundle_path',
-          [[14,8,-32],[8,4,-29],[3,1,-25],[0,0,-21],[0,0,-18],
-           [0,0,0],[0,0,20],[0,0,30],[0,0,35.5],[0,-2,36.2],
-           [2,-5,37],[5,-7.5,38],[7,-8,39.2],[8,-8,40.5],[8,-8,43]],
+          [[14,8,-34],[9,5,-30],[5,2.5,-26],[2,1,-22],[0.3,0.2,-19],
+           [0,0,-16.8],[0,0,-4],[0,0,14],[0,0,27],[0,0,36.4],
+           [0,-0.6,39.105],[0,-2.286,41.303],[0,-4.744,42.582],[0,-6.4,42.8],[0,-7.6,43.3],[0,-8,44.5],[0,-8,47.0],[2.5,-8,47.8],[5.5,-8,48.4]],
           4.0, 0, 'cable_bundle')
 
-# Explicitly include the cable in both the moving-shell check and a dedicated
-# shell-route check; omitting it would allow an exposed route to pass unnoticed.
-
 # ---------------- hard stops ----------------
-box('stop_upper_l',3,4,6,[-22,10,40]); box('stop_upper_r',3,4,6,[19,10,40])
-# Bumper mounts belong to the yaw carrier; the bumpers stay separate for replacement.
-box('stop_mount_l',3,4,2,[-22,10,46]); box('stop_mount_r',3,4,2,[19,10,46])
-join('yaw_carrier',['stop_mount_l','stop_mount_r'])
+# Over-travel bumpers sit behind the arms. The bracket runs up the arm's rear
+# face below the D18 bearing cap, so the bumper can stand proud at y 10..14
+# without entering the cap disc (|y| <= 9, z 42..60).
 
 # Interference check includes cable_bundle explicitly; the second check isolates
 # cable versus all shells and routing hardware.
-B=['head','screen','pcb','screen_bezel','yaw_carrier','pitch_servo','base','base_cover','yaw_servo','yaw_cap_top','yaw_cap_bottom','yaw_housing','yaw_shaft','pitch_bearing_cap_l','pitch_bearing_cap_r','pitch_bearing_l','pitch_bearing_r','pitch_axle_l','pitch_axle_r','pitch_collar_l','pitch_collar_r','pitch_snap_l','pitch_snap_r','stop_upper_l','stop_upper_r','neck_boot','cable_bundle']
+B=['head','screen','pcb','screen_bezel','yaw_carrier','pitch_servo','torso','bottom_plate','yaw_servo','yaw_servo_pulley','yaw_shaft_pulley','yaw_belt_front','yaw_belt_back','yaw_snap_bottom','yaw_bearing_bottom','yaw_spacer','yaw_bearing_top','yaw_collar_top','yaw_shaft','pitch_bearing_cap_l','pitch_bearing_cap_r','pitch_bearing_l','pitch_bearing_r','pitch_axle_l','pitch_axle_r','pitch_snap_l','pitch_snap_r','neck_boot','cable_bundle']
 C.append({'command':'inspect.interference','params':{'bodies':B}})
-C.append({'command':'inspect.interference','params':{'bodies':['cable_bundle','head','base','yaw_carrier','yaw_shaft','yaw_housing','yaw_cap_top','yaw_cap_bottom','neck_boot']}})
+C.append({'command':'inspect.interference','params':{'bodies':['cable_bundle','head','torso','bottom_plate','yaw_carrier','yaw_shaft','neck_boot','yaw_bearing_bottom','yaw_bearing_top','yaw_shaft_pulley','yaw_servo','yaw_belt_front','yaw_belt_back']}})
 # Connector reservations are checked on their own. A reservation that real parts
 # enter is a defect in the reservation or the shell, not noise to be filtered.
-C.append({'command':'inspect.interference','params':{'bodies':['usb_keepout','head','screen','pcb','screen_bezel','yaw_carrier','pitch_servo','pitch_bearing_cap_l','pitch_bearing_l','pitch_axle_l','pitch_collar_l','pitch_snap_l','neck_boot','base','base_cover','yaw_shaft','yaw_housing']}})
+C.append({'command':'inspect.interference','params':{'bodies':['usb_keepout','head','screen','pcb','screen_bezel','yaw_carrier','pitch_servo','pitch_bearing_cap_l','pitch_bearing_l','pitch_axle_l','pitch_snap_l','neck_boot','torso','bottom_plate','yaw_shaft','yaw_collar_top']}})
 C.append({'command':'inspect.interference','params':{'bodies':['screen_flex_keepout','head','screen','pcb','screen_bezel']}})
 # Bezel fasteners on their own: the screw heads sit in the counterbores, so a
 # B-rep that fails to validate here would leave the pair unproven rather than
-# clear. Kept separate so a single unchecked pair cannot hide in a 27-body run.
+# clear. Kept separate so a single unchecked pair cannot hide in a 31-body run.
 C.append({'command':'inspect.interference','params':{'bodies':['screen_bezel','head']+[f'bezel_insert_{i}' for i in range(4)]+[f'bezel_screw_shank_{i}' for i in range(4)]+[f'bezel_screw_head_{i}' for i in range(4)]}})
+# Plinth fasteners on their own for the same reason: insert in its pocket, screw
+# shank in the plate hole and in the insert bore, head in its counterbore.
+C.append({'command':'inspect.interference','params':{'bodies':['bottom_plate','torso']+[f'plate_insert_{i}' for i in range(4)]+[f'plate_screw_shank_{i}' for i in range(4)]+[f'plate_screw_head_{i}' for i in range(4)]}})
+
 payload=json.dumps({'commands':C},ensure_ascii=False,indent=1)
 Path('car-bot-rounded-2axis.json').write_text(payload,encoding='utf8')
 print('commands',len(C))

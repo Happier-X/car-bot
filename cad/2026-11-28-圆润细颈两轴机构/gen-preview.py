@@ -79,16 +79,17 @@ code{{background:#23272c}} th,td{{border-color:#2c3138}} .warn{{background:#2e25
 <div class="stat"><b>{model['bodies']}</b>实体 body</div>
 <div class="stat"><b>{model['commands']}</b>命令（{model['geometry_commands']} 建模 + {model['inspection_commands']} 检查）</div>
 <div class="stat"><b>{cont['containment_percent']}%</b>线束落在真实内腔</div>
-<div class="stat"><b>0</b>零位干涉 / 5 组检查</div>
+<div class="stat"><b>0</b>零位干涉 / 6 组检查</div>
 </div>
 
 <div class="card ok">
 <h2>这一版做成了什么</h2>
 <ul>
-<li>圆润 EVER/AIBI 视觉语言：圆角头壳、细颈、加宽底座；侧面连续，没有外露轴承耳。</li>
+<li>圆润 EVER/AIBI 视觉语言：圆角长方体躯干 + 薄底板超边 + Ø12.4 细颈 + 圆角头壳；侧面连续，没有外露轴承耳。</li>
 <li>俯仰轴承完全内藏：头壳两侧各一个 Ø18×7 封闭轴承仓，装入 686ZZ，外侧由内盖闭合；轴不穿出外观面。</li>
-<li>偏航用 608ZZ 双轴承 cartridge；Ø8×48 中空轴带 Ø6 全通过线孔。</li>
-<li>线束 100% 在真实内腔里：底座内腔 → 中空轴 → 细颈 → 头壳内腔，外观面无过线孔。</li>
+<li>偏航用 608ZZ 双轴承 cartridge 直插躯干座（壁 1.95）；Ø8→Ø7.6 中空轴带 Ø6.0 全通线孔。</li>
+<li>线束 100% 在真实内腔里：底板内侧 → 躯干内腔 → 中空轴 → Ø8.4 颈孔 → 头壳内腔，外观面无过线孔。</li>
+<li>头壳后壁保留，从后面看不到内部机构和线束；六视图染色测试逐字节相同。</li>
 <li>USB-C 和屏排线的预留空间是真实可通过的几何，不是靠缩小 keepout 消掉的干涉。</li>
 </ul>
 </div>
@@ -105,11 +106,11 @@ code{{background:#23272c}} th,td{{border-color:#2c3138}} .warn{{background:#2e25
 <div class="card">
 <h2>线束内藏的两种独立证据</h2>
 <ul>
-<li><b>体积包含</b>：用真实的腔体切刀（底座腔、Ø25.2 偏航腔、Ø6 轴孔、Ø8.5 上盖孔、头壳下开口、头壳腔）拼出连续内腔
+<li><b>体积包含</b>：用真实的腔体切刀（躯干内腔、偏航座孔与各轴承孔、Ø6.0 轴孔、Ø8.4 颈孔、头壳内腔）拼出连续内腔
 <code>{cont['internal_route_volume_mm3']:.1f} mm³</code>，与 <code>cable_bundle</code>
 <code>{cont['cable_volume_mm3']:.3f} mm³</code> 求交，结果
 <code>{cont['cable_intersect_internal_route_mm3']:.3f} mm³</code> = <b>{cont['containment_percent']}%</b>。</li>
-<li><b>与壳体求交为空</b>：<code>cable_bundle</code> 与 head/base/base_cover/yaw_carrier/yaw_shaft/yaw_housing/上下盖/护套求交，布尔直接拒绝：
+<li><b>与壳体求交为空</b>：<code>cable_bundle</code> 与 head/torso/neck_column/yaw_shaft/yaw_carrier 求交，布尔直接拒绝：
 “the intersection is empty: nothing of head would remain”。</li>
 <li><b>六向渲染逐字节比较</b>：每个视图渲染两次（原色 vs 线束染红），PNG 完全相同。</li>
 </ul>
@@ -118,15 +119,15 @@ code{{background:#23272c}} th,td{{border-color:#2c3138}} .warn{{background:#2e25
 </div>
 
 <div class="card">
-<h2>零位干涉检查（5 组，全部 count=0，无 unchecked）</h2>
+<h2>零位干涉检查（6 组，全部 count=0，无 unchecked）</h2>
 <table><tr><th>检查组</th><th>实体</th><th>干涉</th><th>未检查</th></tr>{check_rows}</table>
 <p class="muted">keepout 单列成组：真实零件进入预留空间算缺陷，不当作噪声过滤。</p>
 </div>
 
 <div class="card">
-<h2>姿态扫描（25 个刚性 proxy）</h2>
+<h2>姿态扫描（27 个刚性 proxy）</h2>
 <table><tr><th>yaw°</th><th>pitch°</th><th>干涉</th></tr>{pose_rows}</table>
-<p class="muted">−28° 起头壳开始压到上止挡（0.002 mm³，这是止挡开始起作用）；+28° 已经超出工作范围，屏/PCB 会碰载架和中空轴。+26° 以上没有机械止挡，必须靠软件限位。</p>
+<p class="muted">工作包络 −26…+25° / ±90° 内全部 0。−28° 无接触；+28° 已超出工作范围，屏与 PCB 下角会扫到载架和轴顶（0.001–3.68 mm³）。独立止挡块已删，超程靠软件限位。</p>
 </div>
 
 <div class="card warn">
@@ -134,12 +135,12 @@ code{{background:#23272c}} th,td{{border-color:#2c3138}} .warn{{background:#2e25
 <ul>
 <li><b>线束柔性</b>：没有柔性体仿真，没有弯曲半径、扭转、刮擦、拉脱测量；<code>neck_boot</code> 是软硅胶护套占位。</li>
 <li><b>轴承与紧固</b>：座孔公差、压入力、M2 热熔螺母拉脱、螺纹啮合长度都没做实物验证。</li>
-<li><b>结构</b>：没有强度、力矩、壁厚、悬垂、打印方向和层间强度分析。头壳下部 z=28…45 是全周开口（主板从这里装入），从正后方能看到内部机构。</li>
+<li><b>结构</b>：没有强度、力矩、悬垂、打印方向和层间强度分析。俯仰舵机目前只有包络盒，与载架之间的支架没有建模。</li>
 <li><b>电气</b>：USB-C 和屏排线仍是预留空间；FPC 出线位置要按屏图纸确认。</li>
 </ul>
 </div>
 
-<p class="muted">数据来源：<code>fit-check-summary.json</code>、<code>pose-final.json</code>、<code>car-bot-rounded-2axis-check.json</code>。坐标：+Z 上、−Y 朝屏、+X 右；俯仰轴 [0,0,51] 绕 X。</p>
+<p class="muted">数据来源：<code>fit-check-summary.json</code>、<code>pose-sweep-summary.json</code>、<code>car-bot-rounded-2axis-check.json</code>。坐标：+Z 上、−Y 朝屏、+X 右；俯仰轴 [0,0,51] 绕 X。</p>
 </main></body></html>
 """
 (HERE / "preview.html").write_text(html, encoding="utf8")

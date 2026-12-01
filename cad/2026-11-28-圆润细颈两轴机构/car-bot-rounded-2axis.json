@@ -171,7 +171,7 @@
    "params": {
     "body_name": "bottom_slot",
     "length": 56,
-    "width": 40,
+    "width": 37.5,
     "height": 17,
     "corner": [
      -28,
@@ -281,7 +281,7 @@
     "diameter": 2.2,
     "height": 2,
     "base": [
-     -19,
+     -17.5,
      -14.4,
      39
     ],
@@ -295,7 +295,7 @@
     "diameter": 2.2,
     "height": 2,
     "base": [
-     19,
+     17.5,
      -14.4,
      39
     ],
@@ -309,7 +309,7 @@
     "diameter": 2.2,
     "height": 2,
     "base": [
-     -19,
+     -17.5,
      -14.4,
      63
     ],
@@ -323,7 +323,7 @@
     "diameter": 2.2,
     "height": 2,
     "base": [
-     19,
+     17.5,
      -14.4,
      63
     ],
@@ -349,11 +349,11 @@
     "body_name": "pcb_tray",
     "length": 58,
     "width": 2.0,
-    "height": 29,
+    "height": 18,
     "corner": [
      -29,
      -12.7,
-     40
+     42
     ]
    }
   },
@@ -393,7 +393,7 @@
     "width": 3,
     "height": 4,
     "corner": [
-     -22,
+     -20.5,
      -12.7,
      37
     ]
@@ -407,7 +407,7 @@
     "width": 3,
     "height": 4,
     "corner": [
-     16,
+     14.5,
      -12.7,
      37
     ]
@@ -421,7 +421,7 @@
     "width": 3,
     "height": 4,
     "corner": [
-     -22,
+     -20.5,
      -12.7,
      61
     ]
@@ -435,7 +435,7 @@
     "width": 3,
     "height": 4,
     "corner": [
-     16,
+     14.5,
      -12.7,
      61
     ]
@@ -1430,7 +1430,7 @@
     "corner": [
      -11.25,
      -5.1,
-     39.6
+     45.0
     ]
    }
   },
@@ -1438,12 +1438,12 @@
    "command": "solid.cylinder",
    "params": {
     "body_name": "yaw_carrier",
-    "diameter": 16,
-    "height": 3.0,
+    "diameter": 10.8,
+    "height": 3.5,
     "base": [
      0,
      0,
-     24.2
+     33
     ],
     "axis": "Z"
    }
@@ -1452,12 +1452,12 @@
    "command": "solid.cylinder",
    "params": {
     "body_name": "yaw_hub_bore",
-    "diameter": 8.2,
-    "height": 3.4,
+    "diameter": 7.8,
+    "height": 3.5,
     "base": [
      0,
      0,
-     24
+     33
     ],
     "axis": "Z"
    }
@@ -1476,13 +1476,13 @@
    "command": "solid.box",
    "params": {
     "body_name": "crossbar_l",
-    "length": 15.5,
-    "width": 2.4,
-    "height": 2,
+    "length": 14,
+    "width": 9,
+    "height": 3.5,
     "corner": [
      -22,
-     -1.2,
-     26
+     -2,
+     33
     ]
    }
   },
@@ -1490,41 +1490,41 @@
    "command": "solid.box",
    "params": {
     "body_name": "crossbar_r",
-    "length": 15.5,
-    "width": 2.4,
-    "height": 2,
+    "length": 14,
+    "width": 9,
+    "height": 3.5,
     "corner": [
-     6.5,
-     -1.2,
-     26
+     8,
+     -2,
+     33
     ]
    }
   },
   {
    "command": "solid.box",
    "params": {
-    "body_name": "post_l",
-    "length": 6.4,
-    "width": 15.6,
-    "height": 32.5,
+    "body_name": "arm_l",
+    "length": 6.1,
+    "width": 12.2,
+    "height": 23.5,
     "corner": [
-     -28,
-     -7.6,
-     24
+     -27.6,
+     -5.2,
+     33
     ]
    }
   },
   {
    "command": "solid.box",
    "params": {
-    "body_name": "post_r",
-    "length": 6.4,
-    "width": 15.6,
-    "height": 32.5,
+    "body_name": "arm_r",
+    "length": 6.1,
+    "width": 12.2,
+    "height": 23.5,
     "corner": [
-     21.6,
-     -7.6,
-     24
+     21.5,
+     -5.2,
+     33
     ]
    }
   },
@@ -1535,8 +1535,8 @@
     "tools": [
      "crossbar_l",
      "crossbar_r",
-     "post_l",
-     "post_r"
+     "arm_l",
+     "arm_r"
     ],
     "operation": "join"
    }
@@ -1546,9 +1546,9 @@
    "params": {
     "body_name": "post_axle_hole_l",
     "diameter": 6.0,
-    "height": 6.4,
+    "height": 6.1,
     "base": [
-     -28,
+     -27.6,
      0,
      51
     ],
@@ -1560,9 +1560,9 @@
    "params": {
     "body_name": "post_axle_hole_r",
     "diameter": 6.0,
-    "height": 6.4,
+    "height": 6.1,
     "base": [
-     21.6,
+     21.5,
      0,
      51
     ],
@@ -1581,45 +1581,6 @@
    }
   },
   {
-   "command": "solid.box",
-   "params": {
-    "body_name": "pitch_mount_l",
-    "length": 7.0,
-    "width": 12,
-    "height": 1.7,
-    "corner": [
-     -18.25,
-     -6,
-     39.6
-    ]
-   }
-  },
-  {
-   "command": "solid.box",
-   "params": {
-    "body_name": "pitch_mount_r",
-    "length": 7.0,
-    "width": 12,
-    "height": 1.7,
-    "corner": [
-     11.25,
-     -6,
-     39.6
-    ]
-   }
-  },
-  {
-   "command": "solid.combine",
-   "params": {
-    "target": "yaw_carrier",
-    "tools": [
-     "pitch_mount_l",
-     "pitch_mount_r"
-    ],
-    "operation": "join"
-   }
-  },
-  {
    "command": "solid.cylinder",
    "params": {
     "body_name": "yaw_hub_set",
@@ -1627,8 +1588,8 @@
     "height": 8,
     "base": [
      0,
-     -9,
-     25.6
+     -6,
+     34.75
     ],
     "axis": "Y"
    }
@@ -1639,75 +1600,6 @@
     "target": "yaw_carrier",
     "tools": [
      "yaw_hub_set"
-    ],
-    "operation": "cut"
-   }
-  },
-  {
-   "command": "solid.box",
-   "params": {
-    "body_name": "post_relief_front_l",
-    "length": 6.8,
-    "width": 6.8,
-    "height": 20.2,
-    "corner": [
-     -28,
-     -8,
-     24
-    ]
-   }
-  },
-  {
-   "command": "solid.box",
-   "params": {
-    "body_name": "post_relief_back_l",
-    "length": 6.8,
-    "width": 6.8,
-    "height": 20.2,
-    "corner": [
-     -28,
-     1.2,
-     24
-    ]
-   }
-  },
-  {
-   "command": "solid.box",
-   "params": {
-    "body_name": "post_relief_front_r",
-    "length": 6.8,
-    "width": 6.8,
-    "height": 20.2,
-    "corner": [
-     21.6,
-     -8,
-     24
-    ]
-   }
-  },
-  {
-   "command": "solid.box",
-   "params": {
-    "body_name": "post_relief_back_r",
-    "length": 6.8,
-    "width": 6.8,
-    "height": 20.2,
-    "corner": [
-     21.6,
-     1.2,
-     24
-    ]
-   }
-  },
-  {
-   "command": "solid.combine",
-   "params": {
-    "target": "yaw_carrier",
-    "tools": [
-     "post_relief_front_l",
-     "post_relief_back_l",
-     "post_relief_front_r",
-     "post_relief_back_r"
     ],
     "operation": "cut"
    }
@@ -1871,11 +1763,35 @@
     "diameter": 5.98,
     "height": 15,
     "base": [
-     -28,
+     -27.6,
      0,
      51
     ],
     "axis": "X"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "body_name": "pitch_axle_flange_l",
+    "diameter": 8,
+    "height": 1,
+    "base": [
+     -14,
+     0,
+     51
+    ],
+    "axis": "X"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "pitch_axle_l",
+    "tools": [
+     "pitch_axle_flange_l"
+    ],
+    "operation": "join"
    }
   },
   {
@@ -1885,7 +1801,7 @@
     "diameter": 5.98,
     "height": 15,
     "base": [
-     13,
+     12.6,
      0,
      51
     ],
@@ -1895,60 +1811,8 @@
   {
    "command": "solid.cylinder",
    "params": {
-    "body_name": "pitch_collar_l",
+    "body_name": "pitch_axle_flange_r",
     "diameter": 8,
-    "height": 1,
-    "base": [
-     -14,
-     0,
-     51
-    ],
-    "axis": "X"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "pitch_collar_l_bore",
-    "diameter": 6.0,
-    "height": 1,
-    "base": [
-     -14,
-     0,
-     51
-    ],
-    "axis": "X"
-   }
-  },
-  {
-   "command": "solid.combine",
-   "params": {
-    "target": "pitch_collar_l",
-    "tools": [
-     "pitch_collar_l_bore"
-    ],
-    "operation": "cut"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "pitch_collar_r",
-    "diameter": 8,
-    "height": 1,
-    "base": [
-     13,
-     0,
-     51
-    ],
-    "axis": "X"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "pitch_collar_r_bore",
-    "diameter": 6.0,
     "height": 1,
     "base": [
      13,
@@ -1961,11 +1825,11 @@
   {
    "command": "solid.combine",
    "params": {
-    "target": "pitch_collar_r",
+    "target": "pitch_axle_r",
     "tools": [
-     "pitch_collar_r_bore"
+     "pitch_axle_flange_r"
     ],
-    "operation": "cut"
+    "operation": "join"
    }
   },
   {
@@ -2047,145 +1911,141 @@
   {
    "command": "solid.box",
    "params": {
-    "body_name": "base",
-    "length": 70,
-    "width": 54,
-    "height": 30,
+    "body_name": "torso",
+    "length": 60,
+    "width": 52,
+    "height": 52,
     "corner": [
-     -35,
-     -27,
-     -38
-    ]
-   }
-  },
-  {
-   "command": "solid.fillet",
-   "params": {
-    "body": "base",
-    "edges": [
-     [
-      35,
-      27,
-      -23
-     ],
-     [
-      -35,
-      27,
-      -23
-     ],
-     [
-      35,
-      -27,
-      -23
-     ],
-     [
-      -35,
-      -27,
-      -23
-     ]
-    ],
-    "radius": 12,
-    "tangent_chain": false
-   }
-  },
-  {
-   "command": "solid.box",
-   "params": {
-    "body_name": "base_cavity",
-    "length": 65,
-    "width": 49,
-    "height": 25,
-    "corner": [
-     -32.5,
-     -24.5,
-     -35.5
-    ]
-   }
-  },
-  {
-   "command": "solid.combine",
-   "params": {
-    "target": "base",
-    "tools": [
-     "base_cavity"
-    ],
-    "operation": "cut"
-   }
-  },
-  {
-   "command": "solid.box",
-   "params": {
-    "body_name": "base_bottom_open",
-    "length": 65,
-    "width": 49,
-    "height": 4,
-    "corner": [
-     -32.5,
-     -24.5,
+     -30,
+     -26,
      -38.5
     ]
    }
   },
   {
-   "command": "solid.combine",
+   "command": "solid.fillet",
    "params": {
-    "target": "base",
-    "tools": [
-     "base_bottom_open"
+    "body": "torso",
+    "edges": [
+     [
+      30,
+      26,
+      -12
+     ],
+     [
+      -30,
+      26,
+      -12
+     ],
+     [
+      30,
+      -26,
+      -12
+     ],
+     [
+      -30,
+      -26,
+      -12
+     ]
     ],
-    "operation": "cut"
+    "radius": 8,
+    "tangent_chain": false
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "body": "torso",
+    "edges": [
+     [
+      0,
+      -26,
+      13.5
+     ],
+     [
+      0,
+      -26,
+      -38.5
+     ]
+    ],
+    "radius": 1.8,
+    "tangent_chain": true
    }
   },
   {
    "command": "solid.box",
    "params": {
-    "body_name": "upright",
-    "length": 30,
-    "width": 30,
-    "height": 30,
+    "body_name": "torso_cavity",
+    "length": 55,
+    "width": 47,
+    "height": 48.5,
     "corner": [
-     -15,
-     -15,
-     -8
+     -27.5,
+     -23.5,
+     -38.5
     ]
    }
   },
   {
    "command": "solid.fillet",
    "params": {
-    "body": "upright",
+    "body": "torso_cavity",
     "edges": [
      [
-      15,
-      15,
-      8.5
+      27.5,
+      23.5,
+      -30
      ],
      [
-      -15,
-      15,
-      8.5
+      -27.5,
+      23.5,
+      -30
      ],
      [
-      15,
-      -15,
-      8.5
+      27.5,
+      -23.5,
+      -30
      ],
      [
-      -15,
-      -15,
-      8.5
+      -27.5,
+      -23.5,
+      -30
      ]
     ],
-    "radius": 6,
+    "radius": 5.5,
     "tangent_chain": false
    }
   },
   {
    "command": "solid.combine",
    "params": {
-    "target": "base",
+    "target": "torso",
     "tools": [
-     "upright"
+     "torso_cavity"
+    ],
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "body_name": "torso_yaw_boss",
+    "diameter": 26,
+    "height": 25.2,
+    "base": [
+     0,
+     0,
+     -11.7
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "torso",
+    "tools": [
+     "torso_yaw_boss"
     ],
     "operation": "join"
    }
@@ -2193,13 +2053,13 @@
   {
    "command": "solid.cylinder",
    "params": {
-    "body_name": "yaw_housing_bore",
-    "diameter": 25.2,
-    "height": 34,
+    "body_name": "torso_yaw_bore",
+    "diameter": 22.1,
+    "height": 22.1,
     "base": [
      0,
      0,
-     -12
+     -11.7
     ],
     "axis": "Z"
    }
@@ -2207,9 +2067,9 @@
   {
    "command": "solid.combine",
    "params": {
-    "target": "base",
+    "target": "torso",
     "tools": [
-     "yaw_housing_bore"
+     "torso_yaw_bore"
     ],
     "operation": "cut"
    }
@@ -2217,13 +2077,13 @@
   {
    "command": "solid.cylinder",
    "params": {
-    "body_name": "yaw_flange_seat",
-    "diameter": 30.2,
-    "height": 2.2,
+    "body_name": "torso_snap_groove",
+    "diameter": 23.4,
+    "height": 1.1,
     "base": [
      0,
      0,
-     -6.1
+     -11.7
     ],
     "axis": "Z"
    }
@@ -2231,9 +2091,9 @@
   {
    "command": "solid.combine",
    "params": {
-    "target": "base",
+    "target": "torso",
     "tools": [
-     "yaw_flange_seat"
+     "torso_snap_groove"
     ],
     "operation": "cut"
    }
@@ -2241,13 +2101,13 @@
   {
    "command": "solid.cylinder",
    "params": {
-    "body_name": "yaw_bottom_cap_seat",
-    "diameter": 30.2,
-    "height": 2.2,
+    "body_name": "torso_collar_pocket",
+    "diameter": 14,
+    "height": 2.0,
     "base": [
      0,
      0,
-     -8.1
+     10.4
     ],
     "axis": "Z"
    }
@@ -2255,9 +2115,82 @@
   {
    "command": "solid.combine",
    "params": {
-    "target": "base",
+    "target": "torso",
     "tools": [
-     "yaw_bottom_cap_seat"
+     "torso_collar_pocket"
+    ],
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "body_name": "neck_column",
+    "diameter": 12.4,
+    "height": 9.0,
+    "base": [
+     0,
+     0,
+     19.0
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "torso",
+    "tools": [
+     "neck_column"
+    ],
+    "operation": "join"
+   }
+  },
+  {
+   "command": "solid.cone",
+   "params": {
+    "body_name": "neck_flare",
+    "base": [
+     0,
+     0,
+     13.5
+    ],
+    "radius": 14.5,
+    "top_radius": 6.2,
+    "height": 5.5,
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "torso",
+    "tools": [
+     "neck_flare"
+    ],
+    "operation": "join"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "body_name": "neck_bore",
+    "diameter": 8.4,
+    "height": 15.6,
+    "base": [
+     0,
+     0,
+     12.4
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "torso",
+    "tools": [
+     "neck_bore"
     ],
     "operation": "cut"
    }
@@ -2265,23 +2198,187 @@
   {
    "command": "solid.box",
    "params": {
-    "body_name": "yaw_pulley_clearance",
-    "length": 40,
-    "width": 22,
-    "height": 3.8,
+    "body_name": "bottom_plate",
+    "length": 62,
+    "width": 54,
+    "height": 2.5,
     "corner": [
-     -30,
-     -11,
-     -12.8
+     -31,
+     -27,
+     -41
     ]
    }
   },
   {
+   "command": "solid.fillet",
+   "params": {
+    "body": "bottom_plate",
+    "edges": [
+     [
+      31,
+      27,
+      -39.75
+     ],
+     [
+      -31,
+      27,
+      -39.75
+     ],
+     [
+      31,
+      -27,
+      -39.75
+     ],
+     [
+      -31,
+      -27,
+      -39.75
+     ]
+    ],
+    "radius": 9,
+    "tangent_chain": false
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "body": "bottom_plate",
+    "edges": [
+     [
+      0,
+      -27,
+      -38.5
+     ]
+    ],
+    "radius": 1.2,
+    "tangent_chain": true
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "body_name": "plate_hole_0",
+    "diameter": 2.4,
+    "height": 3,
+    "base": [
+     -25.5,
+     -20.5,
+     -41.2
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "body_name": "plate_cb_0",
+    "diameter": 4.3,
+    "height": 1.2,
+    "base": [
+     -25.5,
+     -20.5,
+     -41.0
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "body_name": "plate_hole_1",
+    "diameter": 2.4,
+    "height": 3,
+    "base": [
+     25.5,
+     -20.5,
+     -41.2
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "body_name": "plate_cb_1",
+    "diameter": 4.3,
+    "height": 1.2,
+    "base": [
+     25.5,
+     -20.5,
+     -41.0
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "body_name": "plate_hole_2",
+    "diameter": 2.4,
+    "height": 3,
+    "base": [
+     -25.5,
+     20.5,
+     -41.2
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "body_name": "plate_cb_2",
+    "diameter": 4.3,
+    "height": 1.2,
+    "base": [
+     -25.5,
+     20.5,
+     -41.0
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "body_name": "plate_hole_3",
+    "diameter": 2.4,
+    "height": 3,
+    "base": [
+     25.5,
+     20.5,
+     -41.2
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "body_name": "plate_cb_3",
+    "diameter": 4.3,
+    "height": 1.2,
+    "base": [
+     25.5,
+     20.5,
+     -41.0
+    ],
+    "axis": "Z"
+   }
+  },
+  {
    "command": "solid.combine",
    "params": {
-    "target": "base",
+    "target": "bottom_plate",
     "tools": [
-     "yaw_pulley_clearance"
+     "plate_hole_0",
+     "plate_hole_1",
+     "plate_hole_2",
+     "plate_hole_3",
+     "plate_cb_0",
+     "plate_cb_1",
+     "plate_cb_2",
+     "plate_cb_3"
     ],
     "operation": "cut"
    }
@@ -2289,13 +2386,13 @@
   {
    "command": "solid.cylinder",
    "params": {
-    "body_name": "cover_boss_0",
-    "diameter": 5,
-    "height": 8,
+    "body_name": "plate_boss_0",
+    "diameter": 5.5,
+    "height": 7.0,
     "base": [
-     -28,
-     -21,
-     -35.5
+     -25.5,
+     -20.5,
+     -38.5
     ],
     "axis": "Z"
    }
@@ -2303,13 +2400,13 @@
   {
    "command": "solid.cylinder",
    "params": {
-    "body_name": "cover_boss_1",
-    "diameter": 5,
-    "height": 8,
+    "body_name": "plate_boss_1",
+    "diameter": 5.5,
+    "height": 7.0,
     "base": [
-     28,
-     -21,
-     -35.5
+     25.5,
+     -20.5,
+     -38.5
     ],
     "axis": "Z"
    }
@@ -2317,13 +2414,13 @@
   {
    "command": "solid.cylinder",
    "params": {
-    "body_name": "cover_boss_2",
-    "diameter": 5,
-    "height": 8,
+    "body_name": "plate_boss_2",
+    "diameter": 5.5,
+    "height": 7.0,
     "base": [
-     -28,
-     21,
-     -35.5
+     -25.5,
+     20.5,
+     -38.5
     ],
     "axis": "Z"
    }
@@ -2331,13 +2428,13 @@
   {
    "command": "solid.cylinder",
    "params": {
-    "body_name": "cover_boss_3",
-    "diameter": 5,
-    "height": 8,
+    "body_name": "plate_boss_3",
+    "diameter": 5.5,
+    "height": 7.0,
     "base": [
-     28,
-     21,
-     -35.5
+     25.5,
+     20.5,
+     -38.5
     ],
     "axis": "Z"
    }
@@ -2345,12 +2442,12 @@
   {
    "command": "solid.combine",
    "params": {
-    "target": "base",
+    "target": "torso",
     "tools": [
-     "cover_boss_0",
-     "cover_boss_1",
-     "cover_boss_2",
-     "cover_boss_3"
+     "plate_boss_0",
+     "plate_boss_1",
+     "plate_boss_2",
+     "plate_boss_3"
     ],
     "operation": "join"
    }
@@ -2358,13 +2455,13 @@
   {
    "command": "solid.cylinder",
    "params": {
-    "body_name": "cover_pilot_0",
-    "diameter": 1.6,
-    "height": 6,
+    "body_name": "plate_insert_pocket_0",
+    "diameter": 3.2,
+    "height": 4.0,
     "base": [
-     -28,
-     -21,
-     -35.5
+     -25.5,
+     -20.5,
+     -38.5
     ],
     "axis": "Z"
    }
@@ -2372,13 +2469,13 @@
   {
    "command": "solid.cylinder",
    "params": {
-    "body_name": "cover_pilot_1",
-    "diameter": 1.6,
-    "height": 6,
+    "body_name": "plate_insert_pocket_1",
+    "diameter": 3.2,
+    "height": 4.0,
     "base": [
-     28,
-     -21,
-     -35.5
+     25.5,
+     -20.5,
+     -38.5
     ],
     "axis": "Z"
    }
@@ -2386,13 +2483,13 @@
   {
    "command": "solid.cylinder",
    "params": {
-    "body_name": "cover_pilot_2",
-    "diameter": 1.6,
-    "height": 6,
+    "body_name": "plate_insert_pocket_2",
+    "diameter": 3.2,
+    "height": 4.0,
     "base": [
-     -28,
-     21,
-     -35.5
+     -25.5,
+     20.5,
+     -38.5
     ],
     "axis": "Z"
    }
@@ -2400,13 +2497,13 @@
   {
    "command": "solid.cylinder",
    "params": {
-    "body_name": "cover_pilot_3",
-    "diameter": 1.6,
-    "height": 6,
+    "body_name": "plate_insert_pocket_3",
+    "diameter": 3.2,
+    "height": 4.0,
     "base": [
-     28,
-     21,
-     -35.5
+     25.5,
+     20.5,
+     -38.5
     ],
     "axis": "Z"
    }
@@ -2414,12 +2511,12 @@
   {
    "command": "solid.combine",
    "params": {
-    "target": "base",
+    "target": "torso",
     "tools": [
-     "cover_pilot_0",
-     "cover_pilot_1",
-     "cover_pilot_2",
-     "cover_pilot_3"
+     "plate_insert_pocket_0",
+     "plate_insert_pocket_1",
+     "plate_insert_pocket_2",
+     "plate_insert_pocket_3"
     ],
     "operation": "cut"
    }
@@ -2427,13 +2524,13 @@
   {
    "command": "solid.cylinder",
    "params": {
-    "body_name": "yaw_housing",
-    "diameter": 25,
-    "height": 26,
+    "body_name": "plate_insert_0",
+    "diameter": 3.15,
+    "height": 4.0,
     "base": [
-     0,
-     0,
-     -4
+     -25.5,
+     -20.5,
+     -38.5
     ],
     "axis": "Z"
    }
@@ -2441,13 +2538,13 @@
   {
    "command": "solid.cylinder",
    "params": {
-    "body_name": "yaw_housing_bore_tool",
-    "diameter": 22.1,
-    "height": 26,
+    "body_name": "plate_insert_bore_0",
+    "diameter": 2.2,
+    "height": 4.0,
     "base": [
-     0,
-     0,
-     -4
+     -25.5,
+     -20.5,
+     -38.5
     ],
     "axis": "Z"
    }
@@ -2455,9 +2552,9 @@
   {
    "command": "solid.combine",
    "params": {
-    "target": "yaw_housing",
+    "target": "plate_insert_0",
     "tools": [
-     "yaw_housing_bore_tool"
+     "plate_insert_bore_0"
     ],
     "operation": "cut"
    }
@@ -2465,37 +2562,27 @@
   {
    "command": "solid.cylinder",
    "params": {
-    "body_name": "yaw_housing_flange",
-    "diameter": 30,
-    "height": 2,
+    "body_name": "plate_insert_1",
+    "diameter": 3.15,
+    "height": 4.0,
     "base": [
-     0,
-     0,
-     -6
+     25.5,
+     -20.5,
+     -38.5
     ],
     "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.combine",
-   "params": {
-    "target": "yaw_housing",
-    "tools": [
-     "yaw_housing_flange"
-    ],
-    "operation": "join"
    }
   },
   {
    "command": "solid.cylinder",
    "params": {
-    "body_name": "yaw_flange_bore",
-    "diameter": 22.1,
-    "height": 8,
+    "body_name": "plate_insert_bore_1",
+    "diameter": 2.2,
+    "height": 4.0,
     "base": [
-     0,
-     0,
-     -6
+     25.5,
+     -20.5,
+     -38.5
     ],
     "axis": "Z"
    }
@@ -2503,9 +2590,235 @@
   {
    "command": "solid.combine",
    "params": {
-    "target": "yaw_housing",
+    "target": "plate_insert_1",
     "tools": [
-     "yaw_flange_bore"
+     "plate_insert_bore_1"
+    ],
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "body_name": "plate_insert_2",
+    "diameter": 3.15,
+    "height": 4.0,
+    "base": [
+     -25.5,
+     20.5,
+     -38.5
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "body_name": "plate_insert_bore_2",
+    "diameter": 2.2,
+    "height": 4.0,
+    "base": [
+     -25.5,
+     20.5,
+     -38.5
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "plate_insert_2",
+    "tools": [
+     "plate_insert_bore_2"
+    ],
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "body_name": "plate_insert_3",
+    "diameter": 3.15,
+    "height": 4.0,
+    "base": [
+     25.5,
+     20.5,
+     -38.5
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "body_name": "plate_insert_bore_3",
+    "diameter": 2.2,
+    "height": 4.0,
+    "base": [
+     25.5,
+     20.5,
+     -38.5
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "plate_insert_3",
+    "tools": [
+     "plate_insert_bore_3"
+    ],
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "body_name": "plate_screw_shank_0",
+    "diameter": 2.0,
+    "height": 5.2,
+    "base": [
+     -25.5,
+     -20.5,
+     -39.8
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "body_name": "plate_screw_head_0",
+    "diameter": 3.8,
+    "height": 1.2,
+    "base": [
+     -25.5,
+     -20.5,
+     -41.0
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "body_name": "plate_screw_shank_1",
+    "diameter": 2.0,
+    "height": 5.2,
+    "base": [
+     25.5,
+     -20.5,
+     -39.8
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "body_name": "plate_screw_head_1",
+    "diameter": 3.8,
+    "height": 1.2,
+    "base": [
+     25.5,
+     -20.5,
+     -41.0
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "body_name": "plate_screw_shank_2",
+    "diameter": 2.0,
+    "height": 5.2,
+    "base": [
+     -25.5,
+     20.5,
+     -39.8
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "body_name": "plate_screw_head_2",
+    "diameter": 3.8,
+    "height": 1.2,
+    "base": [
+     -25.5,
+     20.5,
+     -41.0
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "body_name": "plate_screw_shank_3",
+    "diameter": 2.0,
+    "height": 5.2,
+    "base": [
+     25.5,
+     20.5,
+     -39.8
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "body_name": "plate_screw_head_3",
+    "diameter": 3.8,
+    "height": 1.2,
+    "base": [
+     25.5,
+     20.5,
+     -41.0
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "body_name": "yaw_snap_bottom",
+    "diameter": 23.4,
+    "height": 1.1,
+    "base": [
+     0,
+     0,
+     -11.7
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "body_name": "yaw_snap_bottom_bore",
+    "diameter": 20.2,
+    "height": 1.1,
+    "base": [
+     0,
+     0,
+     -11.7
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "yaw_snap_bottom",
+    "tools": [
+     "yaw_snap_bottom_bore"
     ],
     "operation": "cut"
    }
@@ -2519,7 +2832,7 @@
     "base": [
      0,
      0,
-     -4
+     -10.6
     ],
     "axis": "Z"
    }
@@ -2533,7 +2846,7 @@
     "base": [
      0,
      0,
-     -4
+     -10.6
     ],
     "axis": "Z"
    }
@@ -2551,51 +2864,13 @@
   {
    "command": "solid.cylinder",
    "params": {
-    "body_name": "yaw_bearing_top",
-    "diameter": 22,
-    "height": 7,
-    "base": [
-     0,
-     0,
-     11
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "yaw_bearing_top_bore",
-    "diameter": 8.05,
-    "height": 7,
-    "base": [
-     0,
-     0,
-     11
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.combine",
-   "params": {
-    "target": "yaw_bearing_top",
-    "tools": [
-     "yaw_bearing_top_bore"
-    ],
-    "operation": "cut"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
     "body_name": "yaw_spacer",
     "diameter": 21.6,
-    "height": 8,
+    "height": 7,
     "base": [
      0,
      0,
-     3
+     -3.6
     ],
     "axis": "Z"
    }
@@ -2605,11 +2880,11 @@
    "params": {
     "body_name": "yaw_spacer_bore",
     "diameter": 8.4,
-    "height": 8,
+    "height": 7,
     "base": [
      0,
      0,
-     3
+     -3.6
     ],
     "axis": "Z"
    }
@@ -2627,13 +2902,13 @@
   {
    "command": "solid.cylinder",
    "params": {
-    "body_name": "yaw_top_spacer",
-    "diameter": 21.6,
-    "height": 2,
+    "body_name": "yaw_bearing_top",
+    "diameter": 22,
+    "height": 7,
     "base": [
      0,
      0,
-     18
+     3.4
     ],
     "axis": "Z"
    }
@@ -2641,13 +2916,13 @@
   {
    "command": "solid.cylinder",
    "params": {
-    "body_name": "yaw_top_spacer_bore",
-    "diameter": 8.4,
-    "height": 2,
+    "body_name": "yaw_bearing_top_bore",
+    "diameter": 8.05,
+    "height": 7,
     "base": [
      0,
      0,
-     18
+     3.4
     ],
     "axis": "Z"
    }
@@ -2655,9 +2930,47 @@
   {
    "command": "solid.combine",
    "params": {
-    "target": "yaw_top_spacer",
+    "target": "yaw_bearing_top",
     "tools": [
-     "yaw_top_spacer_bore"
+     "yaw_bearing_top_bore"
+    ],
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "body_name": "yaw_collar_top",
+    "diameter": 12,
+    "height": 2,
+    "base": [
+     0,
+     0,
+     10.4
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "body_name": "yaw_collar_top_bore",
+    "diameter": 8.2,
+    "height": 2,
+    "base": [
+     0,
+     0,
+     10.4
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "yaw_collar_top",
+    "tools": [
+     "yaw_collar_top_bore"
     ],
     "operation": "cut"
    }
@@ -2667,11 +2980,11 @@
    "params": {
     "body_name": "yaw_shaft",
     "diameter": 8,
-    "height": 48,
+    "height": 28.7,
     "base": [
      0,
      0,
-     -18
+     -16.3
     ],
     "axis": "Z"
    }
@@ -2679,13 +2992,37 @@
   {
    "command": "solid.cylinder",
    "params": {
-    "body_name": "yaw_shaft_bore",
-    "diameter": 6.0,
-    "height": 48,
+    "body_name": "yaw_shaft_top",
+    "diameter": 7.6,
+    "height": 24.1,
     "base": [
      0,
      0,
-     -18
+     12.4
+    ],
+    "axis": "Z"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "yaw_shaft",
+    "tools": [
+     "yaw_shaft_top"
+    ],
+    "operation": "join"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "body_name": "yaw_shaft_bore",
+    "diameter": 6.0,
+    "height": 52.8,
+    "base": [
+     0,
+     0,
+     -16.3
     ],
     "axis": "Z"
    }
@@ -2701,486 +3038,6 @@
    }
   },
   {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "yaw_shaft_top_relief_outer",
-    "diameter": 8.2,
-    "height": 0.8,
-    "base": [
-     0,
-     0,
-     29.2
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "yaw_shaft_top_relief_inner",
-    "diameter": 7.4,
-    "height": 0.8,
-    "base": [
-     0,
-     0,
-     29.2
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.combine",
-   "params": {
-    "target": "yaw_shaft_top_relief_outer",
-    "tools": [
-     "yaw_shaft_top_relief_inner"
-    ],
-    "operation": "cut"
-   }
-  },
-  {
-   "command": "solid.combine",
-   "params": {
-    "target": "yaw_shaft",
-    "tools": [
-     "yaw_shaft_top_relief_outer"
-    ],
-    "operation": "cut"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "yaw_shaft_collar",
-    "diameter": 12,
-    "height": 2,
-    "base": [
-     0,
-     0,
-     20
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "yaw_shaft_collar_bore",
-    "diameter": 8.2,
-    "height": 2,
-    "base": [
-     0,
-     0,
-     20
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.combine",
-   "params": {
-    "target": "yaw_shaft_collar",
-    "tools": [
-     "yaw_shaft_collar_bore"
-    ],
-    "operation": "cut"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "yaw_cap_bottom",
-    "diameter": 30,
-    "height": 2,
-    "base": [
-     0,
-     0,
-     -8
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "yaw_cap_bottom_bore",
-    "diameter": 8.5,
-    "height": 2,
-    "base": [
-     0,
-     0,
-     -8
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "yaw_cap_bottom_hole_0",
-    "diameter": 2.4,
-    "height": 2,
-    "base": [
-     -8.5,
-     -8.5,
-     -8
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "yaw_cap_bottom_hole_1",
-    "diameter": 2.4,
-    "height": 2,
-    "base": [
-     8.5,
-     -8.5,
-     -8
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "yaw_cap_bottom_hole_2",
-    "diameter": 2.4,
-    "height": 2,
-    "base": [
-     -8.5,
-     8.5,
-     -8
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "yaw_cap_bottom_hole_3",
-    "diameter": 2.4,
-    "height": 2,
-    "base": [
-     8.5,
-     8.5,
-     -8
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.combine",
-   "params": {
-    "target": "yaw_cap_bottom",
-    "tools": [
-     "yaw_cap_bottom_bore",
-     "yaw_cap_bottom_hole_0",
-     "yaw_cap_bottom_hole_1",
-     "yaw_cap_bottom_hole_2",
-     "yaw_cap_bottom_hole_3"
-    ],
-    "operation": "cut"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "yaw_cap_top",
-    "diameter": 34,
-    "height": 2,
-    "base": [
-     0,
-     0,
-     22
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "yaw_cap_top_bore",
-    "diameter": 8.5,
-    "height": 2,
-    "base": [
-     0,
-     0,
-     22
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "yaw_cap_top_hole_0",
-    "diameter": 2.4,
-    "height": 2,
-    "base": [
-     -11.5,
-     -11.5,
-     22
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "yaw_cap_top_cb_0",
-    "diameter": 4.3,
-    "height": 1.2,
-    "base": [
-     -11.5,
-     -11.5,
-     22
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "yaw_cap_top_hole_1",
-    "diameter": 2.4,
-    "height": 2,
-    "base": [
-     11.5,
-     -11.5,
-     22
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "yaw_cap_top_cb_1",
-    "diameter": 4.3,
-    "height": 1.2,
-    "base": [
-     11.5,
-     -11.5,
-     22
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "yaw_cap_top_hole_2",
-    "diameter": 2.4,
-    "height": 2,
-    "base": [
-     -11.5,
-     11.5,
-     22
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "yaw_cap_top_cb_2",
-    "diameter": 4.3,
-    "height": 1.2,
-    "base": [
-     -11.5,
-     11.5,
-     22
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "yaw_cap_top_hole_3",
-    "diameter": 2.4,
-    "height": 2,
-    "base": [
-     11.5,
-     11.5,
-     22
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "yaw_cap_top_cb_3",
-    "diameter": 4.3,
-    "height": 1.2,
-    "base": [
-     11.5,
-     11.5,
-     22
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.combine",
-   "params": {
-    "target": "yaw_cap_top",
-    "tools": [
-     "yaw_cap_top_bore",
-     "yaw_cap_top_hole_0",
-     "yaw_cap_top_hole_1",
-     "yaw_cap_top_hole_2",
-     "yaw_cap_top_hole_3",
-     "yaw_cap_top_cb_0",
-     "yaw_cap_top_cb_1",
-     "yaw_cap_top_cb_2",
-     "yaw_cap_top_cb_3"
-    ],
-    "operation": "cut"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "yaw_top_pilot_0",
-    "diameter": 1.6,
-    "height": 6,
-    "base": [
-     -11.5,
-     -11.5,
-     22
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "yaw_top_pilot_1",
-    "diameter": 1.6,
-    "height": 6,
-    "base": [
-     11.5,
-     -11.5,
-     22
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "yaw_top_pilot_2",
-    "diameter": 1.6,
-    "height": 6,
-    "base": [
-     -11.5,
-     11.5,
-     22
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "yaw_top_pilot_3",
-    "diameter": 1.6,
-    "height": 6,
-    "base": [
-     11.5,
-     11.5,
-     22
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.combine",
-   "params": {
-    "target": "base",
-    "tools": [
-     "yaw_top_pilot_0",
-     "yaw_top_pilot_1",
-     "yaw_top_pilot_2",
-     "yaw_top_pilot_3"
-    ],
-    "operation": "cut"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "yaw_bottom_pilot_0",
-    "diameter": 1.6,
-    "height": 2,
-    "base": [
-     -8.5,
-     -8.5,
-     -6
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "yaw_bottom_pilot_1",
-    "diameter": 1.6,
-    "height": 2,
-    "base": [
-     8.5,
-     -8.5,
-     -6
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "yaw_bottom_pilot_2",
-    "diameter": 1.6,
-    "height": 2,
-    "base": [
-     -8.5,
-     8.5,
-     -6
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "yaw_bottom_pilot_3",
-    "diameter": 1.6,
-    "height": 2,
-    "base": [
-     8.5,
-     8.5,
-     -6
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.combine",
-   "params": {
-    "target": "yaw_housing",
-    "tools": [
-     "yaw_bottom_pilot_0",
-     "yaw_bottom_pilot_1",
-     "yaw_bottom_pilot_2",
-     "yaw_bottom_pilot_3"
-    ],
-    "operation": "cut"
-   }
-  },
-  {
    "command": "solid.box",
    "params": {
     "body_name": "yaw_servo",
@@ -3188,9 +3045,9 @@
     "width": 22.8,
     "height": 22.8,
     "corner": [
-     -32.5,
+     -27.25,
      -11.4,
-     -35.5
+     -38.5
     ]
    }
   },
@@ -3201,9 +3058,9 @@
     "diameter": 12,
     "height": 3.7,
     "base": [
-     -21.25,
+     -16,
      0,
-     -12.7
+     -15.7
     ],
     "axis": "Z"
    }
@@ -3215,9 +3072,9 @@
     "diameter": 5.0,
     "height": 3.7,
     "base": [
-     -21.25,
+     -16,
      0,
-     -12.7
+     -15.7
     ],
     "axis": "Z"
    }
@@ -3241,7 +3098,7 @@
     "base": [
      0,
      0,
-     -12.7
+     -15.7
     ],
     "axis": "Z"
    }
@@ -3255,7 +3112,7 @@
     "base": [
      0,
      0,
-     -12.7
+     -15.7
     ],
     "axis": "Z"
    }
@@ -3279,7 +3136,7 @@
     "base": [
      0,
      -6,
-     -12.7
+     -13.85
     ],
     "axis": "Y"
    }
@@ -3298,13 +3155,13 @@
    "command": "solid.box",
    "params": {
     "body_name": "yaw_belt_front",
-    "length": 21.25,
+    "length": 16,
     "width": 1.0,
     "height": 3.7,
     "corner": [
-     -21.25,
+     -16,
      -7.2,
-     -12.7
+     -15.7
     ]
    }
   },
@@ -3312,538 +3169,14 @@
    "command": "solid.box",
    "params": {
     "body_name": "yaw_belt_back",
-    "length": 21.25,
+    "length": 16,
     "width": 1.0,
     "height": 3.7,
     "corner": [
-     -21.25,
+     -16,
      6.2,
-     -12.7
+     -15.7
     ]
-   }
-  },
-  {
-   "command": "solid.box",
-   "params": {
-    "body_name": "base_cover",
-    "length": 65,
-    "width": 49,
-    "height": 2.5,
-    "corner": [
-     -32.5,
-     -24.5,
-     -38
-    ]
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "cover_hole_0",
-    "diameter": 2.4,
-    "height": 3,
-    "base": [
-     -28,
-     -21,
-     -38.2
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "cover_cb_0",
-    "diameter": 4.3,
-    "height": 1.2,
-    "base": [
-     -28,
-     -21,
-     -38.2
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "cover_hole_1",
-    "diameter": 2.4,
-    "height": 3,
-    "base": [
-     28,
-     -21,
-     -38.2
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "cover_cb_1",
-    "diameter": 4.3,
-    "height": 1.2,
-    "base": [
-     28,
-     -21,
-     -38.2
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "cover_hole_2",
-    "diameter": 2.4,
-    "height": 3,
-    "base": [
-     -28,
-     21,
-     -38.2
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "cover_cb_2",
-    "diameter": 4.3,
-    "height": 1.2,
-    "base": [
-     -28,
-     21,
-     -38.2
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "cover_hole_3",
-    "diameter": 2.4,
-    "height": 3,
-    "base": [
-     28,
-     21,
-     -38.2
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "cover_cb_3",
-    "diameter": 4.3,
-    "height": 1.2,
-    "base": [
-     28,
-     21,
-     -38.2
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.combine",
-   "params": {
-    "target": "base_cover",
-    "tools": [
-     "cover_hole_0",
-     "cover_hole_1",
-     "cover_hole_2",
-     "cover_hole_3",
-     "cover_cb_0",
-     "cover_cb_1",
-     "cover_cb_2",
-     "cover_cb_3"
-    ],
-    "operation": "cut"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "cover_insert_pocket_0",
-    "diameter": 3.2,
-    "height": 4,
-    "base": [
-     -28,
-     -21,
-     -35.5
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "cover_insert_pocket_1",
-    "diameter": 3.2,
-    "height": 4,
-    "base": [
-     28,
-     -21,
-     -35.5
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "cover_insert_pocket_2",
-    "diameter": 3.2,
-    "height": 4,
-    "base": [
-     -28,
-     21,
-     -35.5
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "cover_insert_pocket_3",
-    "diameter": 3.2,
-    "height": 4,
-    "base": [
-     28,
-     21,
-     -35.5
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.combine",
-   "params": {
-    "target": "base",
-    "tools": [
-     "cover_insert_pocket_0",
-     "cover_insert_pocket_1",
-     "cover_insert_pocket_2",
-     "cover_insert_pocket_3"
-    ],
-    "operation": "cut"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "cover_insert_0",
-    "diameter": 3.15,
-    "height": 4,
-    "base": [
-     -28,
-     -21,
-     -35.5
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "cover_insert_bore_0",
-    "diameter": 2.2,
-    "height": 4,
-    "base": [
-     -28,
-     -21,
-     -35.5
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.combine",
-   "params": {
-    "target": "cover_insert_0",
-    "tools": [
-     "cover_insert_bore_0"
-    ],
-    "operation": "cut"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "cover_insert_1",
-    "diameter": 3.15,
-    "height": 4,
-    "base": [
-     28,
-     -21,
-     -35.5
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "cover_insert_bore_1",
-    "diameter": 2.2,
-    "height": 4,
-    "base": [
-     28,
-     -21,
-     -35.5
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.combine",
-   "params": {
-    "target": "cover_insert_1",
-    "tools": [
-     "cover_insert_bore_1"
-    ],
-    "operation": "cut"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "cover_insert_2",
-    "diameter": 3.15,
-    "height": 4,
-    "base": [
-     -28,
-     21,
-     -35.5
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "cover_insert_bore_2",
-    "diameter": 2.2,
-    "height": 4,
-    "base": [
-     -28,
-     21,
-     -35.5
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.combine",
-   "params": {
-    "target": "cover_insert_2",
-    "tools": [
-     "cover_insert_bore_2"
-    ],
-    "operation": "cut"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "cover_insert_3",
-    "diameter": 3.15,
-    "height": 4,
-    "base": [
-     28,
-     21,
-     -35.5
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "cover_insert_bore_3",
-    "diameter": 2.2,
-    "height": 4,
-    "base": [
-     28,
-     21,
-     -35.5
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.combine",
-   "params": {
-    "target": "cover_insert_3",
-    "tools": [
-     "cover_insert_bore_3"
-    ],
-    "operation": "cut"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "cover_screw_shank_0",
-    "diameter": 2.0,
-    "height": 5.4,
-    "base": [
-     -28,
-     -21,
-     -37.0
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "cover_screw_head_0",
-    "diameter": 3.8,
-    "height": 1.2,
-    "base": [
-     -28,
-     -21,
-     -38.2
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "cover_screw_shank_1",
-    "diameter": 2.0,
-    "height": 5.4,
-    "base": [
-     28,
-     -21,
-     -37.0
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "cover_screw_head_1",
-    "diameter": 3.8,
-    "height": 1.2,
-    "base": [
-     28,
-     -21,
-     -38.2
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "cover_screw_shank_2",
-    "diameter": 2.0,
-    "height": 5.4,
-    "base": [
-     -28,
-     21,
-     -37.0
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "cover_screw_head_2",
-    "diameter": 3.8,
-    "height": 1.2,
-    "base": [
-     -28,
-     21,
-     -38.2
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "cover_screw_shank_3",
-    "diameter": 2.0,
-    "height": 5.4,
-    "base": [
-     28,
-     21,
-     -37.0
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "cover_screw_head_3",
-    "diameter": 3.8,
-    "height": 1.2,
-    "base": [
-     28,
-     21,
-     -38.2
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "neck_guide",
-    "diameter": 8,
-    "height": 4,
-    "base": [
-     0,
-     0,
-     30
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "body_name": "neck_guide_bore",
-    "diameter": 4.5,
-    "height": 4,
-    "base": [
-     0,
-     0,
-     30
-    ],
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.combine",
-   "params": {
-    "target": "neck_guide",
-    "tools": [
-     "neck_guide_bore"
-    ],
-    "operation": "cut"
-   }
-  },
-  {
-   "command": "solid.combine",
-   "params": {
-    "target": "yaw_carrier",
-    "tools": [
-     "neck_guide"
-    ],
-    "operation": "join"
    }
   },
   {
@@ -3853,54 +3186,30 @@
     "base": [
      0,
      0,
-     34.2
+     27.4
     ],
-    "radius": 10.5,
-    "top_radius": 15,
-    "height": 5.2,
+    "radius": 6.6,
+    "top_radius": 13.0,
+    "height": 4.6,
     "axis": "Z"
    }
   },
   {
    "command": "solid.cone",
    "params": {
-    "radius": 9.7,
-    "top_radius": 14.2,
+    "radius": 6.3,
+    "top_radius": 12.4,
     "base": [
      0,
      0,
-     34.2
+     27.4
     ],
-    "height": 5.2,
+    "height": 4.6,
     "axis": "Z",
     "operation": "cut",
     "targets": [
      "neck_boot"
     ]
-   }
-  },
-  {
-   "command": "solid.box",
-   "params": {
-    "body_name": "neck_boot_trim",
-    "length": 60,
-    "width": 20,
-    "height": 20,
-    "corner": [
-     -30,
-     -32.6,
-     30
-    ]
-   }
-  },
-  {
-   "command": "solid.combine",
-   "params": {
-    "target": "neck_boot",
-    "tools": [
-     "neck_boot_trim"
-    ],
-    "operation": "cut"
    }
   },
   {
@@ -3916,77 +3225,97 @@
      [
       14,
       8,
-      -32
+      -34
      ],
      [
-      8,
-      4,
-      -29
-     ],
-     [
-      3,
-      1,
-      -25
-     ],
-     [
-      0,
-      0,
-      -21
-     ],
-     [
-      0,
-      0,
-      -18
-     ],
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      0,
-      0,
-      20
-     ],
-     [
-      0,
-      0,
-      30
-     ],
-     [
-      0,
-      0,
-      35.5
-     ],
-     [
-      0,
-      -2,
-      36.2
-     ],
-     [
-      2,
-      -5,
-      37
+      9,
+      5,
+      -30
      ],
      [
       5,
-      -7.5,
-      38
+      2.5,
+      -26
      ],
      [
-      7,
-      -8,
-      39.2
+      2,
+      1,
+      -22
      ],
      [
-      8,
-      -8,
-      40.5
+      0.3,
+      0.2,
+      -19
      ],
      [
-      8,
+      0,
+      0,
+      -16.8
+     ],
+     [
+      0,
+      0,
+      -4
+     ],
+     [
+      0,
+      0,
+      14
+     ],
+     [
+      0,
+      0,
+      27
+     ],
+     [
+      0,
+      0,
+      36.4
+     ],
+     [
+      0,
+      -0.6,
+      39.105
+     ],
+     [
+      0,
+      -2.286,
+      41.303
+     ],
+     [
+      0,
+      -4.744,
+      42.582
+     ],
+     [
+      0,
+      -6.4,
+      42.8
+     ],
+     [
+      0,
+      -7.6,
+      43.3
+     ],
+     [
+      0,
       -8,
-      43
+      44.5
+     ],
+     [
+      0,
+      -8,
+      47.0
+     ],
+     [
+      2.5,
+      -8,
+      47.8
+     ],
+     [
+      5.5,
+      -8,
+      48.4
      ]
     ]
    }
@@ -4009,77 +3338,14 @@
      "w11",
      "w12",
      "w13",
-     "w14"
+     "w14",
+     "w15",
+     "w16",
+     "w17",
+     "w18"
     ],
     "diameter": 4.0,
     "body_name": "cable_bundle"
-   }
-  },
-  {
-   "command": "solid.box",
-   "params": {
-    "body_name": "stop_upper_l",
-    "length": 3,
-    "width": 4,
-    "height": 6,
-    "corner": [
-     -22,
-     10,
-     40
-    ]
-   }
-  },
-  {
-   "command": "solid.box",
-   "params": {
-    "body_name": "stop_upper_r",
-    "length": 3,
-    "width": 4,
-    "height": 6,
-    "corner": [
-     19,
-     10,
-     40
-    ]
-   }
-  },
-  {
-   "command": "solid.box",
-   "params": {
-    "body_name": "stop_mount_l",
-    "length": 3,
-    "width": 4,
-    "height": 2,
-    "corner": [
-     -22,
-     10,
-     46
-    ]
-   }
-  },
-  {
-   "command": "solid.box",
-   "params": {
-    "body_name": "stop_mount_r",
-    "length": 3,
-    "width": 4,
-    "height": 2,
-    "corner": [
-     19,
-     10,
-     46
-    ]
-   }
-  },
-  {
-   "command": "solid.combine",
-   "params": {
-    "target": "yaw_carrier",
-    "tools": [
-     "stop_mount_l",
-     "stop_mount_r"
-    ],
-    "operation": "join"
    }
   },
   {
@@ -4092,12 +3358,18 @@
      "screen_bezel",
      "yaw_carrier",
      "pitch_servo",
-     "base",
-     "base_cover",
+     "torso",
+     "bottom_plate",
      "yaw_servo",
-     "yaw_cap_top",
-     "yaw_cap_bottom",
-     "yaw_housing",
+     "yaw_servo_pulley",
+     "yaw_shaft_pulley",
+     "yaw_belt_front",
+     "yaw_belt_back",
+     "yaw_snap_bottom",
+     "yaw_bearing_bottom",
+     "yaw_spacer",
+     "yaw_bearing_top",
+     "yaw_collar_top",
      "yaw_shaft",
      "pitch_bearing_cap_l",
      "pitch_bearing_cap_r",
@@ -4105,12 +3377,8 @@
      "pitch_bearing_r",
      "pitch_axle_l",
      "pitch_axle_r",
-     "pitch_collar_l",
-     "pitch_collar_r",
      "pitch_snap_l",
      "pitch_snap_r",
-     "stop_upper_l",
-     "stop_upper_r",
      "neck_boot",
      "cable_bundle"
     ]
@@ -4122,13 +3390,17 @@
     "bodies": [
      "cable_bundle",
      "head",
-     "base",
+     "torso",
+     "bottom_plate",
      "yaw_carrier",
      "yaw_shaft",
-     "yaw_housing",
-     "yaw_cap_top",
-     "yaw_cap_bottom",
-     "neck_boot"
+     "neck_boot",
+     "yaw_bearing_bottom",
+     "yaw_bearing_top",
+     "yaw_shaft_pulley",
+     "yaw_servo",
+     "yaw_belt_front",
+     "yaw_belt_back"
     ]
    }
   },
@@ -4146,13 +3418,12 @@
      "pitch_bearing_cap_l",
      "pitch_bearing_l",
      "pitch_axle_l",
-     "pitch_collar_l",
      "pitch_snap_l",
      "neck_boot",
-     "base",
-     "base_cover",
+     "torso",
+     "bottom_plate",
      "yaw_shaft",
-     "yaw_housing"
+     "yaw_collar_top"
     ]
    }
   },
@@ -4186,6 +3457,27 @@
      "bezel_screw_head_1",
      "bezel_screw_head_2",
      "bezel_screw_head_3"
+    ]
+   }
+  },
+  {
+   "command": "inspect.interference",
+   "params": {
+    "bodies": [
+     "bottom_plate",
+     "torso",
+     "plate_insert_0",
+     "plate_insert_1",
+     "plate_insert_2",
+     "plate_insert_3",
+     "plate_screw_shank_0",
+     "plate_screw_shank_1",
+     "plate_screw_shank_2",
+     "plate_screw_shank_3",
+     "plate_screw_head_0",
+     "plate_screw_head_1",
+     "plate_screw_head_2",
+     "plate_screw_head_3"
     ]
    }
   }

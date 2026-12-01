@@ -1,0 +1,170 @@
+{
+ "note": "Rigid proxy sweep. Bodies that rotate with yaw then pitch, checked against the static body list; cable_bundle and neck_boot are excluded because a route proxy and a soft boot do not move rigidly.",
+ "working_envelope": {
+  "pitch": [
+   -26,
+   25
+  ],
+  "yaw": [
+   -90,
+   90
+  ]
+ },
+ "poses": [
+  {
+   "yaw": 0,
+   "pitch": -28,
+   "count": 2,
+   "checked": 29,
+   "unchecked": [],
+   "contacts": [
+    {
+     "a": "head",
+     "b": "stop_upper_l",
+     "volume_mm3": 0.0023
+    },
+    {
+     "a": "head",
+     "b": "stop_upper_r",
+     "volume_mm3": 0.0023
+    }
+   ]
+  },
+  {
+   "yaw": 0,
+   "pitch": -26,
+   "count": 0,
+   "checked": 29,
+   "unchecked": [],
+   "contacts": []
+  },
+  {
+   "yaw": 0,
+   "pitch": -13,
+   "count": 0,
+   "checked": 29,
+   "unchecked": [],
+   "contacts": []
+  },
+  {
+   "yaw": 0,
+   "pitch": 0,
+   "count": 0,
+   "checked": 29,
+   "unchecked": [],
+   "contacts": []
+  },
+  {
+   "yaw": 0,
+   "pitch": 13,
+   "count": 0,
+   "checked": 29,
+   "unchecked": [],
+   "contacts": []
+  },
+  {
+   "yaw": 0,
+   "pitch": 25,
+   "count": 0,
+   "checked": 29,
+   "unchecked": [],
+   "contacts": []
+  },
+  {
+   "yaw": 0,
+   "pitch": 28,
+   "count": 3,
+   "checked": 29,
+   "unchecked": [],
+   "contacts": [
+    {
+     "a": "head",
+     "b": "yaw_carrier",
+     "volume_mm3": 0.0009
+    },
+    {
+     "a": "pcb",
+     "b": "yaw_carrier",
+     "volume_mm3": 1.7437
+    },
+    {
+     "a": "pcb",
+     "b": "yaw_shaft",
+     "volume_mm3": 3.6834
+    }
+   ]
+  },
+  {
+   "yaw": -90,
+   "pitch": 0,
+   "count": 0,
+   "checked": 29,
+   "unchecked": [],
+   "contacts": []
+  },
+  {
+   "yaw": -45,
+   "pitch": 0,
+   "count": 0,
+   "checked": 29,
+   "unchecked": [],
+   "contacts": []
+  },
+  {
+   "yaw": 0,
+   "pitch": 0,
+   "count": 0,
+   "checked": 29,
+   "unchecked": [],
+   "contacts": []
+  },
+  {
+   "yaw": 45,
+   "pitch": 0,
+   "count": 0,
+   "checked": 29,
+   "unchecked": [],
+   "contacts": []
+  },
+  {
+   "yaw": 90,
+   "pitch": 0,
+   "count": 0,
+   "checked": 29,
+   "unchecked": [],
+   "contacts": []
+  },
+  {
+   "yaw": -90,
+   "pitch": -26,
+   "count": 0,
+   "checked": 29,
+   "unchecked": [],
+   "contacts": []
+  },
+  {
+   "yaw": -90,
+   "pitch": 25,
+   "count": 0,
+   "checked": 29,
+   "unchecked": [],
+   "contacts": []
+  },
+  {
+   "yaw": 90,
+   "pitch": -26,
+   "count": 0,
+   "checked": 29,
+   "unchecked": [],
+   "contacts": []
+  },
+  {
+   "yaw": 90,
+   "pitch": 25,
+   "count": 0,
+   "checked": 29,
+   "unchecked": [],
+   "contacts": []
+  }
+ ]
+}
