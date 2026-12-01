@@ -1,9 +1,9 @@
 {
  "script": "gen-unified.py",
- "commands": 246,
- "geometry_commands": 240,
+ "commands": 245,
+ "geometry_commands": 239,
  "bodies": 56,
- "total_volume_mm3": 112876.574,
+ "total_volume_mm3": 111715.235,
  "geometry": [
   {
    "bodies": [
@@ -14,7 +14,7 @@
     "head"
    ],
    "feature": 1,
-   "ms": 10.857199999999999,
+   "ms": 150.2806,
    "name": "Box1",
    "removed_bodies": [],
    "warning": null
@@ -28,7 +28,7 @@
    ],
    "created_bodies": [],
    "feature": 2,
-   "ms": 63.025999999999996,
+   "ms": 24.9179,
    "name": "Fillet1",
    "removed_bodies": [],
    "warning": null
@@ -42,7 +42,7 @@
    ],
    "created_bodies": [],
    "feature": 3,
-   "ms": 782.5541999999999,
+   "ms": 1069.1807,
    "name": "Fillet2",
    "removed_bodies": [],
    "warning": null
@@ -57,7 +57,7 @@
     "head_cavity"
    ],
    "feature": 4,
-   "ms": 3.0133,
+   "ms": 3.0,
    "name": "Box2",
    "removed_bodies": [],
    "warning": null
@@ -71,7 +71,7 @@
    ],
    "created_bodies": [],
    "feature": 5,
-   "ms": 118.3043,
+   "ms": 179.50930000000002,
    "name": "Combine1",
    "removed_bodies": [
     "head_cavity"
@@ -88,7 +88,7 @@
     "window_tool"
    ],
    "feature": 6,
-   "ms": 3.2981,
+   "ms": 3.225,
    "name": "Box3",
    "removed_bodies": [],
    "warning": null
@@ -103,7 +103,7 @@
    ],
    "created_bodies": [],
    "feature": 7,
-   "ms": 26.0336,
+   "ms": 4.7036999999999995,
    "name": "Fillet3",
    "removed_bodies": [],
    "warning": null
@@ -117,7 +117,7 @@
    ],
    "created_bodies": [],
    "feature": 8,
-   "ms": 93.6017,
+   "ms": 91.6859,
    "name": "Combine2",
    "removed_bodies": [
     "window_tool"
@@ -134,7 +134,7 @@
     "bezel_recess"
    ],
    "feature": 9,
-   "ms": 2.7163,
+   "ms": 4.1706,
    "name": "Box4",
    "removed_bodies": [],
    "warning": null
@@ -148,7 +148,7 @@
    ],
    "created_bodies": [],
    "feature": 10,
-   "ms": 197.4997,
+   "ms": 239.3355,
    "name": "Combine3",
    "removed_bodies": [
     "bezel_recess"
@@ -165,7 +165,7 @@
     "bottom_slot"
    ],
    "feature": 11,
-   "ms": 2.6335,
+   "ms": 4.466600000000001,
    "name": "Box5",
    "removed_bodies": [],
    "warning": null
@@ -179,7 +179,7 @@
    ],
    "created_bodies": [],
    "feature": 12,
-   "ms": 233.179,
+   "ms": 272.1186,
    "name": "Combine4",
    "removed_bodies": [
     "bottom_slot"
@@ -196,7 +196,7 @@
     "screen"
    ],
    "feature": 13,
-   "ms": 2.7991,
+   "ms": 2.9697,
    "name": "Box6",
    "removed_bodies": [],
    "warning": null
@@ -212,7 +212,7 @@
     "screen_pad_0"
    ],
    "feature": 14,
-   "ms": 2.5772999999999997,
+   "ms": 3.5734999999999997,
    "name": "Box7",
    "removed_bodies": [],
    "warning": null
@@ -229,7 +229,7 @@
     "screen_pad_1"
    ],
    "feature": 15,
-   "ms": 2.0128,
+   "ms": 2.6353,
    "name": "Box8",
    "removed_bodies": [],
    "warning": null
@@ -247,7 +247,7 @@
     "screen_pad_2"
    ],
    "feature": 16,
-   "ms": 2.0197000000000003,
+   "ms": 4.0872,
    "name": "Box9",
    "removed_bodies": [],
    "warning": null
@@ -266,7 +266,7 @@
     "screen_pad_3"
    ],
    "feature": 17,
-   "ms": 2.2179,
+   "ms": 3.1543,
    "name": "Box10",
    "removed_bodies": [],
    "warning": null
@@ -286,7 +286,7 @@
     "pcb"
    ],
    "feature": 18,
-   "ms": 2.8178,
+   "ms": 5.437799999999999,
    "name": "Box11",
    "removed_bodies": [],
    "warning": null
@@ -307,7 +307,7 @@
     "pcb_hole_0"
    ],
    "feature": 19,
-   "ms": 6.9819,
+   "ms": 11.2943,
    "name": "Cylinder1",
    "removed_bodies": [],
    "warning": null
@@ -329,7 +329,7 @@
     "pcb_hole_1"
    ],
    "feature": 20,
-   "ms": 7.4415000000000004,
+   "ms": 9.7044,
    "name": "Cylinder2",
    "removed_bodies": [],
    "warning": null
@@ -352,7 +352,7 @@
     "pcb_hole_2"
    ],
    "feature": 21,
-   "ms": 7.0649,
+   "ms": 8.2751,
    "name": "Cylinder3",
    "removed_bodies": [],
    "warning": null
@@ -376,7 +376,7 @@
     "pcb_hole_3"
    ],
    "feature": 22,
-   "ms": 7.2461,
+   "ms": 8.291599999999999,
    "name": "Cylinder4",
    "removed_bodies": [],
    "warning": null
@@ -396,7 +396,7 @@
    ],
    "created_bodies": [],
    "feature": 23,
-   "ms": 46.8626,
+   "ms": 52.979600000000005,
    "name": "Combine5",
    "removed_bodies": [
     "pcb_hole_0",
@@ -422,7 +422,7 @@
     "pcb_tray"
    ],
    "feature": 24,
-   "ms": 3.1561,
+   "ms": 3.0490999999999997,
    "name": "Box12",
    "removed_bodies": [],
    "warning": null
@@ -444,7 +444,7 @@
     "pcb_rail_l"
    ],
    "feature": 25,
-   "ms": 2.3776,
+   "ms": 2.9041,
    "name": "Box13",
    "removed_bodies": [],
    "warning": null
@@ -467,7 +467,7 @@
     "pcb_rail_r"
    ],
    "feature": 26,
-   "ms": 2.3594000000000004,
+   "ms": 2.3278000000000003,
    "name": "Box14",
    "removed_bodies": [],
    "warning": null
@@ -491,7 +491,7 @@
     "pcb_boss_0"
    ],
    "feature": 27,
-   "ms": 2.1484,
+   "ms": 2.3042000000000002,
    "name": "Box15",
    "removed_bodies": [],
    "warning": null
@@ -516,7 +516,7 @@
     "pcb_boss_1"
    ],
    "feature": 28,
-   "ms": 1.8811,
+   "ms": 2.3916,
    "name": "Box16",
    "removed_bodies": [],
    "warning": null
@@ -542,7 +542,7 @@
     "pcb_boss_2"
    ],
    "feature": 29,
-   "ms": 1.9895,
+   "ms": 2.1299,
    "name": "Box17",
    "removed_bodies": [],
    "warning": null
@@ -569,7 +569,7 @@
     "pcb_boss_3"
    ],
    "feature": 30,
-   "ms": 2.1228000000000002,
+   "ms": 2.6917,
    "name": "Box18",
    "removed_bodies": [],
    "warning": null
@@ -585,7 +585,7 @@
    ],
    "created_bodies": [],
    "feature": 31,
-   "ms": 281.7771,
+   "ms": 283.8281,
    "name": "Combine6",
    "removed_bodies": [
     "screen_pad_0",
@@ -600,7 +600,7 @@
     "pcb_boss_2",
     "pcb_boss_3"
    ],
-   "warning": null
+   "warning": "Combine Join keeps the 9 separate pieces of `head` in one body"
   },
   {
    "bodies": [
@@ -614,7 +614,7 @@
     "usb_keepout"
    ],
    "feature": 32,
-   "ms": 2.3833,
+   "ms": 3.6798,
    "name": "Box19",
    "removed_bodies": [],
    "warning": null
@@ -632,7 +632,7 @@
     "usb_port_window"
    ],
    "feature": 33,
-   "ms": 2.2539000000000002,
+   "ms": 2.8357,
    "name": "Box20",
    "removed_bodies": [],
    "warning": null
@@ -649,7 +649,7 @@
    ],
    "created_bodies": [],
    "feature": 34,
-   "ms": 69.4037,
+   "ms": 77.561,
    "name": "Combine7",
    "removed_bodies": [
     "usb_port_window"
@@ -669,7 +669,7 @@
     "usb_receptacle_notch"
    ],
    "feature": 35,
-   "ms": 2.4817,
+   "ms": 2.9762999999999997,
    "name": "Box21",
    "removed_bodies": [],
    "warning": null
@@ -686,7 +686,7 @@
    ],
    "created_bodies": [],
    "feature": 36,
-   "ms": 52.1599,
+   "ms": 59.1642,
    "name": "Combine8",
    "removed_bodies": [
     "usb_receptacle_notch"
@@ -706,7 +706,7 @@
     "servo_connector_keepout"
    ],
    "feature": 37,
-   "ms": 2.8360999999999996,
+   "ms": 2.6249,
    "name": "Box22",
    "removed_bodies": [],
    "warning": null
@@ -725,7 +725,7 @@
     "screen_flex_keepout"
    ],
    "feature": 38,
-   "ms": 4.5864,
+   "ms": 2.3841,
    "name": "Box23",
    "removed_bodies": [],
    "warning": null
@@ -745,7 +745,7 @@
     "screen_bezel"
    ],
    "feature": 39,
-   "ms": 4.0128,
+   "ms": 3.9144999999999994,
    "name": "Box24",
    "removed_bodies": [],
    "warning": null
@@ -766,7 +766,7 @@
     "bezel_opening"
    ],
    "feature": 40,
-   "ms": 3.8395,
+   "ms": 2.9114,
    "name": "Box25",
    "removed_bodies": [],
    "warning": null
@@ -786,7 +786,7 @@
    ],
    "created_bodies": [],
    "feature": 41,
-   "ms": 6.119999999999999,
+   "ms": 6.250900000000001,
    "name": "Combine9",
    "removed_bodies": [
     "bezel_opening"
@@ -809,7 +809,7 @@
     "bezel_flex_notch"
    ],
    "feature": 42,
-   "ms": 2.9716,
+   "ms": 2.5828,
    "name": "Box26",
    "removed_bodies": [],
    "warning": null
@@ -829,7 +829,7 @@
    ],
    "created_bodies": [],
    "feature": 43,
-   "ms": 7.6902,
+   "ms": 7.863200000000001,
    "name": "Combine10",
    "removed_bodies": [
     "bezel_flex_notch"
@@ -852,7 +852,7 @@
     "bezel_screw_0"
    ],
    "feature": 44,
-   "ms": 6.883,
+   "ms": 8.4395,
    "name": "Cylinder5",
    "removed_bodies": [],
    "warning": null
@@ -874,7 +874,7 @@
     "bezel_screw_1"
    ],
    "feature": 45,
-   "ms": 7.192699999999999,
+   "ms": 7.7043,
    "name": "Cylinder6",
    "removed_bodies": [],
    "warning": null
@@ -897,7 +897,7 @@
     "bezel_screw_2"
    ],
    "feature": 46,
-   "ms": 17.014499999999998,
+   "ms": 8.2937,
    "name": "Cylinder7",
    "removed_bodies": [],
    "warning": null
@@ -921,7 +921,7 @@
     "bezel_screw_3"
    ],
    "feature": 47,
-   "ms": 8.7188,
+   "ms": 8.036299999999999,
    "name": "Cylinder8",
    "removed_bodies": [],
    "warning": null
@@ -946,7 +946,7 @@
     "bezel_cb_0"
    ],
    "feature": 48,
-   "ms": 7.0866,
+   "ms": 8.7293,
    "name": "Cylinder9",
    "removed_bodies": [],
    "warning": null
@@ -972,7 +972,7 @@
     "bezel_cb_1"
    ],
    "feature": 49,
-   "ms": 7.0718,
+   "ms": 7.3492999999999995,
    "name": "Cylinder10",
    "removed_bodies": [],
    "warning": null
@@ -999,7 +999,7 @@
     "bezel_cb_2"
    ],
    "feature": 50,
-   "ms": 10.1511,
+   "ms": 6.7968,
    "name": "Cylinder11",
    "removed_bodies": [],
    "warning": null
@@ -1027,7 +1027,7 @@
     "bezel_cb_3"
    ],
    "feature": 51,
-   "ms": 7.901,
+   "ms": 6.0309,
    "name": "Cylinder12",
    "removed_bodies": [],
    "warning": null
@@ -1047,7 +1047,7 @@
    ],
    "created_bodies": [],
    "feature": 52,
-   "ms": 267.0283,
+   "ms": 271.3089,
    "name": "Combine11",
    "removed_bodies": [
     "bezel_screw_0",
@@ -1077,7 +1077,7 @@
     "bezel_boss_0"
    ],
    "feature": 53,
-   "ms": 7.2303999999999995,
+   "ms": 7.5613,
    "name": "Cylinder13",
    "removed_bodies": [],
    "warning": null
@@ -1099,7 +1099,7 @@
     "bezel_boss_1"
    ],
    "feature": 54,
-   "ms": 8.2618,
+   "ms": 9.649899999999999,
    "name": "Cylinder14",
    "removed_bodies": [],
    "warning": null
@@ -1122,7 +1122,7 @@
     "bezel_boss_2"
    ],
    "feature": 55,
-   "ms": 6.8393999999999995,
+   "ms": 9.299800000000001,
    "name": "Cylinder15",
    "removed_bodies": [],
    "warning": null
@@ -1146,7 +1146,7 @@
     "bezel_boss_3"
    ],
    "feature": 56,
-   "ms": 8.2419,
+   "ms": 7.6888,
    "name": "Cylinder16",
    "removed_bodies": [],
    "warning": null
@@ -1166,7 +1166,7 @@
    ],
    "created_bodies": [],
    "feature": 57,
-   "ms": 1010.8674,
+   "ms": 1202.8917,
    "name": "Combine12",
    "removed_bodies": [
     "bezel_boss_0",
@@ -1174,7 +1174,7 @@
     "bezel_boss_2",
     "bezel_boss_3"
    ],
-   "warning": null
+   "warning": "Combine Join keeps the 11 separate pieces of `head` in one body"
   },
   {
    "bodies": [
@@ -1192,7 +1192,7 @@
     "bezel_insert_pocket_0"
    ],
    "feature": 58,
-   "ms": 7.671,
+   "ms": 9.9804,
    "name": "Cylinder17",
    "removed_bodies": [],
    "warning": null
@@ -1214,7 +1214,7 @@
     "bezel_insert_pocket_1"
    ],
    "feature": 59,
-   "ms": 7.5779000000000005,
+   "ms": 11.3972,
    "name": "Cylinder18",
    "removed_bodies": [],
    "warning": null
@@ -1237,7 +1237,7 @@
     "bezel_insert_pocket_2"
    ],
    "feature": 60,
-   "ms": 7.8549,
+   "ms": 9.1736,
    "name": "Cylinder19",
    "removed_bodies": [],
    "warning": null
@@ -1261,7 +1261,7 @@
     "bezel_insert_pocket_3"
    ],
    "feature": 61,
-   "ms": 5.7291,
+   "ms": 9.0206,
    "name": "Cylinder20",
    "removed_bodies": [],
    "warning": null
@@ -1281,7 +1281,7 @@
    ],
    "created_bodies": [],
    "feature": 62,
-   "ms": 326.8994,
+   "ms": 423.3574,
    "name": "Combine13",
    "removed_bodies": [
     "bezel_insert_pocket_0",
@@ -1307,7 +1307,7 @@
     "bezel_insert_0"
    ],
    "feature": 63,
-   "ms": 5.8655,
+   "ms": 7.2479,
    "name": "Cylinder21",
    "removed_bodies": [],
    "warning": null
@@ -1329,7 +1329,7 @@
     "bezel_insert_bore_0"
    ],
    "feature": 64,
-   "ms": 7.8995999999999995,
+   "ms": 8.710600000000001,
    "name": "Cylinder22",
    "removed_bodies": [],
    "warning": null
@@ -1350,7 +1350,7 @@
    ],
    "created_bodies": [],
    "feature": 65,
-   "ms": 16.9813,
+   "ms": 18.1632,
    "name": "Combine14",
    "removed_bodies": [
     "bezel_insert_bore_0"
@@ -1374,7 +1374,7 @@
     "bezel_insert_1"
    ],
    "feature": 66,
-   "ms": 6.386,
+   "ms": 7.2523,
    "name": "Cylinder23",
    "removed_bodies": [],
    "warning": null
@@ -1397,7 +1397,7 @@
     "bezel_insert_bore_1"
    ],
    "feature": 67,
-   "ms": 8.4245,
+   "ms": 7.2762,
    "name": "Cylinder24",
    "removed_bodies": [],
    "warning": null
@@ -1419,7 +1419,7 @@
    ],
    "created_bodies": [],
    "feature": 68,
-   "ms": 17.911099999999998,
+   "ms": 17.8727,
    "name": "Combine15",
    "removed_bodies": [
     "bezel_insert_bore_1"
@@ -1444,7 +1444,7 @@
     "bezel_insert_2"
    ],
    "feature": 69,
-   "ms": 5.681699999999999,
+   "ms": 7.3156,
    "name": "Cylinder25",
    "removed_bodies": [],
    "warning": null
@@ -1468,7 +1468,7 @@
     "bezel_insert_bore_2"
    ],
    "feature": 70,
-   "ms": 7.0103,
+   "ms": 7.7831,
    "name": "Cylinder26",
    "removed_bodies": [],
    "warning": null
@@ -1491,7 +1491,7 @@
    ],
    "created_bodies": [],
    "feature": 71,
-   "ms": 15.842100000000002,
+   "ms": 19.5615,
    "name": "Combine16",
    "removed_bodies": [
     "bezel_insert_bore_2"
@@ -1517,7 +1517,7 @@
     "bezel_insert_3"
    ],
    "feature": 72,
-   "ms": 7.799,
+   "ms": 9.911299999999999,
    "name": "Cylinder27",
    "removed_bodies": [],
    "warning": null
@@ -1542,7 +1542,7 @@
     "bezel_insert_bore_3"
    ],
    "feature": 73,
-   "ms": 6.0949,
+   "ms": 11.2774,
    "name": "Cylinder28",
    "removed_bodies": [],
    "warning": null
@@ -1566,7 +1566,7 @@
    ],
    "created_bodies": [],
    "feature": 74,
-   "ms": 17.4494,
+   "ms": 20.4372,
    "name": "Combine17",
    "removed_bodies": [
     "bezel_insert_bore_3"
@@ -1593,7 +1593,7 @@
     "bezel_screw_shank_0"
    ],
    "feature": 75,
-   "ms": 5.8436,
+   "ms": 9.0088,
    "name": "Cylinder29",
    "removed_bodies": [],
    "warning": null
@@ -1619,7 +1619,7 @@
     "bezel_screw_head_0"
    ],
    "feature": 76,
-   "ms": 8.0335,
+   "ms": 8.905700000000001,
    "name": "Cylinder30",
    "removed_bodies": [],
    "warning": null
@@ -1646,7 +1646,7 @@
     "bezel_screw_shank_1"
    ],
    "feature": 77,
-   "ms": 6.3247,
+   "ms": 10.075000000000001,
    "name": "Cylinder31",
    "removed_bodies": [],
    "warning": null
@@ -1674,7 +1674,7 @@
     "bezel_screw_head_1"
    ],
    "feature": 78,
-   "ms": 8.397,
+   "ms": 9.4986,
    "name": "Cylinder32",
    "removed_bodies": [],
    "warning": null
@@ -1703,7 +1703,7 @@
     "bezel_screw_shank_2"
    ],
    "feature": 79,
-   "ms": 6.4028,
+   "ms": 10.7891,
    "name": "Cylinder33",
    "removed_bodies": [],
    "warning": null
@@ -1733,7 +1733,7 @@
     "bezel_screw_head_2"
    ],
    "feature": 80,
-   "ms": 5.6908,
+   "ms": 10.331999999999999,
    "name": "Cylinder34",
    "removed_bodies": [],
    "warning": null
@@ -1764,7 +1764,7 @@
     "bezel_screw_shank_3"
    ],
    "feature": 81,
-   "ms": 5.9322,
+   "ms": 9.3721,
    "name": "Cylinder35",
    "removed_bodies": [],
    "warning": null
@@ -1796,7 +1796,7 @@
     "bezel_screw_head_3"
    ],
    "feature": 82,
-   "ms": 5.7757,
+   "ms": 7.0736,
    "name": "Cylinder36",
    "removed_bodies": [],
    "warning": null
@@ -1829,7 +1829,7 @@
     "head_flex_exit"
    ],
    "feature": 83,
-   "ms": 3.1153,
+   "ms": 3.0463999999999998,
    "name": "Box27",
    "removed_bodies": [],
    "warning": null
@@ -1861,7 +1861,7 @@
    ],
    "created_bodies": [],
    "feature": 84,
-   "ms": 61.638999999999996,
+   "ms": 96.96499999999999,
    "name": "Combine18",
    "removed_bodies": [
     "head_flex_exit"
@@ -1896,7 +1896,7 @@
     "pitch_housing_l"
    ],
    "feature": 85,
-   "ms": 5.8187,
+   "ms": 8.357,
    "name": "Cylinder37",
    "removed_bodies": [],
    "warning": null
@@ -1930,7 +1930,7 @@
     "pitch_housing_block_l"
    ],
    "feature": 86,
-   "ms": 2.7126,
+   "ms": 2.8421000000000003,
    "name": "Box28",
    "removed_bodies": [],
    "warning": null
@@ -1965,7 +1965,7 @@
     "pitch_housing_rib_l"
    ],
    "feature": 87,
-   "ms": 4.031,
+   "ms": 2.4011,
    "name": "Box29",
    "removed_bodies": [],
    "warning": null
@@ -1997,14 +1997,14 @@
    ],
    "created_bodies": [],
    "feature": 88,
-   "ms": 299.586,
+   "ms": 337.71459999999996,
    "name": "Combine19",
    "removed_bodies": [
     "pitch_housing_l",
     "pitch_housing_block_l",
     "pitch_housing_rib_l"
    ],
-   "warning": null
+   "warning": "Combine Join keeps the 11 separate pieces of `head` in one body"
   },
   {
    "bodies": [
@@ -2034,7 +2034,7 @@
     "pitch_housing_bore_l"
    ],
    "feature": 89,
-   "ms": 6.8876,
+   "ms": 8.3223,
    "name": "Cylinder38",
    "removed_bodies": [],
    "warning": null
@@ -2066,7 +2066,7 @@
    ],
    "created_bodies": [],
    "feature": 90,
-   "ms": 79.1977,
+   "ms": 96.66579999999999,
    "name": "Combine20",
    "removed_bodies": [
     "pitch_housing_bore_l"
@@ -2101,7 +2101,7 @@
     "pitch_snap_groove_l"
    ],
    "feature": 91,
-   "ms": 6.1197,
+   "ms": 7.4802,
    "name": "Cylinder39",
    "removed_bodies": [],
    "warning": null
@@ -2133,7 +2133,7 @@
    ],
    "created_bodies": [],
    "feature": 92,
-   "ms": 82.13810000000001,
+   "ms": 84.33409999999999,
    "name": "Combine21",
    "removed_bodies": [
     "pitch_snap_groove_l"
@@ -2168,7 +2168,7 @@
     "pitch_housing_r"
    ],
    "feature": 93,
-   "ms": 5.7311000000000005,
+   "ms": 8.666,
    "name": "Cylinder40",
    "removed_bodies": [],
    "warning": null
@@ -2202,7 +2202,7 @@
     "pitch_housing_block_r"
    ],
    "feature": 94,
-   "ms": 2.3032999999999997,
+   "ms": 2.9975,
    "name": "Box30",
    "removed_bodies": [],
    "warning": null
@@ -2237,7 +2237,7 @@
     "pitch_housing_rib_r"
    ],
    "feature": 95,
-   "ms": 2.0317,
+   "ms": 2.5527,
    "name": "Box31",
    "removed_bodies": [],
    "warning": null
@@ -2269,14 +2269,14 @@
    ],
    "created_bodies": [],
    "feature": 96,
-   "ms": 278.27790000000005,
+   "ms": 334.9977,
    "name": "Combine22",
    "removed_bodies": [
     "pitch_housing_r",
     "pitch_housing_block_r",
     "pitch_housing_rib_r"
    ],
-   "warning": null
+   "warning": "Combine Join keeps the 11 separate pieces of `head` in one body"
   },
   {
    "bodies": [
@@ -2306,7 +2306,7 @@
     "pitch_housing_bore_r"
    ],
    "feature": 97,
-   "ms": 7.3901,
+   "ms": 8.409099999999999,
    "name": "Cylinder41",
    "removed_bodies": [],
    "warning": null
@@ -2338,7 +2338,7 @@
    ],
    "created_bodies": [],
    "feature": 98,
-   "ms": 76.5741,
+   "ms": 85.2685,
    "name": "Combine23",
    "removed_bodies": [
     "pitch_housing_bore_r"
@@ -2373,7 +2373,7 @@
     "pitch_snap_groove_r"
    ],
    "feature": 99,
-   "ms": 6.6718,
+   "ms": 7.2701,
    "name": "Cylinder42",
    "removed_bodies": [],
    "warning": null
@@ -2405,7 +2405,7 @@
    ],
    "created_bodies": [],
    "feature": 100,
-   "ms": 72.0887,
+   "ms": 83.0597,
    "name": "Combine24",
    "removed_bodies": [
     "pitch_snap_groove_r"
@@ -2440,7 +2440,7 @@
     "pitch_horn"
    ],
    "feature": 101,
-   "ms": 7.014,
+   "ms": 7.4846,
    "name": "Cylinder43",
    "removed_bodies": [],
    "warning": null
@@ -2472,12 +2472,12 @@
    ],
    "created_bodies": [],
    "feature": 102,
-   "ms": 248.34980000000002,
+   "ms": 274.5052,
    "name": "Combine25",
    "removed_bodies": [
     "pitch_horn"
    ],
-   "warning": null
+   "warning": "Combine Join keeps the 12 separate pieces of `head` in one body"
   },
   {
    "bodies": [
@@ -2507,7 +2507,7 @@
     "horn_bore"
    ],
    "feature": 103,
-   "ms": 8.787400000000002,
+   "ms": 8.4414,
    "name": "Cylinder44",
    "removed_bodies": [],
    "warning": null
@@ -2539,7 +2539,7 @@
    ],
    "created_bodies": [],
    "feature": 104,
-   "ms": 80.7084,
+   "ms": 84.6631,
    "name": "Combine26",
    "removed_bodies": [
     "horn_bore"
@@ -2574,7 +2574,7 @@
     "pitch_servo"
    ],
    "feature": 105,
-   "ms": 2.6594,
+   "ms": 2.4752,
    "name": "Box32",
    "removed_bodies": [],
    "warning": null
@@ -2608,7 +2608,7 @@
     "yaw_carrier"
    ],
    "feature": 106,
-   "ms": 7.5738,
+   "ms": 8.7036,
    "name": "Cylinder45",
    "removed_bodies": [],
    "warning": null
@@ -2643,7 +2643,7 @@
     "yaw_hub_bore"
    ],
    "feature": 107,
-   "ms": 8.2812,
+   "ms": 7.830500000000001,
    "name": "Cylinder46",
    "removed_bodies": [],
    "warning": null
@@ -2677,7 +2677,7 @@
    ],
    "created_bodies": [],
    "feature": 108,
-   "ms": 16.000500000000002,
+   "ms": 19.136799999999997,
    "name": "Combine27",
    "removed_bodies": [
     "yaw_hub_bore"
@@ -2714,7 +2714,7 @@
     "crossbar_l"
    ],
    "feature": 109,
-   "ms": 2.4574000000000003,
+   "ms": 2.6158,
    "name": "Box33",
    "removed_bodies": [],
    "warning": null
@@ -2750,7 +2750,7 @@
     "crossbar_r"
    ],
    "feature": 110,
-   "ms": 1.7799999999999998,
+   "ms": 2.2964,
    "name": "Box34",
    "removed_bodies": [],
    "warning": null
@@ -2787,7 +2787,7 @@
     "arm_l"
    ],
    "feature": 111,
-   "ms": 2.5512,
+   "ms": 2.0014999999999996,
    "name": "Box35",
    "removed_bodies": [],
    "warning": null
@@ -2825,7 +2825,7 @@
     "arm_r"
    ],
    "feature": 112,
-   "ms": 2.0465,
+   "ms": 3.1981,
    "name": "Box36",
    "removed_bodies": [],
    "warning": null
@@ -2859,7 +2859,7 @@
    ],
    "created_bodies": [],
    "feature": 113,
-   "ms": 17.703300000000002,
+   "ms": 20.5538,
    "name": "Combine28",
    "removed_bodies": [
     "crossbar_l",
@@ -2867,7 +2867,7 @@
     "arm_l",
     "arm_r"
    ],
-   "warning": null
+   "warning": "Combine Join keeps the 3 separate pieces of `yaw_carrier` in one body"
   },
   {
    "bodies": [
@@ -2899,7 +2899,7 @@
     "post_axle_hole_l"
    ],
    "feature": 114,
-   "ms": 6.4995,
+   "ms": 7.279599999999999,
    "name": "Cylinder47",
    "removed_bodies": [],
    "warning": null
@@ -2935,7 +2935,7 @@
     "post_axle_hole_r"
    ],
    "feature": 115,
-   "ms": 5.8212,
+   "ms": 7.4256,
    "name": "Cylinder48",
    "removed_bodies": [],
    "warning": null
@@ -2969,7 +2969,7 @@
    ],
    "created_bodies": [],
    "feature": 116,
-   "ms": 28.170299999999997,
+   "ms": 24.0567,
    "name": "Combine29",
    "removed_bodies": [
     "post_axle_hole_l",
@@ -3007,7 +3007,7 @@
     "yaw_hub_set"
    ],
    "feature": 117,
-   "ms": 7.5103,
+   "ms": 6.260800000000001,
    "name": "Cylinder49",
    "removed_bodies": [],
    "warning": null
@@ -3041,7 +3041,7 @@
    ],
    "created_bodies": [],
    "feature": 118,
-   "ms": 48.7261,
+   "ms": 52.064600000000006,
    "name": "Combine30",
    "removed_bodies": [
     "yaw_hub_set"
@@ -3078,7 +3078,7 @@
     "pitch_bearing_cap_l"
    ],
    "feature": 119,
-   "ms": 5.9779,
+   "ms": 6.2695,
    "name": "Cylinder50",
    "removed_bodies": [],
    "warning": null
@@ -3114,7 +3114,7 @@
     "pitch_bearing_cap_l_bore"
    ],
    "feature": 120,
-   "ms": 6.1716,
+   "ms": 6.9224000000000006,
    "name": "Cylinder51",
    "removed_bodies": [],
    "warning": null
@@ -3149,7 +3149,7 @@
    ],
    "created_bodies": [],
    "feature": 121,
-   "ms": 13.8384,
+   "ms": 12.985399999999998,
    "name": "Combine31",
    "removed_bodies": [
     "pitch_bearing_cap_l_bore"
@@ -3187,7 +3187,7 @@
     "pitch_bearing_cap_r"
    ],
    "feature": 122,
-   "ms": 5.1746,
+   "ms": 5.6898,
    "name": "Cylinder52",
    "removed_bodies": [],
    "warning": null
@@ -3224,7 +3224,7 @@
     "pitch_bearing_cap_r_bore"
    ],
    "feature": 123,
-   "ms": 5.487299999999999,
+   "ms": 6.848199999999999,
    "name": "Cylinder53",
    "removed_bodies": [],
    "warning": null
@@ -3260,7 +3260,7 @@
    ],
    "created_bodies": [],
    "feature": 124,
-   "ms": 13.5066,
+   "ms": 13.3079,
    "name": "Combine32",
    "removed_bodies": [
     "pitch_bearing_cap_r_bore"
@@ -3299,7 +3299,7 @@
     "pitch_bearing_l"
    ],
    "feature": 125,
-   "ms": 5.8628,
+   "ms": 5.5781,
    "name": "Cylinder54",
    "removed_bodies": [],
    "warning": null
@@ -3337,7 +3337,7 @@
     "pitch_bearing_l_bore"
    ],
    "feature": 126,
-   "ms": 7.3048,
+   "ms": 6.1716999999999995,
    "name": "Cylinder55",
    "removed_bodies": [],
    "warning": null
@@ -3374,7 +3374,7 @@
    ],
    "created_bodies": [],
    "feature": 127,
-   "ms": 17.663600000000002,
+   "ms": 17.501800000000003,
    "name": "Combine33",
    "removed_bodies": [
     "pitch_bearing_l_bore"
@@ -3414,7 +3414,7 @@
     "pitch_bearing_r"
    ],
    "feature": 128,
-   "ms": 6.2281,
+   "ms": 6.8166,
    "name": "Cylinder56",
    "removed_bodies": [],
    "warning": null
@@ -3453,7 +3453,7 @@
     "pitch_bearing_r_bore"
    ],
    "feature": 129,
-   "ms": 6.044,
+   "ms": 7.3163,
    "name": "Cylinder57",
    "removed_bodies": [],
    "warning": null
@@ -3491,7 +3491,7 @@
    ],
    "created_bodies": [],
    "feature": 130,
-   "ms": 16.9234,
+   "ms": 17.8527,
    "name": "Combine34",
    "removed_bodies": [
     "pitch_bearing_r_bore"
@@ -3532,7 +3532,7 @@
     "pitch_axle_l"
    ],
    "feature": 131,
-   "ms": 6.9231,
+   "ms": 8.4662,
    "name": "Cylinder58",
    "removed_bodies": [],
    "warning": null
@@ -3572,7 +3572,7 @@
     "pitch_axle_flange_l"
    ],
    "feature": 132,
-   "ms": 6.587,
+   "ms": 6.9951,
    "name": "Cylinder59",
    "removed_bodies": [],
    "warning": null
@@ -3611,7 +3611,7 @@
    ],
    "created_bodies": [],
    "feature": 133,
-   "ms": 12.2261,
+   "ms": 12.3207,
    "name": "Combine35",
    "removed_bodies": [
     "pitch_axle_flange_l"
@@ -3653,7 +3653,7 @@
     "pitch_axle_r"
    ],
    "feature": 134,
-   "ms": 7.3772,
+   "ms": 6.4662,
    "name": "Cylinder60",
    "removed_bodies": [],
    "warning": null
@@ -3694,7 +3694,7 @@
     "pitch_axle_flange_r"
    ],
    "feature": 135,
-   "ms": 5.3226,
+   "ms": 5.6448,
    "name": "Cylinder61",
    "removed_bodies": [],
    "warning": null
@@ -3734,7 +3734,7 @@
    ],
    "created_bodies": [],
    "feature": 136,
-   "ms": 11.004999999999999,
+   "ms": 12.1438,
    "name": "Combine36",
    "removed_bodies": [
     "pitch_axle_flange_r"
@@ -3777,7 +3777,7 @@
     "pitch_snap_l"
    ],
    "feature": 137,
-   "ms": 7.5253000000000005,
+   "ms": 5.8598,
    "name": "Cylinder62",
    "removed_bodies": [],
    "warning": null
@@ -3819,7 +3819,7 @@
     "pitch_snap_l_bore"
    ],
    "feature": 138,
-   "ms": 6.6863,
+   "ms": 5.9316,
    "name": "Cylinder63",
    "removed_bodies": [],
    "warning": null
@@ -3860,7 +3860,7 @@
    ],
    "created_bodies": [],
    "feature": 139,
-   "ms": 14.1526,
+   "ms": 17.3416,
    "name": "Combine37",
    "removed_bodies": [
     "pitch_snap_l_bore"
@@ -3904,7 +3904,7 @@
     "pitch_snap_r"
    ],
    "feature": 140,
-   "ms": 5.8100000000000005,
+   "ms": 6.4193,
    "name": "Cylinder64",
    "removed_bodies": [],
    "warning": null
@@ -3947,7 +3947,7 @@
     "pitch_snap_r_bore"
    ],
    "feature": 141,
-   "ms": 5.4176,
+   "ms": 6.6496,
    "name": "Cylinder65",
    "removed_bodies": [],
    "warning": null
@@ -3989,7 +3989,7 @@
    ],
    "created_bodies": [],
    "feature": 142,
-   "ms": 13.264800000000001,
+   "ms": 14.5935,
    "name": "Combine38",
    "removed_bodies": [
     "pitch_snap_r_bore"
@@ -4034,7 +4034,7 @@
     "torso"
    ],
    "feature": 143,
-   "ms": 2.2281,
+   "ms": 2.7541,
    "name": "Box37",
    "removed_bodies": [],
    "warning": null
@@ -4077,7 +4077,7 @@
    ],
    "created_bodies": [],
    "feature": 144,
-   "ms": 50.8663,
+   "ms": 5.9167000000000005,
    "name": "Fillet4",
    "removed_bodies": [],
    "warning": null
@@ -4120,7 +4120,7 @@
    ],
    "created_bodies": [],
    "feature": 145,
-   "ms": 751.2263,
+   "ms": 816.7385,
    "name": "Fillet5",
    "removed_bodies": [],
    "warning": null
@@ -4164,7 +4164,7 @@
     "torso_cavity"
    ],
    "feature": 146,
-   "ms": 2.3189,
+   "ms": 3.4293,
    "name": "Box38",
    "removed_bodies": [],
    "warning": null
@@ -4208,7 +4208,7 @@
    ],
    "created_bodies": [],
    "feature": 147,
-   "ms": 46.8584,
+   "ms": 5.0384,
    "name": "Fillet6",
    "removed_bodies": [],
    "warning": null
@@ -4251,7 +4251,7 @@
    ],
    "created_bodies": [],
    "feature": 148,
-   "ms": 737.4698,
+   "ms": 868.7812,
    "name": "Combine39",
    "removed_bodies": [
     "torso_cavity"
@@ -4297,7 +4297,7 @@
     "torso_yaw_boss"
    ],
    "feature": 149,
-   "ms": 7.2646999999999995,
+   "ms": 12.101600000000001,
    "name": "Cylinder66",
    "removed_bodies": [],
    "warning": null
@@ -4340,7 +4340,7 @@
    ],
    "created_bodies": [],
    "feature": 150,
-   "ms": 31.0019,
+   "ms": 38.7074,
    "name": "Combine40",
    "removed_bodies": [
     "torso_yaw_boss"
@@ -4386,7 +4386,7 @@
     "torso_yaw_bore"
    ],
    "feature": 151,
-   "ms": 6.0365,
+   "ms": 12.1097,
    "name": "Cylinder67",
    "removed_bodies": [],
    "warning": null
@@ -4429,7 +4429,7 @@
    ],
    "created_bodies": [],
    "feature": 152,
-   "ms": 26.900199999999998,
+   "ms": 37.7406,
    "name": "Combine41",
    "removed_bodies": [
     "torso_yaw_bore"
@@ -4475,7 +4475,7 @@
     "torso_snap_groove"
    ],
    "feature": 153,
-   "ms": 5.518999999999999,
+   "ms": 7.441599999999999,
    "name": "Cylinder68",
    "removed_bodies": [],
    "warning": null
@@ -4518,7 +4518,7 @@
    ],
    "created_bodies": [],
    "feature": 154,
-   "ms": 31.926499999999997,
+   "ms": 38.3268,
    "name": "Combine42",
    "removed_bodies": [
     "torso_snap_groove"
@@ -4564,7 +4564,7 @@
     "torso_collar_pocket"
    ],
    "feature": 155,
-   "ms": 5.7567,
+   "ms": 9.0777,
    "name": "Cylinder69",
    "removed_bodies": [],
    "warning": null
@@ -4607,7 +4607,7 @@
    ],
    "created_bodies": [],
    "feature": 156,
-   "ms": 30.251,
+   "ms": 32.3106,
    "name": "Combine43",
    "removed_bodies": [
     "torso_collar_pocket"
@@ -4653,7 +4653,7 @@
     "neck_column"
    ],
    "feature": 157,
-   "ms": 7.3418,
+   "ms": 8.2197,
    "name": "Cylinder70",
    "removed_bodies": [],
    "warning": null
@@ -4696,55 +4696,11 @@
    ],
    "created_bodies": [],
    "feature": 158,
-   "ms": 40.8529,
+   "ms": 31.2197,
    "name": "Combine44",
    "removed_bodies": [
     "neck_column"
    ],
-   "warning": null
-  },
-  {
-   "bodies": [
-    "head",
-    "screen",
-    "pcb",
-    "usb_keepout",
-    "servo_connector_keepout",
-    "screen_flex_keepout",
-    "screen_bezel",
-    "bezel_insert_0",
-    "bezel_insert_1",
-    "bezel_insert_2",
-    "bezel_insert_3",
-    "bezel_screw_shank_0",
-    "bezel_screw_head_0",
-    "bezel_screw_shank_1",
-    "bezel_screw_head_1",
-    "bezel_screw_shank_2",
-    "bezel_screw_head_2",
-    "bezel_screw_shank_3",
-    "bezel_screw_head_3",
-    "pitch_servo",
-    "yaw_carrier",
-    "pitch_bearing_cap_l",
-    "pitch_bearing_cap_r",
-    "pitch_bearing_l",
-    "pitch_bearing_r",
-    "pitch_axle_l",
-    "pitch_axle_r",
-    "pitch_snap_l",
-    "pitch_snap_r",
-    "torso",
-    "neck_flare"
-   ],
-   "changed_bodies": [],
-   "created_bodies": [
-    "neck_flare"
-   ],
-   "feature": 159,
-   "ms": 19.4969,
-   "name": "Cone1",
-   "removed_bodies": [],
    "warning": null
   },
   {
@@ -4784,12 +4740,10 @@
     "torso"
    ],
    "created_bodies": [],
-   "feature": 160,
-   "ms": 70.5843,
-   "name": "Combine45",
-   "removed_bodies": [
-    "neck_flare"
-   ],
+   "feature": 159,
+   "ms": 101.3046,
+   "name": "Fillet7",
+   "removed_bodies": [],
    "warning": null
   },
   {
@@ -4830,8 +4784,8 @@
    "created_bodies": [
     "neck_bore"
    ],
-   "feature": 161,
-   "ms": 8.6724,
+   "feature": 160,
+   "ms": 19.4372,
    "name": "Cylinder71",
    "removed_bodies": [],
    "warning": null
@@ -4873,9 +4827,9 @@
     "torso"
    ],
    "created_bodies": [],
-   "feature": 162,
-   "ms": 38.4757,
-   "name": "Combine46",
+   "feature": 161,
+   "ms": 54.7365,
+   "name": "Combine45",
    "removed_bodies": [
     "neck_bore"
    ],
@@ -4919,8 +4873,8 @@
    "created_bodies": [
     "bottom_plate"
    ],
-   "feature": 163,
-   "ms": 2.6372999999999998,
+   "feature": 162,
+   "ms": 3.8249999999999997,
    "name": "Box39",
    "removed_bodies": [],
    "warning": null
@@ -4963,9 +4917,9 @@
     "bottom_plate"
    ],
    "created_bodies": [],
-   "feature": 164,
-   "ms": 57.1492,
-   "name": "Fillet7",
+   "feature": 163,
+   "ms": 5.4472000000000005,
+   "name": "Fillet8",
    "removed_bodies": [],
    "warning": null
   },
@@ -5007,9 +4961,9 @@
     "bottom_plate"
    ],
    "created_bodies": [],
-   "feature": 165,
-   "ms": 334.7178,
-   "name": "Fillet8",
+   "feature": 164,
+   "ms": 363.8725,
+   "name": "Fillet9",
    "removed_bodies": [],
    "warning": null
   },
@@ -5052,8 +5006,8 @@
    "created_bodies": [
     "plate_hole_0"
    ],
-   "feature": 166,
-   "ms": 8.346,
+   "feature": 165,
+   "ms": 7.8466000000000005,
    "name": "Cylinder72",
    "removed_bodies": [],
    "warning": null
@@ -5098,8 +5052,8 @@
    "created_bodies": [
     "plate_cb_0"
    ],
-   "feature": 167,
-   "ms": 6.0771999999999995,
+   "feature": 166,
+   "ms": 9.581100000000001,
    "name": "Cylinder73",
    "removed_bodies": [],
    "warning": null
@@ -5145,8 +5099,8 @@
    "created_bodies": [
     "plate_hole_1"
    ],
-   "feature": 168,
-   "ms": 8.1006,
+   "feature": 167,
+   "ms": 10.634599999999999,
    "name": "Cylinder74",
    "removed_bodies": [],
    "warning": null
@@ -5193,8 +5147,8 @@
    "created_bodies": [
     "plate_cb_1"
    ],
-   "feature": 169,
-   "ms": 6.9856,
+   "feature": 168,
+   "ms": 7.152,
    "name": "Cylinder75",
    "removed_bodies": [],
    "warning": null
@@ -5242,8 +5196,8 @@
    "created_bodies": [
     "plate_hole_2"
    ],
-   "feature": 170,
-   "ms": 9.0794,
+   "feature": 169,
+   "ms": 8.2122,
    "name": "Cylinder76",
    "removed_bodies": [],
    "warning": null
@@ -5292,8 +5246,8 @@
    "created_bodies": [
     "plate_cb_2"
    ],
-   "feature": 171,
-   "ms": 7.4224,
+   "feature": 170,
+   "ms": 8.5891,
    "name": "Cylinder77",
    "removed_bodies": [],
    "warning": null
@@ -5343,8 +5297,8 @@
    "created_bodies": [
     "plate_hole_3"
    ],
-   "feature": 172,
-   "ms": 8.6431,
+   "feature": 171,
+   "ms": 11.2027,
    "name": "Cylinder78",
    "removed_bodies": [],
    "warning": null
@@ -5395,8 +5349,8 @@
    "created_bodies": [
     "plate_cb_3"
    ],
-   "feature": 173,
-   "ms": 8.726899999999999,
+   "feature": 172,
+   "ms": 7.3699,
    "name": "Cylinder79",
    "removed_bodies": [],
    "warning": null
@@ -5439,9 +5393,9 @@
     "bottom_plate"
    ],
    "created_bodies": [],
-   "feature": 174,
-   "ms": 247.2655,
-   "name": "Combine47",
+   "feature": 173,
+   "ms": 271.8409,
+   "name": "Combine46",
    "removed_bodies": [
     "plate_hole_0",
     "plate_cb_0",
@@ -5493,8 +5447,8 @@
    "created_bodies": [
     "plate_boss_0"
    ],
-   "feature": 175,
-   "ms": 7.3198,
+   "feature": 174,
+   "ms": 8.7986,
    "name": "Cylinder80",
    "removed_bodies": [],
    "warning": null
@@ -5539,8 +5493,8 @@
    "created_bodies": [
     "plate_boss_1"
    ],
-   "feature": 176,
-   "ms": 6.192699999999999,
+   "feature": 175,
+   "ms": 8.3462,
    "name": "Cylinder81",
    "removed_bodies": [],
    "warning": null
@@ -5586,8 +5540,8 @@
    "created_bodies": [
     "plate_boss_2"
    ],
-   "feature": 177,
-   "ms": 6.1238,
+   "feature": 176,
+   "ms": 7.6304,
    "name": "Cylinder82",
    "removed_bodies": [],
    "warning": null
@@ -5634,8 +5588,8 @@
    "created_bodies": [
     "plate_boss_3"
    ],
-   "feature": 178,
-   "ms": 6.7152,
+   "feature": 177,
+   "ms": 7.1295,
    "name": "Cylinder83",
    "removed_bodies": [],
    "warning": null
@@ -5678,9 +5632,9 @@
     "torso"
    ],
    "created_bodies": [],
-   "feature": 179,
-   "ms": 208.4717,
-   "name": "Combine48",
+   "feature": 178,
+   "ms": 235.29530000000003,
+   "name": "Combine47",
    "removed_bodies": [
     "plate_boss_0",
     "plate_boss_1",
@@ -5728,8 +5682,8 @@
    "created_bodies": [
     "plate_insert_pocket_0"
    ],
-   "feature": 180,
-   "ms": 8.3772,
+   "feature": 179,
+   "ms": 7.7931,
    "name": "Cylinder84",
    "removed_bodies": [],
    "warning": null
@@ -5774,8 +5728,8 @@
    "created_bodies": [
     "plate_insert_pocket_1"
    ],
-   "feature": 181,
-   "ms": 6.9398,
+   "feature": 180,
+   "ms": 7.4491000000000005,
    "name": "Cylinder85",
    "removed_bodies": [],
    "warning": null
@@ -5821,8 +5775,8 @@
    "created_bodies": [
     "plate_insert_pocket_2"
    ],
-   "feature": 182,
-   "ms": 7.9228000000000005,
+   "feature": 181,
+   "ms": 8.257900000000001,
    "name": "Cylinder86",
    "removed_bodies": [],
    "warning": null
@@ -5869,8 +5823,8 @@
    "created_bodies": [
     "plate_insert_pocket_3"
    ],
-   "feature": 183,
-   "ms": 8.6716,
+   "feature": 182,
+   "ms": 8.6399,
    "name": "Cylinder87",
    "removed_bodies": [],
    "warning": null
@@ -5913,9 +5867,9 @@
     "torso"
    ],
    "created_bodies": [],
-   "feature": 184,
-   "ms": 122.81219999999999,
-   "name": "Combine49",
+   "feature": 183,
+   "ms": 148.78160000000003,
+   "name": "Combine48",
    "removed_bodies": [
     "plate_insert_pocket_0",
     "plate_insert_pocket_1",
@@ -5963,8 +5917,8 @@
    "created_bodies": [
     "plate_insert_0"
    ],
-   "feature": 185,
-   "ms": 6.6152,
+   "feature": 184,
+   "ms": 8.4193,
    "name": "Cylinder88",
    "removed_bodies": [],
    "warning": null
@@ -6009,8 +5963,8 @@
    "created_bodies": [
     "plate_insert_bore_0"
    ],
-   "feature": 186,
-   "ms": 7.2023,
+   "feature": 185,
+   "ms": 10.305299999999999,
    "name": "Cylinder89",
    "removed_bodies": [],
    "warning": null
@@ -6054,9 +6008,9 @@
     "plate_insert_0"
    ],
    "created_bodies": [],
-   "feature": 187,
-   "ms": 16.078,
-   "name": "Combine50",
+   "feature": 186,
+   "ms": 18.104200000000002,
+   "name": "Combine49",
    "removed_bodies": [
     "plate_insert_bore_0"
    ],
@@ -6102,8 +6056,8 @@
    "created_bodies": [
     "plate_insert_1"
    ],
-   "feature": 188,
-   "ms": 5.785,
+   "feature": 187,
+   "ms": 8.0248,
    "name": "Cylinder90",
    "removed_bodies": [],
    "warning": null
@@ -6149,8 +6103,8 @@
    "created_bodies": [
     "plate_insert_bore_1"
    ],
-   "feature": 189,
-   "ms": 6.8785,
+   "feature": 188,
+   "ms": 7.8813,
    "name": "Cylinder91",
    "removed_bodies": [],
    "warning": null
@@ -6195,9 +6149,9 @@
     "plate_insert_1"
    ],
    "created_bodies": [],
-   "feature": 190,
-   "ms": 15.6483,
-   "name": "Combine51",
+   "feature": 189,
+   "ms": 19.2958,
+   "name": "Combine50",
    "removed_bodies": [
     "plate_insert_bore_1"
    ],
@@ -6244,8 +6198,8 @@
    "created_bodies": [
     "plate_insert_2"
    ],
-   "feature": 191,
-   "ms": 5.5468,
+   "feature": 190,
+   "ms": 7.6892000000000005,
    "name": "Cylinder92",
    "removed_bodies": [],
    "warning": null
@@ -6292,8 +6246,8 @@
    "created_bodies": [
     "plate_insert_bore_2"
    ],
-   "feature": 192,
-   "ms": 6.753699999999999,
+   "feature": 191,
+   "ms": 9.412099999999999,
    "name": "Cylinder93",
    "removed_bodies": [],
    "warning": null
@@ -6339,9 +6293,9 @@
     "plate_insert_2"
    ],
    "created_bodies": [],
-   "feature": 193,
-   "ms": 16.0285,
-   "name": "Combine52",
+   "feature": 192,
+   "ms": 22.3983,
+   "name": "Combine51",
    "removed_bodies": [
     "plate_insert_bore_2"
    ],
@@ -6389,8 +6343,8 @@
    "created_bodies": [
     "plate_insert_3"
    ],
-   "feature": 194,
-   "ms": 6.3427,
+   "feature": 193,
+   "ms": 7.5795,
    "name": "Cylinder94",
    "removed_bodies": [],
    "warning": null
@@ -6438,8 +6392,8 @@
    "created_bodies": [
     "plate_insert_bore_3"
    ],
-   "feature": 195,
-   "ms": 6.9756,
+   "feature": 194,
+   "ms": 9.700999999999999,
    "name": "Cylinder95",
    "removed_bodies": [],
    "warning": null
@@ -6486,9 +6440,9 @@
     "plate_insert_3"
    ],
    "created_bodies": [],
-   "feature": 196,
-   "ms": 16.0333,
-   "name": "Combine53",
+   "feature": 195,
+   "ms": 18.506600000000002,
+   "name": "Combine52",
    "removed_bodies": [
     "plate_insert_bore_3"
    ],
@@ -6537,8 +6491,8 @@
    "created_bodies": [
     "plate_screw_shank_0"
    ],
-   "feature": 197,
-   "ms": 8.2171,
+   "feature": 196,
+   "ms": 8.6005,
    "name": "Cylinder96",
    "removed_bodies": [],
    "warning": null
@@ -6587,8 +6541,8 @@
    "created_bodies": [
     "plate_screw_head_0"
    ],
-   "feature": 198,
-   "ms": 6.5418,
+   "feature": 197,
+   "ms": 7.095899999999999,
    "name": "Cylinder97",
    "removed_bodies": [],
    "warning": null
@@ -6638,8 +6592,8 @@
    "created_bodies": [
     "plate_screw_shank_1"
    ],
-   "feature": 199,
-   "ms": 8.7645,
+   "feature": 198,
+   "ms": 7.998399999999999,
    "name": "Cylinder98",
    "removed_bodies": [],
    "warning": null
@@ -6690,8 +6644,8 @@
    "created_bodies": [
     "plate_screw_head_1"
    ],
-   "feature": 200,
-   "ms": 6.7397,
+   "feature": 199,
+   "ms": 6.31,
    "name": "Cylinder99",
    "removed_bodies": [],
    "warning": null
@@ -6743,8 +6697,8 @@
    "created_bodies": [
     "plate_screw_shank_2"
    ],
-   "feature": 201,
-   "ms": 7.6617999999999995,
+   "feature": 200,
+   "ms": 7.9663,
    "name": "Cylinder100",
    "removed_bodies": [],
    "warning": null
@@ -6797,8 +6751,8 @@
    "created_bodies": [
     "plate_screw_head_2"
    ],
-   "feature": 202,
-   "ms": 6.505999999999999,
+   "feature": 201,
+   "ms": 7.4548000000000005,
    "name": "Cylinder101",
    "removed_bodies": [],
    "warning": null
@@ -6852,8 +6806,8 @@
    "created_bodies": [
     "plate_screw_shank_3"
    ],
-   "feature": 203,
-   "ms": 7.4428,
+   "feature": 202,
+   "ms": 9.489700000000001,
    "name": "Cylinder102",
    "removed_bodies": [],
    "warning": null
@@ -6908,8 +6862,8 @@
    "created_bodies": [
     "plate_screw_head_3"
    ],
-   "feature": 204,
-   "ms": 7.213299999999999,
+   "feature": 203,
+   "ms": 8.362400000000001,
    "name": "Cylinder103",
    "removed_bodies": [],
    "warning": null
@@ -6965,8 +6919,8 @@
    "created_bodies": [
     "yaw_snap_bottom"
    ],
-   "feature": 205,
-   "ms": 6.0743,
+   "feature": 204,
+   "ms": 7.5569,
    "name": "Cylinder104",
    "removed_bodies": [],
    "warning": null
@@ -7023,8 +6977,8 @@
    "created_bodies": [
     "yaw_snap_bottom_bore"
    ],
-   "feature": 206,
-   "ms": 6.694,
+   "feature": 205,
+   "ms": 7.8003,
    "name": "Cylinder105",
    "removed_bodies": [],
    "warning": null
@@ -7080,9 +7034,9 @@
     "yaw_snap_bottom"
    ],
    "created_bodies": [],
-   "feature": 207,
-   "ms": 15.141399999999999,
-   "name": "Combine54",
+   "feature": 206,
+   "ms": 15.024700000000001,
+   "name": "Combine53",
    "removed_bodies": [
     "yaw_snap_bottom_bore"
    ],
@@ -7140,8 +7094,8 @@
    "created_bodies": [
     "yaw_bearing_bottom"
    ],
-   "feature": 208,
-   "ms": 6.6864,
+   "feature": 207,
+   "ms": 7.6745,
    "name": "Cylinder106",
    "removed_bodies": [],
    "warning": null
@@ -7199,8 +7153,8 @@
    "created_bodies": [
     "yaw_bearing_bottom_bore"
    ],
-   "feature": 209,
-   "ms": 9.3252,
+   "feature": 208,
+   "ms": 7.012700000000001,
    "name": "Cylinder107",
    "removed_bodies": [],
    "warning": null
@@ -7257,9 +7211,9 @@
     "yaw_bearing_bottom"
    ],
    "created_bodies": [],
-   "feature": 210,
-   "ms": 17.8074,
-   "name": "Combine55",
+   "feature": 209,
+   "ms": 14.474300000000001,
+   "name": "Combine54",
    "removed_bodies": [
     "yaw_bearing_bottom_bore"
    ],
@@ -7318,8 +7272,8 @@
    "created_bodies": [
     "yaw_spacer"
    ],
-   "feature": 211,
-   "ms": 8.3821,
+   "feature": 210,
+   "ms": 7.2832,
    "name": "Cylinder108",
    "removed_bodies": [],
    "warning": null
@@ -7378,8 +7332,8 @@
    "created_bodies": [
     "yaw_spacer_bore"
    ],
-   "feature": 212,
-   "ms": 8.4049,
+   "feature": 211,
+   "ms": 8.3215,
    "name": "Cylinder109",
    "removed_bodies": [],
    "warning": null
@@ -7437,9 +7391,9 @@
     "yaw_spacer"
    ],
    "created_bodies": [],
-   "feature": 213,
-   "ms": 16.7362,
-   "name": "Combine56",
+   "feature": 212,
+   "ms": 13.471300000000001,
+   "name": "Combine55",
    "removed_bodies": [
     "yaw_spacer_bore"
    ],
@@ -7499,8 +7453,8 @@
    "created_bodies": [
     "yaw_bearing_top"
    ],
-   "feature": 214,
-   "ms": 7.8265,
+   "feature": 213,
+   "ms": 5.8,
    "name": "Cylinder110",
    "removed_bodies": [],
    "warning": null
@@ -7560,8 +7514,8 @@
    "created_bodies": [
     "yaw_bearing_top_bore"
    ],
-   "feature": 215,
-   "ms": 7.8039,
+   "feature": 214,
+   "ms": 6.3858,
    "name": "Cylinder111",
    "removed_bodies": [],
    "warning": null
@@ -7620,9 +7574,9 @@
     "yaw_bearing_top"
    ],
    "created_bodies": [],
-   "feature": 216,
-   "ms": 14.5416,
-   "name": "Combine57",
+   "feature": 215,
+   "ms": 13.142600000000002,
+   "name": "Combine56",
    "removed_bodies": [
     "yaw_bearing_top_bore"
    ],
@@ -7683,8 +7637,8 @@
    "created_bodies": [
     "yaw_collar_top"
    ],
-   "feature": 217,
-   "ms": 5.982600000000001,
+   "feature": 216,
+   "ms": 7.2494,
    "name": "Cylinder112",
    "removed_bodies": [],
    "warning": null
@@ -7745,8 +7699,8 @@
    "created_bodies": [
     "yaw_collar_top_bore"
    ],
-   "feature": 218,
-   "ms": 6.033799999999999,
+   "feature": 217,
+   "ms": 6.7105999999999995,
    "name": "Cylinder113",
    "removed_bodies": [],
    "warning": null
@@ -7806,9 +7760,9 @@
     "yaw_collar_top"
    ],
    "created_bodies": [],
-   "feature": 219,
-   "ms": 15.4558,
-   "name": "Combine58",
+   "feature": 218,
+   "ms": 15.338299999999998,
+   "name": "Combine57",
    "removed_bodies": [
     "yaw_collar_top_bore"
    ],
@@ -7870,8 +7824,8 @@
    "created_bodies": [
     "yaw_shaft"
    ],
-   "feature": 220,
-   "ms": 9.4042,
+   "feature": 219,
+   "ms": 9.6084,
    "name": "Cylinder114",
    "removed_bodies": [],
    "warning": null
@@ -7933,8 +7887,8 @@
    "created_bodies": [
     "yaw_shaft_top"
    ],
-   "feature": 221,
-   "ms": 9.459499999999998,
+   "feature": 220,
+   "ms": 8.880799999999999,
    "name": "Cylinder115",
    "removed_bodies": [],
    "warning": null
@@ -7995,9 +7949,9 @@
     "yaw_shaft"
    ],
    "created_bodies": [],
-   "feature": 222,
-   "ms": 8.6161,
-   "name": "Combine59",
+   "feature": 221,
+   "ms": 13.3618,
+   "name": "Combine58",
    "removed_bodies": [
     "yaw_shaft_top"
    ],
@@ -8060,8 +8014,8 @@
    "created_bodies": [
     "yaw_shaft_bore"
    ],
-   "feature": 223,
-   "ms": 9.2389,
+   "feature": 222,
+   "ms": 9.605,
    "name": "Cylinder116",
    "removed_bodies": [],
    "warning": null
@@ -8122,9 +8076,9 @@
     "yaw_shaft"
    ],
    "created_bodies": [],
-   "feature": 224,
-   "ms": 28.837600000000002,
-   "name": "Combine60",
+   "feature": 223,
+   "ms": 23.7168,
+   "name": "Combine59",
    "removed_bodies": [
     "yaw_shaft_bore"
    ],
@@ -8187,8 +8141,8 @@
    "created_bodies": [
     "yaw_servo"
    ],
-   "feature": 225,
-   "ms": 2.7944,
+   "feature": 224,
+   "ms": 4.2979,
    "name": "Box40",
    "removed_bodies": [],
    "warning": null
@@ -8251,8 +8205,8 @@
    "created_bodies": [
     "yaw_servo_pulley"
    ],
-   "feature": 226,
-   "ms": 6.6546,
+   "feature": 225,
+   "ms": 9.265600000000001,
    "name": "Cylinder117",
    "removed_bodies": [],
    "warning": null
@@ -8316,8 +8270,8 @@
    "created_bodies": [
     "yaw_servo_pulley_bore"
    ],
-   "feature": 227,
-   "ms": 8.293099999999999,
+   "feature": 226,
+   "ms": 8.847000000000001,
    "name": "Cylinder118",
    "removed_bodies": [],
    "warning": null
@@ -8380,9 +8334,9 @@
     "yaw_servo_pulley"
    ],
    "created_bodies": [],
-   "feature": 228,
-   "ms": 15.7898,
-   "name": "Combine61",
+   "feature": 227,
+   "ms": 18.4735,
+   "name": "Combine60",
    "removed_bodies": [
     "yaw_servo_pulley_bore"
    ],
@@ -8447,8 +8401,8 @@
    "created_bodies": [
     "yaw_shaft_pulley"
    ],
-   "feature": 229,
-   "ms": 5.602099999999999,
+   "feature": 228,
+   "ms": 7.364,
    "name": "Cylinder119",
    "removed_bodies": [],
    "warning": null
@@ -8513,8 +8467,8 @@
    "created_bodies": [
     "yaw_shaft_pulley_bore"
    ],
-   "feature": 230,
-   "ms": 7.0313,
+   "feature": 229,
+   "ms": 8.2082,
    "name": "Cylinder120",
    "removed_bodies": [],
    "warning": null
@@ -8578,9 +8532,9 @@
     "yaw_shaft_pulley"
    ],
    "created_bodies": [],
-   "feature": 231,
-   "ms": 16.8089,
-   "name": "Combine62",
+   "feature": 230,
+   "ms": 17.3506,
+   "name": "Combine61",
    "removed_bodies": [
     "yaw_shaft_pulley_bore"
    ],
@@ -8646,8 +8600,8 @@
    "created_bodies": [
     "yaw_pulley_set"
    ],
-   "feature": 232,
-   "ms": 7.6185,
+   "feature": 231,
+   "ms": 7.0762,
    "name": "Cylinder121",
    "removed_bodies": [],
    "warning": null
@@ -8711,9 +8665,9 @@
     "yaw_shaft_pulley"
    ],
    "created_bodies": [],
-   "feature": 233,
-   "ms": 80.61840000000001,
-   "name": "Combine63",
+   "feature": 232,
+   "ms": 86.0301,
+   "name": "Combine62",
    "removed_bodies": [
     "yaw_pulley_set"
    ],
@@ -8779,8 +8733,8 @@
    "created_bodies": [
     "yaw_belt_front"
    ],
-   "feature": 234,
-   "ms": 2.5502,
+   "feature": 233,
+   "ms": 2.5807,
    "name": "Box41",
    "removed_bodies": [],
    "warning": null
@@ -8846,8 +8800,8 @@
    "created_bodies": [
     "yaw_belt_back"
    ],
-   "feature": 235,
-   "ms": 2.2554,
+   "feature": 234,
+   "ms": 2.7053,
    "name": "Box42",
    "removed_bodies": [],
    "warning": null
@@ -8914,9 +8868,9 @@
    "created_bodies": [
     "neck_boot"
    ],
-   "feature": 236,
-   "ms": 16.247999999999998,
-   "name": "Cone2",
+   "feature": 235,
+   "ms": 16.7573,
+   "name": "Cone1",
    "removed_bodies": [],
    "warning": null
   },
@@ -8982,9 +8936,9 @@
     "neck_boot"
    ],
    "created_bodies": [],
-   "feature": 237,
-   "ms": 69.6474,
-   "name": "Cone3",
+   "feature": 236,
+   "ms": 28.2258,
+   "name": "Cone2",
    "removed_bodies": [],
    "warning": null
   },
@@ -8996,7 +8950,7 @@
     "points": []
    },
    "name": "cable_bundle_path",
-   "sketch": 238,
+   "sketch": 237,
    "sketching_view": 1
   },
   {
@@ -9153,9 +9107,9 @@
    "created_bodies": [
     "cable_bundle"
    ],
-   "feature": 239,
+   "feature": 238,
    "finished_sketch": "cable_bundle_path",
-   "ms": 2733.4977999999996,
+   "ms": 2869.0495,
    "name": "Pipe1",
    "removed_bodies": [],
    "warning": null
@@ -9195,13 +9149,13 @@
     "cable_bundle"
    ],
    "result": {
-    "boolean_ms": 3717.886,
+    "boolean_ms": 5237.83,
     "budget_exceeded": false,
     "budget_s": 240.0,
     "checked": 29,
     "count": 0,
     "interferences": [],
-    "ms": 1836.084,
+    "ms": 2350.939,
     "pairs_candidate": 81,
     "pairs_cleared": 53,
     "pairs_excluded": 0,
@@ -9212,57 +9166,57 @@
      {
       "a": "torso",
       "b": "bottom_plate",
-      "boolean_ms": 760.209,
-      "ms": 760.563,
+      "boolean_ms": 1043.361,
+      "ms": 1043.781,
       "tessellate_ms": 0.0
      },
      {
       "a": "head",
       "b": "pcb",
-      "boolean_ms": 731.798,
-      "ms": 732.127,
+      "boolean_ms": 1017.05,
+      "ms": 1017.449,
       "tessellate_ms": 0.0
      },
      {
       "a": "head",
       "b": "screen",
-      "boolean_ms": 493.011,
-      "ms": 493.254,
+      "boolean_ms": 634.838,
+      "ms": 635.221,
       "tessellate_ms": 0.0
      },
      {
       "a": "head",
       "b": "screen_bezel",
-      "boolean_ms": 447.937,
-      "ms": 448.341,
+      "boolean_ms": 633.797,
+      "ms": 634.218,
       "tessellate_ms": 0.0
      },
      {
       "a": "head",
       "b": "pitch_snap_l",
-      "boolean_ms": 156.713,
-      "ms": 156.827,
+      "boolean_ms": 231.049,
+      "ms": 231.338,
+      "tessellate_ms": 0.0
+     },
+     {
+      "a": "head",
+      "b": "pitch_bearing_cap_r",
+      "boolean_ms": 220.135,
+      "ms": 220.457,
       "tessellate_ms": 0.0
      },
      {
       "a": "head",
       "b": "pitch_snap_r",
-      "boolean_ms": 135.223,
-      "ms": 135.355,
+      "boolean_ms": 219.811,
+      "ms": 220.057,
       "tessellate_ms": 0.0
      },
      {
       "a": "head",
       "b": "pitch_bearing_cap_l",
-      "boolean_ms": 132.731,
-      "ms": 132.942,
-      "tessellate_ms": 0.0
-     },
-     {
-      "a": "torso",
-      "b": "yaw_collar_top",
-      "boolean_ms": 118.968,
-      "ms": 118.972,
+      "boolean_ms": 209.041,
+      "ms": 209.395,
       "tessellate_ms": 0.0
      }
     ],
@@ -9289,13 +9243,13 @@
     "yaw_belt_back"
    ],
    "result": {
-    "boolean_ms": 653.943,
+    "boolean_ms": 859.812,
     "budget_exceeded": false,
     "budget_s": 240.0,
     "checked": 13,
     "count": 0,
     "interferences": [],
-    "ms": 1064.348,
+    "ms": 1435.99,
     "pairs_candidate": 31,
     "pairs_cleared": 25,
     "pairs_excluded": 0,
@@ -9306,43 +9260,43 @@
      {
       "a": "torso",
       "b": "bottom_plate",
-      "boolean_ms": 583.06,
-      "ms": 583.089,
+      "boolean_ms": 776.161,
+      "ms": 776.205,
       "tessellate_ms": 0.0
      },
      {
       "a": "torso",
       "b": "yaw_bearing_top",
-      "boolean_ms": 42.215,
-      "ms": 42.22,
+      "boolean_ms": 48.421,
+      "ms": 48.424,
       "tessellate_ms": 0.0
      },
      {
       "a": "bottom_plate",
       "b": "yaw_servo",
-      "boolean_ms": 9.898,
-      "ms": 9.901,
+      "boolean_ms": 11.717,
+      "ms": 11.721,
       "tessellate_ms": 0.0
      },
      {
       "a": "yaw_servo",
       "b": "yaw_shaft_pulley",
-      "boolean_ms": 8.876,
-      "ms": 8.879,
+      "boolean_ms": 9.63,
+      "ms": 9.637,
       "tessellate_ms": 0.0
      },
      {
       "a": "yaw_servo",
       "b": "yaw_belt_front",
-      "boolean_ms": 4.959,
-      "ms": 4.963,
+      "boolean_ms": 7.001,
+      "ms": 7.005,
       "tessellate_ms": 0.0
      },
      {
       "a": "yaw_servo",
       "b": "yaw_belt_back",
-      "boolean_ms": 4.936,
-      "ms": 4.94,
+      "boolean_ms": 6.882,
+      "ms": 6.886,
       "tessellate_ms": 0.0
      }
     ],
@@ -9372,13 +9326,13 @@
     "yaw_collar_top"
    ],
    "result": {
-    "boolean_ms": 2656.671,
+    "boolean_ms": 4179.895,
     "budget_exceeded": false,
     "budget_s": 240.0,
     "checked": 16,
     "count": 0,
     "interferences": [],
-    "ms": 1378.21,
+    "ms": 1993.215,
     "pairs_candidate": 29,
     "pairs_cleared": 18,
     "pairs_excluded": 0,
@@ -9389,57 +9343,57 @@
      {
       "a": "torso",
       "b": "bottom_plate",
-      "boolean_ms": 727.391,
-      "ms": 727.395,
+      "boolean_ms": 1103.358,
+      "ms": 1103.362,
       "tessellate_ms": 0.0
      },
      {
       "a": "head",
       "b": "pcb",
-      "boolean_ms": 703.446,
-      "ms": 703.45,
+      "boolean_ms": 1055.775,
+      "ms": 1055.779,
       "tessellate_ms": 0.0
      },
      {
       "a": "head",
       "b": "screen",
-      "boolean_ms": 433.071,
-      "ms": 433.075,
+      "boolean_ms": 688.995,
+      "ms": 688.999,
       "tessellate_ms": 0.0
      },
      {
       "a": "head",
       "b": "screen_bezel",
-      "boolean_ms": 412.092,
-      "ms": 412.119,
+      "boolean_ms": 676.829,
+      "ms": 676.874,
       "tessellate_ms": 0.0
      },
      {
       "a": "head",
       "b": "pitch_snap_l",
-      "boolean_ms": 116.275,
-      "ms": 116.278,
-      "tessellate_ms": 0.0
-     },
-     {
-      "a": "torso",
-      "b": "yaw_collar_top",
-      "boolean_ms": 92.344,
-      "ms": 92.347,
+      "boolean_ms": 202.702,
+      "ms": 202.706,
       "tessellate_ms": 0.0
      },
      {
       "a": "head",
       "b": "pitch_bearing_cap_l",
-      "boolean_ms": 91.137,
-      "ms": 91.141,
+      "boolean_ms": 176.959,
+      "ms": 176.966,
+      "tessellate_ms": 0.0
+     },
+     {
+      "a": "torso",
+      "b": "yaw_collar_top",
+      "boolean_ms": 139.366,
+      "ms": 139.371,
       "tessellate_ms": 0.0
      },
      {
       "a": "yaw_carrier",
       "b": "pitch_axle_l",
-      "boolean_ms": 25.105,
-      "ms": 25.107,
+      "boolean_ms": 38.762,
+      "ms": 38.766,
       "tessellate_ms": 0.0
      }
     ],
@@ -9458,13 +9412,13 @@
     "screen_bezel"
    ],
    "result": {
-    "boolean_ms": 1449.418,
+    "boolean_ms": 1913.247,
     "budget_exceeded": false,
     "budget_s": 240.0,
     "checked": 5,
     "count": 0,
     "interferences": [],
-    "ms": 813.833,
+    "ms": 1093.313,
     "pairs_candidate": 4,
     "pairs_cleared": 1,
     "pairs_excluded": 0,
@@ -9475,22 +9429,22 @@
      {
       "a": "head",
       "b": "pcb",
-      "boolean_ms": 639.785,
-      "ms": 639.789,
+      "boolean_ms": 824.421,
+      "ms": 824.427,
       "tessellate_ms": 0.0
      },
      {
       "a": "head",
       "b": "screen",
-      "boolean_ms": 405.995,
-      "ms": 405.999,
+      "boolean_ms": 575.498,
+      "ms": 575.503,
       "tessellate_ms": 0.0
      },
      {
       "a": "head",
       "b": "screen_bezel",
-      "boolean_ms": 403.639,
-      "ms": 403.667,
+      "boolean_ms": 513.328,
+      "ms": 513.394,
       "tessellate_ms": 0.0
      }
     ],
@@ -9518,13 +9472,13 @@
     "bezel_screw_head_3"
    ],
    "result": {
-    "boolean_ms": 4144.642,
+    "boolean_ms": 5798.402,
     "budget_exceeded": false,
     "budget_s": 240.0,
     "checked": 14,
     "count": 0,
     "interferences": [],
-    "ms": 1051.248,
+    "ms": 1438.936,
     "pairs_candidate": 27,
     "pairs_cleared": 12,
     "pairs_excluded": 0,
@@ -9535,57 +9489,57 @@
      {
       "a": "screen_bezel",
       "b": "bezel_screw_head_1",
-      "boolean_ms": 792.553,
-      "ms": 792.557,
+      "boolean_ms": 1087.627,
+      "ms": 1087.634,
       "tessellate_ms": 0.0
      },
      {
       "a": "head",
       "b": "bezel_insert_3",
-      "boolean_ms": 664.82,
-      "ms": 664.824,
+      "boolean_ms": 971.268,
+      "ms": 971.273,
       "tessellate_ms": 0.0
      },
      {
       "a": "head",
       "b": "bezel_insert_2",
-      "boolean_ms": 551.159,
-      "ms": 551.164,
+      "boolean_ms": 765.051,
+      "ms": 765.055,
       "tessellate_ms": 0.0
      },
      {
       "a": "head",
       "b": "screen_bezel",
-      "boolean_ms": 506.768,
-      "ms": 506.822,
+      "boolean_ms": 719.014,
+      "ms": 719.096,
       "tessellate_ms": 0.0
      },
      {
       "a": "screen_bezel",
       "b": "bezel_screw_head_0",
-      "boolean_ms": 401.058,
-      "ms": 401.062,
+      "boolean_ms": 534.513,
+      "ms": 534.52,
       "tessellate_ms": 0.0
      },
      {
       "a": "head",
       "b": "bezel_insert_1",
-      "boolean_ms": 324.698,
-      "ms": 324.703,
+      "boolean_ms": 441.807,
+      "ms": 441.811,
       "tessellate_ms": 0.0
      },
      {
       "a": "screen_bezel",
       "b": "bezel_screw_head_3",
-      "boolean_ms": 253.817,
-      "ms": 253.822,
+      "boolean_ms": 345.762,
+      "ms": 345.767,
       "tessellate_ms": 0.0
      },
      {
       "a": "head",
       "b": "bezel_insert_0",
-      "boolean_ms": 237.28,
-      "ms": 237.285,
+      "boolean_ms": 342.015,
+      "ms": 342.043,
       "tessellate_ms": 0.0
      }
     ],
@@ -9613,13 +9567,13 @@
     "plate_screw_head_3"
    ],
    "result": {
-    "boolean_ms": 2621.346,
+    "boolean_ms": 3490.805,
     "budget_exceeded": false,
     "budget_s": 240.0,
     "checked": 14,
     "count": 0,
     "interferences": [],
-    "ms": 925.277,
+    "ms": 1162.514,
     "pairs_candidate": 29,
     "pairs_cleared": 12,
     "pairs_excluded": 0,
@@ -9630,57 +9584,57 @@
      {
       "a": "torso",
       "b": "bottom_plate",
-      "boolean_ms": 703.743,
-      "ms": 703.784,
+      "boolean_ms": 880.856,
+      "ms": 880.898,
       "tessellate_ms": 0.0
      },
      {
       "a": "torso",
       "b": "plate_insert_1",
-      "boolean_ms": 402.233,
-      "ms": 402.237,
+      "boolean_ms": 499.064,
+      "ms": 499.068,
       "tessellate_ms": 0.0
      },
      {
       "a": "torso",
       "b": "plate_insert_3",
-      "boolean_ms": 370.471,
-      "ms": 370.475,
+      "boolean_ms": 488.142,
+      "ms": 488.145,
       "tessellate_ms": 0.0
      },
      {
       "a": "bottom_plate",
       "b": "plate_insert_3",
-      "boolean_ms": 195.473,
-      "ms": 195.475,
+      "boolean_ms": 273.659,
+      "ms": 273.662,
       "tessellate_ms": 0.0
      },
      {
       "a": "bottom_plate",
       "b": "plate_insert_1",
-      "boolean_ms": 193.306,
-      "ms": 193.311,
-      "tessellate_ms": 0.0
-     },
-     {
-      "a": "torso",
-      "b": "plate_insert_0",
-      "boolean_ms": 168.948,
-      "ms": 168.953,
+      "boolean_ms": 260.03,
+      "ms": 260.034,
       "tessellate_ms": 0.0
      },
      {
       "a": "torso",
       "b": "plate_insert_2",
-      "boolean_ms": 147.263,
-      "ms": 147.267,
+      "boolean_ms": 236.5,
+      "ms": 236.506,
+      "tessellate_ms": 0.0
+     },
+     {
+      "a": "torso",
+      "b": "plate_insert_0",
+      "boolean_ms": 224.774,
+      "ms": 224.778,
       "tessellate_ms": 0.0
      },
      {
       "a": "bottom_plate",
       "b": "plate_screw_head_3",
-      "boolean_ms": 120.406,
-      "ms": 120.41,
+      "boolean_ms": 160.881,
+      "ms": 160.886,
       "tessellate_ms": 0.0
      }
     ],

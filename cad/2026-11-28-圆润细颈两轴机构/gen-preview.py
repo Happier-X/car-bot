@@ -85,7 +85,8 @@ code{{background:#23272c}} th,td{{border-color:#2c3138}} .warn{{background:#2e25
 <div class="card ok">
 <h2>这一版做成了什么</h2>
 <ul>
-<li>圆润 EVER/AIBI 视觉语言：圆角长方体躯干 + 薄底板超边 + Ø12.4 细颈 + 圆角头壳；侧面连续，没有外露轴承耳。</li>
+<li>圆润 EVER/AIBI 视觉语言：圆角长方体躯干 + 薄底板超边 + 圆角头壳；侧面连续，没有外露轴承耳。</li>
+<li>顶面是平的，颈只有一根 Ø12.4 等径柱加一个 R4 根部圆角，没有喇叭口。</li>
 <li>俯仰轴承完全内藏：头壳两侧各一个 Ø18×7 封闭轴承仓，装入 686ZZ，外侧由内盖闭合；轴不穿出外观面。</li>
 <li>偏航用 608ZZ 双轴承 cartridge 直插躯干座（壁 1.95）；Ø8→Ø7.6 中空轴带 Ø6.0 全通线孔。</li>
 <li>线束 100% 在真实内腔里：底板内侧 → 躯干内腔 → 中空轴 → Ø8.4 颈孔 → 头壳内腔，外观面无过线孔。</li>
@@ -96,6 +97,7 @@ code{{background:#23272c}} th,td{{border-color:#2c3138}} .warn{{background:#2e25
 
 {img('car-bot-rounded-2axis-iso.png', '整体透视：头壳、细颈、底座')}
 {img('car-bot-rounded-2axis-left.png', '左视：侧面连续，没有轴承耳凸台')}
+{img('car-bot-rounded-2axis-neck-compare.png', '颈根改前 / 改后：Ø29 转锥换成 Ø12.4 等径柱 + R4 圆角')}
 {img('car-bot-rounded-2axis-bearing-section.png', 'x=−19 剖切：俯仰轴承仓完全在头壳内部，外面还有 2.5 mm 壳壁')}
 {img('car-bot-rounded-2axis-hidden-section.png', 'y=0 剖切：红色是 Ø4.0 线束，从底座内腔经中空轴、细颈进头壳')}
 {img('car-bot-rounded-2axis-hidden-front.png', '正视并把线束染红：一个红像素都没有（与不加色版本逐字节相同）')}
@@ -125,7 +127,7 @@ code{{background:#23272c}} th,td{{border-color:#2c3138}} .warn{{background:#2e25
 </div>
 
 <div class="card">
-<h2>姿态扫描（27 个刚性 proxy）</h2>
+<h2>姿态扫描（27 个刚性 proxy，15 个姿态）</h2>
 <table><tr><th>yaw°</th><th>pitch°</th><th>干涉</th></tr>{pose_rows}</table>
 <p class="muted">工作包络 −26…+25° / ±90° 内全部 0。−28° 无接触；+28° 已超出工作范围，屏与 PCB 下角会扫到载架和轴顶（0.001–3.68 mm³）。独立止挡块已删，超程靠软件限位。</p>
 </div>

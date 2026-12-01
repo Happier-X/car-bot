@@ -197,9 +197,11 @@ cyl('torso_collar_pocket',14,2.0,[0,0,10.4]); cut('torso',['torso_collar_pocket'
 # rear-bottom parts swing inboard to y -5 while still below z 28.7, so any neck
 # material in that band would be hit; the soft boot covers the rest up to the
 # head floor at z 30. Bore D8.4 leaves a 2.0 mm wall and takes the shaft.
-cyl('neck_column',12.4,9.0,[0,0,19.0]); join('torso',['neck_column'])
-C.append({'command':'solid.cone','params':{'body_name':'neck_flare','base':[0,0,13.5],'radius':14.5,'top_radius':6.2,'height':5.5,'axis':'Z'}})
-join('torso',['neck_flare'])
+# The column now runs straight from the flat top face, with one R4 fillet at its
+# root. The old D29 -> D12.4 flared cone read as a loudspeaker from every angle;
+# the top face is meant to look flat with only a rounded neck root on it.
+cyl('neck_column',12.4,14.5,[0,0,13.5]); join('torso',['neck_column'])
+fillet('torso',[[6.2,0,13.5]],4.0)
 cyl('neck_bore',8.4,15.6,[0,0,12.4]); cut('torso',['neck_bore'])
 
 # ---------------- thin plinth: 1 mm proud, four M2 screws ----------------
@@ -268,11 +270,13 @@ def pipe_path(name, pts, dia, wall, body, spline=False):
     if wall: pr['wall']=wall
     C.append({'command':'solid.pipe','params':pr})
 
-# Flexible boot: open annular silicone sleeve spanning the body/neck/head
-# junction. It closes the sightline into the 30 mm gap and is the only soft part
-# in the assembly, so it is excluded from the rigid pose checks.
-C.append({'command':'solid.cone','params':{'body_name':'neck_boot','base':[0,0,27.4],'radius':6.6,'top_radius':13.0,'height':4.6,'axis':'Z'}})
-C.append({'command':'solid.cone','params':{'radius':6.3,'top_radius':12.4,'base':[0,0,27.4],'height':4.6,'axis':'Z','operation':'cut','targets':['neck_boot']}})
+# Flexible boot: open annular silicone sleeve around the neck, closing the gap up
+# to the head's underside. It is a slim 0.6 mm sleeve: a D26 cone here read as a
+# loudspeaker from the front, so the outer wall only grows to D18.8 before the
+# head's skirt takes over. The only soft part, so it is excluded from the rigid
+# pose checks.
+C.append({'command':'solid.cone','params':{'body_name':'neck_boot','base':[0,0,27.4],'radius':6.9,'top_radius':9.4,'height':3.4,'axis':'Z'}})
+C.append({'command':'solid.cone','params':{'radius':6.3,'top_radius':8.8,'base':[0,0,27.4],'height':3.4,'axis':'Z','operation':'cut','targets':['neck_boot']}})
 # The proxy stops 2 mm short of the board's connector face; the last bend and the
 # connector housing are not modelled. Re-check after the panel drawing arrives.
 pipe_path('cable_bundle_path',

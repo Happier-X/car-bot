@@ -2127,11 +2127,11 @@
    "params": {
     "body_name": "neck_column",
     "diameter": 12.4,
-    "height": 9.0,
+    "height": 14.5,
     "base": [
      0,
      0,
-     19.0
+     13.5
     ],
     "axis": "Z"
    }
@@ -2147,28 +2147,18 @@
    }
   },
   {
-   "command": "solid.cone",
+   "command": "solid.fillet",
    "params": {
-    "body_name": "neck_flare",
-    "base": [
-     0,
-     0,
-     13.5
+    "body": "torso",
+    "edges": [
+     [
+      6.2,
+      0,
+      13.5
+     ]
     ],
-    "radius": 14.5,
-    "top_radius": 6.2,
-    "height": 5.5,
-    "axis": "Z"
-   }
-  },
-  {
-   "command": "solid.combine",
-   "params": {
-    "target": "torso",
-    "tools": [
-     "neck_flare"
-    ],
-    "operation": "join"
+    "radius": 4.0,
+    "tangent_chain": false
    }
   },
   {
@@ -3188,9 +3178,9 @@
      0,
      27.4
     ],
-    "radius": 6.6,
-    "top_radius": 13.0,
-    "height": 4.6,
+    "radius": 6.9,
+    "top_radius": 9.4,
+    "height": 3.4,
     "axis": "Z"
    }
   },
@@ -3198,13 +3188,13 @@
    "command": "solid.cone",
    "params": {
     "radius": 6.3,
-    "top_radius": 12.4,
+    "top_radius": 8.8,
     "base": [
      0,
      0,
      27.4
     ],
-    "height": 4.6,
+    "height": 3.4,
     "axis": "Z",
     "operation": "cut",
     "targets": [
