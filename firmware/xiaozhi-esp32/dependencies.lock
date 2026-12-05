@@ -1,6 +1,6 @@
 dependencies:
   78/esp-ml307:
-    component_hash: 169c86fbbe2881e1cc7f8ae3dac6e13c796d25a8d95d339bd48a0805e1fcb30b
+    component_hash: 9f53a8f29f6b983531e116177d7651ad13cf2db39d63f112149edb21485e73e8
     dependencies:
     - name: 78/uart-uhci
       registry_url: https://components.espressif.com
@@ -20,9 +20,9 @@ dependencies:
     source:
       registry_url: https://components.espressif.com/
       type: service
-    version: 3.8.2
+    version: 3.8.3
   78/esp-wifi-connect:
-    component_hash: 6da2e512e1235559c02fa7fa061b0bf18ef5794f8a8a43fe0a80f817666eaf15
+    component_hash: f9150db21483df0879a11426e043a8feeee7557b470b293891b69aa66971fb33
     dependencies:
     - matches:
       - if: idf_version >=6.0
@@ -36,7 +36,7 @@ dependencies:
     source:
       registry_url: https://components.espressif.com/
       type: service
-    version: 3.3.2
+    version: 3.3.3
   78/esp_lcd_nv3023:
     component_hash: 2d1c227ae9c8d7303c0be9b2f2b45e595169a2ccb3055aad93b5f1600110b236
     dependencies:
@@ -246,7 +246,7 @@ dependencies:
       type: service
     version: 2.4.7
   espressif/esp32-camera:
-    component_hash: f14a6a9a5c223e49ea7ce6387a2124fc4f8a2239d5f6a1de1850217244f774fe
+    component_hash: 0f387314ef24dcb2b2290333c8efeb3377d5916b862efdab7d4609c7b36bb7d3
     dependencies:
     - name: espressif/esp_jpeg
       registry_url: https://components.espressif.com
@@ -258,7 +258,7 @@ dependencies:
     source:
       registry_url: https://components.espressif.com/
       type: service
-    version: 2.1.9
+    version: 2.2.0
   espressif/esp_audio_codec:
     component_hash: 16e2880dbdd5a72264051f750f33a6e5a38fd25621c83e3a32a85a152d2d2643
     dependencies:
@@ -375,7 +375,7 @@ dependencies:
       type: service
     version: 1.3.2
   espressif/esp_lcd_axs15231b:
-    component_hash: 62afe3c46789d7a13e3807c5d7a3a734870cd6375a28f14b12498c3382ad43b4
+    component_hash: 219ffd6454b4df7b32f2fb980f4df0cdd010730c1eaff02f4abd3a68abc9df6c
     dependencies:
     - name: espressif/cmake_utilities
       registry_url: https://components.espressif.com
@@ -391,7 +391,7 @@ dependencies:
     source:
       registry_url: https://components.espressif.com/
       type: service
-    version: 2.1.1
+    version: 2.1.1~1
   espressif/esp_lcd_co5300:
     component_hash: 1a5cbaa0069c3c72c238e5a1eb32ec9dd390ec1c7c46b24bf44b9037f2fe6c56
     dependencies:
@@ -617,7 +617,7 @@ dependencies:
       type: service
     version: 1.0.2
   espressif/esp_lvgl_port:
-    component_hash: d3c020b45c3dfc0d1706a83b63a1c34a6eb444a6e935f9afff79f92b7b94dcef
+    component_hash: d6e8ea2e84d1042dcec295222b9d3c33ee939f5093e4881c0ab5d7873471d1b5
     dependencies:
     - name: idf
       require: private
@@ -629,7 +629,7 @@ dependencies:
     source:
       registry_url: https://components.espressif.com/
       type: service
-    version: 2.9.0
+    version: 2.9.2
   espressif/esp_mmap_assets:
     component_hash: 91d785326b03db15e2f7f1314d8c976d38f21aa5759b570dcbbc89bcf247fd27
     dependencies:
@@ -726,7 +726,7 @@ dependencies:
     - esp32s31
     version: 2.6.0
   espressif/freetype:
-    component_hash: aa9f7657a69b2b1c1f49044017fc424081d4e0fe6e97834cb43883548d44e3ca
+    component_hash: f31808b6826df6aa58713e7fc7bcdafaa9c28fab47d2b9e9684dac6d89e3aea3
     dependencies:
     - name: idf
       require: private
@@ -734,7 +734,7 @@ dependencies:
     source:
       registry_url: https://components.espressif.com
       type: service
-    version: 2.14.3~1
+    version: 2.15.0
   espressif/gmf_fft:
     component_hash: b59451ef2f96d22b80c27a162515b21f1b85954dda434c0b092172164028779d
     dependencies: []
@@ -837,15 +837,15 @@ dependencies:
       type: service
     version: 1.1.0
   espressif/led_strip:
-    component_hash: 28621486f77229aaf81c71f5e15d6fbf36c2949cf11094e07090593e659e7639
+    component_hash: 027f68f2b57b0dca1d68dff6cc1139d9093825aa808c2bc3ca42bb2ce530fce9
     dependencies:
     - name: idf
       require: private
-      version: '>=5.0'
+      version: '>=5.2'
     source:
       registry_url: https://components.espressif.com/
       type: service
-    version: 3.0.3
+    version: 3.1.1
   espressif/mqtt:
     component_hash: fb18bc3b65aa8c94693a9811ffc322cca8a65d92d5ec84983d3e385080e3969c
     dependencies:
@@ -857,7 +857,7 @@ dependencies:
       type: service
     version: 1.1.0
   espressif/usb:
-    component_hash: 99eee72ea224d9117d4c342442717a1f20bf8112e2ab5d7d7038b827874f4c92
+    component_hash: 5bcbf1bde509faef0750bbae5595b38e91cbbbd9aa0e3d308be64f9279b78aa0
     dependencies:
     - name: idf
       require: private
@@ -872,7 +872,7 @@ dependencies:
     - esp32p4
     - esp32h4
     - linux
-    version: 1.6.0
+    version: 1.6.1
   espressif/usb_host_uvc:
     component_hash: 183e5737a457f2e8d6b2cc6fa5a1ba6faa5f77e1b7d64f3fe57462ccf2a38e17
     dependencies:
@@ -1169,6 +1169,6 @@ direct_dependencies:
 - waveshare/esp_lcd_sh8601
 - waveshare/esp_lcd_touch_cst9217
 - wvirgil123/sscma_client
-manifest_hash: 127194b0cbf65e375a7f1d1e3596a99ea87bf590d749e465780cc01e797b4816
+manifest_hash: b636e21b2c41796bcdb086ca0f51ac84e7e079363ab916d0306ef180207ea988
 target: esp32s3
 version: 3.0.0

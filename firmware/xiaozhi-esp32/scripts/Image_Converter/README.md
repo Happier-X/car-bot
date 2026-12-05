@@ -20,6 +20,8 @@
 
 ### 使用方法
 
+需要 Python 3.11 或更高版本（Pillow 13 的最低要求）。索引色转换还需要在 PATH 中安装 `pngquant`。
+
 创建虚拟环境
 ```bash
 # 创建 venv
