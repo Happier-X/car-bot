@@ -1,0 +1,721 @@
+{
+  "motion": [
+    {
+      "p": -30,
+      "y": 0,
+      "stage": "pitch",
+      "count": 1,
+      "pairs": [
+        [
+          "Pitch rotor stop flag",
+          "Pitch fork stop -36",
+          1.62061
+        ]
+      ]
+    },
+    {
+      "p": -25,
+      "y": 0,
+      "stage": "pitch",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -18.75,
+      "y": 0,
+      "stage": "pitch",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -12.5,
+      "y": 0,
+      "stage": "pitch",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -6.25,
+      "y": 0,
+      "stage": "pitch",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 0,
+      "y": 0,
+      "stage": "pitch",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 6.25,
+      "y": 0,
+      "stage": "pitch",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 12.5,
+      "y": 0,
+      "stage": "pitch",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 18.75,
+      "y": 0,
+      "stage": "pitch",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 25,
+      "y": 0,
+      "stage": "pitch",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 30,
+      "y": 0,
+      "stage": "pitch",
+      "count": 1,
+      "pairs": [
+        [
+          "Pitch rotor stop flag",
+          "Pitch fork stop 36",
+          1.62061
+        ]
+      ]
+    },
+    {
+      "p": 0,
+      "y": -95,
+      "stage": "yaw",
+      "count": 1,
+      "pairs": [
+        [
+          "Yaw inner rotor stop",
+          "Yaw ground stop -104",
+          0.67756
+        ]
+      ]
+    },
+    {
+      "p": -25,
+      "y": -90,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -12.5,
+      "y": -90,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 0,
+      "y": -90,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 12.5,
+      "y": -90,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 25,
+      "y": -90,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -25,
+      "y": -67.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -12.5,
+      "y": -67.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 0,
+      "y": -67.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 12.5,
+      "y": -67.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 25,
+      "y": -67.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -25,
+      "y": -45,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -12.5,
+      "y": -45,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 0,
+      "y": -45,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 12.5,
+      "y": -45,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 25,
+      "y": -45,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -25,
+      "y": -22.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -12.5,
+      "y": -22.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 0,
+      "y": -22.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 12.5,
+      "y": -22.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 25,
+      "y": -22.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -25,
+      "y": 0,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -12.5,
+      "y": 0,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 0,
+      "y": 0,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 12.5,
+      "y": 0,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 25,
+      "y": 0,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -25,
+      "y": 22.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -12.5,
+      "y": 22.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 0,
+      "y": 22.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 12.5,
+      "y": 22.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 25,
+      "y": 22.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -25,
+      "y": 45,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -12.5,
+      "y": 45,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 0,
+      "y": 45,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 12.5,
+      "y": 45,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 25,
+      "y": 45,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -25,
+      "y": 67.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -12.5,
+      "y": 67.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 0,
+      "y": 67.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 12.5,
+      "y": 67.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 25,
+      "y": 67.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -25,
+      "y": 90,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -12.5,
+      "y": 90,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 0,
+      "y": 90,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 12.5,
+      "y": 90,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 25,
+      "y": 90,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 0,
+      "y": 95,
+      "stage": "yaw",
+      "count": 1,
+      "pairs": [
+        [
+          "Yaw inner rotor stop",
+          "Yaw ground stop 104",
+          0.67756
+        ]
+      ]
+    }
+  ],
+  "cableEnvelopes": [
+    {
+      "axis": "yaw",
+      "theta": -90,
+      "L": 106.81415,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "axis": "yaw",
+      "theta": -45,
+      "L": 106.81415,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "axis": "yaw",
+      "theta": 0,
+      "L": 106.81415,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "axis": "yaw",
+      "theta": 45,
+      "L": 106.81415,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "axis": "yaw",
+      "theta": 90,
+      "L": 106.81415,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "axis": "pitch",
+      "theta": -25,
+      "L": 64.402649,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "axis": "pitch",
+      "theta": -12.5,
+      "L": 64.402649,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "axis": "pitch",
+      "theta": 0,
+      "L": 64.402649,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "axis": "pitch",
+      "theta": 12.5,
+      "L": 64.402649,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "axis": "pitch",
+      "theta": 25,
+      "L": 64.402649,
+      "count": 0,
+      "contacts": []
+    }
+  ],
+  "assembly": [
+    {
+      "task": "complete neutral nominal bundle",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "pin and bearing L",
+      "mm": 0,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "pin and bearing L",
+      "mm": 3,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "pin and bearing L",
+      "mm": 6,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "pin and bearing L",
+      "mm": 12,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "pin and bearing L",
+      "mm": 18,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "pin and bearing R",
+      "mm": 0,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "pin and bearing R",
+      "mm": 3,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "pin and bearing R",
+      "mm": 6,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "pin and bearing R",
+      "mm": 12,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "pin and bearing R",
+      "mm": 18,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "yaw cover removal",
+      "f": 0.25,
+      "count": 1,
+      "pairs": [
+        [
+          "Fork cross member",
+          "Yaw race upper cover",
+          634.86913
+        ]
+      ]
+    },
+    {
+      "task": "yaw cover removal",
+      "f": 0.5,
+      "count": 1,
+      "pairs": [
+        [
+          "Fork cross member",
+          "Yaw race upper cover",
+          270.70608
+        ]
+      ]
+    },
+    {
+      "task": "yaw cover removal",
+      "f": 1,
+      "count": 1,
+      "pairs": [
+        [
+          "Fork cross member",
+          "Yaw race upper cover",
+          270.70608
+        ]
+      ]
+    },
+    {
+      "task": "pitch cover removal",
+      "f": 0.25,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "pitch cover removal",
+      "f": 0.5,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "pitch cover removal",
+      "f": 1,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "nominal connector tool passage after rear bridge removed",
+      "count": 1,
+      "pairs": [
+        [
+          "PY206 front frame",
+          "10 by 5 rear connector extraction proxy",
+          6.53807
+        ]
+      ]
+    }
+  ],
+  "splitCoverTests": [
+    {
+      "task": "Yaw race upper cover 2",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "Yaw race upper cover 5",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "Yaw race upper cover 12",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "Yaw race upper cover 28",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "Yaw race upper cover 44",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "Yaw race upper cover (1) 2",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "Yaw race upper cover (1) 5",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "Yaw race upper cover (1) 12",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "Yaw race upper cover (1) 28",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "Yaw race upper cover (1) 44",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "8×5 connector proxy, head bridge and rear cover removed",
+      "count": 0,
+      "pairs": []
+    }
+  ],
+  "geometry": {
+    "R": 14.836138818470982,
+    "ang": 1.4511799616301189,
+    "endpoint": [
+      -37.8,
+      13.451545870400842,
+      45.334263641424606
+    ],
+    "exits": [
+      -37.8,
+      13.451545870400839,
+      45.3342636414246
+    ],
+    "headEntry": [
+      -0.0009571563320536214,
+      60.13393128349489
+    ]
+  },
+  "cableBudget": {
+    "diameterUpper": 4.4,
+    "pathAllowance": 0.35,
+    "abrasionAllowance": 0.35,
+    "testDiameter": 5.8,
+    "netYaw": 0.55,
+    "netPitch": 0.8
+  }
+}

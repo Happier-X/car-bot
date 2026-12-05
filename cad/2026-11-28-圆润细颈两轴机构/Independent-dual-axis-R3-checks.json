@@ -1,0 +1,1040 @@
+{
+  "r3": {
+    "original_limit_flag_overlap_mm3": 6.708,
+    "pose_before_final_seating": [
+      {
+        "label": "pitch",
+        "angle": 0,
+        "rolled_back": true,
+        "steps": [
+          {
+            "count": 0,
+            "pairs": []
+          },
+          {
+            "count": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "label": "pitch",
+        "angle": -25,
+        "rolled_back": true,
+        "steps": [
+          {
+            "count": 0,
+            "pairs": []
+          },
+          {
+            "count": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "label": "pitch",
+        "angle": 25,
+        "rolled_back": true,
+        "steps": [
+          {
+            "count": 0,
+            "pairs": []
+          },
+          {
+            "count": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "label": "pitch",
+        "angle": -12.5,
+        "rolled_back": true,
+        "steps": [
+          {
+            "count": 0,
+            "pairs": []
+          },
+          {
+            "count": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "label": "pitch",
+        "angle": 12.5,
+        "rolled_back": true,
+        "steps": [
+          {
+            "count": 0,
+            "pairs": []
+          },
+          {
+            "count": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "label": "pitch",
+        "angle": -6.25,
+        "rolled_back": true,
+        "steps": [
+          {
+            "count": 0,
+            "pairs": []
+          },
+          {
+            "count": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "label": "pitch",
+        "angle": 6.25,
+        "rolled_back": true,
+        "steps": [
+          {
+            "count": 0,
+            "pairs": []
+          },
+          {
+            "count": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "label": "pitch",
+        "angle": -18.75,
+        "rolled_back": true,
+        "steps": [
+          {
+            "count": 0,
+            "pairs": []
+          },
+          {
+            "count": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "label": "pitch",
+        "angle": 18.75,
+        "rolled_back": true,
+        "steps": [
+          {
+            "count": 0,
+            "pairs": []
+          },
+          {
+            "count": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "label": "yaw",
+        "angle": 0,
+        "rolled_back": true,
+        "steps": [
+          {
+            "count": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "label": "yaw",
+        "angle": -90,
+        "rolled_back": true,
+        "steps": [
+          {
+            "count": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "label": "yaw",
+        "angle": 90,
+        "rolled_back": true,
+        "steps": [
+          {
+            "count": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "label": "yaw",
+        "angle": -67.5,
+        "rolled_back": true,
+        "steps": [
+          {
+            "count": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "label": "yaw",
+        "angle": 67.5,
+        "rolled_back": true,
+        "steps": [
+          {
+            "count": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "label": "yaw",
+        "angle": -45,
+        "rolled_back": true,
+        "steps": [
+          {
+            "count": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "label": "yaw",
+        "angle": 45,
+        "rolled_back": true,
+        "steps": [
+          {
+            "count": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "label": "yaw",
+        "angle": -22.5,
+        "rolled_back": true,
+        "steps": [
+          {
+            "count": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "label": "yaw",
+        "angle": 22.5,
+        "rolled_back": true,
+        "steps": [
+          {
+            "count": 0,
+            "pairs": []
+          }
+        ]
+      }
+    ],
+    "combined_and_access_before_final_seating": [
+      {
+        "label": "combined",
+        "angle": [
+          -90,
+          -25
+        ],
+        "rolled_back": true,
+        "steps": [
+          {
+            "count": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "label": "combined",
+        "angle": [
+          -90,
+          25
+        ],
+        "rolled_back": true,
+        "steps": [
+          {
+            "count": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "label": "combined",
+        "angle": [
+          90,
+          -25
+        ],
+        "rolled_back": true,
+        "steps": [
+          {
+            "count": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "label": "combined",
+        "angle": [
+          90,
+          25
+        ],
+        "rolled_back": true,
+        "steps": [
+          {
+            "count": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "label": "combined",
+        "angle": [
+          -45,
+          -12.5
+        ],
+        "rolled_back": true,
+        "steps": [
+          {
+            "count": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "label": "combined",
+        "angle": [
+          45,
+          12.5
+        ],
+        "rolled_back": true,
+        "steps": [
+          {
+            "count": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "label": "pitch stop",
+        "angle": -30,
+        "rolled_back": true,
+        "steps": [
+          {
+            "count": 1,
+            "pairs": [
+              [
+                "Pitch rotor stop flag",
+                "Pitch fork stop -36",
+                1.6206059923068925
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "label": "pitch stop",
+        "angle": 30,
+        "rolled_back": true,
+        "steps": [
+          {
+            "count": 1,
+            "pairs": [
+              [
+                "Pitch rotor stop flag",
+                "Pitch fork stop 36",
+                1.6206059923068767
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "label": "yaw stop",
+        "angle": -95,
+        "rolled_back": true,
+        "steps": [
+          {
+            "count": 1,
+            "pairs": [
+              [
+                "Yaw inner rotor stop",
+                "Yaw ground stop -104",
+                0.6775639022390715
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "label": "yaw stop",
+        "angle": 95,
+        "rolled_back": true,
+        "steps": [
+          {
+            "count": 1,
+            "pairs": [
+              [
+                "Yaw inner rotor stop",
+                "Yaw ground stop 104",
+                0.677563902239072
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "label": "anchors and mounts",
+        "angle": 0,
+        "rolled_back": true,
+        "steps": [
+          {
+            "count": 1,
+            "pairs": [
+              [
+                "Yaw fixed downlead R10",
+                "R3 bottom grommet anchor",
+                1.4774383113377345
+              ]
+            ]
+          },
+          {
+            "count": 2,
+            "pairs": [
+              [
+                "Fork cross member",
+                "R3 cassette rail L",
+                1.7325000000000075
+              ],
+              [
+                "Fork cross member",
+                "R3 cassette rail R",
+                2.289375000000017
+              ]
+            ]
+          },
+          {
+            "count": 3,
+            "pairs": [
+              [
+                "Fork side fixed lead split saddle",
+                "R3 fork side saddle anchor",
+                7.939498866864255
+              ],
+              [
+                "Yaw moving lead split saddle",
+                "R3 yaw moving anchor knee",
+                1.2413297891127786
+              ],
+              [
+                "Base fixed lead split protector",
+                "R3 bottom grommet anchor",
+                1.6887735984434216
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "label": "connector",
+        "angle": 0,
+        "rolled_back": true,
+        "steps": [
+          {
+            "count": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "label": "socket driver",
+        "angle": 0,
+        "rolled_back": true,
+        "steps": [
+          {
+            "count": 0,
+            "pairs": []
+          }
+        ]
+      }
+    ],
+    "mount_retest": [
+      {
+        "pitch": 0,
+        "steps": [
+          {
+            "count": 0,
+            "pairs": []
+          },
+          {
+            "count": 2,
+            "pairs": [
+              [
+                "Fork cross member",
+                "R3 cassette rail L",
+                0.04950000000000421
+              ],
+              [
+                "Fork cross member",
+                "R3 cassette rail R",
+                1.7325000000000133
+              ]
+            ]
+          },
+          {
+            "count": 0,
+            "pairs": []
+          },
+          {
+            "count": 2,
+            "pairs": [
+              [
+                "Fork cross member",
+                "R3 yaw moving anchor knee",
+                1.3125
+              ],
+              [
+                "Yaw race lower plate",
+                "R3 bottom grommet anchor",
+                0.12239538979785773
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "pitch": -6.25,
+        "steps": [
+          {
+            "count": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "pitch": 6.25,
+        "steps": [
+          {
+            "count": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "pitch": -12.5,
+        "steps": [
+          {
+            "count": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "pitch": 12.5,
+        "steps": [
+          {
+            "count": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "pitch": -18.75,
+        "steps": [
+          {
+            "count": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "pitch": 18.75,
+        "steps": [
+          {
+            "count": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "pitch": -25,
+        "steps": [
+          {
+            "count": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "pitch": 25,
+        "steps": [
+          {
+            "count": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "pitch": -30,
+        "steps": [
+          {
+            "count": 1,
+            "pairs": [
+              [
+                "Pitch rotor stop flag",
+                "Pitch fork stop -36",
+                1.6206059923068925
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "pitch": 30,
+        "steps": [
+          {
+            "count": 1,
+            "pairs": [
+              [
+                "Pitch rotor stop flag",
+                "Pitch fork stop 36",
+                1.6206059923068767
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "inherited": {
+    "nominal_cable_diameter_mm": 4.2,
+    "swept_proxy_diameter_mm": 5.8,
+    "dynamic_bend_model_mm": 10,
+    "loop_lengths_mm": [
+      106.81415,
+      64.40265
+    ],
+    "remaining_free_chamber_gaps_mm": [
+      0.55,
+      0.8
+    ]
+  },
+  "acceptance": "Prototype only. Servo interface, physical cables and fastener dimensions remain open.",
+  "final_saved_model": {
+    "sha256": "CAD02D5F3F7C4A121E2567D5B86C0C2493EEA7DD8D9AB32966BCC04ACA3C29D5",
+    "bodies": 85,
+    "poses": [
+      {
+        "y": 0,
+        "p": 0,
+        "rolled_back": true,
+        "checks": [
+          {
+            "count": 0,
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "count": 0,
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 0,
+        "p": -6.25,
+        "rolled_back": true,
+        "checks": [
+          {
+            "count": 0,
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "count": 0,
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 0,
+        "p": 6.25,
+        "rolled_back": true,
+        "checks": [
+          {
+            "count": 0,
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "count": 0,
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 0,
+        "p": -12.5,
+        "rolled_back": true,
+        "checks": [
+          {
+            "count": 0,
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "count": 0,
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 0,
+        "p": 12.5,
+        "rolled_back": true,
+        "checks": [
+          {
+            "count": 0,
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "count": 0,
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 0,
+        "p": -18.75,
+        "rolled_back": true,
+        "checks": [
+          {
+            "count": 0,
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "count": 0,
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 0,
+        "p": 18.75,
+        "rolled_back": true,
+        "checks": [
+          {
+            "count": 0,
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "count": 0,
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 0,
+        "p": -25,
+        "rolled_back": true,
+        "checks": [
+          {
+            "count": 0,
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "count": 0,
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 0,
+        "p": 25,
+        "rolled_back": true,
+        "checks": [
+          {
+            "count": 0,
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "count": 0,
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": -22.5,
+        "p": 0,
+        "rolled_back": true,
+        "checks": [
+          {
+            "count": 0,
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 22.5,
+        "p": 0,
+        "rolled_back": true,
+        "checks": [
+          {
+            "count": 0,
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": -45,
+        "p": 0,
+        "rolled_back": true,
+        "checks": [
+          {
+            "count": 0,
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 45,
+        "p": 0,
+        "rolled_back": true,
+        "checks": [
+          {
+            "count": 0,
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": -67.5,
+        "p": 0,
+        "rolled_back": true,
+        "checks": [
+          {
+            "count": 0,
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 67.5,
+        "p": 0,
+        "rolled_back": true,
+        "checks": [
+          {
+            "count": 0,
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": -90,
+        "p": 0,
+        "rolled_back": true,
+        "checks": [
+          {
+            "count": 0,
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 90,
+        "p": 0,
+        "rolled_back": true,
+        "checks": [
+          {
+            "count": 0,
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": -90,
+        "p": -25,
+        "rolled_back": true,
+        "checks": [
+          {
+            "count": 0,
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": -90,
+        "p": 25,
+        "rolled_back": true,
+        "checks": [
+          {
+            "count": 0,
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 90,
+        "p": -25,
+        "rolled_back": true,
+        "checks": [
+          {
+            "count": 0,
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 90,
+        "p": 25,
+        "rolled_back": true,
+        "checks": [
+          {
+            "count": 0,
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": -45,
+        "p": -12.5,
+        "rolled_back": true,
+        "checks": [
+          {
+            "count": 0,
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 45,
+        "p": 12.5,
+        "rolled_back": true,
+        "checks": [
+          {
+            "count": 0,
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 0,
+        "p": -30,
+        "rolled_back": true,
+        "checks": [
+          {
+            "count": 1,
+            "unchecked": 0,
+            "pairs": [
+              [
+                "Pitch rotor stop flag",
+                "Pitch fork stop -36",
+                1.6206059923068925
+              ]
+            ]
+          },
+          {
+            "count": 0,
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 0,
+        "p": 30,
+        "rolled_back": true,
+        "checks": [
+          {
+            "count": 1,
+            "unchecked": 0,
+            "pairs": [
+              [
+                "Pitch rotor stop flag",
+                "Pitch fork stop 36",
+                1.6206059923068767
+              ]
+            ]
+          },
+          {
+            "count": 0,
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": -95,
+        "p": 0,
+        "rolled_back": true,
+        "checks": [
+          {
+            "count": 1,
+            "unchecked": 0,
+            "pairs": [
+              [
+                "Yaw inner rotor stop",
+                "Yaw ground stop -104",
+                0.6775639022390715
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "y": 95,
+        "p": 0,
+        "rolled_back": true,
+        "checks": [
+          {
+            "count": 1,
+            "unchecked": 0,
+            "pairs": [
+              [
+                "Yaw inner rotor stop",
+                "Yaw ground stop 104",
+                0.677563902239072
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "zero_position_anchor_pairs_after_relief": 0
+  }
+}

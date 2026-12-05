@@ -1,0 +1,3245 @@
+{
+  "poses": [
+    {
+      "y": 0,
+      "p": 0,
+      "rolled_back": true,
+      "c": [
+        {
+          "unchecked": 0,
+          "pairs": []
+        },
+        {
+          "unchecked": 0,
+          "pairs": []
+        }
+      ]
+    },
+    {
+      "y": 0,
+      "p": 6.25,
+      "rolled_back": true,
+      "c": [
+        {
+          "unchecked": 0,
+          "pairs": []
+        },
+        {
+          "unchecked": 0,
+          "pairs": []
+        }
+      ]
+    },
+    {
+      "y": 0,
+      "p": -6.25,
+      "rolled_back": true,
+      "c": [
+        {
+          "unchecked": 0,
+          "pairs": []
+        },
+        {
+          "unchecked": 0,
+          "pairs": []
+        }
+      ]
+    },
+    {
+      "y": 0,
+      "p": 12.5,
+      "rolled_back": true,
+      "c": [
+        {
+          "unchecked": 0,
+          "pairs": []
+        },
+        {
+          "unchecked": 0,
+          "pairs": []
+        }
+      ]
+    },
+    {
+      "y": 0,
+      "p": -12.5,
+      "rolled_back": true,
+      "c": [
+        {
+          "unchecked": 0,
+          "pairs": []
+        },
+        {
+          "unchecked": 0,
+          "pairs": []
+        }
+      ]
+    },
+    {
+      "y": 0,
+      "p": 18.75,
+      "rolled_back": true,
+      "c": [
+        {
+          "unchecked": 0,
+          "pairs": []
+        },
+        {
+          "unchecked": 0,
+          "pairs": []
+        }
+      ]
+    },
+    {
+      "y": 0,
+      "p": -18.75,
+      "rolled_back": true,
+      "c": [
+        {
+          "unchecked": 0,
+          "pairs": []
+        },
+        {
+          "unchecked": 0,
+          "pairs": []
+        }
+      ]
+    },
+    {
+      "y": 0,
+      "p": 25,
+      "rolled_back": true,
+      "c": [
+        {
+          "unchecked": 0,
+          "pairs": []
+        },
+        {
+          "unchecked": 0,
+          "pairs": []
+        }
+      ]
+    },
+    {
+      "y": 0,
+      "p": -25,
+      "rolled_back": true,
+      "c": [
+        {
+          "unchecked": 0,
+          "pairs": []
+        },
+        {
+          "unchecked": 0,
+          "pairs": []
+        }
+      ]
+    },
+    {
+      "y": 90,
+      "p": 25,
+      "rolled_back": true,
+      "c": [
+        {
+          "unchecked": 0,
+          "pairs": []
+        }
+      ]
+    },
+    {
+      "y": 90,
+      "p": -25,
+      "rolled_back": true,
+      "c": [
+        {
+          "unchecked": 0,
+          "pairs": []
+        }
+      ]
+    },
+    {
+      "y": -90,
+      "p": -25,
+      "rolled_back": true,
+      "c": [
+        {
+          "unchecked": 0,
+          "pairs": []
+        }
+      ]
+    },
+    {
+      "y": -90,
+      "p": 25,
+      "rolled_back": true,
+      "c": [
+        {
+          "unchecked": 0,
+          "pairs": []
+        }
+      ]
+    },
+    {
+      "y": 90,
+      "p": 0,
+      "rolled_back": true,
+      "c": [
+        {
+          "unchecked": 0,
+          "pairs": []
+        }
+      ]
+    },
+    {
+      "y": -90,
+      "p": 0,
+      "rolled_back": true,
+      "c": [
+        {
+          "unchecked": 0,
+          "pairs": []
+        }
+      ]
+    },
+    {
+      "y": 45,
+      "p": 12.5,
+      "rolled_back": true,
+      "c": [
+        {
+          "unchecked": 0,
+          "pairs": []
+        }
+      ]
+    },
+    {
+      "y": -45,
+      "p": -12.5,
+      "rolled_back": true,
+      "c": [
+        {
+          "unchecked": 0,
+          "pairs": []
+        }
+      ]
+    },
+    {
+      "y": 67.5,
+      "p": 18.75,
+      "rolled_back": true,
+      "c": [
+        {
+          "unchecked": 0,
+          "pairs": []
+        }
+      ]
+    },
+    {
+      "y": -67.5,
+      "p": -18.75,
+      "rolled_back": true,
+      "c": [
+        {
+          "unchecked": 0,
+          "pairs": []
+        }
+      ]
+    },
+    {
+      "y": 22.5,
+      "p": -18.75,
+      "rolled_back": true,
+      "c": [
+        {
+          "unchecked": 0,
+          "pairs": []
+        }
+      ]
+    },
+    {
+      "y": -22.5,
+      "p": 18.75,
+      "rolled_back": true,
+      "c": [
+        {
+          "unchecked": 0,
+          "pairs": []
+        }
+      ]
+    }
+  ],
+  "clearances": [
+    {
+      "yaw": 0,
+      "pitch": 0,
+      "near": [
+        {
+          "a": "torso",
+          "b": "watch_hidden_shoulder",
+          "distance_mm": 12.3,
+          "from": [
+            -11,
+            -15.5,
+            13.5
+          ],
+          "to": [
+            -11,
+            -15.5,
+            25.8
+          ]
+        },
+        {
+          "a": "head",
+          "b": "torso",
+          "distance_mm": 14.09999999999999,
+          "from": [
+            25.6,
+            -6.4,
+            27.59999999999999
+          ],
+          "to": [
+            25.6,
+            -6.4,
+            13.5
+          ]
+        },
+        {
+          "a": "torso",
+          "b": "watch_glass_cover",
+          "distance_mm": 14.849999999999998,
+          "from": [
+            13.249999999999998,
+            -19.6800000001562,
+            13.5
+          ],
+          "to": [
+            13.249999999999998,
+            -19.6800000001562,
+            28.349999999999998
+          ]
+        },
+        {
+          "a": "head",
+          "b": "pack_shell",
+          "distance_mm": 22.101069137971194,
+          "from": [
+            2.889442392017827e-07,
+            17.5,
+            27.638097352618196
+          ],
+          "to": [
+            0,
+            22,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "yaw": 0,
+      "pitch": 25,
+      "near": [
+        {
+          "a": "torso",
+          "b": "watch_hidden_shoulder",
+          "distance_mm": 5.071622438785038,
+          "from": [
+            22.3999998471265,
+            -10.705104133052318,
+            13.5
+          ],
+          "to": [
+            22.3999998471265,
+            -10.705104133052318,
+            18.571622438785038
+          ]
+        },
+        {
+          "a": "torso",
+          "b": "watch_glass_cover",
+          "distance_mm": 5.5861814535041034,
+          "from": [
+            10.840909090909088,
+            -15.706385094059911,
+            13.5
+          ],
+          "to": [
+            10.840909090909088,
+            -15.706385094059911,
+            19.086181453504103
+          ]
+        },
+        {
+          "a": "head",
+          "b": "torso",
+          "distance_mm": 7.604272963371561,
+          "from": [
+            25.6,
+            -10.089267689024682,
+            21.06090688876708
+          ],
+          "to": [
+            24.866695736343146,
+            -9.742974204013805,
+            13.500000000000004
+          ]
+        },
+        {
+          "a": "head",
+          "b": "pack_shell",
+          "distance_mm": 27.891881757584848,
+          "from": [
+            -25.6,
+            10.522013388604218,
+            30.456070153822125
+          ],
+          "to": [
+            -19.249148892143527,
+            22,
+            5.841448858064763
+          ]
+        }
+      ]
+    },
+    {
+      "yaw": 0,
+      "pitch": -25,
+      "near": [
+        {
+          "a": "head",
+          "b": "torso",
+          "distance_mm": 8.59702473445341,
+          "from": [
+            21,
+            13.89416337816471,
+            22.09702473445341
+          ],
+          "to": [
+            21,
+            13.89416337816471,
+            13.5
+          ]
+        },
+        {
+          "a": "head",
+          "b": "pack_shell",
+          "distance_mm": 17.91734581610885,
+          "from": [
+            8.399885658408238,
+            14.86811973073337,
+            22.43677477240832
+          ],
+          "to": [
+            8.399885658408238,
+            22,
+            6
+          ]
+        },
+        {
+          "a": "torso",
+          "b": "watch_hidden_shoulder",
+          "distance_mm": 20.8775454278872,
+          "from": [
+            -11,
+            -16.790807102118393,
+            13.5
+          ],
+          "to": [
+            -11,
+            -16.790807102118393,
+            34.3775454278872
+          ]
+        },
+        {
+          "a": "torso",
+          "b": "watch_glass_cover",
+          "distance_mm": 23.573977838963142,
+          "from": [
+            -2.0707293787948212e-07,
+            -6.199999999999995,
+            18
+          ],
+          "to": [
+            -5.088179939605197e-07,
+            -18.613315453196876,
+            38.041008722400896
+          ]
+        }
+      ]
+    },
+    {
+      "yaw": 90,
+      "pitch": 25,
+      "near": [
+        {
+          "a": "torso",
+          "b": "watch_hidden_shoulder",
+          "distance_mm": 5.071622438785042,
+          "from": [
+            10.705104133052322,
+            16.098360931615108,
+            13.5
+          ],
+          "to": [
+            10.705104133052322,
+            16.098360931615108,
+            18.57162243878504
+          ]
+        },
+        {
+          "a": "torso",
+          "b": "watch_glass_cover",
+          "distance_mm": 5.5861814535041034,
+          "from": [
+            15.70638509405991,
+            -13.250000000000002,
+            13.5
+          ],
+          "to": [
+            15.70638509405991,
+            -13.250000000000002,
+            19.086181453504103
+          ]
+        },
+        {
+          "a": "head",
+          "b": "torso",
+          "distance_mm": 7.790768653095764,
+          "from": [
+            9.992229133890635,
+            -25.599999999999998,
+            21.067171616725393
+          ],
+          "to": [
+            9.36140554160112,
+            -23.857573093499717,
+            13.5
+          ]
+        },
+        {
+          "a": "pack_shell",
+          "b": "watch_hidden_shoulder",
+          "distance_mm": 12.571622438785038,
+          "from": [
+            10.70510413305232,
+            22.3999998471265,
+            6
+          ],
+          "to": [
+            10.70510413305232,
+            22.3999998471265,
+            18.571622438785038
+          ]
+        },
+        {
+          "a": "pack_shell",
+          "b": "watch_glass_cover",
+          "distance_mm": 14.664421546568455,
+          "from": [
+            15.999681892276321,
+            22,
+            6
+          ],
+          "to": [
+            15.999682055510366,
+            16.863542121005388,
+            19.735430817880278
+          ]
+        },
+        {
+          "a": "head",
+          "b": "pack_shell",
+          "distance_mm": 15.058184182272125,
+          "from": [
+            10.208224238415761,
+            27.500000000000004,
+            21.058184182272125
+          ],
+          "to": [
+            10.20822423841375,
+            27.500000000000004,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "yaw": 90,
+      "pitch": -25,
+      "near": [
+        {
+          "a": "head",
+          "b": "torso",
+          "distance_mm": 8.59702473445341,
+          "from": [
+            -13.894163378164711,
+            -21,
+            22.09702473445341
+          ],
+          "to": [
+            -13.894163378164711,
+            -21,
+            13.5
+          ]
+        },
+        {
+          "a": "head",
+          "b": "pack_shell",
+          "distance_mm": 16.11535946434092,
+          "from": [
+            -13.89765834863878,
+            21.409021859829053,
+            22.10451972282199
+          ],
+          "to": [
+            -13.897658615225595,
+            22,
+            6
+          ]
+        },
+        {
+          "a": "torso",
+          "b": "watch_hidden_shoulder",
+          "distance_mm": 20.8775454278872,
+          "from": [
+            16.790807102118393,
+            19.349373687709477,
+            13.5
+          ],
+          "to": [
+            16.790807102118393,
+            19.349373687709477,
+            34.3775454278872
+          ]
+        },
+        {
+          "a": "torso",
+          "b": "watch_glass_cover",
+          "distance_mm": 23.573977838963156,
+          "from": [
+            6.199999999999981,
+            -4.970258915271265e-07,
+            17.999999999999993
+          ],
+          "to": [
+            18.613315453196876,
+            -8.274067937463769e-07,
+            38.041008722400896
+          ]
+        }
+      ]
+    },
+    {
+      "yaw": -90,
+      "pitch": 25,
+      "near": [
+        {
+          "a": "torso",
+          "b": "watch_hidden_shoulder",
+          "distance_mm": 5.071622438785042,
+          "from": [
+            -10.705104133052318,
+            -11,
+            13.5
+          ],
+          "to": [
+            -10.705104133052318,
+            -11,
+            18.57162243878504
+          ]
+        },
+        {
+          "a": "torso",
+          "b": "watch_glass_cover",
+          "distance_mm": 5.5861814535041034,
+          "from": [
+            -15.706385094059913,
+            8.431818181818185,
+            13.5
+          ],
+          "to": [
+            -15.706385094059913,
+            8.431818181818185,
+            19.086181453504103
+          ]
+        },
+        {
+          "a": "head",
+          "b": "torso",
+          "distance_mm": 7.790768653095773,
+          "from": [
+            -9.992229278014408,
+            -25.6,
+            21.067171604710783
+          ],
+          "to": [
+            -9.361405795779898,
+            -23.85757300147752,
+            13.499999999999998
+          ]
+        },
+        {
+          "a": "pack_shell",
+          "b": "watch_hidden_shoulder",
+          "distance_mm": 12.571622438785042,
+          "from": [
+            -10.705104133052322,
+            22.4,
+            6
+          ],
+          "to": [
+            -10.705104133052322,
+            22.4,
+            18.57162243878504
+          ]
+        },
+        {
+          "a": "pack_shell",
+          "b": "watch_glass_cover",
+          "distance_mm": 14.664421546568455,
+          "from": [
+            -15.999682285382967,
+            22,
+            6
+          ],
+          "to": [
+            -15.999682066381517,
+            16.86354214112465,
+            19.735430825404013
+          ]
+        },
+        {
+          "a": "head",
+          "b": "pack_shell",
+          "distance_mm": 15.058184182272122,
+          "from": [
+            -10.208224238415758,
+            25.599999999999753,
+            21.05818418227212
+          ],
+          "to": [
+            -10.208224238413747,
+            25.59999999999977,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "yaw": -90,
+      "pitch": -25,
+      "near": [
+        {
+          "a": "head",
+          "b": "torso",
+          "distance_mm": 8.59702473445341,
+          "from": [
+            13.894163378164707,
+            21,
+            22.09702473445341
+          ],
+          "to": [
+            13.894163378164707,
+            21,
+            13.5
+          ]
+        },
+        {
+          "a": "head",
+          "b": "pack_shell",
+          "distance_mm": 16.115359464340912,
+          "from": [
+            13.897658346157893,
+            21.40902171484871,
+            22.104519717501724
+          ],
+          "to": [
+            13.89765805002974,
+            22,
+            6
+          ]
+        },
+        {
+          "a": "torso",
+          "b": "watch_hidden_shoulder",
+          "distance_mm": 20.8775454278872,
+          "from": [
+            -16.790807102118393,
+            10.999999999999998,
+            13.5
+          ],
+          "to": [
+            -16.790807102118393,
+            10.999999999999998,
+            34.3775454278872
+          ]
+        },
+        {
+          "a": "torso",
+          "b": "watch_glass_cover",
+          "distance_mm": 23.57397783896314,
+          "from": [
+            -6.199999999999995,
+            1.681623045918459e-07,
+            18.000000000000004
+          ],
+          "to": [
+            -18.613315453196876,
+            4.4686172628871645e-07,
+            38.041008722400896
+          ]
+        }
+      ]
+    }
+  ],
+  "external_minima_mm": {
+    "torso": 5.071622438785038,
+    "pack": 12.571622438785038
+  },
+  "drive_revision": {
+    "rigid": [
+      {
+        "y": 0,
+        "p": 0,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 0,
+        "p": -6.25,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 0,
+        "p": 6.25,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 0,
+        "p": -12.5,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 0,
+        "p": 12.5,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 0,
+        "p": -18.75,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 0,
+        "p": 18.75,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 0,
+        "p": -25,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 0,
+        "p": 25,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": -22.5,
+        "p": 0,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 22.5,
+        "p": 0,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": -45,
+        "p": 0,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 45,
+        "p": 0,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": -67.5,
+        "p": 0,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 67.5,
+        "p": 0,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": -90,
+        "p": 0,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 90,
+        "p": 0,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": -90,
+        "p": -25,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": -90,
+        "p": 25,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 90,
+        "p": -25,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 90,
+        "p": 25,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": -45,
+        "p": -12.5,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 45,
+        "p": 12.5,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 0,
+        "p": -26,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": [
+              [
+                "Compact yaw hub",
+                "Left axial keeper",
+                0.000308
+              ]
+            ]
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 0,
+        "p": 26,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": [
+              [
+                "Compact yaw hub",
+                "Left axial keeper",
+                0.000308
+              ]
+            ]
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 0,
+        "p": -28,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": [
+              [
+                "Compact yaw hub",
+                "Left axial keeper",
+                0.058265
+              ]
+            ]
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 0,
+        "p": 28,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": [
+              [
+                "Compact yaw hub",
+                "Left axial keeper",
+                0.058265
+              ]
+            ]
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      }
+    ],
+    "wire_nominal": [
+      {
+        "az": 0,
+        "rolled": true,
+        "pairs": [
+          [
+            "Compact yaw hub",
+            "Wire route probe",
+            17.993
+          ],
+          [
+            "Compact 625 R",
+            "Wire route probe",
+            135.185
+          ],
+          [
+            "Compact pitch pin R",
+            "Wire route probe",
+            14.242
+          ],
+          [
+            "Head pitch bridge",
+            "Wire route probe",
+            6.941
+          ],
+          [
+            "Pitch exchangeable drive hub",
+            "Wire route probe",
+            1.212
+          ]
+        ]
+      },
+      {
+        "az": 45,
+        "rolled": true,
+        "pairs": [
+          [
+            "Compact yaw hub",
+            "Wire route probe",
+            21.323
+          ],
+          [
+            "Compact 625 R",
+            "Wire route probe",
+            124.021
+          ],
+          [
+            "Compact pitch pin R",
+            "Wire route probe",
+            54.855
+          ],
+          [
+            "Head pitch bridge",
+            "Wire route probe",
+            7.678
+          ]
+        ]
+      },
+      {
+        "az": 90,
+        "rolled": true,
+        "pairs": [
+          [
+            "Compact yaw hub",
+            "Wire route probe",
+            12.394
+          ],
+          [
+            "Compact 625 R",
+            "Wire route probe",
+            57.143
+          ],
+          [
+            "Compact pitch pin R",
+            "Wire route probe",
+            60.753
+          ],
+          [
+            "Head pitch bridge",
+            "Wire route probe",
+            17.824
+          ]
+        ]
+      },
+      {
+        "az": 135,
+        "rolled": true,
+        "pairs": [
+          [
+            "Compact yaw hub",
+            "Wire route probe",
+            6.377
+          ],
+          [
+            "Compact 625 R",
+            "Wire route probe",
+            22.413
+          ],
+          [
+            "Compact pitch pin R",
+            "Wire route probe",
+            27.259
+          ],
+          [
+            "Head pitch bridge",
+            "Wire route probe",
+            21.531
+          ]
+        ]
+      },
+      {
+        "az": 180,
+        "rolled": true,
+        "pairs": [
+          [
+            "Compact yaw hub",
+            "Wire route probe",
+            6.377
+          ],
+          [
+            "Compact 625 R",
+            "Wire route probe",
+            20.327
+          ],
+          [
+            "Compact pitch pin L",
+            "Wire route probe",
+            0.007
+          ],
+          [
+            "Compact pitch pin R",
+            "Wire route probe",
+            4.841
+          ],
+          [
+            "Head pitch bridge",
+            "Wire route probe",
+            31.051
+          ]
+        ]
+      },
+      {
+        "az": 225,
+        "rolled": true,
+        "pairs": [
+          [
+            "Compact yaw hub",
+            "Wire route probe",
+            6.377
+          ],
+          [
+            "Compact 625 R",
+            "Wire route probe",
+            23.1
+          ],
+          [
+            "Compact pitch pin R",
+            "Wire route probe",
+            0.001
+          ],
+          [
+            "Head pitch bridge",
+            "Wire route probe",
+            47.641
+          ]
+        ]
+      },
+      {
+        "az": 270,
+        "rolled": true,
+        "pairs": [
+          [
+            "Compact yaw hub",
+            "Wire route probe",
+            16.122
+          ],
+          [
+            "Compact 625 R",
+            "Wire route probe",
+            52.731
+          ],
+          [
+            "Head pitch bridge",
+            "Wire route probe",
+            58.152
+          ]
+        ]
+      },
+      {
+        "az": 315,
+        "rolled": true,
+        "pairs": [
+          [
+            "Compact yaw hub",
+            "Wire route probe",
+            29.716
+          ],
+          [
+            "Compact 625 R",
+            "Wire route probe",
+            124.122
+          ],
+          [
+            "Compact pitch pin R",
+            "Wire route probe",
+            0.001
+          ],
+          [
+            "Head pitch bridge",
+            "Wire route probe",
+            11.919
+          ]
+        ]
+      }
+    ],
+    "wire_lower_exit": [
+      {
+        "az": 180,
+        "turn": 42,
+        "z": 21.5,
+        "rolled": true,
+        "pairs": [
+          [
+            "Compact yaw hub",
+            "Lower exit wire probe",
+            3.363
+          ],
+          [
+            "Compact 625 R",
+            "Lower exit wire probe",
+            0.994
+          ],
+          [
+            "Compact pitch pin L",
+            "Lower exit wire probe",
+            0.62
+          ],
+          [
+            "Head pitch bridge",
+            "Lower exit wire probe",
+            10.811
+          ]
+        ]
+      },
+      {
+        "az": 180,
+        "turn": 42,
+        "z": 22.5,
+        "rolled": true,
+        "pairs": [
+          [
+            "Compact yaw hub",
+            "Lower exit wire probe",
+            4.667
+          ],
+          [
+            "Compact 625 R",
+            "Lower exit wire probe",
+            3.162
+          ],
+          [
+            "Compact pitch pin L",
+            "Lower exit wire probe",
+            0.532
+          ],
+          [
+            "Head pitch bridge",
+            "Lower exit wire probe",
+            10.934
+          ]
+        ]
+      },
+      {
+        "az": 180,
+        "turn": 45,
+        "z": 21.5,
+        "rolled": true,
+        "pairs": [
+          [
+            "Compact yaw hub",
+            "Lower exit wire probe",
+            3.401
+          ],
+          [
+            "Compact 625 R",
+            "Lower exit wire probe",
+            0.994
+          ],
+          [
+            "Compact pitch pin L",
+            "Lower exit wire probe",
+            2.312
+          ],
+          [
+            "Head pitch bridge",
+            "Lower exit wire probe",
+            20.886
+          ]
+        ]
+      },
+      {
+        "az": 165,
+        "turn": 42,
+        "z": 21.5,
+        "rolled": true,
+        "pairs": [
+          [
+            "Compact yaw hub",
+            "Lower exit wire probe",
+            3.424
+          ],
+          [
+            "Compact 625 R",
+            "Lower exit wire probe",
+            1.222
+          ],
+          [
+            "Compact pitch pin L",
+            "Lower exit wire probe",
+            2.37
+          ],
+          [
+            "Compact pitch pin R",
+            "Lower exit wire probe",
+            0.387
+          ],
+          [
+            "Head pitch bridge",
+            "Lower exit wire probe",
+            6.328
+          ]
+        ]
+      },
+      {
+        "az": 195,
+        "turn": 42,
+        "z": 21.5,
+        "rolled": true,
+        "pairs": [
+          [
+            "Compact yaw hub",
+            "Lower exit wire probe",
+            3.474
+          ],
+          [
+            "Compact 625 R",
+            "Lower exit wire probe",
+            0.968
+          ],
+          [
+            "Head pitch bridge",
+            "Lower exit wire probe",
+            9.021
+          ]
+        ]
+      },
+      {
+        "az": 165,
+        "turn": 45,
+        "z": 21.5,
+        "rolled": true,
+        "pairs": [
+          [
+            "Compact yaw hub",
+            "Lower exit wire probe",
+            3.461
+          ],
+          [
+            "Compact 625 R",
+            "Lower exit wire probe",
+            1.222
+          ],
+          [
+            "Compact pitch pin L",
+            "Lower exit wire probe",
+            7.191
+          ],
+          [
+            "Head pitch bridge",
+            "Lower exit wire probe",
+            11.765
+          ]
+        ]
+      },
+      {
+        "az": 195,
+        "turn": 45,
+        "z": 21.5,
+        "rolled": true,
+        "pairs": [
+          [
+            "Compact yaw hub",
+            "Lower exit wire probe",
+            3.512
+          ],
+          [
+            "Compact 625 R",
+            "Lower exit wire probe",
+            0.968
+          ],
+          [
+            "Head pitch bridge",
+            "Lower exit wire probe",
+            17.295
+          ]
+        ]
+      },
+      {
+        "az": 150,
+        "turn": 42,
+        "z": 21.5,
+        "rolled": true,
+        "pairs": [
+          [
+            "Compact yaw hub",
+            "Lower exit wire probe",
+            3.638
+          ],
+          [
+            "Compact 625 R",
+            "Lower exit wire probe",
+            1.754
+          ],
+          [
+            "Compact pitch pin L",
+            "Lower exit wire probe",
+            0.484
+          ],
+          [
+            "Compact pitch pin R",
+            "Lower exit wire probe",
+            5.008
+          ],
+          [
+            "Head pitch bridge",
+            "Lower exit wire probe",
+            3.077
+          ]
+        ]
+      },
+      {
+        "az": 210,
+        "turn": 42,
+        "z": 21.5,
+        "rolled": true,
+        "pairs": [
+          [
+            "Compact yaw hub",
+            "Lower exit wire probe",
+            3.804
+          ],
+          [
+            "Compact 625 R",
+            "Lower exit wire probe",
+            1.151
+          ],
+          [
+            "Head pitch bridge",
+            "Lower exit wire probe",
+            9.031
+          ]
+        ]
+      },
+      {
+        "az": 180,
+        "turn": 42,
+        "z": 20.5,
+        "rolled": true,
+        "pairs": [
+          [
+            "Compact yaw hub",
+            "Lower exit wire probe",
+            3.165
+          ],
+          [
+            "Compact 625 R",
+            "Lower exit wire probe",
+            0.07
+          ],
+          [
+            "Compact pitch pin L",
+            "Lower exit wire probe",
+            0.641
+          ],
+          [
+            "Head pitch bridge",
+            "Lower exit wire probe",
+            11.203
+          ]
+        ]
+      }
+    ],
+    "bore_final": 0,
+    "drive_tool_head_interference_mm3": 23.876104167282403,
+    "model_sha256": "01C0C8137DD4C83516B0386B254A379202E3BC9CC294696D7BBC0CC8D22F433C"
+  },
+  "cable_window_revision": {
+    "initial_trials": [
+      {
+        "az": 180,
+        "t": 42,
+        "st": 24.48,
+        "rolled": true,
+        "pairs": [
+          [
+            "Compact yaw hub",
+            "Cable route probe",
+            7.673,
+            {
+              "max": [
+                2.0999571427696786,
+                2.0706192603692526,
+                29.74578510347977
+              ],
+              "min": [
+                0.34999969386220947,
+                -2.059445961286261,
+                24.509999999999998
+              ]
+            }
+          ],
+          [
+            "Compact pitch pin L",
+            "Cable route probe",
+            0.139,
+            {
+              "max": [
+                -5.7,
+                1.5422904092294247,
+                34.831090463761115
+              ],
+              "min": [
+                -6.05035312634173,
+                0.7299999999999991,
+                32.38404695416702
+              ]
+            }
+          ],
+          [
+            "Compact pitch pin R",
+            "Cable route probe",
+            0.797,
+            {
+              "max": [
+                -1.1193991157863372,
+                2.0567420821963727,
+                33.986462977650234
+              ],
+              "min": [
+                -2.200000000000099,
+                0.729999999999999,
+                30.81051117029087
+              ]
+            }
+          ],
+          [
+            "Head pitch bridge",
+            "Cable route probe",
+            17.366,
+            {
+              "max": [
+                0.2800000000000022,
+                2.0989239966233386,
+                36.2
+              ],
+              "min": [
+                -6.415166931979776,
+                -2.0989239966233377,
+                30.249999999999794
+              ]
+            }
+          ],
+          [
+            "Trial compact pivot bushing",
+            "Cable route probe",
+            0.299,
+            {
+              "max": [
+                1.1079337614949056,
+                1.588623184993245,
+                29.871650953094054
+              ],
+              "min": [
+                0.6099999999999998,
+                -0.5704881587711967,
+                28.266770720979544
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "az": 195,
+        "t": 42,
+        "st": 24.48,
+        "rolled": true,
+        "pairs": [
+          [
+            "Compact yaw hub",
+            "Cable route probe",
+            7.769,
+            {
+              "max": [
+                2.099958319045522,
+                2.070607456217628,
+                29.922519586361894
+              ],
+              "min": [
+                0.3499995849602878,
+                -2.0802982653874005,
+                24.50999999999999
+              ]
+            }
+          ],
+          [
+            "Compact pitch pin R",
+            "Cable route probe",
+            0.007,
+            {
+              "max": [
+                -1.9805817626825835,
+                1.2204387606106373,
+                32.66166446941318
+              ],
+              "min": [
+                -2.200000000000001,
+                0.7532818319928268,
+                31.522760570623955
+              ]
+            }
+          ],
+          [
+            "Head pitch bridge",
+            "Cable route probe",
+            18.544,
+            {
+              "max": [
+                0.2800000000000015,
+                1.55966351623968,
+                36.28
+              ],
+              "min": [
+                -6.268131184347828,
+                -2.7635680258820177,
+                30.24999999999979
+              ]
+            }
+          ],
+          [
+            "Trial compact pivot bushing",
+            "Cable route probe",
+            0.237,
+            {
+              "max": [
+                1.0739544184530028,
+                1.4158672936527374,
+                29.941202596927468
+              ],
+              "min": [
+                0.6099999999999965,
+                -0.7004039945698216,
+                28.32914684551364
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "az": 210,
+        "t": 42,
+        "st": 24.48,
+        "rolled": true,
+        "pairs": [
+          [
+            "Compact yaw hub",
+            "Cable route probe",
+            8.099,
+            {
+              "max": [
+                2.0999618626622416,
+                2.070598055236955,
+                30.223312865797027
+              ],
+              "min": [
+                0.34999959108131135,
+                -2.147204618833653,
+                24.509999999999998
+              ]
+            }
+          ],
+          [
+            "Head pitch bridge",
+            "Cable route probe",
+            21.948,
+            {
+              "max": [
+                0.2800000000000001,
+                1.129047702714542,
+                36.28
+              ],
+              "min": [
+                -5.837044184665045,
+                -3.695041609857858,
+                30.249999999999797
+              ]
+            }
+          ],
+          [
+            "Trial compact pivot bushing",
+            "Cable route probe",
+            0.25,
+            {
+              "max": [
+                1.0871963824806945,
+                1.2895520819720123,
+                30.1666994419699
+              ],
+              "min": [
+                0.6099999999999932,
+                -0.9059537310189734,
+                28.379373667677438
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "az": 150,
+        "t": 42,
+        "st": 24.48,
+        "rolled": true,
+        "pairs": [
+          [
+            "Compact yaw hub",
+            "Cable route probe",
+            8.013,
+            {
+              "max": [
+                2.0999618626622425,
+                2.1073295859763643,
+                29.59831278412602
+              ],
+              "min": [
+                0.34999952352518426,
+                -2.035869268159471,
+                24.50999999999999
+              ]
+            }
+          ],
+          [
+            "Compact pitch pin L",
+            "Cable route probe",
+            0.079,
+            {
+              "max": [
+                -5.699999999999784,
+                2.894027043227011,
+                35.45097526077579
+              ],
+              "min": [
+                -5.827462197808506,
+                1.4990351399744763,
+                33.92969741960066
+              ]
+            }
+          ],
+          [
+            "Compact pitch pin R",
+            "Cable route probe",
+            10.265,
+            {
+              "max": [
+                -0.08914696606285386,
+                3.6950416098578582,
+                35.47
+              ],
+              "min": [
+                -2.2,
+                0.729999995828576,
+                30.529999825369103
+              ]
+            }
+          ],
+          [
+            "Head pitch bridge",
+            "Cable route probe",
+            11.268,
+            {
+              "max": [
+                0.2800000000000011,
+                3.5905272121245577,
+                36.28
+              ],
+              "min": [
+                -5.837044184665048,
+                -1.129048347529376,
+                30.249999999999822
+              ]
+            }
+          ],
+          [
+            "Trial compact pivot bushing",
+            "Cable route probe",
+            0.84,
+            {
+              "max": [
+                1.2974911877099544,
+                2.046265146337639,
+                30.16669944196989
+              ],
+              "min": [
+                0.6099999999999998,
+                -0.46878499097522397,
+                28.134931736043818
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "az": 195,
+        "t": 38,
+        "st": 24.48,
+        "rolled": true,
+        "pairs": [
+          [
+            "Compact yaw hub",
+            "Cable route probe",
+            7.769,
+            {
+              "max": [
+                2.099958319045523,
+                2.0706074560785748,
+                29.92251958636188
+              ],
+              "min": [
+                0.34999958447306484,
+                -2.080298263972569,
+                24.509999999999998
+              ]
+            }
+          ],
+          [
+            "Compact pitch pin R",
+            "Cable route probe",
+            0.13,
+            {
+              "max": [
+                -1.6152029157516692,
+                1.3581242231393973,
+                33.761634308727075
+              ],
+              "min": [
+                -2.2000000000000006,
+                0.729999999999999,
+                31.35428028740702
+              ]
+            }
+          ],
+          [
+            "Head pitch bridge",
+            "Cable route probe",
+            21.768,
+            {
+              "max": [
+                0.2800000000000008,
+                1.561772388655665,
+                36.28
+              ],
+              "min": [
+                -2.200000000000002,
+                -2.763568127767055,
+                30.24999999999978
+              ]
+            }
+          ],
+          [
+            "Trial compact pivot bushing",
+            "Cable route probe",
+            0.237,
+            {
+              "max": [
+                1.0739544169179622,
+                1.4158672948597701,
+                29.941202596927024
+              ],
+              "min": [
+                0.6099999999999975,
+                -0.7004039945698176,
+                28.329146845513655
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "az": 180,
+        "t": 47,
+        "st": 24.48,
+        "rolled": true,
+        "pairs": [
+          [
+            "Compact yaw hub",
+            "Cable route probe",
+            7.673,
+            {
+              "max": [
+                2.0999571427696786,
+                2.0706192606441167,
+                29.745785103479765
+              ],
+              "min": [
+                0.34999969381703555,
+                -2.059445965542629,
+                24.509999999999998
+              ]
+            }
+          ],
+          [
+            "Compact pitch pin L",
+            "Cable route probe",
+            1.517,
+            {
+              "max": [
+                -5.699999999999999,
+                2.039589660076868,
+                35.18044602340367
+              ],
+              "min": [
+                -6.842392161509467,
+                0.7299999999999989,
+                31.621883505854893
+              ]
+            }
+          ],
+          [
+            "Compact pitch pin R",
+            "Cable route probe",
+            0.478,
+            {
+              "max": [
+                -1.1330643756415213,
+                2.048065226256879,
+                33.06281851362287
+              ],
+              "min": [
+                -2.2000000000001414,
+                0.7299999999999989,
+                30.81506378105179
+              ]
+            }
+          ],
+          [
+            "Head pitch bridge",
+            "Cable route probe",
+            27.003,
+            {
+              "max": [
+                0.2799999999999998,
+                2.09884870691256,
+                36.2
+              ],
+              "min": [
+                -7.4271213134422505,
+                -2.09884870691256,
+                30.249999999999847
+              ]
+            }
+          ],
+          [
+            "Trial compact pivot bushing",
+            "Cable route probe",
+            0.299,
+            {
+              "max": [
+                1.1079337612993563,
+                1.5886231831860738,
+                29.87165095309405
+              ],
+              "min": [
+                0.6099999999999997,
+                -0.5704881587712318,
+                28.266770720979537
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "az": 210,
+        "t": 47,
+        "st": 24.48,
+        "rolled": true,
+        "pairs": [
+          [
+            "Compact yaw hub",
+            "Cable route probe",
+            8.099,
+            {
+              "max": [
+                2.0999618626622416,
+                2.0705980552543455,
+                30.223312865797016
+              ],
+              "min": [
+                0.3499995906960015,
+                -2.147204620262753,
+                24.509999999999998
+              ]
+            }
+          ],
+          [
+            "Head pitch bridge",
+            "Cable route probe",
+            23.401,
+            {
+              "max": [
+                0.2800000000000015,
+                1.129047702589112,
+                36.200000000000024
+              ],
+              "min": [
+                -6.713057335296361,
+                -4.527418179333777,
+                30.249999999999822
+              ]
+            }
+          ],
+          [
+            "Trial compact pivot bushing",
+            "Cable route probe",
+            0.25,
+            {
+              "max": [
+                1.087196385708889,
+                1.2895520807321081,
+                30.16669944196911
+              ],
+              "min": [
+                0.6099999999999615,
+                -0.9059537310189705,
+                28.379373667677466
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "az": 225,
+        "t": 42,
+        "st": 24.48,
+        "rolled": true,
+        "pairs": [
+          [
+            "Compact yaw hub",
+            "Cable route probe",
+            8.79,
+            {
+              "max": [
+                2.0999678096946828,
+                2.070591159409796,
+                30.71834401562676
+              ],
+              "min": [
+                0.34999919128915336,
+                -2.2749246620631114,
+                24.509999999999998
+              ]
+            }
+          ],
+          [
+            "Head pitch bridge",
+            "Cable route probe",
+            34.58,
+            {
+              "max": [
+                0.2800000000000001,
+                0.7977638589410609,
+                36.28
+              ],
+              "min": [
+                -2.200000000000001,
+                -4.971001459164059,
+                30.2499999999998
+              ]
+            }
+          ],
+          [
+            "Trial compact pivot bushing",
+            "Cable route probe",
+            0.353,
+            {
+              "max": [
+                1.1554067654329352,
+                1.212753054306171,
+                30.609772945893134
+              ],
+              "min": [
+                0.6099999999999997,
+                -1.1916756072096828,
+                28.41187988728191
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    "lowered_exit_trials": [
+      {
+        "az": 195,
+        "t": 42,
+        "rolled": true,
+        "pairs": [
+          [
+            "Compact yaw hub",
+            "Cable route probe",
+            10.203,
+            {
+              "max": [
+                2.799927119022721,
+                2.830771226317034,
+                29.102288678104316
+              ],
+              "min": [
+                -4.100577380740854,
+                -2.9012965246069466,
+                24.50999999999999
+              ]
+            }
+          ],
+          [
+            "Compact pitch pin L",
+            "Cable route probe",
+            0.362,
+            {
+              "max": [
+                -5.7,
+                1.3455453401053887,
+                34.63153238226987
+              ],
+              "min": [
+                -6.357660439256791,
+                0.7299999999999991,
+                31.58064291020087
+              ]
+            }
+          ],
+          [
+            "Compact pitch pin R",
+            "Cable route probe",
+            0.283,
+            {
+              "max": [
+                -1.5789185825865077,
+                1.7676559629858253,
+                34.149345667776835
+              ],
+              "min": [
+                -2.200000000000001,
+                0.7299999999999989,
+                30.98771503877885
+              ]
+            }
+          ],
+          [
+            "Head pitch bridge",
+            "Cable route probe",
+            49.627,
+            {
+              "max": [
+                0.28000000000036346,
+                2.0074943496851496,
+                36.28
+              ],
+              "min": [
+                -7.068131184347827,
+                -3.6499534716730655,
+                29.799999999999986
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "az": 210,
+        "t": 42,
+        "rolled": true,
+        "pairs": [
+          [
+            "Compact yaw hub",
+            "Cable route probe",
+            10.591,
+            {
+              "max": [
+                2.807890593897109,
+                2.80829235871475,
+                29.334924300390565
+              ],
+              "min": [
+                -3.8531019718908572,
+                -3.1048643173180857,
+                24.509999999999998
+              ]
+            }
+          ],
+          [
+            "Head pitch bridge",
+            "Cable route probe",
+            50.405,
+            {
+              "max": [
+                0.2800000091181384,
+                1.381054421423312,
+                36.28
+              ],
+              "min": [
+                -6.6370441846650445,
+                -4.618803716320183,
+                29.799999999999994
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "az": 210,
+        "t": 44,
+        "rolled": true,
+        "pairs": [
+          [
+            "Compact yaw hub",
+            "Cable route probe",
+            10.591,
+            {
+              "max": [
+                2.8078905938971177,
+                2.8082923583720127,
+                29.33492430038982
+              ],
+              "min": [
+                -3.853101971890858,
+                -3.104864192420871,
+                24.509999999999987
+              ]
+            }
+          ],
+          [
+            "Head pitch bridge",
+            "Cable route probe",
+            49.615,
+            {
+              "max": [
+                0.2800000000000001,
+                1.3565319933961775,
+                36.28
+              ],
+              "min": [
+                -6.983388893997407,
+                -4.8415253866919645,
+                29.8
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "az": 220,
+        "t": 44,
+        "rolled": true,
+        "pairs": [
+          [
+            "Compact yaw hub",
+            "Cable route probe",
+            11.054,
+            {
+              "max": [
+                2.8162914525463316,
+                2.796744583108465,
+                29.60764094314305
+              ],
+              "min": [
+                -3.5412522237799275,
+                -3.189053138853248,
+                24.50999999999999
+              ]
+            }
+          ],
+          [
+            "Head pitch bridge",
+            "Cable route probe",
+            52.775,
+            {
+              "max": [
+                0.2800000000000003,
+                1.0125967368409683,
+                36.28
+              ],
+              "min": [
+                -6.511969530768017,
+                -5.563852250101644,
+                30.211938981238582
+              ]
+            }
+          ],
+          [
+            "Trial compact pivot bushing",
+            "Cable route probe",
+            0,
+            {
+              "max": [
+                1.2469735007970053,
+                0.6061651211774911,
+                29.221345310305278
+              ],
+              "min": [
+                1.2099999999999997,
+                -0.07441119553909764,
+                28.72542162248874
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "az": 225,
+        "t": 41,
+        "rolled": true,
+        "pairs": [
+          [
+            "Compact yaw hub",
+            "Cable route probe",
+            11.367,
+            {
+              "max": [
+                2.821460752779845,
+                2.791949991260344,
+                29.791670369673476
+              ],
+              "min": [
+                -3.3442536661522553,
+                -3.344253666152249,
+                24.509999999999994
+              ]
+            }
+          ],
+          [
+            "Head pitch bridge",
+            "Cable route probe",
+            61.788,
+            {
+              "max": [
+                0.28000000000000186,
+                0.8795493281465874,
+                36.28
+              ],
+              "min": [
+                -5.813901522300826,
+                -5.724656690659779,
+                30.24999999999984
+              ]
+            }
+          ],
+          [
+            "Trial compact pivot bushing",
+            "Cable route probe",
+            0.002,
+            {
+              "max": [
+                1.2817173537364717,
+                0.6699955697789074,
+                29.409267543150595
+              ],
+              "min": [
+                1.2099999999999995,
+                -0.2794597291349137,
+                28.6873353488741
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "az": 180,
+        "t": 38,
+        "rolled": true,
+        "pairs": [
+          [
+            "Compact yaw hub",
+            "Cable route probe",
+            10.112,
+            {
+              "max": [
+                2.797303246764376,
+                2.8598259716559635,
+                29.030488390850525
+              ],
+              "min": [
+                -4.161339875279219,
+                -2.7653038106169854,
+                24.50999999999999
+              ]
+            }
+          ],
+          [
+            "Compact pitch pin L",
+            "Cable route probe",
+            1.151,
+            {
+              "max": [
+                -5.699999999999999,
+                1.958691593420951,
+                35.13542816309896
+              ],
+              "min": [
+                -6.365350983864403,
+                0.7299999999999989,
+                31.069948463148627
+              ]
+            }
+          ],
+          [
+            "Compact pitch pin R",
+            "Cable route probe",
+            5.912,
+            {
+              "max": [
+                -0.6380637818429296,
+                2.7765141162204303,
+                35.385798385077614
+              ],
+              "min": [
+                -2.200000000000001,
+                0.7299999999999989,
+                30.566574491732823
+              ]
+            }
+          ],
+          [
+            "Head pitch bridge",
+            "Cable route probe",
+            44.314,
+            {
+              "max": [
+                0.2800000000000007,
+                2.8102768094664796,
+                36.28
+              ],
+              "min": [
+                -6.461419339407069,
+                -2.8102768094664796,
+                29.799999999999997
+              ]
+            }
+          ],
+          [
+            "Trial compact pivot bushing",
+            "Cable route probe",
+            0.001,
+            {
+              "max": [
+                1.27144483167126,
+                1.2137796627713981,
+                28.895364562039685
+              ],
+              "min": [
+                1.2099999999999997,
+                0.34483486967209587,
+                28.41143490811963
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    "work_and_overtravel": [
+      {
+        "y": 0,
+        "p": 0,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 0,
+        "p": -6.25,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 0,
+        "p": 6.25,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 0,
+        "p": -12.5,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 0,
+        "p": 12.5,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 0,
+        "p": -18.75,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 0,
+        "p": 18.75,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 0,
+        "p": -25,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 0,
+        "p": 25,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": -22.5,
+        "p": 0,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 22.5,
+        "p": 0,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": -45,
+        "p": 0,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 45,
+        "p": 0,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": -67.5,
+        "p": 0,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 67.5,
+        "p": 0,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": -90,
+        "p": 0,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 90,
+        "p": 0,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 90,
+        "p": -25,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 90,
+        "p": 25,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": -90,
+        "p": -25,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": -90,
+        "p": 25,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 45,
+        "p": 12.5,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": -45,
+        "p": -12.5,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 0,
+        "p": -26,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": [
+              [
+                "Compact yaw hub",
+                "Left axial keeper",
+                0.000308
+              ]
+            ]
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "y": 0,
+        "p": 26,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": [
+              [
+                "Compact yaw hub",
+                "Left axial keeper",
+                0.000308
+              ]
+            ]
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      }
+    ],
+    "scope": "Yaw-following cable gauge through the pitch gate. Head-to-J2 free cable and fixed-body yaw service loop not modeled.",
+    "model_sha256": "81B1C36789C084FE124504A1992F62978308FBD74AC557205F4D9EBED370645D"
+  },
+  "rounded_cuboid_revision": {
+    "poses": [
+      {
+        "yaw": 0,
+        "p": 0,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          },
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "yaw": -45,
+        "p": 0,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "yaw": 45,
+        "p": 0,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "yaw": -90,
+        "p": 0,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "yaw": 90,
+        "p": 0,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "yaw": -90,
+        "p": -25,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "yaw": -90,
+        "p": 25,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "yaw": 90,
+        "p": -25,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "yaw": 90,
+        "p": 25,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "yaw": 0,
+        "p": -25,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "yaw": 0,
+        "p": 25,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "yaw": -45,
+        "p": -12.5,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      },
+      {
+        "yaw": 45,
+        "p": 12.5,
+        "rolled": true,
+        "checks": [
+          {
+            "unchecked": 0,
+            "pairs": []
+          }
+        ]
+      }
+    ],
+    "model_sha256": "06A288EA4767E00D721E80C87B6BE2EE10BBA3EEA0D8B428F4BC96E8658AF674"
+  }
+}

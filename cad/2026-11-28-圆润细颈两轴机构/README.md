@@ -2,47 +2,45 @@
 
 仓库里唯一的 3D 建模工程。旧的机壳版、细颈草模和各版 mechanism-vN 已从工作树移除，需要时从 git 历史取。
 
+当前躯干：[D 形圆筒手机正／侧／后对照](round-torso-mobile.html) · [装配和尺寸验证](round-torso-mechanical.md)。
+
+**2026-12-05 正式版**采用两颗提奥静音离合舵机直驱点头和摇头，以 [SolidCraft 工程](car-bot-rounded-2axis.sc) 为准。沿用原外形与屏幕、主板零位。俯仰轴向屏幕前移 10 mm，防尘套上沿下调 1.4 mm。
+
+上一轮静态检查覆盖中位、点头 ±25°、摇头 ±70° 和四个组合端点，九个位姿的受检刚体均无交体。中位 Ø4 mm 线束代理也无交体。连续运动、动态线束余量与实物装配仍待验收。
+
+命令流和 STEP 从正式工程导出。预览、旧版装配图和检查汇总保留作历史记录。固定俯仰、单轴无刷方案见[单轴装配与电机选型记录](yaw-only-mechanical.md)。
+
+屏幕：[表盘式屏面手机预览](watch-face-mobile.html) · [屏幕装配评估](watch-face-mechanical.md)。
+
+可选背部太阳能电池配件：[能量背包手机装配图](dock-assembly-mobile.html) · [转接与装卸检查](energy-backpack.md)。
+
+2026-12-03 正式工程已保存 [BK-PG06BV 双轴布局初检](BK-PG06BV-布局初检.md)，其中含[手机剖视图](bk-pg06-section-mobile.png)、干涉数据和待确认接口。
+
+2026-12-01 桌面版已加入俯仰舵机双托台和内部负向止挡。机构完成度、组合姿态及线束代理碰撞见[俯仰续作检查](俯仰续作检查.md)。本目录旧的预览图和检查 JSON 仍记录颈口收直基线，用于历史对照。
+
 **状态：概念 / 配合验证版。不是可打印版，不是可制造版，也不是完整装配验证。**
 这一版把轴承、轴、卡环、内盖、屏框压条、热熔螺母、螺钉实体、全内走线通道都建进了几何，
 外观面上没有螺钉孔、卡环槽，也没有轴头穿出。连续运动、线束柔性、护套变形、强度、力矩和打印工艺仍未验证。
 
 外形是小红书 EVER 参考图的视觉语言：圆角长方体躯干 + 薄底板超边 + Ø12.4 细颈 + 圆角头壳。
 
-## 唯一入口
+## 生成命令流和 STEP
 
-```
-gen-unified.py
-  → car-bot-rounded-2axis.json      (245 条命令 = 239 几何 + 6 干涉检查)
-  → car-bot-rounded-2axis.sc        (56 个 body)
-  → car-bot-rounded-2axis.step
-```
-
-只改 `gen-unified.py`。不要在 GUI 里改 `.sc` 却不回写脚本。
+在 SolidCraft 内保存正式 `.sc`，然后在本目录运行：
 
 ```
 python gen-unified.py
-solidcraft-cli run car-bot-rounded-2axis.json \
-  --out car-bot-rounded-2axis.step \
-  --save car-bot-rounded-2axis.sc \
-  --results --json-out car-bot-rounded-2axis-check.json
 ```
 
-坐标系：**+Z 向上，−Y 朝屏幕，+X 向右**，原点在头壳零位底面中心。俯仰轴 `[0,0,51]` 绕 X；偏航轴为 Z。
-
-`.sc` 里保存的是**几何**：`inspect.interference` 是检查命令，不产生 feature，所以 `.sc` 的 feature 数少于
-JSON 的命令数。两者等价性用逐 body 体积对比确认（见下）。
-
-> 全套 245 条命令一次跑会超时。实际做法：先用只含几何命令的 `geo.json` 出 `.step/.sc`（约 26 s），
-> 再把 6 条 `inspect.interference` 分别对 `--in g.sc` 各跑一次（各 1–2 s），结果合并进
-> `car-bot-rounded-2axis-check.json`。
+脚本调用 `solidcraft-cli` 导出命令流和 STEP，并刷新对应的 SHA256。正式工程保留完整建模信息，STEP 对应保存时的装配姿态。旧版的六组干涉检查和 16 姿态扫描仍保存在原有报告中。
 
 ## 目录内容
 
 | 文件 | 用途 |
 | --- | --- |
-| `gen-unified.py` | 唯一参数化入口 |
-| `car-bot-rounded-2axis.json` | 生成的 SolidCraft 命令流（245 条） |
-| `car-bot-rounded-2axis.sc` | 原生工程（CLI `--save`） |
+| `gen-unified.py` | 从正式工程导出命令流和 STEP |
+| `car-bot-rounded-2axis.json` | 正式工程的 SolidCraft 命令流 |
+| `car-bot-rounded-2axis.sc` | 唯一正式原生工程 |
 | `car-bot-rounded-2axis.step` | STEP 导出 |
 | `car-bot-rounded-2axis-check.json` | 几何结果 + 零位 6 组干涉检查（全 count=0） |
 | `fit-check-summary.json` | 机器可读汇总：模型规模、6 组检查、线束包含证明、六视图哈希、姿态包络、配合 |

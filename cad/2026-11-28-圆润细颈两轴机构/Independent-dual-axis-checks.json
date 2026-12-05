@@ -1,0 +1,702 @@
+{
+  "rigid": [
+    {
+      "p": -30,
+      "y": 0,
+      "stage": "pitch",
+      "count": 1,
+      "pairs": [
+        [
+          "Pitch rotor stop flag",
+          "Pitch fork stop -36",
+          1.62061
+        ]
+      ]
+    },
+    {
+      "p": -25,
+      "y": 0,
+      "stage": "pitch",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -18.75,
+      "y": 0,
+      "stage": "pitch",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -12.5,
+      "y": 0,
+      "stage": "pitch",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -6.25,
+      "y": 0,
+      "stage": "pitch",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 0,
+      "y": 0,
+      "stage": "pitch",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 6.25,
+      "y": 0,
+      "stage": "pitch",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 12.5,
+      "y": 0,
+      "stage": "pitch",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 18.75,
+      "y": 0,
+      "stage": "pitch",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 25,
+      "y": 0,
+      "stage": "pitch",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 30,
+      "y": 0,
+      "stage": "pitch",
+      "count": 1,
+      "pairs": [
+        [
+          "Pitch rotor stop flag",
+          "Pitch fork stop 36",
+          1.62061
+        ]
+      ]
+    },
+    {
+      "p": 0,
+      "y": -95,
+      "stage": "yaw",
+      "count": 1,
+      "pairs": [
+        [
+          "Yaw inner rotor stop",
+          "Yaw ground stop -104",
+          0.67756
+        ]
+      ]
+    },
+    {
+      "p": -25,
+      "y": -90,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -12.5,
+      "y": -90,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 0,
+      "y": -90,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 12.5,
+      "y": -90,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 25,
+      "y": -90,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -25,
+      "y": -67.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -12.5,
+      "y": -67.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 0,
+      "y": -67.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 12.5,
+      "y": -67.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 25,
+      "y": -67.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -25,
+      "y": -45,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -12.5,
+      "y": -45,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 0,
+      "y": -45,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 12.5,
+      "y": -45,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 25,
+      "y": -45,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -25,
+      "y": -22.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -12.5,
+      "y": -22.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 0,
+      "y": -22.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 12.5,
+      "y": -22.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 25,
+      "y": -22.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -25,
+      "y": 0,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -12.5,
+      "y": 0,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 0,
+      "y": 0,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 12.5,
+      "y": 0,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 25,
+      "y": 0,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -25,
+      "y": 22.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -12.5,
+      "y": 22.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 0,
+      "y": 22.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 12.5,
+      "y": 22.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 25,
+      "y": 22.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -25,
+      "y": 45,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -12.5,
+      "y": 45,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 0,
+      "y": 45,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 12.5,
+      "y": 45,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 25,
+      "y": 45,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -25,
+      "y": 67.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -12.5,
+      "y": 67.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 0,
+      "y": 67.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 12.5,
+      "y": 67.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 25,
+      "y": 67.5,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -25,
+      "y": 90,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": -12.5,
+      "y": 90,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 0,
+      "y": 90,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 12.5,
+      "y": 90,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 25,
+      "y": 90,
+      "stage": "yaw",
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "p": 0,
+      "y": 95,
+      "stage": "yaw",
+      "count": 1,
+      "pairs": [
+        [
+          "Yaw inner rotor stop",
+          "Yaw ground stop 104",
+          0.67756
+        ]
+      ]
+    }
+  ],
+  "cable": [
+    {
+      "axis": "yaw",
+      "theta": -90,
+      "L": 106.81415,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "axis": "yaw",
+      "theta": -45,
+      "L": 106.81415,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "axis": "yaw",
+      "theta": 0,
+      "L": 106.81415,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "axis": "yaw",
+      "theta": 45,
+      "L": 106.81415,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "axis": "yaw",
+      "theta": 90,
+      "L": 106.81415,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "axis": "pitch",
+      "theta": -25,
+      "L": 64.402649,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "axis": "pitch",
+      "theta": -12.5,
+      "L": 64.402649,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "axis": "pitch",
+      "theta": 0,
+      "L": 64.402649,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "axis": "pitch",
+      "theta": 12.5,
+      "L": 64.402649,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "axis": "pitch",
+      "theta": 25,
+      "L": 64.402649,
+      "count": 0,
+      "contacts": []
+    }
+  ],
+  "assembly": [
+    {
+      "task": "PCB lifted before gluing",
+      "factor": 0,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "PCB lifted before gluing",
+      "factor": 0.25,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "PCB lifted before gluing",
+      "factor": 0.5,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "PCB lifted before gluing",
+      "factor": 1,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "Rear lid with bridge removed",
+      "factor": 0,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "Rear lid with bridge removed",
+      "factor": 0.25,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "Rear lid with bridge removed",
+      "factor": 0.5,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "Rear lid with bridge removed",
+      "factor": 1,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "Left pin with side chamber removed",
+      "factor": 0,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "Left pin with side chamber removed",
+      "factor": 0.25,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "Left pin with side chamber removed",
+      "factor": 0.5,
+      "count": 1,
+      "pairs": [
+        [
+          "Pitch trunnion L",
+          "625 support L",
+          84.59680697586565
+        ]
+      ]
+    },
+    {
+      "task": "Left pin with side chamber removed",
+      "factor": 1,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "Right pin with servo removed",
+      "factor": 0,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "Right pin with servo removed",
+      "factor": 0.25,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "Right pin with servo removed",
+      "factor": 0.5,
+      "count": 1,
+      "pairs": [
+        [
+          "Pitch trunnion R",
+          "625 support R",
+          84.59680697586562
+        ]
+      ]
+    },
+    {
+      "task": "Right pin with servo removed",
+      "factor": 1,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "Left cap axial lift",
+      "factor": 0,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "Left cap axial lift",
+      "factor": 0.25,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "Left cap axial lift",
+      "factor": 0.5,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "task": "Left cap axial lift",
+      "factor": 1,
+      "count": 0,
+      "pairs": []
+    }
+  ],
+  "pairedPinAndBearingWithdrawal": [
+    {
+      "s": "L",
+      "distance": 0,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "s": "L",
+      "distance": 3,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "s": "L",
+      "distance": 6,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "s": "L",
+      "distance": 12,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "s": "L",
+      "distance": 18,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "s": "R",
+      "distance": 0,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "s": "R",
+      "distance": 3,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "s": "R",
+      "distance": 6,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "s": "R",
+      "distance": 12,
+      "count": 0,
+      "pairs": []
+    },
+    {
+      "s": "R",
+      "distance": 18,
+      "count": 0,
+      "pairs": []
+    }
+  ]
+}

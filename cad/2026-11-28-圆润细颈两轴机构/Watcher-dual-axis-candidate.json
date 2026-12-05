@@ -1,0 +1,294 @@
+{
+  "commands": [
+    {
+      "command": "timeline.suppress",
+      "params": {
+        "features": [
+          611
+        ],
+        "suppressed": true
+      }
+    },
+    {
+      "command": "solid.remove",
+      "params": {
+        "name": "Replace yaw drive placeholders and fixed fork",
+        "bodies": [
+          "yaw_bldc_envelope",
+          "yaw_rotor_coupling_envelope",
+          "yaw_stator_foot_0",
+          "yaw_stator_foot_1",
+          "yaw_carrier",
+          "neck_boot",
+          "yaw_only_fastener_0",
+          "yaw_only_fastener_1",
+          "yaw_only_fastener_head_0",
+          "yaw_only_fastener_head_1"
+        ]
+      }
+    },
+    {
+      "command": "solid.move",
+      "params": {
+        "name": "Raise original glass and head 12",
+        "bodies": [
+          "head",
+          "watch_glass_cover",
+          "watch_hidden_display_stack",
+          "watch_hidden_shoulder",
+          "watch_rear_hatch",
+          "watch_fpc_fold_keepout",
+          "watch_fpc_short_edge_keepout",
+          "watch_tape_trial_0",
+          "watch_tape_trial_1",
+          "watch_tape_trial_2",
+          "pcb",
+          "servo_connector_keepout"
+        ],
+        "translate": [
+          0,
+          0,
+          12
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "wr2_yaw_servo",
+        "body_name": "wr2_yaw_servo",
+        "corner": [
+          -8.2,
+          -4.275,
+          -33.05
+        ],
+        "length": 16.4,
+        "width": 8.55,
+        "height": 17.05,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "name": "wr2_yaw_disc",
+        "body_name": "wr2_yaw_disc",
+        "base": [
+          0,
+          0,
+          -15
+        ],
+        "diameter": 16.5,
+        "height": 2,
+        "axis": "Z"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "name": "wr2_yaw_insert",
+        "body_name": "wr2_yaw_insert",
+        "base": [
+          0,
+          0,
+          -13
+        ],
+        "diameter": 8,
+        "height": 1.21,
+        "axis": "Z"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "name": "wr2_neck_shroud",
+        "body_name": "wr2_neck_shroud",
+        "base": [
+          0,
+          0,
+          13.5
+        ],
+        "diameter": 38,
+        "height": 10,
+        "axis": "Z"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "name": "wr2_neck_shroud aperture",
+        "body_name": "wr2_neck_shroud",
+        "base": [
+          0,
+          0,
+          13.3
+        ],
+        "diameter": 34,
+        "height": 13.4,
+        "axis": "Z",
+        "operation": "cut",
+        "targets": [
+          "wr2_neck_shroud"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "name": "torso aperture",
+        "body_name": "torso",
+        "base": [
+          14,
+          0,
+          -38
+        ],
+        "diameter": 5.5,
+        "height": 57,
+        "axis": "Z",
+        "operation": "cut",
+        "targets": [
+          "torso"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "wr2_fork_base",
+        "body_name": "wr2_fork_base",
+        "corner": [
+          -19,
+          1,
+          26.5
+        ],
+        "length": 38,
+        "width": 7,
+        "height": 4,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "name": "wr2_fork_core",
+        "body_name": "wr2_fork_core",
+        "base": [
+          0,
+          0,
+          24.5
+        ],
+        "diameter": 8,
+        "height": 2.05,
+        "axis": "Z"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "wr2_fork_l",
+        "body_name": "wr2_fork_l",
+        "corner": [
+          -19,
+          2,
+          29.5
+        ],
+        "length": 3,
+        "width": 7,
+        "height": 21.5,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "wr2_fork_r",
+        "body_name": "wr2_fork_r",
+        "corner": [
+          16,
+          2,
+          29.5
+        ],
+        "length": 3,
+        "width": 7,
+        "height": 21.5,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "name": "wr2_pin_l",
+        "body_name": "wr2_pin_l",
+        "base": [
+          -22,
+          3.5,
+          49
+        ],
+        "diameter": 4,
+        "height": 7,
+        "axis": "X"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "name": "wr2_pin_r",
+        "body_name": "wr2_pin_r",
+        "base": [
+          15,
+          3.5,
+          49
+        ],
+        "diameter": 4,
+        "height": 7,
+        "axis": "X"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "wr2_pitch_servo",
+        "body_name": "wr2_pitch_servo",
+        "corner": [
+          -15.05,
+          -1.775,
+          41.4
+        ],
+        "length": 17.05,
+        "width": 8.55,
+        "height": 16.4,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "name": "wr2_pitch_horn",
+        "body_name": "wr2_pitch_horn",
+        "base": [
+          3,
+          3.5,
+          49
+        ],
+        "diameter": 16.5,
+        "height": 2,
+        "axis": "X"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "name": "wr2_wire_passage",
+        "body_name": "wr2_wire_passage",
+        "base": [
+          14,
+          0,
+          -35
+        ],
+        "diameter": 4.2,
+        "height": 57,
+        "axis": "Z"
+      }
+    }
+  ]
+}

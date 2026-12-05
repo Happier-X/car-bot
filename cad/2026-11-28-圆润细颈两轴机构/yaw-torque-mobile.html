@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>短颈单轴 · 转头扭矩门槛</title>
+<style>
+:root{color-scheme:light dark;font:17px/1.6 system-ui,sans-serif}
+body{max-width:46rem;margin:auto;padding:1.4rem 1rem 3rem}
+h1{font-size:1.65rem;line-height:1.2} h2{font-size:1.12rem;margin-top:1.8rem}
+dl{display:grid;grid-template-columns:repeat(3,1fr);gap:.45rem}dl div{border:1px solid currentColor;border-radius:.6rem;padding:.5rem;text-align:center}dd{margin:0;font-weight:750;font-size:1.4rem}dt,small{font-size:.82rem}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:left;border-bottom:1px solid GrayText;padding:.35rem .2rem}a{overflow-wrap:anywhere}
+</style>
+<main>
+<h1>短颈单轴转头要多大扭矩</h1>
+<dl aria-label="输出轴扭矩筛选值">
+  <div><dt>持续保持</dt><dd>20</dd><small>mN·m</small></div>
+  <div><dt>带载运行</dt><dd>23</dd><small>mN·m</small></div>
+  <div><dt>启动换向</dt><dd>26</dd><small>mN·m</small></div>
+</dl>
+<p>电机及驱动整支路在板端 4.75 V 时最坏 ≤0.30 A。若用 8／9 V 升压，约 1.21 W 到驱动母线。屏、音频和主控合计须 ≤0.60 A 才同时留有 0.10 A 余量。</p>
+<h2>转 90° 的三个档</h2>
+<table><thead><tr><th>用时</th><th>峰速</th><th>加速扭矩</th><th>峰速输出功率</th></tr></thead><tbody>
+<tr><td>1.0 s</td><td>30 rpm</td><td>≤0.205 mN·m</td><td>72.3 mW</td></tr>
+<tr><td>1.5 s</td><td>20 rpm</td><td>≤0.091 mN·m</td><td>48.2 mW</td></tr>
+<tr><td>2.0 s</td><td>15 rpm</td><td>≤0.051 mN·m</td><td>36.1 mW</td></tr>
+</tbody></table>
+<p>正式 CAD 估算旋转总重 39.6–72.5 g，径向偏心 ≤10.5 mm，绕 Z 惯量 1.61–3.26×10⁻⁵ kg·m²。30° 倾斜和 0.8g 制动同向可合计 7.82 mN·m。线束和软套回弹暂给 5 mN·m，轴系启动摩擦暂给 4 mN·m，最后乘 1.5。</p>
+<h2>候选结论</h2>
+<p><strong>GM12-15BY 5 V</strong>：已查额定绕组单相就要 2.5 W，排除额定直供。降流后启动与运行曲线缺失。</p>
+<p><strong>M 创 2804</strong>：原厂最低 7.4 V。升压时估算启动铜耗 1.37 W，当前母线约 1.21 W，且磁环与现有走线冲突。暂缓定型。</p>
+<p><strong>N10 3 V／150:1</strong>：厂家额定点 31 rpm、44.1 mN·m、≤130 mA。纸面可评审 1.5–2 秒档，仍需核保持、换向、装配与噪声。它是有刷方案。</p>
+<p>以上为模型与规格估算。未改 CAD／EDA，未采购。<a href="yaw-torque-study.md">完整计算、假设与来源</a></p>
+</main>
+</html>

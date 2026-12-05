@@ -1,0 +1,20 @@
+{"commands":[
+  {"command":"timeline.suppress","params":{"features":[611],"suppressed":true}},
+  {"command":"solid.cylinder","params":{"name":"t2804_rotor","body_name":"t2804_rotor","base":[0,0,-22.8],"diameter":34.5,"height":11}},
+  {"command":"solid.cylinder","params":{"name":"t2804_rotor bore","body_name":"t2804_rotor","base":[0,0,-22.900000000000002],"diameter":6.5,"height":11.2,"operation":"cut","targets":["t2804_rotor"]}},
+  {"command":"solid.cylinder","params":{"name":"t2804_stator","body_name":"t2804_stator","base":[0,0,-26.8],"diameter":34.5,"height":4}},
+  {"command":"solid.cylinder","params":{"name":"t2804_stator bore","body_name":"t2804_stator","base":[0,0,-26.900000000000002],"diameter":6.5,"height":4.2,"operation":"cut","targets":["t2804_stator"]}},
+  {"command":"solid.cylinder","params":{"name":"t2804_ring","body_name":"t2804_ring","base":[0,0,-31.3],"diameter":12,"height":4.5}},
+  {"command":"solid.cylinder","params":{"name":"t2804_ring bore","body_name":"t2804_ring","base":[0,0,-31.400000000000002],"diameter":5.4,"height":4.7,"operation":"cut","targets":["t2804_ring"]}},
+  {"command":"sketch.create3d","params":{"name":"t2804_lower_path"}},
+  {"command":"sketch.line3d","params":{"points":[[14,0,-39.3],[7.5,0,-39.3]]}},
+  {"command":"sketch.arc3d","params":{"start":[7.5,0,-39.3],"through":[2.1966991411008934,0,-37.103300858899104],"end":[0,0,-31.8]}},
+  {"command":"sketch.line3d","params":{"points":[[0,0,-31.8],[0,0,24.5]]}},
+  {"command":"solid.pipe","params":{"name":"t2804_wire_lower","body_name":"t2804_wire_lower","path_sketch":"t2804_lower_path","path":["w1","w2","w3"],"diameter":4.2}},
+  {"command":"solid.box","params":{"name":"Cable relief through bottom cover","body_name":"bottom_plate","corner":[-3.25,-3.25,-41.9],"length":19.5,"width":6.5,"height":3.6,"operation":"cut","targets":["bottom_plate"]}},
+  {"command":"solid.box","params":{"name":"Cable relief in dock adapter","body_name":"dock_robot_adapter","corner":[-3.25,-3.25,-41.9],"length":19.5,"width":6.5,"height":1.1,"operation":"cut","targets":["dock_robot_adapter"]}},
+  {"command":"solid.box","params":{"name":"t2804_sensor","body_name":"t2804_sensor","corner":[-11.6,-4,-30.95],"length":5,"width":8,"height":1.6}},
+  {"command":"solid.box","params":{"name":"t2804_sensor_plug","body_name":"t2804_sensor_plug","corner":[-11.6,4,-31.2],"length":4.5,"width":4.5,"height":3}},
+  {"command":"inspect.clearance","params":{"bodies":["t2804_wire_lower"],"against":["t2804_rotor","t2804_stator","t2804_ring","torso","yaw_shaft","yaw_rotor_coupling_envelope","bottom_plate","dock_robot_adapter","dock_PCB2_outline_reference","robot_J7_envelope","robot_USB_internal_extension_route","robot_J6_rear_floor_route","yaw_driver_keepout","yaw_stator_foot_0","yaw_stator_foot_1","t2804_sensor","t2804_sensor_plug"],"clearance":1,"nearest":10,"min_volume":0.00001}},
+  {"command":"inspect.clearance","params":{"bodies":["t2804_sensor","t2804_sensor_plug"],"against":["t2804_rotor","t2804_stator","t2804_ring","torso","yaw_shaft","yaw_rotor_coupling_envelope","bottom_plate","dock_robot_adapter","dock_PCB2_outline_reference","robot_J7_envelope","robot_USB_internal_extension_route","robot_J6_rear_floor_route","yaw_driver_keepout","yaw_stator_foot_0","yaw_stator_foot_1","t2804_wire_lower"],"clearance":1,"nearest":5,"min_volume":0.00001}}
+]}

@@ -1,0 +1,1960 @@
+{
+"keyedHeadRevision": {
+  "grid": [
+    {
+      "set": "neutral",
+      "p": 0,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "fork",
+      "p": -30,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "fork",
+      "p": -22.5,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "fork",
+      "p": -15,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "fork",
+      "p": -7.5,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "fork",
+      "p": 0,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "fork",
+      "p": 7.5,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "fork",
+      "p": 15,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "fork",
+      "p": 22.5,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "fork",
+      "p": 30,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -30,
+      "y": -90,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -15,
+      "y": -90,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 0,
+      "y": -90,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 15,
+      "y": -90,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 30,
+      "y": -90,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -30,
+      "y": -67.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -15,
+      "y": -67.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 0,
+      "y": -67.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 15,
+      "y": -67.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 30,
+      "y": -67.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -30,
+      "y": -45,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -15,
+      "y": -45,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 0,
+      "y": -45,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 15,
+      "y": -45,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 30,
+      "y": -45,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -30,
+      "y": -22.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -15,
+      "y": -22.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 0,
+      "y": -22.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 15,
+      "y": -22.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 30,
+      "y": -22.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -30,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -15,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 0,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 15,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 30,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -30,
+      "y": 22.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -15,
+      "y": 22.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 0,
+      "y": 22.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 15,
+      "y": 22.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 30,
+      "y": 22.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -30,
+      "y": 45,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -15,
+      "y": 45,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 0,
+      "y": 45,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 15,
+      "y": 45,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 30,
+      "y": 45,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -30,
+      "y": 67.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -15,
+      "y": 67.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 0,
+      "y": 67.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 15,
+      "y": 67.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 30,
+      "y": 67.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -30,
+      "y": 90,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -15,
+      "y": 90,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 0,
+      "y": 90,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 15,
+      "y": 90,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 30,
+      "y": 90,
+      "count": 0,
+      "contacts": []
+    }
+  ],
+  "withdrawal": [
+    {
+      "z": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "z": 0.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "z": 1,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "z": 2,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "z": 4,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "z": 6,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "z": 15,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "z": 30,
+      "count": 0,
+      "contacts": []
+    }
+  ]
+},
+  "cadSHA256": "5D0AEAFBAB4D8B40E60697AE71FF537EF3F2442CC9A6F39B7B6F782DDB4E2428",
+  "rearPlateRemoval": [
+    [
+      2,
+      0,
+      []
+    ],
+    [
+      4,
+      1,
+      [
+        [
+          "PY206 removable rear plate",
+          "0003_14_1",
+          0.20746122516418555
+        ]
+      ]
+    ],
+    [
+      8,
+      1,
+      [
+        [
+          "PY206 removable rear plate",
+          "0003_14_1",
+          1220.222340579282
+        ]
+      ]
+    ],
+    [
+      14,
+      2,
+      [
+        [
+          "PY206 removable rear plate",
+          "0003_14_1",
+          318.7998489158906
+        ],
+        [
+          "PY206 removable rear plate",
+          "0003_15",
+          158.28956185442837
+        ]
+      ]
+    ]
+  ],
+  "wholeHeadWithdrawal": [
+    [
+      0,
+      0,
+      []
+    ],
+    [
+      2,
+      0,
+      []
+    ],
+    [
+      6,
+      0,
+      []
+    ],
+    [
+      15,
+      0,
+      []
+    ],
+    [
+      30,
+      0,
+      []
+    ]
+  ],
+  "massBounds": {
+    "mass": [
+      24.233441566527837,
+      47.095986578215715
+    ],
+    "R": [
+      33.79362125842098,
+      47.24121958063263
+    ],
+    "M": [
+      8.993931627740372,
+      21.42120591420276
+    ]
+  },
+  "headMassProperties": [
+    {
+      "name": "PY206 rounded tray",
+      "bbox": {
+        "max": [
+          24.12,
+          97.9,
+          -45.89999999999999
+        ],
+        "min": [
+          -30.88,
+          51.900000000000006,
+          -64.2
+        ]
+      },
+      "volume_mm3": 5032.7176578340695,
+      "center_of_mass": [
+        -3.440762608609782,
+        75.66532185325592,
+        -56.50797906279052
+      ]
+    },
+    {
+      "name": "PY206 removable rear plate",
+      "bbox": {
+        "max": [
+          18.82,
+          90.6,
+          -51.19999999999999
+        ],
+        "min": [
+          -25.58,
+          59.2,
+          -53
+        ]
+      },
+      "volume_mm3": 2358.288000000005,
+      "center_of_mass": [
+        -3.019677596629418,
+        75.05387433595897,
+        -52.1
+      ]
+    },
+    {
+      "name": "watch_glass_cover",
+      "bbox": {
+        "max": [
+          19.37,
+          93.55000000000001,
+          -63.499999999999986
+        ],
+        "min": [
+          -26.13,
+          56.25,
+          -64.8
+        ]
+      },
+      "volume_mm3": 2102.3115398096843,
+      "center_of_mass": [
+        -3.3800000000000003,
+        74.89999999999999,
+        -64.14910006261954
+      ]
+    },
+    {
+      "name": "watch_hidden_display_stack",
+      "bbox": {
+        "max": [
+          19.37,
+          93.55000000000001,
+          -62.489999999999995
+        ],
+        "min": [
+          -26.13,
+          56.25,
+          -63.5
+        ]
+      },
+      "volume_mm3": 1635.8755243563512,
+      "center_of_mass": [
+        -3.38,
+        74.89999999999999,
+        -62.995
+      ]
+    },
+    {
+      "name": "pcb",
+      "bbox": {
+        "max": [
+          21.62,
+          92.9,
+          -57.5
+        ],
+        "min": [
+          -28.38,
+          56.9,
+          -59.099999999999994
+        ]
+      },
+      "volume_mm3": 2855.6715064905907,
+      "center_of_mass": [
+        -3.379999999999999,
+        74.9,
+        -58.3
+      ]
+    }
+  ],
+  "initial": [
+    {
+      "set": "fork_and_00",
+      "p": -30,
+      "y": 0,
+      "count": 3,
+      "contacts": [
+        [
+          "PY206 rounded tray",
+          "9G3DXJ-010001_4",
+          12.125502714228464
+        ],
+        [
+          "PY206 rounded tray",
+          "0003_15",
+          171.7031243675784
+        ],
+        [
+          "PY206 removable rear plate",
+          "0003_15",
+          3.716812636302158
+        ]
+      ]
+    },
+    {
+      "set": "fork_and_00",
+      "p": -22.5,
+      "y": 0,
+      "count": 1,
+      "contacts": [
+        [
+          "PY206 rounded tray",
+          "0003_15",
+          1.596020310876866
+        ]
+      ]
+    },
+    {
+      "set": "fork_and_00",
+      "p": -15,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "fork_and_00",
+      "p": -7.5,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "fork_and_00",
+      "p": 0,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "fork_and_00",
+      "p": 7.5,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "fork_and_00",
+      "p": 15,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "fork_and_00",
+      "p": 22.5,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "fork_and_00",
+      "p": 30,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -30,
+      "y": -90,
+      "count": 1,
+      "contacts": [
+        [
+          "PY206 rounded tray",
+          "033",
+          697.2204227069171
+        ]
+      ]
+    },
+    {
+      "set": "base",
+      "p": -15,
+      "y": -90,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 0,
+      "y": -90,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 15,
+      "y": -90,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 30,
+      "y": -90,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -30,
+      "y": -67.5,
+      "count": 3,
+      "contacts": [
+        [
+          "PY206 rounded tray",
+          "033",
+          599.9824141207523
+        ],
+        [
+          "033",
+          "watch_hidden_display_stack",
+          24.18966635536382
+        ],
+        [
+          "033",
+          "watch_glass_cover",
+          42.01228782297132
+        ]
+      ]
+    },
+    {
+      "set": "base",
+      "p": -15,
+      "y": -67.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 0,
+      "y": -67.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 15,
+      "y": -67.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 30,
+      "y": -67.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -30,
+      "y": -45,
+      "count": 3,
+      "contacts": [
+        [
+          "PY206 rounded tray",
+          "033",
+          531.107226969577
+        ],
+        [
+          "033",
+          "watch_hidden_display_stack",
+          37.432139839536575
+        ],
+        [
+          "033",
+          "watch_glass_cover",
+          69.93458902326411
+        ]
+      ]
+    },
+    {
+      "set": "base",
+      "p": -15,
+      "y": -45,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 0,
+      "y": -45,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 15,
+      "y": -45,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 30,
+      "y": -45,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -30,
+      "y": -22.5,
+      "count": 3,
+      "contacts": [
+        [
+          "PY206 rounded tray",
+          "033",
+          713.3637931295782
+        ],
+        [
+          "033",
+          "watch_hidden_display_stack",
+          34.33025224915407
+        ],
+        [
+          "033",
+          "watch_glass_cover",
+          63.991242416690234
+        ]
+      ]
+    },
+    {
+      "set": "base",
+      "p": -15,
+      "y": -22.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 0,
+      "y": -22.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 15,
+      "y": -22.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 30,
+      "y": -22.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -30,
+      "y": 0,
+      "count": 3,
+      "contacts": [
+        [
+          "PY206 rounded tray",
+          "033",
+          800.577514827996
+        ],
+        [
+          "033",
+          "watch_hidden_display_stack",
+          39.35323659477531
+        ],
+        [
+          "033",
+          "watch_glass_cover",
+          68.10271894083752
+        ]
+      ]
+    },
+    {
+      "set": "base",
+      "p": -15,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 0,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 15,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 30,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -30,
+      "y": 22.5,
+      "count": 3,
+      "contacts": [
+        [
+          "PY206 rounded tray",
+          "033",
+          713.4822698877705
+        ],
+        [
+          "033",
+          "watch_hidden_display_stack",
+          34.35031467797643
+        ],
+        [
+          "033",
+          "watch_glass_cover",
+          64.01820695809833
+        ]
+      ]
+    },
+    {
+      "set": "base",
+      "p": -15,
+      "y": 22.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 0,
+      "y": 22.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 15,
+      "y": 22.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 30,
+      "y": 22.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -30,
+      "y": 45,
+      "count": 3,
+      "contacts": [
+        [
+          "PY206 rounded tray",
+          "033",
+          531.1639402825525
+        ],
+        [
+          "033",
+          "watch_hidden_display_stack",
+          37.45148072484291
+        ],
+        [
+          "033",
+          "watch_glass_cover",
+          69.95822362490648
+        ]
+      ]
+    },
+    {
+      "set": "base",
+      "p": -15,
+      "y": 45,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 0,
+      "y": 45,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 15,
+      "y": 45,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 30,
+      "y": 45,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -30,
+      "y": 67.5,
+      "count": 3,
+      "contacts": [
+        [
+          "PY206 rounded tray",
+          "033",
+          600.1305441115526
+        ],
+        [
+          "033",
+          "watch_hidden_display_stack",
+          24.205819266973258
+        ],
+        [
+          "033",
+          "watch_glass_cover",
+          42.02946120763316
+        ]
+      ]
+    },
+    {
+      "set": "base",
+      "p": -15,
+      "y": 67.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 0,
+      "y": 67.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 15,
+      "y": 67.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 30,
+      "y": 67.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -30,
+      "y": 90,
+      "count": 1,
+      "contacts": [
+        [
+          "PY206 rounded tray",
+          "033",
+          697.3121918846002
+        ]
+      ]
+    },
+    {
+      "set": "base",
+      "p": -15,
+      "y": 90,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 0,
+      "y": 90,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 15,
+      "y": 90,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 30,
+      "y": 90,
+      "count": 0,
+      "contacts": []
+    }
+  ],
+  "raise8": [
+    {
+      "h": 8,
+      "p": -30,
+      "y": 0,
+      "count": 1,
+      "contacts": [
+        [
+          "PY206 rounded tray",
+          "0003_15",
+          2.04514153826208
+        ]
+      ]
+    },
+    {
+      "h": 8,
+      "p": -25,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "h": 8,
+      "p": -22.5,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "h": 8,
+      "p": -15,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "h": 8,
+      "p": 0,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "h": 8,
+      "p": 22.5,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "h": 8,
+      "p": 30,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "h": 8,
+      "p": -30,
+      "y": -90,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "h": 8,
+      "p": -25,
+      "y": -90,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "h": 8,
+      "p": 30,
+      "y": -90,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "h": 8,
+      "p": -30,
+      "y": -67.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "h": 8,
+      "p": -25,
+      "y": -67.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "h": 8,
+      "p": 30,
+      "y": -67.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "h": 8,
+      "p": -30,
+      "y": -45,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "h": 8,
+      "p": -25,
+      "y": -45,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "h": 8,
+      "p": 30,
+      "y": -45,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "h": 8,
+      "p": -30,
+      "y": -22.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "h": 8,
+      "p": -25,
+      "y": -22.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "h": 8,
+      "p": 30,
+      "y": -22.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "h": 8,
+      "p": -30,
+      "y": 22.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "h": 8,
+      "p": -25,
+      "y": 22.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "h": 8,
+      "p": 30,
+      "y": 22.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "h": 8,
+      "p": -30,
+      "y": 45,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "h": 8,
+      "p": -25,
+      "y": 45,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "h": 8,
+      "p": 30,
+      "y": 45,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "h": 8,
+      "p": -30,
+      "y": 67.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "h": 8,
+      "p": -25,
+      "y": 67.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "h": 8,
+      "p": 30,
+      "y": 67.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "h": 8,
+      "p": -30,
+      "y": 90,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "h": 8,
+      "p": -25,
+      "y": 90,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "h": 8,
+      "p": 30,
+      "y": 90,
+      "count": 0,
+      "contacts": []
+    }
+  ],
+  "final": [
+    {
+      "set": "neutral",
+      "p": 0,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "fork_and_00",
+      "p": -30,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "fork_and_00",
+      "p": -22.5,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "fork_and_00",
+      "p": -15,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "fork_and_00",
+      "p": -7.5,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "fork_and_00",
+      "p": 0,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "fork_and_00",
+      "p": 7.5,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "fork_and_00",
+      "p": 15,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "fork_and_00",
+      "p": 22.5,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "fork_and_00",
+      "p": 30,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -30,
+      "y": -90,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -15,
+      "y": -90,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 0,
+      "y": -90,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 15,
+      "y": -90,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 30,
+      "y": -90,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -30,
+      "y": -67.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -15,
+      "y": -67.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 0,
+      "y": -67.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 15,
+      "y": -67.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 30,
+      "y": -67.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -30,
+      "y": -45,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -15,
+      "y": -45,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 0,
+      "y": -45,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 15,
+      "y": -45,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 30,
+      "y": -45,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -30,
+      "y": -22.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -15,
+      "y": -22.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 0,
+      "y": -22.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 15,
+      "y": -22.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 30,
+      "y": -22.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -30,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -15,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 0,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 15,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 30,
+      "y": 0,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -30,
+      "y": 22.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -15,
+      "y": 22.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 0,
+      "y": 22.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 15,
+      "y": 22.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 30,
+      "y": 22.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -30,
+      "y": 45,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -15,
+      "y": 45,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 0,
+      "y": 45,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 15,
+      "y": 45,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 30,
+      "y": 45,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -30,
+      "y": 67.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -15,
+      "y": 67.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 0,
+      "y": 67.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 15,
+      "y": 67.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 30,
+      "y": 67.5,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -30,
+      "y": 90,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": -15,
+      "y": 90,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 0,
+      "y": 90,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 15,
+      "y": 90,
+      "count": 0,
+      "contacts": []
+    },
+    {
+      "set": "base",
+      "p": 30,
+      "y": 90,
+      "count": 0,
+      "contacts": []
+    }
+  ],
+  "trayCommands": [
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "PY206 rounded tray",
+        "body_name": "PY206 rounded tray",
+        "length": 55,
+        "width": 46,
+        "height": 13,
+        "center": [
+          -3.38,
+          65.4,
+          -57.7
+        ]
+      }
+    },
+    {
+      "command": "solid.fillet",
+      "params": {
+        "name": "PY206 rounded tray R6",
+        "body": "PY206 rounded tray",
+        "radius": 6,
+        "tangent_chain": false,
+        "edges": [
+          [
+            -30.88,
+            42.400000000000006,
+            -57.7
+          ],
+          [
+            -30.88,
+            88.4,
+            -57.7
+          ],
+          [
+            24.12,
+            42.400000000000006,
+            -57.7
+          ],
+          [
+            24.12,
+            88.4,
+            -57.7
+          ]
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "PY206 tray cavity",
+        "body_name": "PY206 tray cavity",
+        "length": 51.6,
+        "width": 42.6,
+        "height": 13.7,
+        "center": [
+          -3.38,
+          65.4,
+          -59
+        ]
+      }
+    },
+    {
+      "command": "solid.fillet",
+      "params": {
+        "name": "PY206 tray cavity R4.3",
+        "body": "PY206 tray cavity",
+        "radius": 4.3,
+        "tangent_chain": false,
+        "edges": [
+          [
+            -29.18,
+            44.10000000000001,
+            -59
+          ],
+          [
+            -29.18,
+            86.7,
+            -59
+          ],
+          [
+            22.42,
+            44.10000000000001,
+            -59
+          ],
+          [
+            22.42,
+            86.7,
+            -59
+          ]
+        ]
+      }
+    },
+    {
+      "command": "solid.combine",
+      "params": {
+        "name": "Hollow PY206 tray 1.7 mm",
+        "target": "PY206 rounded tray",
+        "tools": [
+          "PY206 tray cavity"
+        ],
+        "operation": "cut"
+      }
+    }
+  ],
+  "interfaceCommands": [
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "PY206 rear service opening",
+        "length": 45,
+        "width": 32,
+        "height": 3,
+        "center": [
+          -3.38,
+          65.4,
+          -51.6
+        ],
+        "operation": "cut",
+        "targets": [
+          "PY206 rounded tray"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "PY206 removable rear plate",
+        "body_name": "PY206 removable rear plate",
+        "length": 44.4,
+        "width": 31.4,
+        "height": 1.8,
+        "center": [
+          -3.38,
+          65.4,
+          -52.1
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "PY206 rear lead opening 12 x 7",
+        "length": 12,
+        "width": 7,
+        "height": 3,
+        "center": [
+          -9,
+          63,
+          -52.1
+        ],
+        "operation": "cut",
+        "targets": [
+          "PY206 removable rear plate"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "Verified stock bore adapter trial",
+        "body_name": "PY206 single datum adapter trial",
+        "length": 9,
+        "width": 11.8,
+        "height": 6.7,
+        "center": [
+          -4.843,
+          89.4,
+          -47.85
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "name": "Stock coaxial bore trial Ø2.4",
+        "diameter": 2.4,
+        "base": [
+          -4.843,
+          93.735,
+          -52
+        ],
+        "axis": [
+          0,
+          0.029,
+          0.99958
+        ],
+        "height": 10,
+        "operation": "cut",
+        "targets": [
+          "PY206 single datum adapter trial"
+        ]
+      }
+    }
+  ]
+}

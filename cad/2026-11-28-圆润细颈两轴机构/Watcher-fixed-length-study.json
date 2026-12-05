@@ -1,0 +1,4841 @@
+{
+  "baseCommands": [
+    {
+      "command": "timeline.suppress",
+      "params": {
+        "features": [
+          611
+        ],
+        "suppressed": true
+      }
+    },
+    {
+      "command": "solid.remove",
+      "params": {
+        "name": "Replace yaw drive placeholders and fixed fork",
+        "bodies": [
+          "yaw_bldc_envelope",
+          "yaw_rotor_coupling_envelope",
+          "yaw_stator_foot_0",
+          "yaw_stator_foot_1",
+          "yaw_carrier",
+          "neck_boot",
+          "yaw_only_fastener_0",
+          "yaw_only_fastener_1",
+          "yaw_only_fastener_head_0",
+          "yaw_only_fastener_head_1"
+        ]
+      }
+    },
+    {
+      "command": "solid.move",
+      "params": {
+        "name": "Raise original glass and head 12",
+        "bodies": [
+          "head",
+          "watch_glass_cover",
+          "watch_hidden_display_stack",
+          "watch_hidden_shoulder",
+          "watch_rear_hatch",
+          "watch_fpc_fold_keepout",
+          "watch_fpc_short_edge_keepout",
+          "watch_tape_trial_0",
+          "watch_tape_trial_1",
+          "watch_tape_trial_2",
+          "pcb",
+          "servo_connector_keepout"
+        ],
+        "translate": [
+          0,
+          0,
+          12
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "wr2_yaw_servo",
+        "body_name": "wr2_yaw_servo",
+        "corner": [
+          -8.2,
+          -4.275,
+          -33.05
+        ],
+        "length": 16.4,
+        "width": 8.55,
+        "height": 17.05,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "name": "wr2_yaw_disc",
+        "body_name": "wr2_yaw_disc",
+        "base": [
+          0,
+          0,
+          -15
+        ],
+        "diameter": 16.5,
+        "height": 2,
+        "axis": "Z"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "name": "wr2_yaw_insert",
+        "body_name": "wr2_yaw_insert",
+        "base": [
+          0,
+          0,
+          -13
+        ],
+        "diameter": 8,
+        "height": 1.21,
+        "axis": "Z"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "name": "wr2_neck_shroud",
+        "body_name": "wr2_neck_shroud",
+        "base": [
+          0,
+          0,
+          13.5
+        ],
+        "diameter": 45,
+        "height": 10,
+        "axis": "Z"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "name": "wr2_neck_shroud aperture",
+        "body_name": "wr2_neck_shroud",
+        "base": [
+          0,
+          0,
+          13.3
+        ],
+        "diameter": 41,
+        "height": 13.4,
+        "axis": "Z",
+        "operation": "cut",
+        "targets": [
+          "wr2_neck_shroud"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "name": "torso aperture",
+        "body_name": "torso",
+        "base": [
+          14,
+          -8.4,
+          -38
+        ],
+        "diameter": 5.5,
+        "height": 57,
+        "axis": "Z",
+        "operation": "cut",
+        "targets": [
+          "torso"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "wr2_fork_base",
+        "body_name": "wr2_fork_base",
+        "corner": [
+          -19,
+          1,
+          26.5
+        ],
+        "length": 38,
+        "width": 7,
+        "height": 4,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "name": "wr2_fork_core",
+        "body_name": "wr2_fork_core",
+        "base": [
+          0,
+          0,
+          24.5
+        ],
+        "diameter": 8,
+        "height": 2.05,
+        "axis": "Z"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "wr2_fork_l",
+        "body_name": "wr2_fork_l",
+        "corner": [
+          -19,
+          2,
+          29.5
+        ],
+        "length": 3,
+        "width": 7,
+        "height": 21.5,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "wr2_fork_r",
+        "body_name": "wr2_fork_r",
+        "corner": [
+          16,
+          2,
+          29.5
+        ],
+        "length": 3,
+        "width": 7,
+        "height": 21.5,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "name": "wr2_pin_l",
+        "body_name": "wr2_pin_l",
+        "base": [
+          -22,
+          3.5,
+          49
+        ],
+        "diameter": 4,
+        "height": 7,
+        "axis": "X"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "name": "wr2_pin_r",
+        "body_name": "wr2_pin_r",
+        "base": [
+          15,
+          3.5,
+          49
+        ],
+        "diameter": 4,
+        "height": 7,
+        "axis": "X"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "wr2_pitch_servo",
+        "body_name": "wr2_pitch_servo",
+        "corner": [
+          -15.05,
+          -1.775,
+          41.4
+        ],
+        "length": 17.05,
+        "width": 8.55,
+        "height": 16.4,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "name": "wr2_pitch_horn",
+        "body_name": "wr2_pitch_horn",
+        "base": [
+          3,
+          3.5,
+          49
+        ],
+        "diameter": 16.5,
+        "height": 2,
+        "axis": "X"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "Rear entry passage",
+        "body_name": "head",
+        "corner": [
+          2.4,
+          10.8,
+          31.8
+        ],
+        "length": 8.2,
+        "width": 10,
+        "height": 11.6,
+        "operation": "cut",
+        "targets": [
+          "head"
+        ]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "name": "wr2_lower_liner",
+        "body_name": "wr2_lower_liner",
+        "base": [
+          14,
+          -8.4,
+          5.5
+        ],
+        "diameter": 5.4,
+        "height": 2
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "name": "wr2_lower_liner bore",
+        "body_name": "wr2_lower_liner",
+        "base": [
+          14,
+          -8.4,
+          5.4
+        ],
+        "diameter": 4.8,
+        "height": 2.2,
+        "operation": "cut",
+        "targets": [
+          "wr2_lower_liner"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "wr2_yaw_servo_shelf",
+        "body_name": "wr2_yaw_servo_shelf",
+        "corner": [
+          -9.2,
+          -5.3,
+          -35.25
+        ],
+        "length": 18.4,
+        "width": 10.6,
+        "height": 2,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "wr2_yaw_clamp_l",
+        "body_name": "wr2_yaw_clamp_l",
+        "corner": [
+          -10.3,
+          -5.3,
+          -33.25
+        ],
+        "length": 1.75,
+        "width": 10.6,
+        "height": 7,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "wr2_yaw_clamp_r",
+        "body_name": "wr2_yaw_clamp_r",
+        "corner": [
+          8.55,
+          -5.3,
+          -33.25
+        ],
+        "length": 1.75,
+        "width": 10.6,
+        "height": 7,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "wr2_pitch_shelf",
+        "body_name": "wr2_pitch_shelf",
+        "corner": [
+          -16,
+          -1.8,
+          39.05
+        ],
+        "length": 17.5,
+        "width": 8.7,
+        "height": 2,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "wr2_pitch_support_l",
+        "body_name": "wr2_pitch_support_l",
+        "corner": [
+          -16,
+          6.9,
+          39.05
+        ],
+        "length": 2.7,
+        "width": 2,
+        "height": 5,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "name": "Left pin captive head",
+        "body_name": "wr2_pin_head_l",
+        "base": [
+          -22.8,
+          3.5,
+          49
+        ],
+        "diameter": 5.8,
+        "height": 0.8,
+        "axis": "X"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "name": "Right pin captive head",
+        "body_name": "wr2_pin_head_r",
+        "base": [
+          22,
+          3.5,
+          49
+        ],
+        "diameter": 5.8,
+        "height": 0.8,
+        "axis": "X"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "wr2_bootstrap_stop_fixed",
+        "body_name": "wr2_bootstrap_stop_fixed",
+        "corner": [
+          9,
+          -1,
+          -14.5
+        ],
+        "length": 2,
+        "width": 2,
+        "height": 2,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "wr2_bootstrap_stop_moving",
+        "body_name": "wr2_bootstrap_stop_moving",
+        "corner": [
+          8.35,
+          2,
+          -14.5
+        ],
+        "length": 2,
+        "width": 2,
+        "height": 2,
+        "operation": "new"
+      }
+    }
+  ],
+  "targetSegmentLengthsMm": [
+    72.52764681466805,
+    28.339861436503337
+  ],
+  "poses": {
+    "-2,-2": {
+      "commands": [
+        {
+          "command": "solid.move",
+          "params": {
+            "name": "Pitch",
+            "bodies": [
+              "head",
+              "watch_glass_cover",
+              "watch_hidden_display_stack",
+              "watch_hidden_shoulder",
+              "watch_rear_hatch",
+              "watch_fpc_fold_keepout",
+              "watch_fpc_short_edge_keepout",
+              "watch_tape_trial_0",
+              "watch_tape_trial_1",
+              "watch_tape_trial_2",
+              "pcb",
+              "servo_connector_keepout",
+              "wr2_pitch_horn"
+            ],
+            "angle": -2,
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "origin": [
+              0,
+              3.5,
+              49
+            ]
+          }
+        },
+        {
+          "command": "solid.move",
+          "params": {
+            "name": "Yaw",
+            "bodies": [
+              "head",
+              "watch_glass_cover",
+              "watch_hidden_display_stack",
+              "watch_hidden_shoulder",
+              "watch_rear_hatch",
+              "watch_fpc_fold_keepout",
+              "watch_fpc_short_edge_keepout",
+              "watch_tape_trial_0",
+              "watch_tape_trial_1",
+              "watch_tape_trial_2",
+              "pcb",
+              "servo_connector_keepout",
+              "wr2_pitch_horn",
+              "wr2_fork_base",
+              "wr2_fork_l",
+              "wr2_fork_r",
+              "wr2_pitch_servo",
+              "wr2_pitch_shelf",
+              "wr2_pitch_support_l",
+              "wr2_pin_l",
+              "wr2_pin_r",
+              "wr2_pin_head_l",
+              "wr2_pin_head_r",
+              "yaw_shaft",
+              "wr2_yaw_disc",
+              "wr2_yaw_insert",
+              "wr2_fork_guide",
+              "wr2_guide_stem",
+              "wr2_guide_foot"
+            ],
+            "angle": -2,
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "origin": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "command": "sketch.create3d",
+          "params": {
+            "name": "wr2_dynamic_path"
+          }
+        },
+        {
+          "command": "sketch.spline3d",
+          "params": {
+            "points": [
+              [
+                14,
+                -8.4,
+                -35
+              ],
+              [
+                14,
+                -8.4,
+                -33
+              ],
+              [
+                14.000139376510985,
+                -8.4,
+                -31
+              ],
+              [
+                14.010923389220702,
+                -8.4,
+                -29
+              ],
+              [
+                14.078881477628096,
+                -8.4,
+                -27
+              ],
+              [
+                14.274130149020262,
+                -8.4,
+                -25
+              ],
+              [
+                14.654325821536105,
+                -8.4,
+                -23
+              ],
+              [
+                15.22969797105938,
+                -8.4,
+                -21
+              ],
+              [
+                15.94392516274126,
+                -8.4,
+                -19
+              ],
+              [
+                16.67964818545784,
+                -8.4,
+                -17
+              ],
+              [
+                17.28808062518965,
+                -8.4,
+                -15
+              ],
+              [
+                17.632896157065403,
+                -8.4,
+                -13
+              ],
+              [
+                17.632896157065403,
+                -8.4,
+                -11
+              ],
+              [
+                17.28808062518965,
+                -8.4,
+                -9.000000000000004
+              ],
+              [
+                16.67964818545784,
+                -8.4,
+                -7
+              ],
+              [
+                15.943925162741262,
+                -8.4,
+                -5
+              ],
+              [
+                15.229697971059382,
+                -8.4,
+                -3.0000000000000036
+              ],
+              [
+                14.654325821536105,
+                -8.4,
+                -1
+              ],
+              [
+                14.274130149020264,
+                -8.4,
+                1
+              ],
+              [
+                14.078881477628096,
+                -8.4,
+                3
+              ],
+              [
+                14.010923389220702,
+                -8.4,
+                5
+              ],
+              [
+                14.000139376510985,
+                -8.4,
+                7
+              ],
+              [
+                14,
+                -8.4,
+                9
+              ],
+              [
+                14,
+                -8.4,
+                11
+              ],
+              [
+                14,
+                -8.378580537809288,
+                12.999489926056661
+              ],
+              [
+                14,
+                -8.000821314555315,
+                14.95868292145732
+              ],
+              [
+                14,
+                -7.171639421808215,
+                16.773509803757886
+              ],
+              [
+                14,
+                -5.93781899444653,
+                18.34157433591384
+              ],
+              [
+                14,
+                -4.368974699402201,
+                19.574403116356333
+              ],
+              [
+                14,
+                -2.553623934057869,
+                20.4024374288967
+              ],
+              [
+                14,
+                -0.5941924940087026,
+                20.778957887474057
+              ],
+              [
+                13.93114810958163,
+                1.3867632634664675,
+                20.8
+              ],
+              [
+                13.623516753217705,
+                3.2248707376880312,
+                20.8
+              ],
+              [
+                13.099461175189756,
+                4.9400523195302455,
+                20.8
+              ],
+              [
+                12.320857845405314,
+                6.648041963865326,
+                20.8
+              ],
+              [
+                11.277501866817902,
+                8.339268418806844,
+                20.843292880385867
+              ],
+              [
+                10.217134260551925,
+                9.972091344459761,
+                21.279926659455306
+              ],
+              [
+                9.560650167116854,
+                10.982986872513338,
+                21.815693646350084
+              ],
+              [
+                8.956040259742277,
+                11.913114966608704,
+                22.533547991357942
+              ],
+              [
+                8.404765982821884,
+                12.753960503056431,
+                23.415788343135574
+              ],
+              [
+                7.895217898050512,
+                13.51181638970957,
+                24.440659805937567
+              ],
+              [
+                7.4143520895483475,
+                14.195456865165152,
+                25.582890386955153
+              ],
+              [
+                6.960799562301855,
+                14.802207951840705,
+                26.81431417067881
+              ],
+              [
+                6.553777648138369,
+                15.308493280469072,
+                28.104565853617952
+              ],
+              [
+                6.232291232024034,
+                15.671290984930822,
+                29.421737193278183
+              ],
+              [
+                5.977814701114291,
+                15.937613426322983,
+                30.738338470236908
+              ],
+              [
+                5.805118257757503,
+                16.102196821850544,
+                32.045550616692395
+              ],
+              [
+                5.753229442323419,
+                16.122809612140053,
+                33.34070498114143
+              ],
+              [
+                5.834121218980091,
+                15.991226090648226,
+                34.6238665127545
+              ],
+              [
+                6.028897818267682,
+                15.7348402144489,
+                35.89721814439054
+              ],
+              [
+                6.293758101063678,
+                15.408267326437235,
+                37.164437212207446
+              ],
+              [
+                6.57359208013029,
+                15.077233337603177,
+                38.43006391186814
+              ],
+              [
+                6.816369516076126,
+                14.742220941988501,
+                39.69807397488842
+              ],
+              [
+                6.985696555967702,
+                14.297026759370999,
+                40.955557894307496
+              ],
+              [
+                7.074666625312915,
+                13.746567200495917,
+                42.17555139462316
+              ],
+              [
+                7.098220549970746,
+                13.08189868157748,
+                43.3289117519755
+              ],
+              [
+                7.082332638810623,
+                12.285780048202152,
+                44.38490776124997
+              ],
+              [
+                7.051858899701157,
+                11.389176941016684,
+                45.35380063623651
+              ]
+            ]
+          }
+        },
+        {
+          "command": "solid.pipe",
+          "params": {
+            "name": "wr2_dynamic_wire",
+            "body_name": "wr2_dynamic_wire",
+            "path_sketch": "wr2_dynamic_path",
+            "path": [
+              "w1"
+            ],
+            "diameter": 4.2
+          }
+        },
+        {
+          "command": "inspect.clearance",
+          "params": {
+            "bodies": [
+              "wr2_dynamic_wire"
+            ],
+            "against": [
+              "head",
+              "watch_glass_cover",
+              "watch_hidden_display_stack",
+              "watch_hidden_shoulder",
+              "watch_rear_hatch",
+              "watch_fpc_fold_keepout",
+              "watch_fpc_short_edge_keepout",
+              "watch_tape_trial_0",
+              "watch_tape_trial_1",
+              "watch_tape_trial_2",
+              "pcb",
+              "servo_connector_keepout",
+              "wr2_pitch_horn",
+              "wr2_fork_base",
+              "wr2_fork_l",
+              "wr2_fork_r",
+              "wr2_pitch_servo",
+              "wr2_pitch_shelf",
+              "wr2_pitch_support_l",
+              "wr2_pin_l",
+              "wr2_pin_r",
+              "wr2_pin_head_l",
+              "wr2_pin_head_r",
+              "yaw_shaft",
+              "wr2_yaw_disc",
+              "wr2_yaw_insert",
+              "torso",
+              "wr2_neck_shroud",
+              "wr2_lower_liner",
+              "bottom_plate",
+              "pack_shell",
+              "yaw_driver_keepout",
+              "wr2_fork_guide",
+              "wr2_guide_stem",
+              "wr2_guide_foot"
+            ],
+            "nearest": 3,
+            "clearance": 0.8,
+            "min_volume": 1E-05
+          }
+        }
+      ],
+      "segments_mm": [
+        72.52764881452077,
+        28.339864011446497
+      ],
+      "sampled_min_radius_mm": [
+        8.399999999994213,
+        8.046788454174852
+      ]
+    },
+    "-2,0": {
+      "commands": [
+        {
+          "command": "solid.move",
+          "params": {
+            "name": "Pitch",
+            "bodies": [
+              "head",
+              "watch_glass_cover",
+              "watch_hidden_display_stack",
+              "watch_hidden_shoulder",
+              "watch_rear_hatch",
+              "watch_fpc_fold_keepout",
+              "watch_fpc_short_edge_keepout",
+              "watch_tape_trial_0",
+              "watch_tape_trial_1",
+              "watch_tape_trial_2",
+              "pcb",
+              "servo_connector_keepout",
+              "wr2_pitch_horn"
+            ],
+            "angle": 0,
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "origin": [
+              0,
+              3.5,
+              49
+            ]
+          }
+        },
+        {
+          "command": "solid.move",
+          "params": {
+            "name": "Yaw",
+            "bodies": [
+              "head",
+              "watch_glass_cover",
+              "watch_hidden_display_stack",
+              "watch_hidden_shoulder",
+              "watch_rear_hatch",
+              "watch_fpc_fold_keepout",
+              "watch_fpc_short_edge_keepout",
+              "watch_tape_trial_0",
+              "watch_tape_trial_1",
+              "watch_tape_trial_2",
+              "pcb",
+              "servo_connector_keepout",
+              "wr2_pitch_horn",
+              "wr2_fork_base",
+              "wr2_fork_l",
+              "wr2_fork_r",
+              "wr2_pitch_servo",
+              "wr2_pitch_shelf",
+              "wr2_pitch_support_l",
+              "wr2_pin_l",
+              "wr2_pin_r",
+              "wr2_pin_head_l",
+              "wr2_pin_head_r",
+              "yaw_shaft",
+              "wr2_yaw_disc",
+              "wr2_yaw_insert",
+              "wr2_fork_guide",
+              "wr2_guide_stem",
+              "wr2_guide_foot"
+            ],
+            "angle": -2,
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "origin": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "command": "sketch.create3d",
+          "params": {
+            "name": "wr2_dynamic_path"
+          }
+        },
+        {
+          "command": "sketch.spline3d",
+          "params": {
+            "points": [
+              [
+                14,
+                -8.4,
+                -35
+              ],
+              [
+                14,
+                -8.4,
+                -33
+              ],
+              [
+                14.000139376510985,
+                -8.4,
+                -31
+              ],
+              [
+                14.010923389220702,
+                -8.4,
+                -29
+              ],
+              [
+                14.078881477628096,
+                -8.4,
+                -27
+              ],
+              [
+                14.274130149020262,
+                -8.4,
+                -25
+              ],
+              [
+                14.654325821536105,
+                -8.4,
+                -23
+              ],
+              [
+                15.22969797105938,
+                -8.4,
+                -21
+              ],
+              [
+                15.94392516274126,
+                -8.4,
+                -19
+              ],
+              [
+                16.67964818545784,
+                -8.4,
+                -17
+              ],
+              [
+                17.28808062518965,
+                -8.4,
+                -15
+              ],
+              [
+                17.632896157065403,
+                -8.4,
+                -13
+              ],
+              [
+                17.632896157065403,
+                -8.4,
+                -11
+              ],
+              [
+                17.28808062518965,
+                -8.4,
+                -9.000000000000004
+              ],
+              [
+                16.67964818545784,
+                -8.4,
+                -7
+              ],
+              [
+                15.943925162741262,
+                -8.4,
+                -5
+              ],
+              [
+                15.229697971059382,
+                -8.4,
+                -3.0000000000000036
+              ],
+              [
+                14.654325821536105,
+                -8.4,
+                -1
+              ],
+              [
+                14.274130149020264,
+                -8.4,
+                1
+              ],
+              [
+                14.078881477628096,
+                -8.4,
+                3
+              ],
+              [
+                14.010923389220702,
+                -8.4,
+                5
+              ],
+              [
+                14.000139376510985,
+                -8.4,
+                7
+              ],
+              [
+                14,
+                -8.4,
+                9
+              ],
+              [
+                14,
+                -8.4,
+                11
+              ],
+              [
+                14,
+                -8.378580537809288,
+                12.999489926056661
+              ],
+              [
+                14,
+                -8.000821314555315,
+                14.95868292145732
+              ],
+              [
+                14,
+                -7.171639421808215,
+                16.773509803757886
+              ],
+              [
+                14,
+                -5.93781899444653,
+                18.34157433591384
+              ],
+              [
+                14,
+                -4.368974699402201,
+                19.574403116356333
+              ],
+              [
+                14,
+                -2.553623934057869,
+                20.4024374288967
+              ],
+              [
+                14,
+                -0.5941924940087026,
+                20.778957887474057
+              ],
+              [
+                13.93114810958163,
+                1.3867632634664675,
+                20.8
+              ],
+              [
+                13.623516753217705,
+                3.2248707376880312,
+                20.8
+              ],
+              [
+                13.099461175189756,
+                4.9400523195302455,
+                20.8
+              ],
+              [
+                12.320857845405314,
+                6.648041963865326,
+                20.8
+              ],
+              [
+                11.277501866817902,
+                8.339268418806844,
+                20.843292880385867
+              ],
+              [
+                10.217134260551925,
+                9.972091344459761,
+                21.279926659455306
+              ],
+              [
+                9.560653114363506,
+                10.98298695917906,
+                21.815693646350084
+              ],
+              [
+                8.958019219188543,
+                11.913173159209677,
+                22.533547991357942
+              ],
+              [
+                8.424610660222932,
+                12.754544048816102,
+                23.415788343135574
+              ],
+              [
+                7.974551279280238,
+                13.514149239837659,
+                24.440659805937567
+              ],
+              [
+                7.619925256257227,
+                14.201501879014995,
+                25.582890386955153
+              ],
+              [
+                7.369986616951843,
+                14.81424036566268,
+                26.81431417067881
+              ],
+              [
+                7.230589123938528,
+                15.32839536599144,
+                28.104565853617952
+              ],
+              [
+                7.2023971452951585,
+                15.700028270612249,
+                29.421855305026366
+              ],
+              [
+                7.212189627802855,
+                15.980448279971174,
+                30.742273671270464
+              ],
+              [
+                7.218814200422773,
+                16.170151219406208,
+                32.06269203751458
+              ],
+              [
+                7.220767250324838,
+                16.22607925107591,
+                33.38311040375868
+              ],
+              [
+                7.217593627732121,
+                16.135198590686496,
+                34.70352877000279
+              ],
+              [
+                7.21003033536741,
+                15.91861423487789,
+                36.02394713624689
+              ],
+              [
+                7.199774256166096,
+                15.624918553179421,
+                37.344365502491
+              ],
+              [
+                7.188956508050473,
+                15.315138778189654,
+                38.6647838687351
+              ],
+              [
+                7.177495279185867,
+                14.986932125489346,
+                39.982945047513255
+              ],
+              [
+                7.161672217595584,
+                14.533818926078824,
+                41.27677911688706
+              ],
+              [
+                7.141737633624507,
+                13.962967130393508,
+                42.51447078445003
+              ],
+              [
+                7.117517785370696,
+                13.269401421323595,
+                43.66550018887577
+              ],
+              [
+                7.088580467533034,
+                12.440745058396082,
+                44.701484447151984
+              ],
+              [
+                7.056127071654973,
+                11.511401394141174,
+                45.639696961967005
+              ]
+            ]
+          }
+        },
+        {
+          "command": "solid.pipe",
+          "params": {
+            "name": "wr2_dynamic_wire",
+            "body_name": "wr2_dynamic_wire",
+            "path_sketch": "wr2_dynamic_path",
+            "path": [
+              "w1"
+            ],
+            "diameter": 4.2
+          }
+        },
+        {
+          "command": "inspect.clearance",
+          "params": {
+            "bodies": [
+              "wr2_dynamic_wire"
+            ],
+            "against": [
+              "head",
+              "watch_glass_cover",
+              "watch_hidden_display_stack",
+              "watch_hidden_shoulder",
+              "watch_rear_hatch",
+              "watch_fpc_fold_keepout",
+              "watch_fpc_short_edge_keepout",
+              "watch_tape_trial_0",
+              "watch_tape_trial_1",
+              "watch_tape_trial_2",
+              "pcb",
+              "servo_connector_keepout",
+              "wr2_pitch_horn",
+              "wr2_fork_base",
+              "wr2_fork_l",
+              "wr2_fork_r",
+              "wr2_pitch_servo",
+              "wr2_pitch_shelf",
+              "wr2_pitch_support_l",
+              "wr2_pin_l",
+              "wr2_pin_r",
+              "wr2_pin_head_l",
+              "wr2_pin_head_r",
+              "yaw_shaft",
+              "wr2_yaw_disc",
+              "wr2_yaw_insert",
+              "torso",
+              "wr2_neck_shroud",
+              "wr2_lower_liner",
+              "bottom_plate",
+              "pack_shell",
+              "yaw_driver_keepout",
+              "wr2_fork_guide",
+              "wr2_guide_stem",
+              "wr2_guide_foot"
+            ],
+            "nearest": 3,
+            "clearance": 0.8,
+            "min_volume": 1E-05
+          }
+        }
+      ],
+      "segments_mm": [
+        72.52764881452077,
+        28.339867005107337
+      ],
+      "sampled_min_radius_mm": [
+        8.399999999994213,
+        8.399999999988985
+      ]
+    },
+    "-2,2": {
+      "commands": [
+        {
+          "command": "solid.move",
+          "params": {
+            "name": "Pitch",
+            "bodies": [
+              "head",
+              "watch_glass_cover",
+              "watch_hidden_display_stack",
+              "watch_hidden_shoulder",
+              "watch_rear_hatch",
+              "watch_fpc_fold_keepout",
+              "watch_fpc_short_edge_keepout",
+              "watch_tape_trial_0",
+              "watch_tape_trial_1",
+              "watch_tape_trial_2",
+              "pcb",
+              "servo_connector_keepout",
+              "wr2_pitch_horn"
+            ],
+            "angle": 2,
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "origin": [
+              0,
+              3.5,
+              49
+            ]
+          }
+        },
+        {
+          "command": "solid.move",
+          "params": {
+            "name": "Yaw",
+            "bodies": [
+              "head",
+              "watch_glass_cover",
+              "watch_hidden_display_stack",
+              "watch_hidden_shoulder",
+              "watch_rear_hatch",
+              "watch_fpc_fold_keepout",
+              "watch_fpc_short_edge_keepout",
+              "watch_tape_trial_0",
+              "watch_tape_trial_1",
+              "watch_tape_trial_2",
+              "pcb",
+              "servo_connector_keepout",
+              "wr2_pitch_horn",
+              "wr2_fork_base",
+              "wr2_fork_l",
+              "wr2_fork_r",
+              "wr2_pitch_servo",
+              "wr2_pitch_shelf",
+              "wr2_pitch_support_l",
+              "wr2_pin_l",
+              "wr2_pin_r",
+              "wr2_pin_head_l",
+              "wr2_pin_head_r",
+              "yaw_shaft",
+              "wr2_yaw_disc",
+              "wr2_yaw_insert",
+              "wr2_fork_guide",
+              "wr2_guide_stem",
+              "wr2_guide_foot"
+            ],
+            "angle": -2,
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "origin": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "command": "sketch.create3d",
+          "params": {
+            "name": "wr2_dynamic_path"
+          }
+        },
+        {
+          "command": "sketch.spline3d",
+          "params": {
+            "points": [
+              [
+                14,
+                -8.4,
+                -35
+              ],
+              [
+                14,
+                -8.4,
+                -33
+              ],
+              [
+                14.000139376510985,
+                -8.4,
+                -31
+              ],
+              [
+                14.010923389220702,
+                -8.4,
+                -29
+              ],
+              [
+                14.078881477628096,
+                -8.4,
+                -27
+              ],
+              [
+                14.274130149020262,
+                -8.4,
+                -25
+              ],
+              [
+                14.654325821536105,
+                -8.4,
+                -23
+              ],
+              [
+                15.22969797105938,
+                -8.4,
+                -21
+              ],
+              [
+                15.94392516274126,
+                -8.4,
+                -19
+              ],
+              [
+                16.67964818545784,
+                -8.4,
+                -17
+              ],
+              [
+                17.28808062518965,
+                -8.4,
+                -15
+              ],
+              [
+                17.632896157065403,
+                -8.4,
+                -13
+              ],
+              [
+                17.632896157065403,
+                -8.4,
+                -11
+              ],
+              [
+                17.28808062518965,
+                -8.4,
+                -9.000000000000004
+              ],
+              [
+                16.67964818545784,
+                -8.4,
+                -7
+              ],
+              [
+                15.943925162741262,
+                -8.4,
+                -5
+              ],
+              [
+                15.229697971059382,
+                -8.4,
+                -3.0000000000000036
+              ],
+              [
+                14.654325821536105,
+                -8.4,
+                -1
+              ],
+              [
+                14.274130149020264,
+                -8.4,
+                1
+              ],
+              [
+                14.078881477628096,
+                -8.4,
+                3
+              ],
+              [
+                14.010923389220702,
+                -8.4,
+                5
+              ],
+              [
+                14.000139376510985,
+                -8.4,
+                7
+              ],
+              [
+                14,
+                -8.4,
+                9
+              ],
+              [
+                14,
+                -8.4,
+                11
+              ],
+              [
+                14,
+                -8.378580537809288,
+                12.999489926056661
+              ],
+              [
+                14,
+                -8.000821314555315,
+                14.95868292145732
+              ],
+              [
+                14,
+                -7.171639421808215,
+                16.773509803757886
+              ],
+              [
+                14,
+                -5.93781899444653,
+                18.34157433591384
+              ],
+              [
+                14,
+                -4.368974699402201,
+                19.574403116356333
+              ],
+              [
+                14,
+                -2.553623934057869,
+                20.4024374288967
+              ],
+              [
+                14,
+                -0.5941924940087026,
+                20.778957887474057
+              ],
+              [
+                13.93114810958163,
+                1.3867632634664675,
+                20.8
+              ],
+              [
+                13.623516753217705,
+                3.2248707376880312,
+                20.8
+              ],
+              [
+                13.099461175189756,
+                4.9400523195302455,
+                20.8
+              ],
+              [
+                12.320857845405314,
+                6.648041963865326,
+                20.8
+              ],
+              [
+                11.277501866817902,
+                8.339268418806844,
+                20.843292880385867
+              ],
+              [
+                10.217134260551925,
+                9.972091344459761,
+                21.279926659455306
+              ],
+              [
+                9.560653030680987,
+                10.982984562825283,
+                21.815693646350084
+              ],
+              [
+                8.957979241796586,
+                11.912028356488053,
+                22.533710021619765
+              ],
+              [
+                8.42444410762364,
+                12.749774606397846,
+                23.420247570754537
+              ],
+              [
+                7.9738641093156435,
+                13.494471266683126,
+                24.460213091886217
+              ],
+              [
+                7.617668917202812,
+                14.136888782360609,
+                25.632132009803883
+              ],
+              [
+                7.364600295515942,
+                14.659996300761005,
+                26.907813122626003
+              ],
+              [
+                7.220531984956182,
+                15.040396586791472,
+                28.25314936116837
+              ],
+              [
+                7.18681914548063,
+                15.2539327222822,
+                29.629802318644035
+              ],
+              [
+                7.191443416661141,
+                15.386354523056188,
+                31.008334565949877
+              ],
+              [
+                7.194576587714653,
+                15.476076802923263,
+                32.380850169790335
+              ],
+              [
+                7.195721157309425,
+                15.508852987739097,
+                33.74274943890117
+              ],
+              [
+                7.1947700518151665,
+                15.481616889906729,
+                35.09116556127074
+              ],
+              [
+                7.192038460027567,
+                15.403394335611502,
+                36.42577449111247
+              ],
+              [
+                7.1881879063145675,
+                15.293128904206563,
+                37.74959501272521
+              ],
+              [
+                7.18404779459186,
+                15.174571616295571,
+                39.06931612015772
+              ],
+              [
+                7.178215195005932,
+                15.007547817255105,
+                40.384660295507146
+              ],
+              [
+                7.166076329242523,
+                14.659936182686804,
+                41.66874640573485
+              ],
+              [
+                7.147719082633076,
+                14.134253419201732,
+                42.88976607553752
+              ],
+              [
+                7.123440181205925,
+                13.438996648502911,
+                44.01761055329646
+              ],
+              [
+                7.093597022593265,
+                12.584400399708542,
+                45.024468666034494
+              ],
+              [
+                7.0600444290135655,
+                11.623579831661537,
+                45.92968729933434
+              ]
+            ]
+          }
+        },
+        {
+          "command": "solid.pipe",
+          "params": {
+            "name": "wr2_dynamic_wire",
+            "body_name": "wr2_dynamic_wire",
+            "path_sketch": "wr2_dynamic_path",
+            "path": [
+              "w1"
+            ],
+            "diameter": 4.2
+          }
+        },
+        {
+          "command": "inspect.clearance",
+          "params": {
+            "bodies": [
+              "wr2_dynamic_wire"
+            ],
+            "against": [
+              "head",
+              "watch_glass_cover",
+              "watch_hidden_display_stack",
+              "watch_hidden_shoulder",
+              "watch_rear_hatch",
+              "watch_fpc_fold_keepout",
+              "watch_fpc_short_edge_keepout",
+              "watch_tape_trial_0",
+              "watch_tape_trial_1",
+              "watch_tape_trial_2",
+              "pcb",
+              "servo_connector_keepout",
+              "wr2_pitch_horn",
+              "wr2_fork_base",
+              "wr2_fork_l",
+              "wr2_fork_r",
+              "wr2_pitch_servo",
+              "wr2_pitch_shelf",
+              "wr2_pitch_support_l",
+              "wr2_pin_l",
+              "wr2_pin_r",
+              "wr2_pin_head_l",
+              "wr2_pin_head_r",
+              "yaw_shaft",
+              "wr2_yaw_disc",
+              "wr2_yaw_insert",
+              "torso",
+              "wr2_neck_shroud",
+              "wr2_lower_liner",
+              "bottom_plate",
+              "pack_shell",
+              "yaw_driver_keepout",
+              "wr2_fork_guide",
+              "wr2_guide_stem",
+              "wr2_guide_foot"
+            ],
+            "nearest": 3,
+            "clearance": 0.8,
+            "min_volume": 1E-05
+          }
+        }
+      ],
+      "segments_mm": [
+        72.52764881452077,
+        28.33986543554967
+      ],
+      "sampled_min_radius_mm": [
+        8.399999999994213,
+        8.399999999988985
+      ]
+    },
+    "0,-2": {
+      "commands": [
+        {
+          "command": "solid.move",
+          "params": {
+            "name": "Pitch",
+            "bodies": [
+              "head",
+              "watch_glass_cover",
+              "watch_hidden_display_stack",
+              "watch_hidden_shoulder",
+              "watch_rear_hatch",
+              "watch_fpc_fold_keepout",
+              "watch_fpc_short_edge_keepout",
+              "watch_tape_trial_0",
+              "watch_tape_trial_1",
+              "watch_tape_trial_2",
+              "pcb",
+              "servo_connector_keepout",
+              "wr2_pitch_horn"
+            ],
+            "angle": -2,
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "origin": [
+              0,
+              3.5,
+              49
+            ]
+          }
+        },
+        {
+          "command": "solid.move",
+          "params": {
+            "name": "Yaw",
+            "bodies": [
+              "head",
+              "watch_glass_cover",
+              "watch_hidden_display_stack",
+              "watch_hidden_shoulder",
+              "watch_rear_hatch",
+              "watch_fpc_fold_keepout",
+              "watch_fpc_short_edge_keepout",
+              "watch_tape_trial_0",
+              "watch_tape_trial_1",
+              "watch_tape_trial_2",
+              "pcb",
+              "servo_connector_keepout",
+              "wr2_pitch_horn",
+              "wr2_fork_base",
+              "wr2_fork_l",
+              "wr2_fork_r",
+              "wr2_pitch_servo",
+              "wr2_pitch_shelf",
+              "wr2_pitch_support_l",
+              "wr2_pin_l",
+              "wr2_pin_r",
+              "wr2_pin_head_l",
+              "wr2_pin_head_r",
+              "yaw_shaft",
+              "wr2_yaw_disc",
+              "wr2_yaw_insert",
+              "wr2_fork_guide",
+              "wr2_guide_stem",
+              "wr2_guide_foot"
+            ],
+            "angle": 0,
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "origin": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "command": "sketch.create3d",
+          "params": {
+            "name": "wr2_dynamic_path"
+          }
+        },
+        {
+          "command": "sketch.spline3d",
+          "params": {
+            "points": [
+              [
+                14,
+                -8.4,
+                -35
+              ],
+              [
+                14,
+                -8.4,
+                -33
+              ],
+              [
+                14.00009988392646,
+                -8.4,
+                -31
+              ],
+              [
+                14.007828227280884,
+                -8.4,
+                -29
+              ],
+              [
+                14.056530269374132,
+                -8.4,
+                -27
+              ],
+              [
+                14.196454879315889,
+                -8.4,
+                -25
+              ],
+              [
+                14.468921425689823,
+                -8.4,
+                -23
+              ],
+              [
+                14.88126084402926,
+                -8.4,
+                -21
+              ],
+              [
+                15.393110479129477,
+                -8.4,
+                -19
+              ],
+              [
+                15.920365062962293,
+                -8.4,
+                -17
+              ],
+              [
+                16.3563970789466,
+                -8.4,
+                -15
+              ],
+              [
+                16.60350851102731,
+                -8.4,
+                -13
+              ],
+              [
+                16.60350851102731,
+                -8.4,
+                -11
+              ],
+              [
+                16.3563970789466,
+                -8.4,
+                -9.000000000000004
+              ],
+              [
+                15.920365062962293,
+                -8.4,
+                -7
+              ],
+              [
+                15.393110479129477,
+                -8.4,
+                -5
+              ],
+              [
+                14.88126084402926,
+                -8.4,
+                -3.0000000000000036
+              ],
+              [
+                14.468921425689823,
+                -8.4,
+                -1
+              ],
+              [
+                14.196454879315889,
+                -8.4,
+                1
+              ],
+              [
+                14.056530269374132,
+                -8.4,
+                3
+              ],
+              [
+                14.007828227280884,
+                -8.4,
+                5
+              ],
+              [
+                14.00009988392646,
+                -8.4,
+                7
+              ],
+              [
+                14,
+                -8.4,
+                9
+              ],
+              [
+                14,
+                -8.4,
+                11
+              ],
+              [
+                14,
+                -8.378580537809288,
+                12.999489926056661
+              ],
+              [
+                14,
+                -8.000821314555315,
+                14.95868292145732
+              ],
+              [
+                14,
+                -7.171639421808215,
+                16.773509803757886
+              ],
+              [
+                14,
+                -5.93781899444653,
+                18.34157433591384
+              ],
+              [
+                14,
+                -4.368974699402201,
+                19.574403116356333
+              ],
+              [
+                14,
+                -2.553623934057869,
+                20.4024374288967
+              ],
+              [
+                14,
+                -0.5941924940087026,
+                20.778957887474057
+              ],
+              [
+                13.929527110817409,
+                1.4029520551333212,
+                20.8
+              ],
+              [
+                13.587889935132756,
+                3.3718314178971,
+                20.8
+              ],
+              [
+                12.969420167749586,
+                5.2720148437168,
+                20.8
+              ],
+              [
+                12.086718189551853,
+                7.064788985267457,
+                20.8
+              ],
+              [
+                10.97959564670512,
+                8.727767501019057,
+                20.843292880385867
+              ],
+              [
+                9.862889289425112,
+                10.322589459284748,
+                21.279926659455306
+              ],
+              [
+                9.17152473798601,
+                11.309848417859158,
+                21.815663999133292
+              ],
+              [
+                8.534402949476165,
+                12.206388965126914,
+                22.529687236636526
+              ],
+              [
+                7.950329378368273,
+                12.983378355514752,
+                23.394525922813273
+              ],
+              [
+                7.402022986699563,
+                13.64842684721783,
+                24.382386655237895
+              ],
+              [
+                6.87081091925934,
+                14.227460776991242,
+                25.468338883296916
+              ],
+              [
+                6.353164770115798,
+                14.740505279788266,
+                26.630787520565814
+              ],
+              [
+                5.871947912538886,
+                15.183400339663878,
+                27.850334888726753
+              ],
+              [
+                5.475778023609877,
+                15.523521881959036,
+                29.107457325673458
+              ],
+              [
+                5.156146938124707,
+                15.810180916831358,
+                30.384866413179623
+              ],
+              [
+                4.939917873052047,
+                16.03337956449009,
+                31.681466312435518
+              ],
+              [
+                4.876169435440542,
+                16.133096838816144,
+                32.9945320313102
+              ],
+              [
+                4.9797579211419905,
+                16.075385023178523,
+                34.31400147699473
+              ],
+              [
+                5.22662722588409,
+                15.874597654855082,
+                35.63361548004662
+              ],
+              [
+                5.561390318425866,
+                15.585916498731962,
+                36.953229483098525
+              ],
+              [
+                5.914486539939059,
+                15.278902213637426,
+                38.27284348615042
+              ],
+              [
+                6.2228478914907335,
+                14.958870172864334,
+                39.59221569200814
+              ],
+              [
+                6.446868186879338,
+                14.523429208364727,
+                40.89422138301437
+              ],
+              [
+                6.577970354730532,
+                13.9796891340406,
+                42.1470771116925
+              ],
+              [
+                6.634637370483872,
+                13.31934208673085,
+                43.31988909075823
+              ],
+              [
+                6.649073131325672,
+                12.525070131020971,
+                44.38373730733505
+              ],
+              [
+                6.650086554697098,
+                11.628345288566102,
+                45.35380063623651
+              ]
+            ]
+          }
+        },
+        {
+          "command": "solid.pipe",
+          "params": {
+            "name": "wr2_dynamic_wire",
+            "body_name": "wr2_dynamic_wire",
+            "path_sketch": "wr2_dynamic_path",
+            "path": [
+              "w1"
+            ],
+            "diameter": 4.2
+          }
+        },
+        {
+          "command": "inspect.clearance",
+          "params": {
+            "bodies": [
+              "wr2_dynamic_wire"
+            ],
+            "against": [
+              "head",
+              "watch_glass_cover",
+              "watch_hidden_display_stack",
+              "watch_hidden_shoulder",
+              "watch_rear_hatch",
+              "watch_fpc_fold_keepout",
+              "watch_fpc_short_edge_keepout",
+              "watch_tape_trial_0",
+              "watch_tape_trial_1",
+              "watch_tape_trial_2",
+              "pcb",
+              "servo_connector_keepout",
+              "wr2_pitch_horn",
+              "wr2_fork_base",
+              "wr2_fork_l",
+              "wr2_fork_r",
+              "wr2_pitch_servo",
+              "wr2_pitch_shelf",
+              "wr2_pitch_support_l",
+              "wr2_pin_l",
+              "wr2_pin_r",
+              "wr2_pin_head_l",
+              "wr2_pin_head_r",
+              "yaw_shaft",
+              "wr2_yaw_disc",
+              "wr2_yaw_insert",
+              "torso",
+              "wr2_neck_shroud",
+              "wr2_lower_liner",
+              "bottom_plate",
+              "pack_shell",
+              "yaw_driver_keepout",
+              "wr2_fork_guide",
+              "wr2_guide_stem",
+              "wr2_guide_foot"
+            ],
+            "nearest": 3,
+            "clearance": 0.8,
+            "min_volume": 1E-05
+          }
+        }
+      ],
+      "segments_mm": [
+        72.5276506342482,
+        28.33986777277135
+      ],
+      "sampled_min_radius_mm": [
+        8.399999999994213,
+        7.392554769206439
+      ]
+    },
+    "0,0": {
+      "commands": [
+        {
+          "command": "solid.move",
+          "params": {
+            "name": "Pitch",
+            "bodies": [
+              "head",
+              "watch_glass_cover",
+              "watch_hidden_display_stack",
+              "watch_hidden_shoulder",
+              "watch_rear_hatch",
+              "watch_fpc_fold_keepout",
+              "watch_fpc_short_edge_keepout",
+              "watch_tape_trial_0",
+              "watch_tape_trial_1",
+              "watch_tape_trial_2",
+              "pcb",
+              "servo_connector_keepout",
+              "wr2_pitch_horn"
+            ],
+            "angle": 0,
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "origin": [
+              0,
+              3.5,
+              49
+            ]
+          }
+        },
+        {
+          "command": "solid.move",
+          "params": {
+            "name": "Yaw",
+            "bodies": [
+              "head",
+              "watch_glass_cover",
+              "watch_hidden_display_stack",
+              "watch_hidden_shoulder",
+              "watch_rear_hatch",
+              "watch_fpc_fold_keepout",
+              "watch_fpc_short_edge_keepout",
+              "watch_tape_trial_0",
+              "watch_tape_trial_1",
+              "watch_tape_trial_2",
+              "pcb",
+              "servo_connector_keepout",
+              "wr2_pitch_horn",
+              "wr2_fork_base",
+              "wr2_fork_l",
+              "wr2_fork_r",
+              "wr2_pitch_servo",
+              "wr2_pitch_shelf",
+              "wr2_pitch_support_l",
+              "wr2_pin_l",
+              "wr2_pin_r",
+              "wr2_pin_head_l",
+              "wr2_pin_head_r",
+              "yaw_shaft",
+              "wr2_yaw_disc",
+              "wr2_yaw_insert",
+              "wr2_fork_guide",
+              "wr2_guide_stem",
+              "wr2_guide_foot"
+            ],
+            "angle": 0,
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "origin": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "command": "sketch.create3d",
+          "params": {
+            "name": "wr2_dynamic_path"
+          }
+        },
+        {
+          "command": "sketch.spline3d",
+          "params": {
+            "points": [
+              [
+                14,
+                -8.4,
+                -35
+              ],
+              [
+                14,
+                -8.4,
+                -33
+              ],
+              [
+                14.00009988392646,
+                -8.4,
+                -31
+              ],
+              [
+                14.007828227280884,
+                -8.4,
+                -29
+              ],
+              [
+                14.056530269374132,
+                -8.4,
+                -27
+              ],
+              [
+                14.196454879315889,
+                -8.4,
+                -25
+              ],
+              [
+                14.468921425689823,
+                -8.4,
+                -23
+              ],
+              [
+                14.88126084402926,
+                -8.4,
+                -21
+              ],
+              [
+                15.393110479129477,
+                -8.4,
+                -19
+              ],
+              [
+                15.920365062962293,
+                -8.4,
+                -17
+              ],
+              [
+                16.3563970789466,
+                -8.4,
+                -15
+              ],
+              [
+                16.60350851102731,
+                -8.4,
+                -13
+              ],
+              [
+                16.60350851102731,
+                -8.4,
+                -11
+              ],
+              [
+                16.3563970789466,
+                -8.4,
+                -9.000000000000004
+              ],
+              [
+                15.920365062962293,
+                -8.4,
+                -7
+              ],
+              [
+                15.393110479129477,
+                -8.4,
+                -5
+              ],
+              [
+                14.88126084402926,
+                -8.4,
+                -3.0000000000000036
+              ],
+              [
+                14.468921425689823,
+                -8.4,
+                -1
+              ],
+              [
+                14.196454879315889,
+                -8.4,
+                1
+              ],
+              [
+                14.056530269374132,
+                -8.4,
+                3
+              ],
+              [
+                14.007828227280884,
+                -8.4,
+                5
+              ],
+              [
+                14.00009988392646,
+                -8.4,
+                7
+              ],
+              [
+                14,
+                -8.4,
+                9
+              ],
+              [
+                14,
+                -8.4,
+                11
+              ],
+              [
+                14,
+                -8.378580537809288,
+                12.999489926056661
+              ],
+              [
+                14,
+                -8.000821314555315,
+                14.95868292145732
+              ],
+              [
+                14,
+                -7.171639421808215,
+                16.773509803757886
+              ],
+              [
+                14,
+                -5.93781899444653,
+                18.34157433591384
+              ],
+              [
+                14,
+                -4.368974699402201,
+                19.574403116356333
+              ],
+              [
+                14,
+                -2.553623934057869,
+                20.4024374288967
+              ],
+              [
+                14,
+                -0.5941924940087026,
+                20.778957887474057
+              ],
+              [
+                13.929527110817409,
+                1.4029520551333212,
+                20.8
+              ],
+              [
+                13.587889935132756,
+                3.3718314178971,
+                20.8
+              ],
+              [
+                12.969420167749586,
+                5.2720148437168,
+                20.8
+              ],
+              [
+                12.086718189551853,
+                7.064788985267457,
+                20.8
+              ],
+              [
+                10.97959564670512,
+                8.727767501019057,
+                20.843292880385867
+              ],
+              [
+                9.862889289425112,
+                10.322589459284748,
+                21.279926659455306
+              ],
+              [
+                9.171528305640955,
+                11.309958402112388,
+                21.815693646350084
+              ],
+              [
+                8.536798488531632,
+                12.218546338205263,
+                22.533547991357942
+              ],
+              [
+                7.974351447060525,
+                13.040788997154113,
+                23.415788343135574
+              ],
+              [
+                7.498056391273244,
+                13.784224611336008,
+                24.440659805937567
+              ],
+              [
+                7.119658135677359,
+                14.45878226413609,
+                25.582890386955153
+              ],
+              [
+                6.848487487443668,
+                15.062424754335085,
+                26.81431417067881
+              ],
+              [
+                6.691231160878155,
+                15.571401642981892,
+                28.104565853617952
+              ],
+              [
+                6.650086554697098,
+                15.941824273012688,
+                29.421855305026366
+              ],
+              [
+                6.650086554697098,
+                16.222415210789595,
+                30.742273671270464
+              ],
+              [
+                6.650086554697098,
+                16.41223378256983,
+                32.06269203751458
+              ],
+              [
+                6.650086554697098,
+                16.46819590485238,
+                33.38311040375868
+              ],
+              [
+                6.650086554697098,
+                16.377259848674555,
+                34.70352877000279
+              ],
+              [
+                6.650086554697098,
+                16.16054347510665,
+                36.02394713624689
+              ],
+              [
+                6.650086554697098,
+                15.866668772879814,
+                37.344365502491
+              ],
+              [
+                6.650086554697098,
+                15.556700173394312,
+                38.6647838687351
+              ],
+              [
+                6.650086554697098,
+                15.228293464200016,
+                39.982945047513255
+              ],
+              [
+                6.650086554697098,
+                14.774904072222071,
+                41.27677911688706
+              ],
+              [
+                6.650086554697098,
+                14.203704317079223,
+                42.51447078445003
+              ],
+              [
+                6.650086554697098,
+                13.50971584898549,
+                43.66550018887577
+              ],
+              [
+                6.650086554697098,
+                12.680554383296272,
+                44.701484447151984
+              ],
+              [
+                6.650086554697098,
+                11.750644242909171,
+                45.639696961967005
+              ]
+            ]
+          }
+        },
+        {
+          "command": "solid.pipe",
+          "params": {
+            "name": "wr2_dynamic_wire",
+            "body_name": "wr2_dynamic_wire",
+            "path_sketch": "wr2_dynamic_path",
+            "path": [
+              "w1"
+            ],
+            "diameter": 4.2
+          }
+        },
+        {
+          "command": "inspect.clearance",
+          "params": {
+            "bodies": [
+              "wr2_dynamic_wire"
+            ],
+            "against": [
+              "head",
+              "watch_glass_cover",
+              "watch_hidden_display_stack",
+              "watch_hidden_shoulder",
+              "watch_rear_hatch",
+              "watch_fpc_fold_keepout",
+              "watch_fpc_short_edge_keepout",
+              "watch_tape_trial_0",
+              "watch_tape_trial_1",
+              "watch_tape_trial_2",
+              "pcb",
+              "servo_connector_keepout",
+              "wr2_pitch_horn",
+              "wr2_fork_base",
+              "wr2_fork_l",
+              "wr2_fork_r",
+              "wr2_pitch_servo",
+              "wr2_pitch_shelf",
+              "wr2_pitch_support_l",
+              "wr2_pin_l",
+              "wr2_pin_r",
+              "wr2_pin_head_l",
+              "wr2_pin_head_r",
+              "yaw_shaft",
+              "wr2_yaw_disc",
+              "wr2_yaw_insert",
+              "torso",
+              "wr2_neck_shroud",
+              "wr2_lower_liner",
+              "bottom_plate",
+              "pack_shell",
+              "yaw_driver_keepout",
+              "wr2_fork_guide",
+              "wr2_guide_stem",
+              "wr2_guide_foot"
+            ],
+            "nearest": 3,
+            "clearance": 0.8,
+            "min_volume": 1E-05
+          }
+        }
+      ],
+      "segments_mm": [
+        72.5276506342482,
+        28.339867005107333
+      ],
+      "sampled_min_radius_mm": [
+        8.399999999994213,
+        8.39999999998999
+      ]
+    },
+    "0,2": {
+      "commands": [
+        {
+          "command": "solid.move",
+          "params": {
+            "name": "Pitch",
+            "bodies": [
+              "head",
+              "watch_glass_cover",
+              "watch_hidden_display_stack",
+              "watch_hidden_shoulder",
+              "watch_rear_hatch",
+              "watch_fpc_fold_keepout",
+              "watch_fpc_short_edge_keepout",
+              "watch_tape_trial_0",
+              "watch_tape_trial_1",
+              "watch_tape_trial_2",
+              "pcb",
+              "servo_connector_keepout",
+              "wr2_pitch_horn"
+            ],
+            "angle": 2,
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "origin": [
+              0,
+              3.5,
+              49
+            ]
+          }
+        },
+        {
+          "command": "solid.move",
+          "params": {
+            "name": "Yaw",
+            "bodies": [
+              "head",
+              "watch_glass_cover",
+              "watch_hidden_display_stack",
+              "watch_hidden_shoulder",
+              "watch_rear_hatch",
+              "watch_fpc_fold_keepout",
+              "watch_fpc_short_edge_keepout",
+              "watch_tape_trial_0",
+              "watch_tape_trial_1",
+              "watch_tape_trial_2",
+              "pcb",
+              "servo_connector_keepout",
+              "wr2_pitch_horn",
+              "wr2_fork_base",
+              "wr2_fork_l",
+              "wr2_fork_r",
+              "wr2_pitch_servo",
+              "wr2_pitch_shelf",
+              "wr2_pitch_support_l",
+              "wr2_pin_l",
+              "wr2_pin_r",
+              "wr2_pin_head_l",
+              "wr2_pin_head_r",
+              "yaw_shaft",
+              "wr2_yaw_disc",
+              "wr2_yaw_insert",
+              "wr2_fork_guide",
+              "wr2_guide_stem",
+              "wr2_guide_foot"
+            ],
+            "angle": 0,
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "origin": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "command": "sketch.create3d",
+          "params": {
+            "name": "wr2_dynamic_path"
+          }
+        },
+        {
+          "command": "sketch.spline3d",
+          "params": {
+            "points": [
+              [
+                14,
+                -8.4,
+                -35
+              ],
+              [
+                14,
+                -8.4,
+                -33
+              ],
+              [
+                14.00009988392646,
+                -8.4,
+                -31
+              ],
+              [
+                14.007828227280884,
+                -8.4,
+                -29
+              ],
+              [
+                14.056530269374132,
+                -8.4,
+                -27
+              ],
+              [
+                14.196454879315889,
+                -8.4,
+                -25
+              ],
+              [
+                14.468921425689823,
+                -8.4,
+                -23
+              ],
+              [
+                14.88126084402926,
+                -8.4,
+                -21
+              ],
+              [
+                15.393110479129477,
+                -8.4,
+                -19
+              ],
+              [
+                15.920365062962293,
+                -8.4,
+                -17
+              ],
+              [
+                16.3563970789466,
+                -8.4,
+                -15
+              ],
+              [
+                16.60350851102731,
+                -8.4,
+                -13
+              ],
+              [
+                16.60350851102731,
+                -8.4,
+                -11
+              ],
+              [
+                16.3563970789466,
+                -8.4,
+                -9.000000000000004
+              ],
+              [
+                15.920365062962293,
+                -8.4,
+                -7
+              ],
+              [
+                15.393110479129477,
+                -8.4,
+                -5
+              ],
+              [
+                14.88126084402926,
+                -8.4,
+                -3.0000000000000036
+              ],
+              [
+                14.468921425689823,
+                -8.4,
+                -1
+              ],
+              [
+                14.196454879315889,
+                -8.4,
+                1
+              ],
+              [
+                14.056530269374132,
+                -8.4,
+                3
+              ],
+              [
+                14.007828227280884,
+                -8.4,
+                5
+              ],
+              [
+                14.00009988392646,
+                -8.4,
+                7
+              ],
+              [
+                14,
+                -8.4,
+                9
+              ],
+              [
+                14,
+                -8.4,
+                11
+              ],
+              [
+                14,
+                -8.378580537809288,
+                12.999489926056661
+              ],
+              [
+                14,
+                -8.000821314555315,
+                14.95868292145732
+              ],
+              [
+                14,
+                -7.171639421808215,
+                16.773509803757886
+              ],
+              [
+                14,
+                -5.93781899444653,
+                18.34157433591384
+              ],
+              [
+                14,
+                -4.368974699402201,
+                19.574403116356333
+              ],
+              [
+                14,
+                -2.553623934057869,
+                20.4024374288967
+              ],
+              [
+                14,
+                -0.5941924940087026,
+                20.778957887474057
+              ],
+              [
+                13.929527110817409,
+                1.4029520551333212,
+                20.8
+              ],
+              [
+                13.587889935132756,
+                3.3718314178971,
+                20.8
+              ],
+              [
+                12.969420167749586,
+                5.2720148437168,
+                20.8
+              ],
+              [
+                12.086718189551853,
+                7.064788985267457,
+                20.8
+              ],
+              [
+                10.97959564670512,
+                8.727767501019057,
+                20.843292880385867
+              ],
+              [
+                9.862889289425112,
+                10.322589459284748,
+                21.279926659455306
+              ],
+              [
+                9.171528305640955,
+                11.310064588288675,
+                21.81572712910941
+              ],
+              [
+                8.536798488531632,
+                12.228751038027864,
+                22.537840891803526
+              ],
+              [
+                7.974351447060525,
+                13.079266934061499,
+                23.439143811591016
+              ],
+              [
+                7.498056391273244,
+                13.845324682132265,
+                24.50404609044201
+              ],
+              [
+                7.119648544541352,
+                14.497897937505863,
+                25.706505865715055
+              ],
+              [
+                6.847535873534116,
+                15.00433387312383,
+                27.011075245727195
+              ],
+              [
+                6.684232088857705,
+                15.338085516433438,
+                28.375675331350905
+              ],
+              [
+                6.626392886990737,
+                15.485060354342544,
+                29.755665993065175
+              ],
+              [
+                6.59648074404461,
+                15.546423460037667,
+                31.120218145928305
+              ],
+              [
+                6.556884870689522,
+                15.578222743977966,
+                32.464197234669626
+              ],
+              [
+                6.517164308801606,
+                15.581739776702197,
+                33.79070847495071
+              ],
+              [
+                6.4893849970271615,
+                15.563637248390727,
+                35.110474111002034
+              ],
+              [
+                6.482858170697874,
+                15.524082138301358,
+                36.43008811405392
+              ],
+              [
+                6.499850227175602,
+                15.461008145404971,
+                37.74970211710583
+              ],
+              [
+                6.5345197087530265,
+                15.38025672740889,
+                39.06931612015772
+              ],
+              [
+                6.575643572380144,
+                15.235455851136084,
+                40.384660295507146
+              ],
+              [
+                6.6116932915759525,
+                14.897677147153884,
+                41.66874640573485
+              ],
+              [
+                6.635608368211595,
+                14.374734531503654,
+                42.88976607553752
+              ],
+              [
+                6.646850887097038,
+                13.67947128725333,
+                44.01761055329646
+              ],
+              [
+                6.649868936681139,
+                12.824306384390042,
+                45.024468666034494
+              ],
+              [
+                6.650086554697098,
+                11.862891058156574,
+                45.92968729933434
+              ]
+            ]
+          }
+        },
+        {
+          "command": "solid.pipe",
+          "params": {
+            "name": "wr2_dynamic_wire",
+            "body_name": "wr2_dynamic_wire",
+            "path_sketch": "wr2_dynamic_path",
+            "path": [
+              "w1"
+            ],
+            "diameter": 4.2
+          }
+        },
+        {
+          "command": "inspect.clearance",
+          "params": {
+            "bodies": [
+              "wr2_dynamic_wire"
+            ],
+            "against": [
+              "head",
+              "watch_glass_cover",
+              "watch_hidden_display_stack",
+              "watch_hidden_shoulder",
+              "watch_rear_hatch",
+              "watch_fpc_fold_keepout",
+              "watch_fpc_short_edge_keepout",
+              "watch_tape_trial_0",
+              "watch_tape_trial_1",
+              "watch_tape_trial_2",
+              "pcb",
+              "servo_connector_keepout",
+              "wr2_pitch_horn",
+              "wr2_fork_base",
+              "wr2_fork_l",
+              "wr2_fork_r",
+              "wr2_pitch_servo",
+              "wr2_pitch_shelf",
+              "wr2_pitch_support_l",
+              "wr2_pin_l",
+              "wr2_pin_r",
+              "wr2_pin_head_l",
+              "wr2_pin_head_r",
+              "yaw_shaft",
+              "wr2_yaw_disc",
+              "wr2_yaw_insert",
+              "torso",
+              "wr2_neck_shroud",
+              "wr2_lower_liner",
+              "bottom_plate",
+              "pack_shell",
+              "yaw_driver_keepout",
+              "wr2_fork_guide",
+              "wr2_guide_stem",
+              "wr2_guide_foot"
+            ],
+            "nearest": 3,
+            "clearance": 0.8,
+            "min_volume": 1E-05
+          }
+        }
+      ],
+      "segments_mm": [
+        72.5276506342482,
+        28.339861782828265
+      ],
+      "sampled_min_radius_mm": [
+        8.399999999994213,
+        8.394399025857927
+      ]
+    },
+    "2,-2": {
+      "commands": [
+        {
+          "command": "solid.move",
+          "params": {
+            "name": "Pitch",
+            "bodies": [
+              "head",
+              "watch_glass_cover",
+              "watch_hidden_display_stack",
+              "watch_hidden_shoulder",
+              "watch_rear_hatch",
+              "watch_fpc_fold_keepout",
+              "watch_fpc_short_edge_keepout",
+              "watch_tape_trial_0",
+              "watch_tape_trial_1",
+              "watch_tape_trial_2",
+              "pcb",
+              "servo_connector_keepout",
+              "wr2_pitch_horn"
+            ],
+            "angle": -2,
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "origin": [
+              0,
+              3.5,
+              49
+            ]
+          }
+        },
+        {
+          "command": "solid.move",
+          "params": {
+            "name": "Yaw",
+            "bodies": [
+              "head",
+              "watch_glass_cover",
+              "watch_hidden_display_stack",
+              "watch_hidden_shoulder",
+              "watch_rear_hatch",
+              "watch_fpc_fold_keepout",
+              "watch_fpc_short_edge_keepout",
+              "watch_tape_trial_0",
+              "watch_tape_trial_1",
+              "watch_tape_trial_2",
+              "pcb",
+              "servo_connector_keepout",
+              "wr2_pitch_horn",
+              "wr2_fork_base",
+              "wr2_fork_l",
+              "wr2_fork_r",
+              "wr2_pitch_servo",
+              "wr2_pitch_shelf",
+              "wr2_pitch_support_l",
+              "wr2_pin_l",
+              "wr2_pin_r",
+              "wr2_pin_head_l",
+              "wr2_pin_head_r",
+              "yaw_shaft",
+              "wr2_yaw_disc",
+              "wr2_yaw_insert",
+              "wr2_fork_guide",
+              "wr2_guide_stem",
+              "wr2_guide_foot"
+            ],
+            "angle": 2,
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "origin": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "command": "sketch.create3d",
+          "params": {
+            "name": "wr2_dynamic_path"
+          }
+        },
+        {
+          "command": "sketch.spline3d",
+          "params": {
+            "points": [
+              [
+                14,
+                -8.4,
+                -35
+              ],
+              [
+                14,
+                -8.4,
+                -33
+              ],
+              [
+                14.00002731136403,
+                -8.4,
+                -31
+              ],
+              [
+                14.00214048018103,
+                -8.4,
+                -29
+              ],
+              [
+                14.015457129294015,
+                -8.4,
+                -27
+              ],
+              [
+                14.053716858306984,
+                -8.4,
+                -25
+              ],
+              [
+                14.12821766437466,
+                -8.4,
+                -23
+              ],
+              [
+                14.240964052687614,
+                -8.4,
+                -21
+              ],
+              [
+                14.380919621207495,
+                -8.4,
+                -19
+              ],
+              [
+                14.52508738059368,
+                -8.4,
+                -17
+              ],
+              [
+                14.644312060079884,
+                -8.4,
+                -15
+              ],
+              [
+                14.711879991349084,
+                -8.4,
+                -13
+              ],
+              [
+                14.711879991349084,
+                -8.4,
+                -11
+              ],
+              [
+                14.644312060079884,
+                -8.4,
+                -9.000000000000004
+              ],
+              [
+                14.52508738059368,
+                -8.4,
+                -7
+              ],
+              [
+                14.380919621207495,
+                -8.4,
+                -5
+              ],
+              [
+                14.240964052687614,
+                -8.4,
+                -3.0000000000000036
+              ],
+              [
+                14.12821766437466,
+                -8.4,
+                -1
+              ],
+              [
+                14.053716858306984,
+                -8.4,
+                1
+              ],
+              [
+                14.015457129294015,
+                -8.4,
+                3
+              ],
+              [
+                14.00214048018103,
+                -8.4,
+                5
+              ],
+              [
+                14.00002731136403,
+                -8.4,
+                7
+              ],
+              [
+                14,
+                -8.4,
+                9
+              ],
+              [
+                14,
+                -8.4,
+                11
+              ],
+              [
+                14,
+                -8.378580537809288,
+                12.999489926056661
+              ],
+              [
+                14,
+                -8.000821314555315,
+                14.95868292145732
+              ],
+              [
+                14,
+                -7.171639421808215,
+                16.773509803757886
+              ],
+              [
+                14,
+                -5.93781899444653,
+                18.34157433591384
+              ],
+              [
+                14,
+                -4.368974699402201,
+                19.574403116356333
+              ],
+              [
+                14,
+                -2.553623934057869,
+                20.4024374288967
+              ],
+              [
+                14,
+                -0.5941924940087026,
+                20.778957887474057
+              ],
+              [
+                13.92002298904019,
+                1.4943091997952154,
+                20.8
+              ],
+              [
+                13.472753574289696,
+                3.8059047710714227,
+                20.8
+              ],
+              [
+                12.777528882751568,
+                5.721429511096808,
+                20.8
+              ],
+              [
+                11.832797707507767,
+                7.482305688302166,
+                20.8
+              ],
+              [
+                10.668312480573883,
+                9.105633142940802,
+                20.843292880385867
+              ],
+              [
+                9.496627906960766,
+                10.66051108892661,
+                21.279926659455306
+              ],
+              [
+                8.771226372170092,
+                11.623150200610313,
+                21.815693646350084
+              ],
+              [
+                8.103142275204535,
+                12.508897272249177,
+                22.533547991357942
+              ],
+              [
+                7.493972993285811,
+                13.309783688578657,
+                23.415788343135574
+              ],
+              [
+                6.9308579949455,
+                14.0320608824123,
+                24.440659805937567
+              ],
+              [
+                6.3993524407924465,
+                14.684337078380468,
+                25.582890386955153
+              ],
+              [
+                5.897930269330798,
+                15.26417283240124,
+                26.81431417067881
+              ],
+              [
+                5.447843034175577,
+                15.748982761934103,
+                28.104565853617952
+              ],
+              [
+                5.092265017298574,
+                16.097088211744943,
+                29.421561020502345
+              ],
+              [
+                4.811511769821837,
+                16.344334208788375,
+                30.732906937910748
+              ],
+              [
+                4.622767613560995,
+                16.477683522837346,
+                32.02396475309294
+              ],
+              [
+                4.5690565066256825,
+                16.461607554732606,
+                33.292870806260524
+              ],
+              [
+                4.662914638756526,
+                16.299307215231288,
+                34.54531473647332
+              ],
+              [
+                4.882544227221934,
+                16.028511350484703,
+                35.79157948035114
+              ],
+              [
+                5.178691314807896,
+                15.709355590832947,
+                37.04354370634247
+              ],
+              [
+                5.489875293028452,
+                15.406553806888171,
+                38.31164668454979
+              ],
+              [
+                5.762646768320399,
+                15.113124356760519,
+                39.60152577332138
+              ],
+              [
+                5.967426024156958,
+                14.710536877668313,
+                40.89449721975784
+              ],
+              [
+                6.097205165600067,
+                14.190365732686631,
+                42.1470771116925
+              ],
+              [
+                6.1681408850349895,
+                13.540551166557064,
+                43.31988909075823
+              ],
+              [
+                6.208060402288067,
+                12.749343703429554,
+                44.38373730733505
+              ],
+              [
+                6.240212103593446,
+                11.85334628859068,
+                45.35380063623651
+              ]
+            ]
+          }
+        },
+        {
+          "command": "solid.pipe",
+          "params": {
+            "name": "wr2_dynamic_wire",
+            "body_name": "wr2_dynamic_wire",
+            "path_sketch": "wr2_dynamic_path",
+            "path": [
+              "w1"
+            ],
+            "diameter": 4.2
+          }
+        },
+        {
+          "command": "inspect.clearance",
+          "params": {
+            "bodies": [
+              "wr2_dynamic_wire"
+            ],
+            "against": [
+              "head",
+              "watch_glass_cover",
+              "watch_hidden_display_stack",
+              "watch_hidden_shoulder",
+              "watch_rear_hatch",
+              "watch_fpc_fold_keepout",
+              "watch_fpc_short_edge_keepout",
+              "watch_tape_trial_0",
+              "watch_tape_trial_1",
+              "watch_tape_trial_2",
+              "pcb",
+              "servo_connector_keepout",
+              "wr2_pitch_horn",
+              "wr2_fork_base",
+              "wr2_fork_l",
+              "wr2_fork_r",
+              "wr2_pitch_servo",
+              "wr2_pitch_shelf",
+              "wr2_pitch_support_l",
+              "wr2_pin_l",
+              "wr2_pin_r",
+              "wr2_pin_head_l",
+              "wr2_pin_head_r",
+              "yaw_shaft",
+              "wr2_yaw_disc",
+              "wr2_yaw_insert",
+              "torso",
+              "wr2_neck_shroud",
+              "wr2_lower_liner",
+              "bottom_plate",
+              "pack_shell",
+              "yaw_driver_keepout",
+              "wr2_fork_guide",
+              "wr2_guide_stem",
+              "wr2_guide_foot"
+            ],
+            "nearest": 3,
+            "clearance": 0.8,
+            "min_volume": 1E-05
+          }
+        }
+      ],
+      "segments_mm": [
+        72.5276479186895,
+        28.33986331917564
+      ],
+      "sampled_min_radius_mm": [
+        8.399999999994213,
+        7.424481820997198
+      ]
+    },
+    "2,0": {
+      "commands": [
+        {
+          "command": "solid.move",
+          "params": {
+            "name": "Pitch",
+            "bodies": [
+              "head",
+              "watch_glass_cover",
+              "watch_hidden_display_stack",
+              "watch_hidden_shoulder",
+              "watch_rear_hatch",
+              "watch_fpc_fold_keepout",
+              "watch_fpc_short_edge_keepout",
+              "watch_tape_trial_0",
+              "watch_tape_trial_1",
+              "watch_tape_trial_2",
+              "pcb",
+              "servo_connector_keepout",
+              "wr2_pitch_horn"
+            ],
+            "angle": 0,
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "origin": [
+              0,
+              3.5,
+              49
+            ]
+          }
+        },
+        {
+          "command": "solid.move",
+          "params": {
+            "name": "Yaw",
+            "bodies": [
+              "head",
+              "watch_glass_cover",
+              "watch_hidden_display_stack",
+              "watch_hidden_shoulder",
+              "watch_rear_hatch",
+              "watch_fpc_fold_keepout",
+              "watch_fpc_short_edge_keepout",
+              "watch_tape_trial_0",
+              "watch_tape_trial_1",
+              "watch_tape_trial_2",
+              "pcb",
+              "servo_connector_keepout",
+              "wr2_pitch_horn",
+              "wr2_fork_base",
+              "wr2_fork_l",
+              "wr2_fork_r",
+              "wr2_pitch_servo",
+              "wr2_pitch_shelf",
+              "wr2_pitch_support_l",
+              "wr2_pin_l",
+              "wr2_pin_r",
+              "wr2_pin_head_l",
+              "wr2_pin_head_r",
+              "yaw_shaft",
+              "wr2_yaw_disc",
+              "wr2_yaw_insert",
+              "wr2_fork_guide",
+              "wr2_guide_stem",
+              "wr2_guide_foot"
+            ],
+            "angle": 2,
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "origin": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "command": "sketch.create3d",
+          "params": {
+            "name": "wr2_dynamic_path"
+          }
+        },
+        {
+          "command": "sketch.spline3d",
+          "params": {
+            "points": [
+              [
+                14,
+                -8.4,
+                -35
+              ],
+              [
+                14,
+                -8.4,
+                -33
+              ],
+              [
+                14.00002731136403,
+                -8.4,
+                -31
+              ],
+              [
+                14.00214048018103,
+                -8.4,
+                -29
+              ],
+              [
+                14.015457129294015,
+                -8.4,
+                -27
+              ],
+              [
+                14.053716858306984,
+                -8.4,
+                -25
+              ],
+              [
+                14.12821766437466,
+                -8.4,
+                -23
+              ],
+              [
+                14.240964052687614,
+                -8.4,
+                -21
+              ],
+              [
+                14.380919621207495,
+                -8.4,
+                -19
+              ],
+              [
+                14.52508738059368,
+                -8.4,
+                -17
+              ],
+              [
+                14.644312060079884,
+                -8.4,
+                -15
+              ],
+              [
+                14.711879991349084,
+                -8.4,
+                -13
+              ],
+              [
+                14.711879991349084,
+                -8.4,
+                -11
+              ],
+              [
+                14.644312060079884,
+                -8.4,
+                -9.000000000000004
+              ],
+              [
+                14.52508738059368,
+                -8.4,
+                -7
+              ],
+              [
+                14.380919621207495,
+                -8.4,
+                -5
+              ],
+              [
+                14.240964052687614,
+                -8.4,
+                -3.0000000000000036
+              ],
+              [
+                14.12821766437466,
+                -8.4,
+                -1
+              ],
+              [
+                14.053716858306984,
+                -8.4,
+                1
+              ],
+              [
+                14.015457129294015,
+                -8.4,
+                3
+              ],
+              [
+                14.00214048018103,
+                -8.4,
+                5
+              ],
+              [
+                14.00002731136403,
+                -8.4,
+                7
+              ],
+              [
+                14,
+                -8.4,
+                9
+              ],
+              [
+                14,
+                -8.4,
+                11
+              ],
+              [
+                14,
+                -8.378580537809288,
+                12.999489926056661
+              ],
+              [
+                14,
+                -8.000821314555315,
+                14.95868292145732
+              ],
+              [
+                14,
+                -7.171639421808215,
+                16.773509803757886
+              ],
+              [
+                14,
+                -5.93781899444653,
+                18.34157433591384
+              ],
+              [
+                14,
+                -4.368974699402201,
+                19.574403116356333
+              ],
+              [
+                14,
+                -2.553623934057869,
+                20.4024374288967
+              ],
+              [
+                14,
+                -0.5941924940087026,
+                20.778957887474057
+              ],
+              [
+                13.92002298904019,
+                1.4943091997952154,
+                20.8
+              ],
+              [
+                13.472753574289696,
+                3.8059047710714227,
+                20.8
+              ],
+              [
+                12.777528882751568,
+                5.721429511096808,
+                20.8
+              ],
+              [
+                11.832797707507767,
+                7.482305688302166,
+                20.8
+              ],
+              [
+                10.668312480573883,
+                9.105633142940802,
+                20.843292880385867
+              ],
+              [
+                9.496627906960766,
+                10.66051108892661,
+                21.279926659455306
+              ],
+              [
+                8.771229402443614,
+                11.62315040289828,
+                21.815693646350084
+              ],
+              [
+                8.105176983909445,
+                12.509033100610527,
+                22.533547991357942
+              ],
+              [
+                7.51437671501455,
+                13.311145752878646,
+                23.415788343135574
+              ],
+              [
+                7.0124262765405305,
+                14.037506028442474,
+                24.440659805937567
+              ],
+              [
+                6.610716808358433,
+                14.698446850273008,
+                25.582890386955153
+              ],
+              [
+                6.31864453086067,
+                15.292257898633,
+                26.81431417067881
+              ],
+              [
+                6.1437209633534,
+                15.795436565660918,
+                28.104565853617952
+              ],
+              [
+                6.089673857999445,
+                16.164197618186247,
+                29.421855305026366
+              ],
+              [
+                6.079881375491748,
+                16.44461762754517,
+                30.742273671270464
+              ],
+              [
+                6.073256802871831,
+                16.634320566980204,
+                32.06269203751458
+              ],
+              [
+                6.071303752969766,
+                16.690248598649905,
+                33.38311040375868
+              ],
+              [
+                6.074477375562482,
+                16.599367938260492,
+                34.70352877000279
+              ],
+              [
+                6.082040667927194,
+                16.382783582451886,
+                36.02394713624689
+              ],
+              [
+                6.092296747128508,
+                16.089087900753416,
+                37.344365502491
+              ],
+              [
+                6.103114495244131,
+                15.77930812576365,
+                38.6647838687351
+              ],
+              [
+                6.114575724108737,
+                15.451101473063343,
+                39.982945047513255
+              ],
+              [
+                6.13039878569902,
+                14.99798827365282,
+                41.27677911688706
+              ],
+              [
+                6.150333369670097,
+                14.427136477967505,
+                42.51447078445003
+              ],
+              [
+                6.174553217923908,
+                13.733570768897591,
+                43.66550018887577
+              ],
+              [
+                6.20349053576157,
+                12.904914405970079,
+                44.701484447151984
+              ],
+              [
+                6.235943931639631,
+                11.97557074171517,
+                45.639696961967005
+              ]
+            ]
+          }
+        },
+        {
+          "command": "solid.pipe",
+          "params": {
+            "name": "wr2_dynamic_wire",
+            "body_name": "wr2_dynamic_wire",
+            "path_sketch": "wr2_dynamic_path",
+            "path": [
+              "w1"
+            ],
+            "diameter": 4.2
+          }
+        },
+        {
+          "command": "inspect.clearance",
+          "params": {
+            "bodies": [
+              "wr2_dynamic_wire"
+            ],
+            "against": [
+              "head",
+              "watch_glass_cover",
+              "watch_hidden_display_stack",
+              "watch_hidden_shoulder",
+              "watch_rear_hatch",
+              "watch_fpc_fold_keepout",
+              "watch_fpc_short_edge_keepout",
+              "watch_tape_trial_0",
+              "watch_tape_trial_1",
+              "watch_tape_trial_2",
+              "pcb",
+              "servo_connector_keepout",
+              "wr2_pitch_horn",
+              "wr2_fork_base",
+              "wr2_fork_l",
+              "wr2_fork_r",
+              "wr2_pitch_servo",
+              "wr2_pitch_shelf",
+              "wr2_pitch_support_l",
+              "wr2_pin_l",
+              "wr2_pin_r",
+              "wr2_pin_head_l",
+              "wr2_pin_head_r",
+              "yaw_shaft",
+              "wr2_yaw_disc",
+              "wr2_yaw_insert",
+              "torso",
+              "wr2_neck_shroud",
+              "wr2_lower_liner",
+              "bottom_plate",
+              "pack_shell",
+              "yaw_driver_keepout",
+              "wr2_fork_guide",
+              "wr2_guide_stem",
+              "wr2_guide_foot"
+            ],
+            "nearest": 3,
+            "clearance": 0.8,
+            "min_volume": 1E-05
+          }
+        }
+      ],
+      "segments_mm": [
+        72.5276479186895,
+        28.33986700510733
+      ],
+      "sampled_min_radius_mm": [
+        8.399999999994213,
+        8.39999999999001
+      ]
+    },
+    "2,2": {
+      "commands": [
+        {
+          "command": "solid.move",
+          "params": {
+            "name": "Pitch",
+            "bodies": [
+              "head",
+              "watch_glass_cover",
+              "watch_hidden_display_stack",
+              "watch_hidden_shoulder",
+              "watch_rear_hatch",
+              "watch_fpc_fold_keepout",
+              "watch_fpc_short_edge_keepout",
+              "watch_tape_trial_0",
+              "watch_tape_trial_1",
+              "watch_tape_trial_2",
+              "pcb",
+              "servo_connector_keepout",
+              "wr2_pitch_horn"
+            ],
+            "angle": 2,
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "origin": [
+              0,
+              3.5,
+              49
+            ]
+          }
+        },
+        {
+          "command": "solid.move",
+          "params": {
+            "name": "Yaw",
+            "bodies": [
+              "head",
+              "watch_glass_cover",
+              "watch_hidden_display_stack",
+              "watch_hidden_shoulder",
+              "watch_rear_hatch",
+              "watch_fpc_fold_keepout",
+              "watch_fpc_short_edge_keepout",
+              "watch_tape_trial_0",
+              "watch_tape_trial_1",
+              "watch_tape_trial_2",
+              "pcb",
+              "servo_connector_keepout",
+              "wr2_pitch_horn",
+              "wr2_fork_base",
+              "wr2_fork_l",
+              "wr2_fork_r",
+              "wr2_pitch_servo",
+              "wr2_pitch_shelf",
+              "wr2_pitch_support_l",
+              "wr2_pin_l",
+              "wr2_pin_r",
+              "wr2_pin_head_l",
+              "wr2_pin_head_r",
+              "yaw_shaft",
+              "wr2_yaw_disc",
+              "wr2_yaw_insert",
+              "wr2_fork_guide",
+              "wr2_guide_stem",
+              "wr2_guide_foot"
+            ],
+            "angle": 2,
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "origin": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "command": "sketch.create3d",
+          "params": {
+            "name": "wr2_dynamic_path"
+          }
+        },
+        {
+          "command": "sketch.spline3d",
+          "params": {
+            "points": [
+              [
+                14,
+                -8.4,
+                -35
+              ],
+              [
+                14,
+                -8.4,
+                -33
+              ],
+              [
+                14.00002731136403,
+                -8.4,
+                -31
+              ],
+              [
+                14.00214048018103,
+                -8.4,
+                -29
+              ],
+              [
+                14.015457129294015,
+                -8.4,
+                -27
+              ],
+              [
+                14.053716858306984,
+                -8.4,
+                -25
+              ],
+              [
+                14.12821766437466,
+                -8.4,
+                -23
+              ],
+              [
+                14.240964052687614,
+                -8.4,
+                -21
+              ],
+              [
+                14.380919621207495,
+                -8.4,
+                -19
+              ],
+              [
+                14.52508738059368,
+                -8.4,
+                -17
+              ],
+              [
+                14.644312060079884,
+                -8.4,
+                -15
+              ],
+              [
+                14.711879991349084,
+                -8.4,
+                -13
+              ],
+              [
+                14.711879991349084,
+                -8.4,
+                -11
+              ],
+              [
+                14.644312060079884,
+                -8.4,
+                -9.000000000000004
+              ],
+              [
+                14.52508738059368,
+                -8.4,
+                -7
+              ],
+              [
+                14.380919621207495,
+                -8.4,
+                -5
+              ],
+              [
+                14.240964052687614,
+                -8.4,
+                -3.0000000000000036
+              ],
+              [
+                14.12821766437466,
+                -8.4,
+                -1
+              ],
+              [
+                14.053716858306984,
+                -8.4,
+                1
+              ],
+              [
+                14.015457129294015,
+                -8.4,
+                3
+              ],
+              [
+                14.00214048018103,
+                -8.4,
+                5
+              ],
+              [
+                14.00002731136403,
+                -8.4,
+                7
+              ],
+              [
+                14,
+                -8.4,
+                9
+              ],
+              [
+                14,
+                -8.4,
+                11
+              ],
+              [
+                14,
+                -8.378580537809288,
+                12.999489926056661
+              ],
+              [
+                14,
+                -8.000821314555315,
+                14.95868292145732
+              ],
+              [
+                14,
+                -7.171639421808215,
+                16.773509803757886
+              ],
+              [
+                14,
+                -5.93781899444653,
+                18.34157433591384
+              ],
+              [
+                14,
+                -4.368974699402201,
+                19.574403116356333
+              ],
+              [
+                14,
+                -2.553623934057869,
+                20.4024374288967
+              ],
+              [
+                14,
+                -0.5941924940087026,
+                20.778957887474057
+              ],
+              [
+                13.92002298904019,
+                1.4943091997952154,
+                20.8
+              ],
+              [
+                13.472753574289696,
+                3.8059047710714227,
+                20.8
+              ],
+              [
+                12.777528882751568,
+                5.721429511096808,
+                20.8
+              ],
+              [
+                11.832797707507767,
+                7.482305688302166,
+                20.8
+              ],
+              [
+                10.668312480573883,
+                9.105633142940802,
+                20.843292880385867
+              ],
+              [
+                9.496627906960766,
+                10.66051108892661,
+                21.279926659455306
+              ],
+              [
+                8.771229469792415,
+                11.623148474281022,
+                21.815693646350084
+              ],
+              [
+                8.105222205961484,
+                12.507738110474369,
+                22.533547991357942
+              ],
+              [
+                7.514830194258816,
+                13.298159806381317,
+                23.415788343135574
+              ],
+              [
+                7.0142391576994445,
+                13.985591904404005,
+                24.440659805937567
+              ],
+              [
+                6.615414449060592,
+                14.563924021293838,
+                25.582890386955153
+              ],
+              [
+                6.327995039944585,
+                15.024494352181813,
+                26.81431417067881
+              ],
+              [
+                6.159187072998487,
+                15.352545132562847,
+                28.104565853617952
+              ],
+              [
+                6.111789409904488,
+                15.530891072341987,
+                29.4227691282194
+              ],
+              [
+                6.106646731307953,
+                15.678158119184967,
+                30.769012025426612
+              ],
+              [
+                6.100554324597311,
+                15.852621820853468,
+                32.16262052015497
+              ],
+              [
+                6.095305631152257,
+                16.002924735750387,
+                33.589075103777546
+              ],
+              [
+                6.092891694526185,
+                16.072050836383497,
+                35.014423173789524
+              ],
+              [
+                6.094298169242377,
+                16.031774670174624,
+                36.40534936983883
+              ],
+              [
+                6.098918891063515,
+                15.899454509754625,
+                37.749009709062165
+              ],
+              [
+                6.104655426721311,
+                15.735181621691499,
+                39.06931612015772
+              ],
+              [
+                6.1118997905577706,
+                15.527730183997049,
+                40.384660295507146
+              ],
+              [
+                6.125064283699032,
+                15.150748424062659,
+                41.66874640573485
+              ],
+              [
+                6.144021752589282,
+                14.607877543318496,
+                42.88976607553752
+              ],
+              [
+                6.168560091415517,
+                13.905191457548419,
+                44.01761055329646
+              ],
+              [
+                6.198469340966562,
+                13.048702611902756,
+                45.024468666034494
+              ],
+              [
+                6.232026574281038,
+                12.087749179235534,
+                45.92968729933434
+              ]
+            ]
+          }
+        },
+        {
+          "command": "solid.pipe",
+          "params": {
+            "name": "wr2_dynamic_wire",
+            "body_name": "wr2_dynamic_wire",
+            "path_sketch": "wr2_dynamic_path",
+            "path": [
+              "w1"
+            ],
+            "diameter": 4.2
+          }
+        },
+        {
+          "command": "inspect.clearance",
+          "params": {
+            "bodies": [
+              "wr2_dynamic_wire"
+            ],
+            "against": [
+              "head",
+              "watch_glass_cover",
+              "watch_hidden_display_stack",
+              "watch_hidden_shoulder",
+              "watch_rear_hatch",
+              "watch_fpc_fold_keepout",
+              "watch_fpc_short_edge_keepout",
+              "watch_tape_trial_0",
+              "watch_tape_trial_1",
+              "watch_tape_trial_2",
+              "pcb",
+              "servo_connector_keepout",
+              "wr2_pitch_horn",
+              "wr2_fork_base",
+              "wr2_fork_l",
+              "wr2_fork_r",
+              "wr2_pitch_servo",
+              "wr2_pitch_shelf",
+              "wr2_pitch_support_l",
+              "wr2_pin_l",
+              "wr2_pin_r",
+              "wr2_pin_head_l",
+              "wr2_pin_head_r",
+              "yaw_shaft",
+              "wr2_yaw_disc",
+              "wr2_yaw_insert",
+              "torso",
+              "wr2_neck_shroud",
+              "wr2_lower_liner",
+              "bottom_plate",
+              "pack_shell",
+              "yaw_driver_keepout",
+              "wr2_fork_guide",
+              "wr2_guide_stem",
+              "wr2_guide_foot"
+            ],
+            "nearest": 3,
+            "clearance": 0.8,
+            "min_volume": 1E-05
+          }
+        }
+      ],
+      "segments_mm": [
+        72.5276479186895,
+        28.339861777561897
+      ],
+      "sampled_min_radius_mm": [
+        8.399999999994213,
+        8.39999999999001
+      ]
+    }
+  },
+  "guideCommands": [
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "name": "wr2_fork_guide",
+        "body_name": "wr2_fork_guide",
+        "base": [
+          10.5648893,
+          9.2825895,
+          20.974426700000002
+        ],
+        "diameter": 6.6,
+        "height": 2.6,
+        "axis": [
+          -0.54,
+          0.8,
+          0.235
+        ],
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "name": "wr2_fork_guide aperture",
+        "body_name": "wr2_fork_guide",
+        "base": [
+          10.6458893,
+          9.1625895,
+          20.9391767
+        ],
+        "diameter": 5.2,
+        "height": 2.9,
+        "axis": [
+          -0.54,
+          0.8,
+          0.235
+        ],
+        "operation": "cut",
+        "targets": [
+          "wr2_fork_guide"
+        ]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "wr2_guide_stem",
+        "body_name": "wr2_guide_stem",
+        "corner": [
+          11.35,
+          9.1,
+          23.15
+        ],
+        "length": 2.5,
+        "width": 2,
+        "height": 4.75,
+        "operation": "new"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "name": "wr2_guide_foot",
+        "body_name": "wr2_guide_foot",
+        "corner": [
+          11.35,
+          7.3,
+          27.2
+        ],
+        "length": 2.5,
+        "width": 3.8,
+        "height": 1.3,
+        "operation": "new"
+      }
+    }
+  ],
+  "measured": {
+    "-2,-2": {
+      "o": [],
+      "n": {
+        "wr2_dynamic_wire": [
+          {
+            "body": "wr2_fork_guide",
+            "distance_mm": 0.15145537757752678
+          },
+          {
+            "body": "wr2_pitch_horn",
+            "distance_mm": 0.22361956990938361
+          },
+          {
+            "body": "wr2_guide_stem",
+            "distance_mm": 0.22457881142391806
+          }
+        ]
+      },
+      "u": 0,
+      "rb": true
+    },
+    "-2,0": {
+      "o": [],
+      "n": {
+        "wr2_dynamic_wire": [
+          {
+            "body": "wr2_fork_guide",
+            "distance_mm": 0.15149226927142814
+          },
+          {
+            "body": "wr2_pitch_horn",
+            "distance_mm": 0.22339568510928295
+          },
+          {
+            "body": "wr2_guide_stem",
+            "distance_mm": 0.22457886627461582
+          }
+        ]
+      },
+      "u": 0,
+      "rb": true
+    },
+    "-2,2": {
+      "o": [],
+      "n": {
+        "wr2_dynamic_wire": [
+          {
+            "body": "wr2_fork_guide",
+            "distance_mm": 0.15139965409079634
+          },
+          {
+            "body": "wr2_pitch_horn",
+            "distance_mm": 0.2229225578325018
+          },
+          {
+            "body": "wr2_guide_stem",
+            "distance_mm": 0.22457887920386765
+          }
+        ]
+      },
+      "u": 0,
+      "rb": true
+    },
+    "0,-2": {
+      "o": [],
+      "n": {
+        "wr2_dynamic_wire": [
+          {
+            "body": "wr2_fork_guide",
+            "distance_mm": 0.1502473063004649
+          },
+          {
+            "body": "wr2_pitch_horn",
+            "distance_mm": 0.22237066047900905
+          },
+          {
+            "body": "wr2_guide_stem",
+            "distance_mm": 0.22460720313489485
+          }
+        ]
+      },
+      "u": 0,
+      "rb": true
+    },
+    "0,0": {
+      "o": [],
+      "n": {
+        "wr2_dynamic_wire": [
+          {
+            "body": "wr2_fork_guide",
+            "distance_mm": 0.1514922693870315
+          },
+          {
+            "body": "wr2_pitch_horn",
+            "distance_mm": 0.22339492605854083
+          },
+          {
+            "body": "wr2_guide_stem",
+            "distance_mm": 0.22460793804036674
+          }
+        ]
+      },
+      "u": 0,
+      "rb": true
+    },
+    "0,2": {
+      "o": [],
+      "n": {
+        "wr2_dynamic_wire": [
+          {
+            "body": "wr2_fork_guide",
+            "distance_mm": 0.15253206569837033
+          },
+          {
+            "body": "wr2_pitch_horn",
+            "distance_mm": 0.22268450698331646
+          },
+          {
+            "body": "wr2_guide_stem",
+            "distance_mm": 0.22460878826246958
+          }
+        ]
+      },
+      "u": 0,
+      "rb": true
+    },
+    "2,-2": {
+      "o": [],
+      "n": {
+        "wr2_dynamic_wire": [
+          {
+            "body": "wr2_fork_guide",
+            "distance_mm": 0.15145236891706162
+          },
+          {
+            "body": "wr2_pitch_horn",
+            "distance_mm": 0.22243084531774274
+          },
+          {
+            "body": "wr2_guide_stem",
+            "distance_mm": 0.22460788107266788
+          }
+        ]
+      },
+      "u": 0,
+      "rb": true
+    },
+    "2,0": {
+      "o": [],
+      "n": {
+        "wr2_dynamic_wire": [
+          {
+            "body": "wr2_fork_guide",
+            "distance_mm": 0.1514922695134831
+          },
+          {
+            "body": "wr2_pitch_horn",
+            "distance_mm": 0.22339353113279273
+          },
+          {
+            "body": "wr2_guide_stem",
+            "distance_mm": 0.22460793807293336
+          }
+        ]
+      },
+      "u": 0,
+      "rb": true
+    },
+    "2,2": {
+      "o": [],
+      "n": {
+        "wr2_dynamic_wire": [
+          {
+            "body": "wr2_fork_guide",
+            "distance_mm": 0.15153201599197508
+          },
+          {
+            "body": "wr2_pitch_horn",
+            "distance_mm": 0.2230085645091087
+          },
+          {
+            "body": "wr2_guide_stem",
+            "distance_mm": 0.22460794848676183
+          }
+        ]
+      },
+      "u": 0,
+      "rb": true
+    }
+  }
+}

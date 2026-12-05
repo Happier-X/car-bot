@@ -1,0 +1,1006 @@
+{
+  "kinematics": {
+    "d": 23.065125189341593,
+    "drift90": 50.51985720701648,
+    "cutYaw0": 52.34153799379217,
+    "inputs": [
+      {
+        "p": -25,
+        "z": 46.312499640955,
+        "u": -20.573317995223835
+      },
+      {
+        "p": 0,
+        "z": 51.93487481065841,
+        "u": -3.562221243239138e-14
+      },
+      {
+        "p": 25,
+        "z": 56.455337922731786,
+        "u": 22.53866170693578
+      }
+    ]
+  },
+  "poses": [
+    {
+      "y": -90,
+      "p": -25,
+      "servo": -20.573317995223835,
+      "z": 46.312499640955,
+      "count": 2,
+      "pairs": [
+        [
+          "Fork cross member",
+          "Test fixed connecting rod",
+          47.836
+        ],
+        [
+          "Yaw race lower plate",
+          "Test fixed connecting rod",
+          5.389
+        ]
+      ]
+    },
+    {
+      "y": -90,
+      "p": -12.5,
+      "servo": -10.538902942004087,
+      "z": 49.19182548313287,
+      "count": 2,
+      "pairs": [
+        [
+          "Fork cross member",
+          "Test fixed connecting rod",
+          47.791
+        ],
+        [
+          "Yaw race lower plate",
+          "Test fixed connecting rod",
+          9.469
+        ]
+      ]
+    },
+    {
+      "y": -90,
+      "p": 0,
+      "servo": -3.562221243239138e-14,
+      "z": 51.93487481065841,
+      "count": 9,
+      "pairs": [
+        [
+          "PY206 front frame",
+          "Axial rotating thrust collar",
+          85.075
+        ],
+        [
+          "PY206 front frame",
+          "Test fixed connecting rod",
+          0.86
+        ],
+        [
+          "PY206 front frame",
+          "Test moving rocker rod",
+          8.889
+        ],
+        [
+          "Head removable plate",
+          "Axial rotating thrust collar",
+          25.134
+        ],
+        [
+          "Head removable plate",
+          "Test fixed connecting rod",
+          0.749
+        ],
+        [
+          "Head removable plate",
+          "Test moving rocker rod",
+          33.471
+        ],
+        [
+          "Pitch rear bridge",
+          "Test moving rocker rod",
+          0.004
+        ],
+        [
+          "Fork cross member",
+          "Test fixed connecting rod",
+          41.279
+        ],
+        [
+          "Yaw race lower plate",
+          "Test fixed connecting rod",
+          9.513
+        ]
+      ]
+    },
+    {
+      "y": -90,
+      "p": 12.5,
+      "servo": 10.896753314311326,
+      "z": 54.386376217647346,
+      "count": 10,
+      "pairs": [
+        [
+          "PY206 front frame",
+          "Axial rotating thrust collar",
+          48.47
+        ],
+        [
+          "PY206 front frame",
+          "Axial stationary thrust race",
+          73.853
+        ],
+        [
+          "PY206 front frame",
+          "Test fixed connecting rod",
+          14.203
+        ],
+        [
+          "Head removable plate",
+          "Axial rotating thrust collar",
+          12.358
+        ],
+        [
+          "Head removable plate",
+          "Axial stationary thrust race",
+          22.786
+        ],
+        [
+          "Head removable plate",
+          "Test moving rocker rod",
+          25.034
+        ],
+        [
+          "Pitch rear bridge",
+          "Test moving rocker rod",
+          3.356
+        ],
+        [
+          "Fork cross member",
+          "Test fixed connecting rod",
+          27.046
+        ],
+        [
+          "Yaw race lower plate",
+          "Test fixed connecting rod",
+          9.564
+        ],
+        [
+          "Yaw moving lead R10",
+          "Test fixed connecting rod",
+          3.777
+        ]
+      ]
+    },
+    {
+      "y": -90,
+      "p": 25,
+      "servo": 22.53866170693578,
+      "z": 56.455337922731786,
+      "count": 9,
+      "pairs": [
+        [
+          "PY206 front frame",
+          "Axial stationary thrust race",
+          29.72
+        ],
+        [
+          "PY206 front frame",
+          "Test fixed connecting rod",
+          13.235
+        ],
+        [
+          "Head removable plate",
+          "Test moving rocker rod",
+          20.615
+        ],
+        [
+          "Pitch rear bridge",
+          "Test moving rocker rod",
+          13.72
+        ],
+        [
+          "Fork cross member",
+          "Test fixed connecting rod",
+          11.651
+        ],
+        [
+          "Yaw race lower plate",
+          "Test fixed connecting rod",
+          9.739
+        ],
+        [
+          "Yaw moving lead R10",
+          "Test fixed connecting rod",
+          18.063
+        ],
+        [
+          "Axial rotating thrust collar",
+          "pcb",
+          17.69
+        ],
+        [
+          "Axial stationary thrust race",
+          "pcb",
+          29.822
+        ]
+      ]
+    },
+    {
+      "y": -45,
+      "p": -25,
+      "servo": -20.573317995223835,
+      "z": 46.312499640955,
+      "count": 2,
+      "pairs": [
+        [
+          "Fork cross member",
+          "Test fixed connecting rod",
+          47.836
+        ],
+        [
+          "Yaw race lower plate",
+          "Test fixed connecting rod",
+          5.389
+        ]
+      ]
+    },
+    {
+      "y": -45,
+      "p": -12.5,
+      "servo": -10.538902942004087,
+      "z": 49.19182548313287,
+      "count": 2,
+      "pairs": [
+        [
+          "Fork cross member",
+          "Test fixed connecting rod",
+          47.791
+        ],
+        [
+          "Yaw race lower plate",
+          "Test fixed connecting rod",
+          9.469
+        ]
+      ]
+    },
+    {
+      "y": -45,
+      "p": 0,
+      "servo": -3.562221243239138e-14,
+      "z": 51.93487481065841,
+      "count": 9,
+      "pairs": [
+        [
+          "PY206 front frame",
+          "Axial rotating thrust collar",
+          85.075
+        ],
+        [
+          "PY206 front frame",
+          "Test fixed connecting rod",
+          1.079
+        ],
+        [
+          "PY206 front frame",
+          "Test moving rocker rod",
+          8.889
+        ],
+        [
+          "Head removable plate",
+          "Axial rotating thrust collar",
+          25.134
+        ],
+        [
+          "Head removable plate",
+          "Test fixed connecting rod",
+          0.529
+        ],
+        [
+          "Head removable plate",
+          "Test moving rocker rod",
+          33.471
+        ],
+        [
+          "Pitch rear bridge",
+          "Test moving rocker rod",
+          0.004
+        ],
+        [
+          "Fork cross member",
+          "Test fixed connecting rod",
+          41.279
+        ],
+        [
+          "Yaw race lower plate",
+          "Test fixed connecting rod",
+          9.513
+        ]
+      ]
+    },
+    {
+      "y": -45,
+      "p": 12.5,
+      "servo": 10.896753314311326,
+      "z": 54.386376217647346,
+      "count": 9,
+      "pairs": [
+        [
+          "PY206 front frame",
+          "Axial rotating thrust collar",
+          48.47
+        ],
+        [
+          "PY206 front frame",
+          "Axial stationary thrust race",
+          73.853
+        ],
+        [
+          "PY206 front frame",
+          "Test fixed connecting rod",
+          14.843
+        ],
+        [
+          "Head removable plate",
+          "Axial rotating thrust collar",
+          12.358
+        ],
+        [
+          "Head removable plate",
+          "Axial stationary thrust race",
+          22.786
+        ],
+        [
+          "Head removable plate",
+          "Test moving rocker rod",
+          25.034
+        ],
+        [
+          "Pitch rear bridge",
+          "Test moving rocker rod",
+          3.356
+        ],
+        [
+          "Fork cross member",
+          "Test fixed connecting rod",
+          27.244
+        ],
+        [
+          "Yaw race lower plate",
+          "Test fixed connecting rod",
+          9.564
+        ]
+      ]
+    },
+    {
+      "y": -45,
+      "p": 25,
+      "servo": 22.53866170693578,
+      "z": 56.455337922731786,
+      "count": 8,
+      "pairs": [
+        [
+          "PY206 front frame",
+          "Axial stationary thrust race",
+          29.72
+        ],
+        [
+          "PY206 front frame",
+          "Test fixed connecting rod",
+          14.397
+        ],
+        [
+          "Head removable plate",
+          "Test moving rocker rod",
+          20.615
+        ],
+        [
+          "Pitch rear bridge",
+          "Test moving rocker rod",
+          13.72
+        ],
+        [
+          "Fork cross member",
+          "Test fixed connecting rod",
+          21.283
+        ],
+        [
+          "Yaw race lower plate",
+          "Test fixed connecting rod",
+          9.739
+        ],
+        [
+          "Axial rotating thrust collar",
+          "pcb",
+          17.69
+        ],
+        [
+          "Axial stationary thrust race",
+          "pcb",
+          29.822
+        ]
+      ]
+    },
+    {
+      "y": 0,
+      "p": -25,
+      "servo": -20.573317995223835,
+      "z": 46.312499640955,
+      "count": 2,
+      "pairs": [
+        [
+          "Fork cross member",
+          "Test fixed connecting rod",
+          47.836
+        ],
+        [
+          "Yaw race lower plate",
+          "Test fixed connecting rod",
+          5.389
+        ]
+      ]
+    },
+    {
+      "y": 0,
+      "p": -12.5,
+      "servo": -10.538902942004087,
+      "z": 49.19182548313287,
+      "count": 2,
+      "pairs": [
+        [
+          "Fork cross member",
+          "Test fixed connecting rod",
+          47.791
+        ],
+        [
+          "Yaw race lower plate",
+          "Test fixed connecting rod",
+          9.469
+        ]
+      ]
+    },
+    {
+      "y": 0,
+      "p": 0,
+      "servo": -3.562221243239138e-14,
+      "z": 51.93487481065841,
+      "count": 9,
+      "pairs": [
+        [
+          "PY206 front frame",
+          "Axial rotating thrust collar",
+          85.075
+        ],
+        [
+          "PY206 front frame",
+          "Test fixed connecting rod",
+          1.485
+        ],
+        [
+          "PY206 front frame",
+          "Test moving rocker rod",
+          8.889
+        ],
+        [
+          "Head removable plate",
+          "Axial rotating thrust collar",
+          25.134
+        ],
+        [
+          "Head removable plate",
+          "Test fixed connecting rod",
+          0.124
+        ],
+        [
+          "Head removable plate",
+          "Test moving rocker rod",
+          33.471
+        ],
+        [
+          "Pitch rear bridge",
+          "Test moving rocker rod",
+          0.004
+        ],
+        [
+          "Fork cross member",
+          "Test fixed connecting rod",
+          41.279
+        ],
+        [
+          "Yaw race lower plate",
+          "Test fixed connecting rod",
+          9.513
+        ]
+      ]
+    },
+    {
+      "y": 0,
+      "p": 12.5,
+      "servo": 10.896753314311326,
+      "z": 54.386376217647346,
+      "count": 9,
+      "pairs": [
+        [
+          "PY206 front frame",
+          "Axial rotating thrust collar",
+          48.47
+        ],
+        [
+          "PY206 front frame",
+          "Axial stationary thrust race",
+          73.853
+        ],
+        [
+          "PY206 front frame",
+          "Test fixed connecting rod",
+          16.654
+        ],
+        [
+          "Head removable plate",
+          "Axial rotating thrust collar",
+          12.358
+        ],
+        [
+          "Head removable plate",
+          "Axial stationary thrust race",
+          22.786
+        ],
+        [
+          "Head removable plate",
+          "Test moving rocker rod",
+          25.034
+        ],
+        [
+          "Pitch rear bridge",
+          "Test moving rocker rod",
+          3.356
+        ],
+        [
+          "Fork cross member",
+          "Test fixed connecting rod",
+          27.233
+        ],
+        [
+          "Yaw race lower plate",
+          "Test fixed connecting rod",
+          9.564
+        ]
+      ]
+    },
+    {
+      "y": 0,
+      "p": 25,
+      "servo": 22.53866170693578,
+      "z": 56.455337922731786,
+      "count": 8,
+      "pairs": [
+        [
+          "PY206 front frame",
+          "Axial stationary thrust race",
+          29.72
+        ],
+        [
+          "PY206 front frame",
+          "Test fixed connecting rod",
+          18.267
+        ],
+        [
+          "Head removable plate",
+          "Test moving rocker rod",
+          20.615
+        ],
+        [
+          "Pitch rear bridge",
+          "Test moving rocker rod",
+          13.72
+        ],
+        [
+          "Fork cross member",
+          "Test fixed connecting rod",
+          21.211
+        ],
+        [
+          "Yaw race lower plate",
+          "Test fixed connecting rod",
+          9.739
+        ],
+        [
+          "Axial rotating thrust collar",
+          "pcb",
+          17.69
+        ],
+        [
+          "Axial stationary thrust race",
+          "pcb",
+          29.822
+        ]
+      ]
+    },
+    {
+      "y": 45,
+      "p": -25,
+      "servo": -20.573317995223835,
+      "z": 46.312499640955,
+      "count": 2,
+      "pairs": [
+        [
+          "Fork cross member",
+          "Test fixed connecting rod",
+          47.836
+        ],
+        [
+          "Yaw race lower plate",
+          "Test fixed connecting rod",
+          5.389
+        ]
+      ]
+    },
+    {
+      "y": 45,
+      "p": -12.5,
+      "servo": -10.538902942004087,
+      "z": 49.19182548313287,
+      "count": 2,
+      "pairs": [
+        [
+          "Fork cross member",
+          "Test fixed connecting rod",
+          47.791
+        ],
+        [
+          "Yaw race lower plate",
+          "Test fixed connecting rod",
+          9.469
+        ]
+      ]
+    },
+    {
+      "y": 45,
+      "p": 0,
+      "servo": -3.562221243239138e-14,
+      "z": 51.93487481065841,
+      "count": 8,
+      "pairs": [
+        [
+          "PY206 front frame",
+          "Axial rotating thrust collar",
+          85.075
+        ],
+        [
+          "PY206 front frame",
+          "Test fixed connecting rod",
+          1.608
+        ],
+        [
+          "PY206 front frame",
+          "Test moving rocker rod",
+          8.889
+        ],
+        [
+          "Head removable plate",
+          "Axial rotating thrust collar",
+          25.134
+        ],
+        [
+          "Head removable plate",
+          "Test moving rocker rod",
+          33.471
+        ],
+        [
+          "Pitch rear bridge",
+          "Test moving rocker rod",
+          0.004
+        ],
+        [
+          "Fork cross member",
+          "Test fixed connecting rod",
+          41.279
+        ],
+        [
+          "Yaw race lower plate",
+          "Test fixed connecting rod",
+          9.513
+        ]
+      ]
+    },
+    {
+      "y": 45,
+      "p": 12.5,
+      "servo": 10.896753314311326,
+      "z": 54.386376217647346,
+      "count": 9,
+      "pairs": [
+        [
+          "PY206 front frame",
+          "Axial rotating thrust collar",
+          48.47
+        ],
+        [
+          "PY206 front frame",
+          "Axial stationary thrust race",
+          73.853
+        ],
+        [
+          "PY206 front frame",
+          "Test fixed connecting rod",
+          18.968
+        ],
+        [
+          "Head removable plate",
+          "Axial rotating thrust collar",
+          12.358
+        ],
+        [
+          "Head removable plate",
+          "Axial stationary thrust race",
+          22.786
+        ],
+        [
+          "Head removable plate",
+          "Test moving rocker rod",
+          25.034
+        ],
+        [
+          "Pitch rear bridge",
+          "Test moving rocker rod",
+          3.356
+        ],
+        [
+          "Fork cross member",
+          "Test fixed connecting rod",
+          27.244
+        ],
+        [
+          "Yaw race lower plate",
+          "Test fixed connecting rod",
+          9.564
+        ]
+      ]
+    },
+    {
+      "y": 45,
+      "p": 25,
+      "servo": 22.53866170693578,
+      "z": 56.455337922731786,
+      "count": 8,
+      "pairs": [
+        [
+          "PY206 front frame",
+          "Axial stationary thrust race",
+          29.72
+        ],
+        [
+          "PY206 front frame",
+          "Test fixed connecting rod",
+          24.985
+        ],
+        [
+          "Head removable plate",
+          "Test moving rocker rod",
+          20.615
+        ],
+        [
+          "Pitch rear bridge",
+          "Test moving rocker rod",
+          13.72
+        ],
+        [
+          "Fork cross member",
+          "Test fixed connecting rod",
+          21.283
+        ],
+        [
+          "Yaw race lower plate",
+          "Test fixed connecting rod",
+          9.739
+        ],
+        [
+          "Axial rotating thrust collar",
+          "pcb",
+          17.69
+        ],
+        [
+          "Axial stationary thrust race",
+          "pcb",
+          29.822
+        ]
+      ]
+    },
+    {
+      "y": 90,
+      "p": -25,
+      "servo": -20.573317995223835,
+      "z": 46.312499640955,
+      "count": 2,
+      "pairs": [
+        [
+          "Fork cross member",
+          "Test fixed connecting rod",
+          47.836
+        ],
+        [
+          "Yaw race lower plate",
+          "Test fixed connecting rod",
+          5.389
+        ]
+      ]
+    },
+    {
+      "y": 90,
+      "p": -12.5,
+      "servo": -10.538902942004087,
+      "z": 49.19182548313287,
+      "count": 2,
+      "pairs": [
+        [
+          "Fork cross member",
+          "Test fixed connecting rod",
+          47.791
+        ],
+        [
+          "Yaw race lower plate",
+          "Test fixed connecting rod",
+          9.469
+        ]
+      ]
+    },
+    {
+      "y": 90,
+      "p": 0,
+      "servo": -3.562221243239138e-14,
+      "z": 51.93487481065841,
+      "count": 8,
+      "pairs": [
+        [
+          "PY206 front frame",
+          "Axial rotating thrust collar",
+          85.075
+        ],
+        [
+          "PY206 front frame",
+          "Test fixed connecting rod",
+          1.608
+        ],
+        [
+          "PY206 front frame",
+          "Test moving rocker rod",
+          8.889
+        ],
+        [
+          "Head removable plate",
+          "Axial rotating thrust collar",
+          25.134
+        ],
+        [
+          "Head removable plate",
+          "Test moving rocker rod",
+          33.471
+        ],
+        [
+          "Pitch rear bridge",
+          "Test moving rocker rod",
+          0.004
+        ],
+        [
+          "Fork cross member",
+          "Test fixed connecting rod",
+          41.279
+        ],
+        [
+          "Yaw race lower plate",
+          "Test fixed connecting rod",
+          9.513
+        ]
+      ]
+    },
+    {
+      "y": 90,
+      "p": 12.5,
+      "servo": 10.896753314311326,
+      "z": 54.386376217647346,
+      "count": 9,
+      "pairs": [
+        [
+          "PY206 front frame",
+          "Axial rotating thrust collar",
+          48.47
+        ],
+        [
+          "PY206 front frame",
+          "Axial stationary thrust race",
+          73.853
+        ],
+        [
+          "PY206 front frame",
+          "Test fixed connecting rod",
+          20.126
+        ],
+        [
+          "Head removable plate",
+          "Axial rotating thrust collar",
+          12.358
+        ],
+        [
+          "Head removable plate",
+          "Axial stationary thrust race",
+          22.786
+        ],
+        [
+          "Head removable plate",
+          "Test moving rocker rod",
+          25.034
+        ],
+        [
+          "Pitch rear bridge",
+          "Test moving rocker rod",
+          3.356
+        ],
+        [
+          "Fork cross member",
+          "Test fixed connecting rod",
+          27.046
+        ],
+        [
+          "Yaw race lower plate",
+          "Test fixed connecting rod",
+          9.564
+        ]
+      ]
+    },
+    {
+      "y": 90,
+      "p": 25,
+      "servo": 22.53866170693578,
+      "z": 56.455337922731786,
+      "count": 9,
+      "pairs": [
+        [
+          "PY206 front frame",
+          "Axial stationary thrust race",
+          29.72
+        ],
+        [
+          "PY206 front frame",
+          "Test fixed connecting rod",
+          22.525
+        ],
+        [
+          "Head removable plate",
+          "Test moving rocker rod",
+          20.615
+        ],
+        [
+          "Pitch rear bridge",
+          "Test moving rocker rod",
+          13.72
+        ],
+        [
+          "Fork cross member",
+          "Test fixed connecting rod",
+          11.651
+        ],
+        [
+          "Yaw race lower plate",
+          "Test fixed connecting rod",
+          9.739
+        ],
+        [
+          "Axial rotating thrust collar",
+          "pcb",
+          17.69
+        ],
+        [
+          "Axial stationary thrust race",
+          "pcb",
+          29.822
+        ],
+        [
+          "Test fixed connecting rod",
+          "pcb",
+          0.423
+        ]
+      ]
+    }
+  ]
+}

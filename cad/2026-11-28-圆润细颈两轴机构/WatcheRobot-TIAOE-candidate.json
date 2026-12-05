@@ -1,0 +1,10 @@
+{"commands":[
+  {"command":"solid.remove","params":{"name":"Clear previous motor trial","bodies":["yaw_bldc_envelope","yaw_stator_foot_0","yaw_stator_foot_1","yaw_rotor_coupling_envelope"]}},
+  {"command":"set_parameter","params":{"name":"wire_bundle_d","value":4.2}},
+  {"command":"solid.box","params":{"name":"wr_yaw_servo","body_name":"wr_yaw_servo","corner":[-8.2,-13.875,-31.05],"length":16.4,"width":8.55,"height":17.05,"operation":"new"}},
+  {"command":"solid.cylinder","params":{"name":"wr_offset_horn_gauge","body_name":"wr_yaw_hub","base":[0,-9.6,-14],"diameter":10.6,"height":1.5}},
+  {"command":"solid.cylinder","params":{"name":"wr_head_ring","body_name":"wr_head_ring","base":[0,0,-14],"diameter":10.6,"height":2.22}},
+  {"command":"solid.cylinder","params":{"name":"wr ring bore","body_name":"wr_head_ring","base":[0,0,-14.1],"diameter":6,"height":2.42,"operation":"cut","targets":["wr_head_ring"]}},
+  {"command":"solid.box","params":{"name":"wr_pitch_reserve","body_name":"wr_pitch_reserve","corner":[-8.525,-4.275,33],"length":17.05,"width":8.55,"height":16.4,"operation":"new"}},
+  {"command":"inspect.clearance","params":{"bodies":["wr_yaw_servo","wr_yaw_hub","wr_pitch_reserve","wr_head_ring"],"against":["head","watch_hidden_display_stack","watch_glass_cover","watch_hidden_shoulder","pcb","watch_rear_hatch","torso","yaw_shaft","yaw_bearing_bottom","yaw_bearing_top","yaw_snap_bottom","yaw_carrier","bottom_plate","dock_PCB2_outline_reference","robot_J7_envelope","robot_USB_internal_extension_route","pack_shell","cable_bundle"],"nearest":5,"clearance":1,"min_volume":0.00001}}
+]}

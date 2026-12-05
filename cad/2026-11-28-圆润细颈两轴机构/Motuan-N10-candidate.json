@@ -1,0 +1,16 @@
+{"commands":[
+  {"command":"solid.remove","params":{"name":"Retire temporary BLDC packaging","bodies":["yaw_bldc_envelope","yaw_stator_foot_0","yaw_stator_foot_1"]}},
+  {"command":"set_parameter","params":{"name":"wire_bundle_d","value":4.2}},
+  {"command":"file.insert_step","params":{"path":"C:/code/car-bot/tmp/motuan-n10/motor-mount.step","name":"Motuan bracket dry trial","link":false,"matrix":[0,0,-1,10.47,0,1,0,-2.82988716721118,1,0,0,-66.89]}},
+  {"command":"solid.cylinder","params":{"name":"n10_main_pitch","body_name":"n10_main_pitch","base":[0,0,-13.5],"diameter":15,"height":1.2}},
+  {"command":"solid.cylinder","params":{"name":"n10_main_bore","body_name":"n10_main_pitch","base":[0,0,-13.6],"diameter":6,"height":1.4,"operation":"cut","targets":["n10_main_pitch"]}},
+  {"command":"solid.cylinder","params":{"name":"n10_pinion_pitch","body_name":"n10_pinion_pitch","base":[-14,0,-13.5],"diameter":15,"height":1.2}},
+  {"command":"solid.box","params":{"name":"n10_sensor_bypass","body_name":"n10_sensor_bypass","corner":[8.5,-7.45,-17.6],"length":11,"width":14.9,"height":2.1}},
+  {"command":"solid.cylinder","params":{"name":"n10_feedback_pitch","body_name":"n10_feedback_pitch","base":[14,0,-13.5],"diameter":15,"height":1.2}},
+  {"command":"solid.cylinder","params":{"name":"n10_carrier_bridge","body_name":"n10_carrier_bridge","base":[0,0,-12.3],"diameter":12,"height":0.5}},
+  {"command":"solid.cylinder","params":{"name":"n10_carrier_bore","body_name":"n10_carrier_bridge","base":[0,0,-12.4],"diameter":6,"height":0.7,"operation":"cut","targets":["n10_carrier_bridge"]}},
+  {"command":"solid.box","params":{"name":"Motor 10 radial by 12 tangential trial","body_name":"n10_motor_box","corner":[-19,-6,-37.1],"length":10,"width":12,"height":22}},
+  {"command":"solid.cylinder","params":{"name":"N10 drive shaft placeholder","body_name":"n10_motor_shaft","base":[-14,0,-15.1],"diameter":3,"height":3}},
+  {"command":"file.insert_step","params":{"path":"C:/code/car-bot/tmp/motuan-n10/gearbox.step","name":"Motuan sleeve on motor nose","link":false,"matrix":[1,0,0,-9.8,0,1,0,79.8000011,0,0,1,-23.7]}}
+]}
+
