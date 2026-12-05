@@ -1,0 +1,18 @@
+﻿No.,Quantity,Comment,Designator,Footprint,Value,Manufacturer Part,Manufacturer,Supplier Part,Supplier,原生采购码,采购核对,依据
+1,2,C0603C103K5RACTU KEMET Ceramic Capacitor,"C51,C52",C0603,,C0603C103K5RACTU KEMET Ceramic Capacitor,,399-C0603C103K5RACTUCT-ND,DigiKey,C28056281,10nF 50V X7R 0603；原生C码未独立证实，可按KEMET完整MPN采购,https://www.digikey.com/en/products/detail/kemet/C0603C103K5RACTU/411090
+2,1,100nF,C65,C0402,100nF,CL05B104KO5NNNC,SAMSUNG(三星),C1525,LCSC,C1525,型号与采购码对应,https://jlcpcb.com/partdetail/C1525
+3,3,1uF,"C66,C67,C69",C0603,1uF,CL10A105KB8NNNC,SAMSUNG(三星),C15849,LCSC,C15849,型号与采购码对应,https://jlcpcb.com/partdetail/C15849
+4,1,10uF,C68,C0603,10uF,CL10A106KP8NNNC,SAMSUNG(三星),C19702,LCSC,C19702,型号与采购码对应,https://jlcpcb.com/partdetail/C19702
+5,1,HDR1X5-M,J6,HDR-TH_5P-P2.54-V-M,,HDR1X5-M,,,,C9900001260,停购：原生5针直排针仅为磁吸占位，需确定防反、行程、额定电流及底盖配合,工程接口说明及原生BOM
+6,1,TYPE-C-31-M-12,J7,USB-C_SMD-TYPE-C-31-M-12_1,,TYPE-C-31-M-12,韩国韩荣,C165948,LCSC,C165948,16触点侧插USB-C母座,https://jlcpcb.com/partdetail/C165948
+7,1,"长排针,2.54mm,6p",J8,HDR-TH_6P-P2.54-V-M-A,,"长排针,2.54mm,6p",,C9900021383,LCSC,C9900021383,2.54mm直插六针长排针；此编号为嘉立创装配料，不单独发货；散购需核对针长与线束,https://jlcpcb.com/partdetail/JLCPCBAssembly-2_54mm6p/C9900021383
+8,2,5.1kΩ,"R44,R45",R0402,5.1kΩ,0402WGF5101TCE,UNI-ROYAL(厚声),C25905,LCSC,C25905,两路CC各自下拉,https://jlcpcb.com/partdetail/C25905
+9,1,35.7kΩ,R46,R0402,35.7kΩ,RC0402FR-0735K7L,YAGEO,C276267,LCSC,,U13 ILM约3 A；平台有编码，库存需复查,https://www.lcsc.com/product-image/C276267.html
+10,1,32.4kΩ,R47,R0402,32.4kΩ,RC0402FR-0732K4L,YAGEO,C185425,LCSC,,USB优先阈值上臂,https://item.szlcsc.com/196830.html
+11,2,10kΩ,"R48,R54",R0402,10kΩ,RC0402FR-0710KL,YAGEO,C60490,LCSC,,R48优先阈值下臂；R54入口欠压下臂,https://www.lcsc.com/product-detail/C60490.html
+12,3,100kΩ,"R49,R50,R51",R0402,100kΩ,RC0402FR-07100KL,YAGEO,C60491,LCSC,,R49在位识别下拉；R50/R51两路CC采样串联,https://www.lcsc.com/product-detail/C60491.html
+13,1,681Ω,R52,R0402,681Ω,RC0402FR-07681RL,YAGEO,YAG2375CT-ND,DigiKey,,U15限流；立创精确MPN编码未证实；DigiKey剪带YAG2375CT-ND,https://www.digikey.com/en/products/detail/yageo/RC0402FR-07681RL/2345146
+14,1,22kΩ,R53,R0402,22kΩ,RC0402FR-0722KL,YAGEO,C82868,LCSC,,入口欠压上臂,https://www.lcsc.com/product-detail/C82868.html
+15,1,USBLC6-2SC6,U12,SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL,,USBLC6-2SC6,ST(意法半导体),C7519,LCSC,C7519,型号与采购码对应,https://jlcpcb.com/partdetail/C7519
+16,1,TPS2121RUXR,U13,VQFN-HR-12_L2.5-W2.0-P0.50-BL,,TPS2121RUXR,TI(德州仪器),C485916,LCSC,C485916,型号与采购码对应,https://www.lcsc.com/product-detail/C485916.html
+17,1,TPS259530DSGR,U15,WSON-8_L2.0-W2.0-P0.50-BL-EP_TPS259571DSGR,,TPS259530DSGR,TI(德州仪器),C2155775,LCSC,C2155775,TPS259530DSGR；DSG 8脚2×2mm带散热焊盘，封装库名含571,https://www.lcsc.com/product-detail/C2155775.html
