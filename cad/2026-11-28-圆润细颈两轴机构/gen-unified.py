@@ -7,7 +7,7 @@ from tempfile import TemporaryDirectory
 
 
 folder = Path(__file__).resolve().parent
-design = folder / "car-bot-rounded-2axis.sc"
+design = folder / "car-bot-整机结构.sc"
 command_stream = design.with_suffix(".json")
 step = design.with_suffix(".step")
 manifest = folder / "SHA256SUMS"

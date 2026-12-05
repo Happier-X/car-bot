@@ -1,4 +1,4 @@
-# car-bot 圆润细颈两轴机构（唯一 3D 工程）
+# car-bot 整机结构
 
 仓库里唯一的 3D 建模工程。旧的机壳版、细颈草模和各版 mechanism-vN 已从工作树移除，需要时从 git 历史取。
 
@@ -6,7 +6,7 @@
 
 当前躯干：[D 形圆筒手机正／侧／后对照](round-torso-mobile.html) · [装配和尺寸验证](round-torso-mechanical.md)。
 
-**2026-12-05 正式版**采用两颗提奥静音离合舵机直驱点头和摇头，以 [SolidCraft 工程](car-bot-rounded-2axis.sc) 为准。沿用原外形与屏幕、主板零位。俯仰轴向屏幕前移 10 mm，防尘套上沿下调 1.4 mm。
+**2026-12-05 正式版**采用两颗提奥静音离合舵机直驱点头和摇头，以 [整机结构工程](car-bot-整机结构.sc) 为准。沿用原外形与屏幕、主板零位。俯仰轴向屏幕前移 10 mm，防尘套上沿下调 1.4 mm。
 
 上一轮静态检查覆盖中位、点头 ±25°、摇头 ±70° 和四个组合端点，九个位姿的受检刚体均无交体。中位 Ø4 mm 线束代理也无交体。连续运动、动态线束余量与实物装配仍待验收。
 
@@ -41,9 +41,8 @@ python gen-unified.py
 | 文件 | 用途 |
 | --- | --- |
 | `gen-unified.py` | 从正式工程导出命令流和 STEP |
-| `car-bot-rounded-2axis.json` | 正式工程的 SolidCraft 命令流 |
-| `car-bot-rounded-2axis.sc` | 唯一正式原生工程 |
-| `car-bot-rounded-2axis.step` | STEP 导出 |
+| `car-bot-rounded-2axis.json` | 历史 SolidCraft 命令记录 |
+| `car-bot-整机结构.sc` | 唯一正式原生工程，包含整机三维模型 |
 | `car-bot-rounded-2axis-check.json` | 几何结果 + 零位 6 组干涉检查（全 count=0） |
 | `fit-check-summary.json` | 机器可读汇总：模型规模、6 组检查、线束包含证明、六视图哈希、姿态包络、配合 |
 | `pose-sweep-summary.json` | 16 姿态扫描结果（工作包络内外分开记） |

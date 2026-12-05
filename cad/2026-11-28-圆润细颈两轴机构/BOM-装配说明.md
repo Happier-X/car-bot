@@ -1,6 +1,6 @@
 # BOM 与装配说明 · car-bot 圆润细颈两轴机构
 
-配套文件：`car-bot-rounded-2axis.json`（245 命令）→ `car-bot-rounded-2axis.sc` / `.step`。
+正式模型见 [car-bot 整机结构](car-bot-整机结构.sc)。旧版的 245 条建模命令保存在 `car-bot-rounded-2axis.json`，旧 STEP 可从 Git 历史取回。
 本文所有尺寸、体积、质量都取自这份几何（体积 × 1.24 g/cm³ 折算，PLA）。
 
 > 这是**配合验证版**：配合面、孔位、轴向定位链是按真实零件建的，但没有任何强度、公差堆叠、
