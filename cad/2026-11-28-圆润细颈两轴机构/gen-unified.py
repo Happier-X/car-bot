@@ -29,6 +29,7 @@ lines = manifest.read_text(encoding="utf-8").splitlines()
 for index, line in enumerate(lines):
     _, _, name = line.partition(" *")
     if name in hashes:
-        lines[index] = f"{hashes[name]} *{name}"
+        lines[index] = f"{hashes.pop(name)} *{name}"
 
+lines.extend(f"{digest} *{name}" for name, digest in hashes.items())
 manifest.write_text("\n".join(lines) + "\n", encoding="utf-8")
