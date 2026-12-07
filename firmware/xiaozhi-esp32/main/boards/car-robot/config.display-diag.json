@@ -1,0 +1,14 @@
+{
+    "type": "car-robot",
+    "target": "esp32s3",
+    "builds": [
+        {
+            "name": "car-robot-display-diag",
+            "sdkconfig_append": [
+                "CONFIG_SPIRAM_MODE_OCT=y",
+                "CONFIG_SPIRAM_SPEED_80M=y",
+                "CONFIG_CAR_ROBOT_DISPLAY_DIAGNOSTICS=y"
+            ]
+        }
+    ]
+}

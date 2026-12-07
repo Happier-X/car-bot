@@ -149,15 +149,3 @@
 // 禁区：GPIO 26–37 为 Octal PSRAM 占用；19/20 为 USB；0/3/45/46 为 strapping
 
 #endif // _BOARD_CONFIG_H_
-
-// 黑屏隔离实验开关（0=正常）：
-//   1 = 跳过自动亮度写 0x51
-//   2 = 跳过自动亮度，并且不进入 idle（保持 activating）
-//   3 = 正常，但每 5 秒强制重发 0x11/0x29 初始化命令
-#define CAR_ROBOT_DISP_TEST 1
-// B4 诊断实验：开机 N 秒后重发 0x11/0x29/0x51，0=关闭。仅实验用，不能进正式固件。
-#define CAR_ROBOT_DIAG_REINIT_AT_S 12
-// B2 实验：1 = 检测到 idle 就强行切回 activating
-#define CAR_ROBOT_TEST_NO_IDLE 0
-// B3 实验：1 = 绕过 LVGL，每秒直接全屏刷纯色
-#define CAR_ROBOT_TEST_DIRECT_FILL 0

@@ -1546,6 +1546,42 @@ class LanguageBuildTests(unittest.TestCase):
                     prepare.assert_not_called()
                     configure.assert_not_called()
 
+    def test_car_robot_display_diagnostics_are_explicit_opt_in(self):
+        with (
+            mock.patch.object(build, "_detect_idf_version", return_value=(6, 1, 0)),
+            self.mock_idf() as (_, configure, _),
+        ):
+            build.main(["car-robot", "--name", "car-robot", "--language", "zh-CN"])
+            target, production, name, _ = configure.call_args.args
+            self.assertEqual(target, "esp32s3")
+            self.assertEqual(name, "car-robot")
+            defaults = build._sdkconfig_assignments([
+                line
+                for path in (ROOT / "sdkconfig.defaults", ROOT / "sdkconfig.defaults.esp32s3")
+                for line in path.read_text(encoding="utf-8").splitlines()
+                if line.startswith("CONFIG_")
+            ])
+            effective = defaults | build._sdkconfig_assignments(production)
+            for symbol, value in {
+                "CONFIG_BOARD_TYPE_CAR_ROBOT": "y",
+                "CONFIG_ESPTOOLPY_FLASHSIZE_16MB": "y",
+                "CONFIG_PARTITION_TABLE_CUSTOM_FILENAME": '"partitions/v2/16m.csv"',
+                "CONFIG_SPIRAM_MODE_OCT": "y",
+                "CONFIG_SPIRAM_SPEED_80M": "y",
+            }.items():
+                self.assertEqual(effective[symbol], value)
+
+            build.main([
+                "car-robot", "--config", "config.display-diag.json",
+                "--name", "car-robot-display-diag", "--language", "zh-CN",
+            ])
+            target, diagnostic, name, _ = configure.call_args.args
+            self.assertEqual(target, "esp32s3")
+            self.assertEqual(name, "car-robot-display-diag")
+            diagnostic_option = "CONFIG_CAR_ROBOT_DISPLAY_DIAGNOSTICS=y"
+            self.assertNotIn(diagnostic_option, production)
+            self.assertEqual(set(diagnostic), set(production) | {diagnostic_option})
+
     def test_explicit_wake_word_overrides_language_default(self):
         with self.mock_idf() as (_, configure, _):
             for language, wake_word, expected in (
