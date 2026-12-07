@@ -1,0 +1,18 @@
+{
+  "id": "3258e5d2-02ea-46da-9851-6e29a0f80b2a",
+  "ok": false,
+  "error": {
+    "code": "accessibility_error",
+    "message": "����λ�� C:\\Users\\zhf52\\AppData\\Local\\Programs\\orca\\resources\\computer-use-windows\\runtime.ps1:1 �ַ�: 1\r\n+ param(\r\n+ ~~~~~~\r\n�˽ű������������ݣ��ѱ���ķ�����������ֹ��\r\n    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException\r\n    + FullyQualifiedErrorId : ScriptContainedMaliciousContent",
+    "data": {
+      "nextSteps": [
+        "Run `orca computer capabilities --json` to confirm the provider is available before retrying.",
+        "If the message mentions permissions, run `orca computer permissions --id accessibility --json` and grant access.",
+        "Do not loop on the same action if provider availability or permissions remain unchanged."
+      ]
+    }
+  },
+  "_meta": {
+    "runtimeId": "39c2c950-221d-44f4-aefd-b5e6d2f39754"
+  }
+}

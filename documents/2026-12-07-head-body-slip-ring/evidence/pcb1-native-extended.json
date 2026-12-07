@@ -1,0 +1,258 @@
+[
+  {
+    "step": "verified input",
+    "project": "C:/Users/zhf52/orca/workspaces/car-bot/head-body-slip-ring-plan/tmp/eda-native-review/workspace-copy/review.eprj3",
+    "pcb_sha256": "58d2480c15a46d4dba6e4d3e5a67337b994da642efd845c38a9b5e1fb40e1763"
+  },
+  {
+    "step": "session.list",
+    "inputs": {},
+    "httpTimeoutS": 25,
+    "elapsedS": 0.824,
+    "response": {
+      "ok": true,
+      "path": "session.list",
+      "data": [
+        {
+          "sessionId": "a5611022-a2d5-4fdd-b9f6-591188e92f7a",
+          "renderId": 1,
+          "status": "alive",
+          "headless": false,
+          "origin": "cli",
+          "path": "C:/code/car-bot/eda-project/bot/bot.eprj3",
+          "title": "C:/code/car-bot/eda-project/bot/bot | 嘉立创EDA(专业版) - V4.1.126"
+        },
+        {
+          "sessionId": "644788e9-5cc2-4b52-8ee0-73708ebe1506",
+          "renderId": 3,
+          "status": "alive",
+          "headless": false,
+          "origin": "cli",
+          "path": "C:\\Users\\zhf52\\orca\\workspaces\\car-bot\\head-body-slip-ring-plan\\tmp\\eda-native-review\\bot\\bot.eprj3",
+          "title": "嘉立创EDA(专业版) - V4.1.126"
+        },
+        {
+          "sessionId": "725ddae5-8b04-4100-ae4a-3241ac9edfb4",
+          "renderId": 4,
+          "status": "alive",
+          "headless": false,
+          "origin": "cli",
+          "path": "C:/Users/zhf52/orca/workspaces/car-bot/head-body-slip-ring-plan/tmp/eda-native-review/workspace-copy/review.eprj3",
+          "title": "C:/Users/zhf52/orca/workspaces/car-bot/head-body-slip-ring-plan/tmp/eda-native-review/workspace-copy/review | 嘉立创EDA(专业版) - V4.1.126"
+        }
+      ]
+    }
+  },
+  {
+    "step": "invoke",
+    "inputs": {
+      "session": "725ddae5-8b04-4100-ae4a-3241ac9edfb4",
+      "code": "return 42;",
+      "timeout": 22000
+    },
+    "httpTimeoutS": 37.0,
+    "elapsedS": 6.069,
+    "response": {
+      "ok": true,
+      "path": "invoke",
+      "data": 42
+    }
+  },
+  {
+    "step": "invoke",
+    "inputs": {
+      "session": "725ddae5-8b04-4100-ae4a-3241ac9edfb4",
+      "code": "return await eda.dmt_Pcb.getCurrentPcbInfo();",
+      "timeout": 60000
+    },
+    "httpTimeoutS": 75.0,
+    "elapsedS": 4.505,
+    "response": {
+      "ok": true,
+      "path": "invoke",
+      "data": {
+        "itemType": "PCB",
+        "uuid": "48339909dc065e1a",
+        "name": "PCB1",
+        "parentProjectUuid": "54d5b07f014c9f3b3ec2c06e9fbebb900ab71f5538a1efc4d41611a1aeb5634d",
+        "parentBoardName": "Board1"
+      }
+    }
+  },
+  {
+    "step": "invoke",
+    "inputs": {
+      "session": "725ddae5-8b04-4100-ae4a-3241ac9edfb4",
+      "code": "return await eda.dmt_EditorControl.activateDocument(\"48339909dc065e1a@54d5b07f014c9f3b3ec2c06e9fbebb900ab71f5538a1efc4d41611a1aeb5634d\");",
+      "timeout": 22000
+    },
+    "httpTimeoutS": 37.0,
+    "elapsedS": 5.163,
+    "response": {
+      "ok": true,
+      "path": "invoke",
+      "data": true
+    }
+  },
+  {
+    "step": "invoke",
+    "inputs": {
+      "session": "725ddae5-8b04-4100-ae4a-3241ac9edfb4",
+      "code": "return await eda.dmt_EditorControl.waitForDocumentReady(\"48339909dc065e1a@54d5b07f014c9f3b3ec2c06e9fbebb900ab71f5538a1efc4d41611a1aeb5634d\",20000);",
+      "timeout": 30000
+    },
+    "httpTimeoutS": 45.0,
+    "elapsedS": 17.253,
+    "response": {
+      "ok": true,
+      "path": "invoke",
+      "data": true
+    }
+  },
+  {
+    "step": "invoke",
+    "inputs": {
+      "session": "725ddae5-8b04-4100-ae4a-3241ac9edfb4",
+      "code": "return await eda.dmt_Pcb.getCurrentPcbInfo();",
+      "timeout": 22000
+    },
+    "httpTimeoutS": 37.0,
+    "elapsedS": 5.097,
+    "response": {
+      "ok": true,
+      "path": "invoke",
+      "data": {
+        "itemType": "PCB",
+        "uuid": "48339909dc065e1a",
+        "name": "PCB1",
+        "parentProjectUuid": "54d5b07f014c9f3b3ec2c06e9fbebb900ab71f5538a1efc4d41611a1aeb5634d",
+        "parentBoardName": "Board1"
+      }
+    }
+  },
+  {
+    "step": "invoke",
+    "inputs": {
+      "session": "725ddae5-8b04-4100-ae4a-3241ac9edfb4",
+      "code": "return await eda.pcb_Drc.getCurrentRuleConfigurationName();",
+      "timeout": 22000
+    },
+    "httpTimeoutS": 37.0,
+    "elapsedS": 4.801,
+    "response": {
+      "ok": true,
+      "path": "invoke",
+      "data": "自定义配置2"
+    }
+  },
+  {
+    "step": "doc.api",
+    "inputs": {
+      "className": "PCB_Drc",
+      "methodName": "checkDetailed"
+    },
+    "httpTimeoutS": 25,
+    "elapsedS": 17.754,
+    "response": {
+      "ok": true,
+      "path": "doc.api",
+      "data": {
+        "title": "执行 DRC 检查并返回展平明细",
+        "remarks": "结果可能不完整：存在检查失败的规则时，将以 `INCOMPLETE_RESULT` 错误抛出，不得视为检查通过\n\nADD since EDA v4.1.93",
+        "visibility": "beta",
+        "params": [
+          {
+            "name": "options",
+            "type": "IPCB_DrcCheckDetailedOptions",
+            "description": "检查参数",
+            "required": false,
+            "inlineType": {
+              "type": "object",
+              "properties": {
+                "includeGroups": {
+                  "type": "boolean",
+                  "x-tsType": "boolean",
+                  "x-itemType": "property",
+                  "$comment": "是否在返回结果中包含分组信息"
+                }
+              },
+              "required": [],
+              "additionalProperties": false,
+              "x-visibility": "public",
+              "$comment": "DRC 详细检查入参"
+            }
+          }
+        ],
+        "returns": {
+          "type": "IPCB_DrcResult",
+          "description": "DRC 结果"
+        },
+        "isAsync": true
+      }
+    }
+  },
+  {
+    "step": "invoke",
+    "inputs": {
+      "session": "725ddae5-8b04-4100-ae4a-3241ac9edfb4",
+      "code": "const pcb = await eda.dmt_Pcb.getCurrentPcbInfo(); if(pcb?.uuid !== \"48339909dc065e1a\") throw Error(\"wrong PCB\"); return await eda.pcb_Drc.getDrcResult();",
+      "timeout": 22000
+    },
+    "httpTimeoutS": 37.0,
+    "elapsedS": 5.105,
+    "response": {
+      "ok": true,
+      "path": "invoke",
+      "data": {
+        "state": "passed",
+        "totalCount": 0,
+        "failedItems": 0,
+        "violations": [],
+        "checkedAt": 1796654544146
+      }
+    }
+  },
+  {
+    "step": "invoke",
+    "inputs": {
+      "session": "725ddae5-8b04-4100-ae4a-3241ac9edfb4",
+      "code": "const pcb = await eda.dmt_Pcb.getCurrentPcbInfo(); if(pcb?.uuid !== \"48339909dc065e1a\") throw Error(\"wrong PCB\"); return await eda.pcb_Drc.checkDetailed({includeGroups:true});",
+      "timeout": 300000
+    },
+    "httpTimeoutS": 315.0,
+    "elapsedS": 300.618,
+    "response": {
+      "ok": false,
+      "error": {
+        "code": "REQUEST_TIMEOUT",
+        "message": "invoke timed out after 299750ms (budget 300000ms; gave up waiting; the code may still be running in the render, and its result will be discarded)"
+      }
+    }
+  },
+  {
+    "step": "invoke",
+    "inputs": {
+      "session": "725ddae5-8b04-4100-ae4a-3241ac9edfb4",
+      "code": "const pcb = await eda.dmt_Pcb.getCurrentPcbInfo(); if(pcb?.uuid !== \"48339909dc065e1a\") throw Error(\"wrong PCB\"); return await eda.pcb_Drc.getDrcResult();",
+      "timeout": 22000
+    },
+    "httpTimeoutS": 37.0,
+    "elapsedS": 6.107,
+    "response": {
+      "ok": true,
+      "path": "invoke",
+      "data": {
+        "state": "checking",
+        "totalCount": 0,
+        "failedItems": 0,
+        "violations": [],
+        "checkedAt": 1796654544146
+      }
+    }
+  },
+  {
+    "step": "hash after",
+    "source": "58d2480c15a46d4dba6e4d3e5a67337b994da642efd845c38a9b5e1fb40e1763",
+    "copy": "58d2480c15a46d4dba6e4d3e5a67337b994da642efd845c38a9b5e1fb40e1763"
+  }
+]
