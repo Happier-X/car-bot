@@ -1,0 +1,101 @@
+{
+  "base_commit": "29933531a5037309c9ed4f5bcc8b96761a20049f",
+  "source_snapshot": "C:\\code\\car-bot\\eda-project\\bot",
+  "local_static_copy": "C:\\Users\\zhf52\\orca\\workspaces\\car-bot\\head-body-slip-ring-plan\\tmp\\eda-native-review\\u15-binding-review-k6qwd5yt",
+  "files": {
+    "bot.eprj3": {
+      "source_before_and_after_sha256": "03410e2c541b23e583f0e0034a277ecec3794fcad13ba83a57dcdb9fa834efe4",
+      "copy_after_sha256": "03410e2c541b23e583f0e0034a277ecec3794fcad13ba83a57dcdb9fa834efe4"
+    },
+    "PCB1-主控板采购BOM.csv": {
+      "source_before_and_after_sha256": "54540e5347bcf49e191601f3dc894b6932dde825c3bcca6cafab31a7f0d1cddf",
+      "copy_after_sha256": "54540e5347bcf49e191601f3dc894b6932dde825c3bcca6cafab31a7f0d1cddf"
+    },
+    "PCB2-底板采购BOM.csv": {
+      "source_before_and_after_sha256": "93dc84ca84a45f696dff3d465f8d83706fb45a68395992496648e5af3be6517b",
+      "copy_after_sha256": "93dc84ca84a45f696dff3d465f8d83706fb45a68395992496648e5af3be6517b"
+    },
+    "panel/DOCK.epan2": {
+      "source_before_and_after_sha256": "9f6c71fbb0a4d5015c681c8e330dff02508a7458dcdc256d5bae2b8b2413c72d",
+      "copy_after_sha256": "9f6c71fbb0a4d5015c681c8e330dff02508a7458dcdc256d5bae2b8b2413c72d"
+    },
+    "pcb/PCB1.epcb2": {
+      "source_before_and_after_sha256": "58d2480c15a46d4dba6e4d3e5a67337b994da642efd845c38a9b5e1fb40e1763",
+      "copy_after_sha256": "58d2480c15a46d4dba6e4d3e5a67337b994da642efd845c38a9b5e1fb40e1763"
+    },
+    "pcb/PCB2.epcb2": {
+      "source_before_and_after_sha256": "f5b17d652b833233957f08b4586745c8068006e5d05ff3fcf97a220c9d132edf",
+      "copy_after_sha256": "f5b17d652b833233957f08b4586745c8068006e5d05ff3fcf97a220c9d132edf"
+    },
+    "sch/Schematic1/主控板总原理图.esch2": {
+      "source_before_and_after_sha256": "c506b72e7d6cdd7c1052cd465a559442e526055a320698a06ec866bbe2a9fe5f",
+      "copy_after_sha256": "c506b72e7d6cdd7c1052cd465a559442e526055a320698a06ec866bbe2a9fe5f"
+    },
+    "sch/Schematic1/Schematic1.ecfg": {
+      "source_before_and_after_sha256": "55a9407de08f26a03dbc4bf49570a536a5b424040ad783f50f069e0356f7bff4",
+      "copy_after_sha256": "55a9407de08f26a03dbc4bf49570a536a5b424040ad783f50f069e0356f7bff4"
+    },
+    "sch/Schematic2/P1.esch2": {
+      "source_before_and_after_sha256": "9d7e21d2aff0f8308dc5c094d0b7a43e858c80dbbdf2de3263832848496c11e8",
+      "copy_after_sha256": "05588d72d7733cefac1f3d475b52023a464bfc9ea1a6468204e52dcf60992087"
+    },
+    "sch/Schematic2/Schematic2.ecfg": {
+      "source_before_and_after_sha256": "bce359617ec71aeb7a157f0738f17520f93781e91bd0028d4bdc02cf75415458",
+      "copy_after_sha256": "bce359617ec71aeb7a157f0738f17520f93781e91bd0028d4bdc02cf75415458"
+    }
+  },
+  "formal_workspace_eda_cad_tracked_files_unchanged": 130,
+  "p1_changed_only_records": [
+    "45660e3958a8ae39",
+    "2ddcefb9c9e9826e"
+  ],
+  "patch_sha256": "4adb2d506e7dd22f4d30897b0062d69ec75d99d813d2b60463a6821bd033e3df",
+  "patch_apply_and_reverse_check_passed": true,
+  "footprint_uuid_retained": "40fcefd0c32dfb36",
+  "pcb2_u15_placement": {
+    "x": 580,
+    "y": 365,
+    "layerId": 1,
+    "angle": 0
+  },
+  "pcb2_u15_pad_nets": {
+    "1": {
+      "pad_id": "e15",
+      "net": ""
+    },
+    "2": {
+      "pad_id": "e16",
+      "net": "EN_DIV"
+    },
+    "3": {
+      "pad_id": "e17",
+      "net": "VBUS_RAW"
+    },
+    "4": {
+      "pad_id": "e18",
+      "net": "VBUS_RAW"
+    },
+    "5": {
+      "pad_id": "e19",
+      "net": "VBUS"
+    },
+    "6": {
+      "pad_id": "e20",
+      "net": ""
+    },
+    "7": {
+      "pad_id": "e21",
+      "net": "U15_ILM"
+    },
+    "8": {
+      "pad_id": "e22",
+      "net": "GND"
+    },
+    "9": {
+      "pad_id": "e23",
+      "net": "GND"
+    }
+  },
+  "pcb2_u15_thermal_pad": "9",
+  "native_reopen_or_recheck": "not run"
+}
