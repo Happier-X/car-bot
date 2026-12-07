@@ -1,0 +1,60 @@
+{
+  "ok": true,
+  "path": "invoke",
+  "data": {
+    "uuid": "bb0bee253e95fed2",
+    "tab": "bb0bee253e95fed2@54d5b07f014c9f3b3ec2c06e9fbebb900ab71f5538a1efc4d41611a1aeb5634d",
+    "active": true,
+    "ready": true,
+    "current": {
+      "itemType": "PCB",
+      "uuid": "bb0bee253e95fed2",
+      "name": "PCB2",
+      "parentProjectUuid": "54d5b07f014c9f3b3ec2c06e9fbebb900ab71f5538a1efc4d41611a1aeb5634d",
+      "parentBoardName": "Board2"
+    },
+    "ruleName": "JLCPCB Capability(Two Layers Board)",
+    "detailed": {
+      "state": "passed",
+      "totalCount": 0,
+      "failedItems": 0,
+      "violations": [],
+      "checkedAt": 1796654031952,
+      "groups": [
+        {
+          "name": "Clearance Error",
+          "count": 0
+        },
+        {
+          "name": "Clearance Error in the same footprint",
+          "count": 0
+        },
+        {
+          "name": "Physical Error",
+          "count": 0
+        },
+        {
+          "name": "Differential Pair Error",
+          "count": 0
+        },
+        {
+          "name": "Connection Error",
+          "count": 0
+        },
+        {
+          "name": "Netlist Error",
+          "count": 0
+        },
+        {
+          "name": "Panel Interference",
+          "count": 0
+        },
+        {
+          "name": "Creepage Error",
+          "count": 0
+        }
+      ]
+    },
+    "passed": true
+  }
+}

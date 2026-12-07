@@ -1,0 +1,56 @@
+[
+  {
+    "command": "openDocument",
+    "response": {
+      "ok": true,
+      "path": "invoke",
+      "data": "48339909dc065e1a@54d5b07f014c9f3b3ec2c06e9fbebb900ab71f5538a1efc4d41611a1aeb5634d"
+    }
+  },
+  {
+    "command": "activateDocument",
+    "response": {
+      "ok": true,
+      "path": "invoke",
+      "data": true
+    }
+  },
+  {
+    "command": "waitForDocumentReady",
+    "response": {
+      "ok": true,
+      "path": "invoke",
+      "data": true
+    }
+  },
+  {
+    "command": "getCurrentPcbInfo",
+    "response": {
+      "ok": true,
+      "path": "invoke",
+      "data": {
+        "itemType": "PCB",
+        "uuid": "48339909dc065e1a",
+        "name": "PCB1",
+        "parentProjectUuid": "54d5b07f014c9f3b3ec2c06e9fbebb900ab71f5538a1efc4d41611a1aeb5634d",
+        "parentBoardName": "Board1"
+      }
+    }
+  },
+  {
+    "command": "getCurrentRuleConfigurationName",
+    "response": {
+      "ok": true,
+      "path": "invoke",
+      "data": "自定义配置2"
+    }
+  },
+  {
+    "command": "check(true,false,true)",
+    "response": {
+      "ok": true,
+      "path": "invoke",
+      "data": null
+    }
+  }
+]

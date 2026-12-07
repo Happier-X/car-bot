@@ -1,0 +1,1 @@
+{"jsonrpc":"2.0","id":1,"result":{"isError":true,"content":[{"type":"text","text":"{\n  \"ok\": false,\n  \"error\": {\n    \"code\": \"BRIDGE_NOT_READY\",\n    \"message\": \"command space not ready in render after 20000ms (reason=command-space-missing); pro-api must expose _EXTAPI_CLI_COMMAND_SPACE_ on the editor window's dev channel\"\n  }\n}"}]}}

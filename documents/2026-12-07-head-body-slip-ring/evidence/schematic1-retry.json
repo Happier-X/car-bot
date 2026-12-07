@@ -1,0 +1,240 @@
+{
+  "ok": true,
+  "path": "invoke",
+  "data": {
+    "uuid": "3a37dd75f3891554",
+    "tab": "3a37dd75f3891554@54d5b07f014c9f3b3ec2c06e9fbebb900ab71f5538a1efc4d41611a1aeb5634d",
+    "active": true,
+    "ready": true,
+    "current": {
+      "name": "主控板总原理图",
+      "itemType": "Schematic Page",
+      "uuid": "3a37dd75f3891554",
+      "parentSchematicUuid": "8971fc8fa4ac369a",
+      "parentSchematicName": "Schematic1",
+      "showTitleBlock": true,
+      "titleBlockData": {
+        "Symbol": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "Drawing-Symbol_A2"
+        },
+        "Company": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "嘉立创EDA"
+        },
+        "Drawed": {
+          "showTitle": false,
+          "showValue": true,
+          "value": ""
+        },
+        "Reviewed": {
+          "showTitle": false,
+          "showValue": true,
+          "value": ""
+        },
+        "Part Number": {
+          "showTitle": false,
+          "showValue": true,
+          "value": ""
+        },
+        "Version": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "V1.0"
+        },
+        "Page Size": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "A2"
+        },
+        "@Project Name": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "review"
+        },
+        "@Page Count": {
+          "showTitle": false,
+          "showValue": false,
+          "value": 1
+        },
+        "@Update Date": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "2026-12-07"
+        },
+        "@Create Date": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "2026-12-07"
+        },
+        "@Schematic Name": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "Schematic1"
+        },
+        "@Page No": {
+          "showTitle": false,
+          "showValue": false,
+          "value": 1
+        },
+        "@Page Name": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "主控板总原理图"
+        },
+        "Device": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "Drawing-Symbol_A2"
+        },
+        "Description": {
+          "showTitle": null,
+          "showValue": null,
+          "value": ""
+        },
+        "Name": {
+          "showTitle": null,
+          "showValue": null,
+          "value": ""
+        },
+        "@Create Time": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "14:58:18"
+        },
+        "@Update Time": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "14:58:18"
+        },
+        "Border": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "1"
+        },
+        "Width": {
+          "showTitle": null,
+          "showValue": null,
+          "value": 2338
+        },
+        "Height": {
+          "showTitle": null,
+          "showValue": null,
+          "value": 1652
+        },
+        "Region Start": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "1"
+        },
+        "X Region Count": {
+          "showTitle": null,
+          "showValue": null,
+          "value": 6
+        },
+        "Y Region Count": {
+          "showTitle": null,
+          "showValue": null,
+          "value": 4
+        },
+        "Blade Width": {
+          "showTitle": null,
+          "showValue": null,
+          "value": 10
+        },
+        "Color": {
+          "showTitle": null,
+          "showValue": null,
+          "value": ""
+        },
+        "Title Block Position": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "3"
+        },
+        "Title Block": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "1"
+        },
+        "@Board Name": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "Board1"
+        },
+        "ID": {}
+      }
+    },
+    "items": [
+      {
+        "type": "warn",
+        "rule": "CHECKFLOATPIN",
+        "primitives": [
+          {
+            "primitiveId": "34779cecf52b1b84-pin4",
+            "sheet": "3a37dd75f3891554",
+            "designator": "J2",
+            "name": "4"
+          },
+          {
+            "primitiveId": "34779cecf52b1b84-pin18",
+            "sheet": "3a37dd75f3891554",
+            "designator": "J2",
+            "name": "18"
+          },
+          {
+            "primitiveId": "fc8c6d565bce2903-e29",
+            "sheet": "3a37dd75f3891554",
+            "designator": "J9",
+            "name": "7"
+          },
+          {
+            "primitiveId": "fc8c6d565bce2903-e33",
+            "sheet": "3a37dd75f3891554",
+            "designator": "J9",
+            "name": "8"
+          },
+          {
+            "primitiveId": "3846f6ca593f1830-e13",
+            "sheet": "3a37dd75f3891554",
+            "designator": "J3",
+            "name": "3"
+          },
+          {
+            "primitiveId": "3846f6ca593f1830-e17",
+            "sheet": "3a37dd75f3891554",
+            "designator": "J3",
+            "name": "4"
+          },
+          {
+            "primitiveId": "0c09a56a55e081d0-e12",
+            "sheet": "3a37dd75f3891554",
+            "designator": "MK1",
+            "name": "3"
+          },
+          {
+            "primitiveId": "0c09a56a55e081d0-e16",
+            "sheet": "3a37dd75f3891554",
+            "designator": "MK1",
+            "name": "4"
+          },
+          {
+            "primitiveId": "b04cd15ea7de28cd-e12",
+            "sheet": "3a37dd75f3891554",
+            "designator": "MK2",
+            "name": "3"
+          },
+          {
+            "primitiveId": "b04cd15ea7de28cd-e16",
+            "sheet": "3a37dd75f3891554",
+            "designator": "MK2",
+            "name": "4"
+          }
+        ]
+      }
+    ],
+    "passed": false
+  }
+}

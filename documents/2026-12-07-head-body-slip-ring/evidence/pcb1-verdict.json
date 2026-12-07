@@ -1,0 +1,58 @@
+[
+  {
+    "command": "getDrcResult()",
+    "response": {
+      "ok": true,
+      "path": "invoke",
+      "data": {
+        "current": {
+          "itemType": "PCB",
+          "uuid": "48339909dc065e1a",
+          "name": "PCB1",
+          "parentProjectUuid": "54d5b07f014c9f3b3ec2c06e9fbebb900ab71f5538a1efc4d41611a1aeb5634d",
+          "parentBoardName": "Board1"
+        },
+        "result": {
+          "state": "failed",
+          "totalCount": 0,
+          "failedItems": 0,
+          "violations": [],
+          "checkedAt": 1796654469731
+        }
+      }
+    }
+  },
+  {
+    "command": "check(true,false,false)",
+    "response": {
+      "ok": false,
+      "error": {
+        "code": "REQUEST_TIMEOUT",
+        "message": "invoke timed out after 34750ms (budget 35000ms; gave up waiting; the code may still be running in the render, and its result will be discarded)"
+      }
+    }
+  },
+  {
+    "command": "getDrcResult()",
+    "response": {
+      "ok": true,
+      "path": "invoke",
+      "data": {
+        "current": {
+          "itemType": "PCB",
+          "uuid": "48339909dc065e1a",
+          "name": "PCB1",
+          "parentProjectUuid": "54d5b07f014c9f3b3ec2c06e9fbebb900ab71f5538a1efc4d41611a1aeb5634d",
+          "parentBoardName": "Board1"
+        },
+        "result": {
+          "state": "passed",
+          "totalCount": 0,
+          "failedItems": 0,
+          "violations": [],
+          "checkedAt": 1796654544146
+        }
+      }
+    }
+  }
+]

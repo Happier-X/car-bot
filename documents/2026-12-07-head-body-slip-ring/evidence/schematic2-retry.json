@@ -1,0 +1,185 @@
+{
+  "ok": true,
+  "path": "invoke",
+  "data": {
+    "uuid": "85e8a62999c8fc01",
+    "tab": "85e8a62999c8fc01@54d5b07f014c9f3b3ec2c06e9fbebb900ab71f5538a1efc4d41611a1aeb5634d",
+    "active": true,
+    "ready": true,
+    "current": {
+      "name": "P1",
+      "itemType": "Schematic Page",
+      "uuid": "85e8a62999c8fc01",
+      "parentSchematicUuid": "ad64ec60ed384663",
+      "parentSchematicName": "Schematic2",
+      "showTitleBlock": true,
+      "titleBlockData": {
+        "Symbol": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "Drawing-Symbol_A2"
+        },
+        "Company": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "嘉立创EDA"
+        },
+        "Drawed": {
+          "showTitle": false,
+          "showValue": true,
+          "value": ""
+        },
+        "Reviewed": {
+          "showTitle": false,
+          "showValue": true,
+          "value": ""
+        },
+        "Part Number": {
+          "showTitle": false,
+          "showValue": true,
+          "value": "底部接口与供电板"
+        },
+        "Version": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "V1.0"
+        },
+        "Page Size": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "A2"
+        },
+        "@Project Name": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "review"
+        },
+        "@Page Count": {
+          "showTitle": false,
+          "showValue": false,
+          "value": 1
+        },
+        "@Update Date": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "2026-12-07"
+        },
+        "@Create Date": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "2026-12-07"
+        },
+        "@Schematic Name": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "Schematic2"
+        },
+        "@Page No": {
+          "showTitle": false,
+          "showValue": false,
+          "value": 1
+        },
+        "@Page Name": {
+          "showTitle": false,
+          "showValue": false,
+          "value": "P1"
+        },
+        "Device": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "Drawing-Symbol_A2"
+        },
+        "Description": {
+          "showTitle": null,
+          "showValue": null,
+          "value": ""
+        },
+        "Name": {
+          "showTitle": null,
+          "showValue": null,
+          "value": ""
+        },
+        "@Create Time": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "14:58:55"
+        },
+        "@Update Time": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "14:58:55"
+        },
+        "Border": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "1"
+        },
+        "Width": {
+          "showTitle": null,
+          "showValue": null,
+          "value": 2338
+        },
+        "Height": {
+          "showTitle": null,
+          "showValue": null,
+          "value": 1652
+        },
+        "Region Start": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "1"
+        },
+        "X Region Count": {
+          "showTitle": null,
+          "showValue": null,
+          "value": 6
+        },
+        "Y Region Count": {
+          "showTitle": null,
+          "showValue": null,
+          "value": 4
+        },
+        "Blade Width": {
+          "showTitle": null,
+          "showValue": null,
+          "value": 10
+        },
+        "Color": {
+          "showTitle": null,
+          "showValue": null,
+          "value": ""
+        },
+        "Title Block Position": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "3"
+        },
+        "Title Block": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "1"
+        },
+        "@Board Name": {
+          "showTitle": null,
+          "showValue": null,
+          "value": "Board2"
+        },
+        "ID": {}
+      }
+    },
+    "items": [
+      {
+        "type": "warn",
+        "rule": "ATTRMATCHCODE",
+        "primitives": [
+          {
+            "primitiveId": "45660e3958a8ae39",
+            "sheet": "85e8a62999c8fc01",
+            "name": "U15($1I114)"
+          }
+        ]
+      }
+    ],
+    "passed": false
+  }
+}
