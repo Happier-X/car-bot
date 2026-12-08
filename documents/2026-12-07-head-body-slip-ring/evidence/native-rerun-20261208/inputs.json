@@ -1,0 +1,37 @@
+{
+  "timestamp": "2026-12-08T14:12:19.430+08:00",
+  "source": "C:/code/car-bot/eda-project/bot",
+  "copy": "C:/Users/zhf52/AppData/Local/Temp/carbot-native-20261208-xowwkl3g/bot.eprj3",
+  "version": "4.1.126.e878aa07.837f8b, 12/04/2026",
+  "before": {
+    "bot.eprj3": "03410e2c541b23e583f0e0034a277ecec3794fcad13ba83a57dcdb9fa834efe4",
+    "pcb/PCB1.epcb2": "58d2480c15a46d4dba6e4d3e5a67337b994da642efd845c38a9b5e1fb40e1763",
+    "pcb/PCB2.epcb2": "f5b17d652b833233957f08b4586745c8068006e5d05ff3fcf97a220c9d132edf",
+    "sch/Schematic1/Schematic1.ecfg": "55a9407de08f26a03dbc4bf49570a536a5b424040ad783f50f069e0356f7bff4",
+    "sch/Schematic1/主控板总原理图.esch2": "c506b72e7d6cdd7c1052cd465a559442e526055a320698a06ec866bbe2a9fe5f",
+    "sch/Schematic2/P1.esch2": "9d7e21d2aff0f8308dc5c094d0b7a43e858c80dbbdf2de3263832848496c11e8",
+    "sch/Schematic2/Schematic2.ecfg": "bce359617ec71aeb7a157f0738f17520f93781e91bd0028d4bdc02cf75415458",
+    "panel/DOCK.epan2": "9f6c71fbb0a4d5015c681c8e330dff02508a7458dcdc256d5bae2b8b2413c72d"
+  },
+  "verifiedCopy": {
+    "bot.eprj3": "03410e2c541b23e583f0e0034a277ecec3794fcad13ba83a57dcdb9fa834efe4",
+    "pcb/PCB1.epcb2": "58d2480c15a46d4dba6e4d3e5a67337b994da642efd845c38a9b5e1fb40e1763",
+    "pcb/PCB2.epcb2": "f5b17d652b833233957f08b4586745c8068006e5d05ff3fcf97a220c9d132edf",
+    "sch/Schematic1/Schematic1.ecfg": "55a9407de08f26a03dbc4bf49570a536a5b424040ad783f50f069e0356f7bff4",
+    "sch/Schematic1/主控板总原理图.esch2": "c506b72e7d6cdd7c1052cd465a559442e526055a320698a06ec866bbe2a9fe5f",
+    "sch/Schematic2/P1.esch2": "9d7e21d2aff0f8308dc5c094d0b7a43e858c80dbbdf2de3263832848496c11e8",
+    "sch/Schematic2/Schematic2.ecfg": "bce359617ec71aeb7a157f0738f17520f93781e91bd0028d4bdc02cf75415458",
+    "panel/DOCK.epan2": "9f6c71fbb0a4d5015c681c8e330dff02508a7458dcdc256d5bae2b8b2413c72d"
+  },
+  "patchedCopy": {
+    "bot.eprj3": "03410e2c541b23e583f0e0034a277ecec3794fcad13ba83a57dcdb9fa834efe4",
+    "pcb/PCB1.epcb2": "58d2480c15a46d4dba6e4d3e5a67337b994da642efd845c38a9b5e1fb40e1763",
+    "pcb/PCB2.epcb2": "f5b17d652b833233957f08b4586745c8068006e5d05ff3fcf97a220c9d132edf",
+    "sch/Schematic1/Schematic1.ecfg": "55a9407de08f26a03dbc4bf49570a536a5b424040ad783f50f069e0356f7bff4",
+    "sch/Schematic1/主控板总原理图.esch2": "c506b72e7d6cdd7c1052cd465a559442e526055a320698a06ec866bbe2a9fe5f",
+    "sch/Schematic2/P1.esch2": "05588d72d7733cefac1f3d475b52023a464bfc9ea1a6468204e52dcf60992087",
+    "sch/Schematic2/Schematic2.ecfg": "bce359617ec71aeb7a157f0738f17520f93781e91bd0028d4bdc02cf75415458",
+    "panel/DOCK.epan2": "9f6c71fbb0a4d5015c681c8e330dff02508a7458dcdc256d5bae2b8b2413c72d"
+  },
+  "patchSHA256": "4adb2d506e7dd22f4d30897b0062d69ec75d99d813d2b60463a6821bd033e3df"
+}

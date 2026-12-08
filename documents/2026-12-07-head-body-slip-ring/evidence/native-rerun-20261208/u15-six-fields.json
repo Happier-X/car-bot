@@ -1,0 +1,45 @@
+{
+  "instanceId": "45660e3958a8ae39",
+  "patchedP1SHA256": "05588d72d7733cefac1f3d475b52023a464bfc9ea1a6468204e52dcf60992087",
+  "diskFootprintUuid": "40fcefd0c32dfb36",
+  "libraryFootprintUuid": "ff1b854294ea4ce0976b7b0bdcaf3ea1",
+  "origin": "Patched P1 disk records versus native device and footprint library SDK, not a loaded schematic instance or a standardization response",
+  "fields": [
+    {
+      "field": "Supplier Part",
+      "patchedDisk": "C2155775",
+      "nativeLibrary": "C2155775",
+      "equalIfBlankIsEmpty": true
+    },
+    {
+      "field": "Supplier",
+      "patchedDisk": "LCSC",
+      "nativeLibrary": "LCSC",
+      "equalIfBlankIsEmpty": true
+    },
+    {
+      "field": "Comment",
+      "patchedDisk": null,
+      "nativeLibrary": null,
+      "equalIfBlankIsEmpty": true
+    },
+    {
+      "field": "Footprint",
+      "patchedDisk": "WSON-8_L2.0-W2.0-P0.50-BL-EP_TPS259571DSGR",
+      "nativeLibrary": "WSON-8_L2.0-W2.0-P0.50-TL-EP",
+      "equalIfBlankIsEmpty": false
+    },
+    {
+      "field": "Manufacturer Part",
+      "patchedDisk": "TPS259530DSGR",
+      "nativeLibrary": "TPS259530DSGR",
+      "equalIfBlankIsEmpty": true
+    },
+    {
+      "field": "Manufacturer",
+      "patchedDisk": "TI(德州仪器)",
+      "nativeLibrary": "TI(德州仪器)",
+      "equalIfBlankIsEmpty": true
+    }
+  ]
+}
