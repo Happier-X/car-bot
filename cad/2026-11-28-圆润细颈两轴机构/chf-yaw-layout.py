@@ -1,7 +1,7 @@
 """生成 b3e7cdc → CHF 偏航的 SolidCraft 增量命令流；不运行 CAD，也不覆盖工程。"""
 import argparse
 import json
-from math import asin, atan2, cos, degrees, hypot, pi, sin
+from math import asin, atan2, cos, hypot, pi, sin
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--check', action='store_true', help='输出已改型工程的姿态检查命令流')
@@ -37,7 +37,7 @@ cradle = 'CHF 底拆电机托架'
 gearbox = 'CHF 齿轮箱包络'
 motor = 'CHF 15BY 电机包络'
 d_shaft = 'CHF 实心 D 轴包络'
-side_belt = [f'CHF 同步带直段 {i}' for i in (1, 2)]
+belt = 'CHF 20T-40T 闭环同步带包络'
 x, y = 16.0, -16.65
 r1, r2 = 40 / pi, 20 / pi  # 2-mm pitch, 40T yaw / 20T drive
 z_belt = -2.0  # 4 mm 带宽的中心高；高于 15BY 圆罐顶部 z=-4.9
@@ -72,17 +72,33 @@ else:
         cyl(f'滑环随动套过线 {sign:+}', (sign*2.1, 0, -22.1), 0.65, 1.6, 'cut', follower)
     cmd('solid.move', bodies=[slave, follower], angle='yaw_only_angle', axis=[0, 0, 1], origin=[0, 0, 0], name='从动轮及随动套随偏航旋转')
 
-    # 两段带的皮带节线公切线；不画齿，轮本体亦为名义包络。
-    a = atan2(y, x)
-    skew = asin((r1-r2)/hypot(x, y))
-    for sign, name in zip((-1, 1), side_belt):
-        normal = a + sign * (pi/2-skew)
-        nx, ny = cos(normal), sin(normal)
-        ax, ay = (r1+0.45)*nx, (r1+0.45)*ny
-        bx, by = x+(r2+0.45)*nx, y+(r2+0.45)*ny
-        center = ((ax+bx)/2, (ay+by)/2, z_belt)
-        box(name, center, (hypot(bx-ax, by-ay), 1.25, 4), centered=True)
-        cmd('solid.move', bodies=[name], angle=degrees(atan2(by-ay, bx-ax)), axis=[0, 0, 1], origin=center)
+    # 闭环的内外轮廓均由两条公切线与两端圆弧构成，保留包角处的背厚。
+    axis_angle = atan2(y, x)
+    tangent_offset = pi/2 - asin((r1-r2)/hypot(x, y))
+    low, high = axis_angle-tangent_offset, axis_angle+tangent_offset
+    cmd('sketch.create', plane='XY', offset=z_belt-2, name='CHF 同步带闭环截面')
+
+    def point(cx, cy, radius, angle):
+        return [cx + radius*cos(angle), cy + radius*sin(angle)]
+
+    for index, delta in enumerate((1.075, -0.24), 1):
+        driven_low, driven_high = [point(0, 0, r1+delta, angle) for angle in (low, high)]
+        drive_low, drive_high = [point(x, y, r2+delta, angle) for angle in (low, high)]
+        cmd('sketch.line', points=[driven_low, drive_low])
+        cmd('sketch.arc.three_point', start=drive_low, end=drive_high,
+            through=point(x, y, r2+delta, axis_angle))
+        cmd('sketch.line', points=[drive_high, driven_high])
+        cmd('sketch.arc.three_point', start=driven_high, end=driven_low,
+            through=point(0, 0, r1+delta, axis_angle+pi))
+        cmd('sketch.constraint.fix',
+            entities=[f'l{2*index-1}', f'l{2*index}', f'a{2*index-1}', f'a{2*index}'], fixed=True)
+
+    cmd('sketch.solve')
+    cmd('sketch.finish')
+    cmd('solid.extrude', distance=4, operation='new', name=belt, body_name=belt)
+
+    # 主动轮一侧包角原侵入 y=-24 的内壁。盲切到 y=-24.85，外表面仍为 -26。
+    cyl('主动轮侧皮带内壁让位', (x, y, -4.5), 8.2, 5, 'cut', case)
 
     # 支架在齿箱下方，固定于原滑环托架紧固点；齿箱孔距来自厂图，螺纹形式待确认。
     box(cradle, (9.5, y-4.9, -21.4), (14, 5.5, 4))

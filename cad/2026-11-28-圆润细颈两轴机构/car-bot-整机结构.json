@@ -1,6 +1,6 @@
 {
   "about": {
-    "design": "car-bot-整机结构",
+    "design": "candidate",
     "format": "solidcraft/81",
     "replay": "solidcraft-cli eval script.json (timeline.add steps need a build that reads this design format)",
     "version": "0.57.0"
@@ -53813,67 +53813,210 @@
       "command": "timeline.add",
       "params": {
         "feature": {
-          "body_names": [
-            "CHF 同步带直段 1"
-          ],
-          "centred": true,
-          "corner": [
-            2.979633065312504,
-            -16.972649856820222,
-            -2.0
-          ],
-          "height": "4",
           "id": 886,
-          "length": "22.19671206604854",
-          "name": "CHF 同步带直段 1",
-          "operation": "new_body",
+          "name": "CHF 同步带闭环截面",
           "param_names": [
-            "d1854",
-            "d1855",
-            "d1856"
+            "d1854"
           ],
-          "requested_body_names": [
-            "CHF 同步带直段 1"
-          ],
+          "plane": {
+            "base": {
+              "name": "XY",
+              "type": "origin"
+            },
+            "distance": "-4",
+            "type": "offset"
+          },
+          "sketch": {
+            "constraints": [
+              {
+                "id": "k1",
+                "p": 0,
+                "q": 6,
+                "type": "coincident"
+              },
+              {
+                "id": "k2",
+                "p": 0,
+                "q": 11,
+                "type": "coincident"
+              }
+            ],
+            "counters": {
+              "a": 4,
+              "k": 2,
+              "l": 4
+            },
+            "curves": [
+              {
+                "a": 1,
+                "b": 2,
+                "construction": false,
+                "fixed": true,
+                "id": "l1",
+                "type": "line"
+              },
+              {
+                "a": 2,
+                "b": 4,
+                "c": 3,
+                "construction": false,
+                "fixed": true,
+                "id": "a1",
+                "type": "arc"
+              },
+              {
+                "a": 4,
+                "b": 5,
+                "construction": false,
+                "fixed": true,
+                "id": "l2",
+                "type": "line"
+              },
+              {
+                "a": 5,
+                "b": 1,
+                "c": 6,
+                "construction": false,
+                "fixed": true,
+                "id": "a2",
+                "type": "arc"
+              },
+              {
+                "a": 7,
+                "b": 8,
+                "construction": false,
+                "fixed": true,
+                "id": "l3",
+                "type": "line"
+              },
+              {
+                "a": 8,
+                "b": 9,
+                "c": 3,
+                "construction": false,
+                "fixed": true,
+                "id": "a3",
+                "type": "arc"
+              },
+              {
+                "a": 9,
+                "b": 10,
+                "construction": false,
+                "fixed": true,
+                "id": "l4",
+                "type": "line"
+              },
+              {
+                "a": 10,
+                "b": 7,
+                "c": 11,
+                "construction": false,
+                "fixed": true,
+                "id": "a4",
+                "type": "arc"
+              }
+            ],
+            "points": [
+              {
+                "fixed": true,
+                "id": "origin",
+                "pos": [
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "fixed": false,
+                "id": "l1.start",
+                "pos": [
+                  -6.932306784305419,
+                  -11.940992073015522
+                ]
+              },
+              {
+                "fixed": false,
+                "id": "l1.end",
+                "pos": [
+                  12.263982902503873,
+                  -23.08533991410358
+                ]
+              },
+              {
+                "fixed": false,
+                "id": "a1.center",
+                "pos": [
+                  15.999999999999995,
+                  -16.64999999999999
+                ]
+              },
+              {
+                "fixed": false,
+                "id": "a1.end",
+                "pos": [
+                  22.578936052184595,
+                  -13.1730726231191
+                ]
+              },
+              {
+                "fixed": false,
+                "id": "l2.end",
+                "pos": [
+                  12.207439590851083,
+                  6.45155699620394
+                ]
+              },
+              {
+                "fixed": false,
+                "id": "a2.center",
+                "pos": [
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "fixed": false,
+                "id": "l3.start",
+                "pos": [
+                  -6.272082091232683,
+                  -10.803746121315974
+                ]
+              },
+              {
+                "fixed": false,
+                "id": "l3.end",
+                "pos": [
+                  12.924207595576608,
+                  -21.948093962404034
+                ]
+              },
+              {
+                "fixed": false,
+                "id": "a3.end",
+                "pos": [
+                  21.416313954253148,
+                  -13.78751127538754
+                ]
+              },
+              {
+                "fixed": false,
+                "id": "l4.end",
+                "pos": [
+                  11.044817492919627,
+                  5.8371183439354954
+                ]
+              },
+              {
+                "fixed": false,
+                "id": "a4.center",
+                "pos": [
+                  0.0,
+                  0.0
+                ]
+              }
+            ]
+          },
           "suppressed": false,
-          "type": "box",
-          "width": "1.25"
-        }
-      }
-    },
-    {
-      "command": "timeline.add",
-      "params": {
-        "feature": {
-          "angle": "-30.137178015631754",
-          "bodies": [
-            "CHF 同步带直段 1"
-          ],
-          "id": 887,
-          "name": "Move1",
-          "origin": [
-            2.979633065312504,
-            -16.972649856820222,
-            -2.0
-          ],
-          "param_names": [
-            "d1857",
-            "d1858",
-            "d1859",
-            "d1860"
-          ],
-          "rotate_axis": [
-            0.0,
-            0.0,
-            1.0
-          ],
-          "suppressed": false,
-          "translate": [
-            "0",
-            "0",
-            "0"
-          ],
-          "type": "move"
+          "type": "sketch"
         }
       }
     },
@@ -53882,30 +54025,56 @@
       "params": {
         "feature": {
           "body_names": [
-            "CHF 同步带直段 2"
+            "CHF 20T-40T 闭环同步带包络"
           ],
-          "centred": true,
-          "corner": [
-            16.840610778774753,
-            -3.652791393433077,
-            -2.0
-          ],
-          "height": "4",
-          "id": 888,
-          "length": "22.19671206604854",
-          "name": "CHF 同步带直段 2",
+          "extent": {
+            "convention": "total_distance",
+            "direction": "positive",
+            "distance": "4"
+          },
+          "id": 887,
+          "name": "CHF 20T-40T 闭环同步带包络",
           "operation": "new_body",
           "param_names": [
-            "d1861",
-            "d1862",
-            "d1863"
+            "d1855"
           ],
+          "profiles": {
+            "loops": [
+              [
+                "l1",
+                "a1",
+                "l2",
+                "a2"
+              ]
+            ],
+            "sides": [
+              [
+                {
+                  "curve": "a1",
+                  "side": "inside"
+                },
+                {
+                  "curve": "a2",
+                  "side": "inside"
+                },
+                {
+                  "curve": "l1",
+                  "side": "left"
+                },
+                {
+                  "curve": "l2",
+                  "side": "left"
+                }
+              ]
+            ],
+            "type": "curves"
+          },
           "requested_body_names": [
-            "CHF 同步带直段 2"
+            "CHF 20T-40T 闭环同步带包络"
           ],
+          "sketch": 886,
           "suppressed": false,
-          "type": "box",
-          "width": "1.25"
+          "type": "extrude"
         }
       }
     },
@@ -53913,35 +54082,30 @@
       "command": "timeline.add",
       "params": {
         "feature": {
-          "angle": "-62.14382276477773",
-          "bodies": [
-            "CHF 同步带直段 2"
-          ],
-          "id": 889,
-          "name": "Move2",
-          "origin": [
-            16.840610778774753,
-            -3.652791393433077,
-            -2.0
-          ],
-          "param_names": [
-            "d1864",
-            "d1865",
-            "d1866",
-            "d1867"
-          ],
-          "rotate_axis": [
+          "axis": [
             0.0,
             0.0,
             1.0
           ],
-          "suppressed": false,
-          "translate": [
-            "0",
-            "0",
-            "0"
+          "base": [
+            16.0,
+            -16.65,
+            -4.5
           ],
-          "type": "move"
+          "height": "5",
+          "id": 888,
+          "name": "主动轮侧皮带内壁让位",
+          "operation": "cut",
+          "param_names": [
+            "d1856",
+            "d1857"
+          ],
+          "participants": [
+            "长方体-身体外壳"
+          ],
+          "radius": "8.2",
+          "suppressed": false,
+          "type": "cylinder"
         }
       }
     },
@@ -53958,14 +54122,14 @@
             -21.4
           ],
           "height": "4",
-          "id": 890,
+          "id": 889,
           "length": "14",
           "name": "CHF 底拆电机托架",
           "operation": "new_body",
           "param_names": [
-            "d1868",
-            "d1869",
-            "d1870"
+            "d1858",
+            "d1859",
+            "d1860"
           ],
           "requested_body_names": [
             "CHF 底拆电机托架"
@@ -53986,14 +54150,14 @@
             -25.6
           ],
           "height": "5",
-          "id": 891,
+          "id": 890,
           "length": "3.3",
           "name": "延伸臂竖肋",
           "operation": "join",
           "param_names": [
-            "d1871",
-            "d1872",
-            "d1873"
+            "d1861",
+            "d1862",
+            "d1863"
           ],
           "participants": [
             "CHF 底拆电机托架"
@@ -54014,14 +54178,14 @@
             -25.6
           ],
           "height": "2",
-          "id": 892,
+          "id": 891,
           "length": "4.6",
           "name": "延伸臂",
           "operation": "join",
           "param_names": [
-            "d1874",
-            "d1875",
-            "d1876"
+            "d1864",
+            "d1865",
+            "d1866"
           ],
           "participants": [
             "CHF 底拆电机托架"
@@ -54047,12 +54211,12 @@
             -21.5
           ],
           "height": "4.2",
-          "id": 893,
+          "id": 892,
           "name": "电机安装槽 1 端 -0.55",
           "operation": "cut",
           "param_names": [
-            "d1877",
-            "d1878"
+            "d1867",
+            "d1868"
           ],
           "participants": [
             "CHF 底拆电机托架"
@@ -54078,12 +54242,12 @@
             -21.5
           ],
           "height": "4.2",
-          "id": 894,
+          "id": 893,
           "name": "电机安装槽 1 端 +0.55",
           "operation": "cut",
           "param_names": [
-            "d1879",
-            "d1880"
+            "d1869",
+            "d1870"
           ],
           "participants": [
             "CHF 底拆电机托架"
@@ -54104,14 +54268,14 @@
             -21.5
           ],
           "height": "4.2",
-          "id": 895,
+          "id": 894,
           "length": "1.7",
           "name": "电机安装槽 1 直段",
           "operation": "cut",
           "param_names": [
-            "d1881",
-            "d1882",
-            "d1883"
+            "d1871",
+            "d1872",
+            "d1873"
           ],
           "participants": [
             "CHF 底拆电机托架"
@@ -54137,12 +54301,12 @@
             -21.5
           ],
           "height": "4.2",
-          "id": 896,
+          "id": 895,
           "name": "电机安装槽 2 端 -0.55",
           "operation": "cut",
           "param_names": [
-            "d1884",
-            "d1885"
+            "d1874",
+            "d1875"
           ],
           "participants": [
             "CHF 底拆电机托架"
@@ -54168,12 +54332,12 @@
             -21.5
           ],
           "height": "4.2",
-          "id": 897,
+          "id": 896,
           "name": "电机安装槽 2 端 +0.55",
           "operation": "cut",
           "param_names": [
-            "d1886",
-            "d1887"
+            "d1876",
+            "d1877"
           ],
           "participants": [
             "CHF 底拆电机托架"
@@ -54194,14 +54358,14 @@
             -21.5
           ],
           "height": "4.2",
-          "id": 898,
+          "id": 897,
           "length": "1.7",
           "name": "电机安装槽 2 直段",
           "operation": "cut",
           "param_names": [
-            "d1888",
-            "d1889",
-            "d1890"
+            "d1878",
+            "d1879",
+            "d1880"
           ],
           "participants": [
             "CHF 底拆电机托架"
@@ -54227,12 +54391,12 @@
             -25.7
           ],
           "height": "2.15",
-          "id": 899,
+          "id": 898,
           "name": "共用右侧底托安装点",
           "operation": "cut",
           "param_names": [
-            "d1891",
-            "d1892"
+            "d1881",
+            "d1882"
           ],
           "participants": [
             "CHF 底拆电机托架"
