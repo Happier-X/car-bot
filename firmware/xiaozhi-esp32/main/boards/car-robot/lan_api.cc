@@ -73,6 +73,17 @@ esp_err_t SendError(httpd_req_t* req, const char* status, const char* error) {
     return err;
 }
 
+// 成功响应统一走这里：root 为空（内存不足）时回 500，否则按 200 发出并释放 root。
+// 调用方只管往 root 里加字段，"ok" 仍由调用方先加，字段顺序不变。
+esp_err_t SendOkJson(httpd_req_t* req, cJSON* root) {
+    if (root == nullptr) {
+        return SendError(req, "500 Internal Server Error", "out of memory");
+    }
+    esp_err_t err = SendJson(req, "200 OK", root);
+    cJSON_Delete(root);
+    return err;
+}
+
 bool EnsureWifi(httpd_req_t* req) {
     if (WifiManager::GetInstance().IsConnected()) {
         return true;
@@ -140,6 +151,16 @@ std::string Trim(std::string value) {
     return value;
 }
 
+// 白名单只维护 kAllowedEmotions 一处，别处不再抄一遍八个名字。
+bool IsAllowedEmotion(const std::string& name) {
+    for (const char* candidate : kAllowedEmotions) {
+        if (name == candidate) {
+            return true;
+        }
+    }
+    return false;
+}
+
 std::string CanonicalEmotion(const std::string& name) {
     if (name == "neutral" || name == "confident") return "idle";
     if (name == "laughing" || name == "funny" || name == "loving" || name == "silly" ||
@@ -151,11 +172,7 @@ std::string CanonicalEmotion(const std::string& name) {
     if (name == "crying") return "sad";
     if (name == "asleep") return "sleepy";
     if (name == "speaking") return "listening";
-    if (name == "idle" || name == "happy" || name == "surprised" || name == "thinking" ||
-        name == "sad" || name == "angry" || name == "sleepy" || name == "listening") {
-        return name;
-    }
-    return "idle";
+    return IsAllowedEmotion(name) ? name : "idle";
 }
 
 std::string FirmwareVersion() {
@@ -276,15 +293,10 @@ esp_err_t LanApi::PingHandler(httpd_req_t* req) {
         return ESP_OK;
     }
     cJSON* root = cJSON_CreateObject();
-    if (root == nullptr) {
-        return SendError(req, "500 Internal Server Error", "out of memory");
-    }
     cJSON_AddBoolToObject(root, "ok", true);
     cJSON_AddStringToObject(root, "name", kDeviceName);
     cJSON_AddStringToObject(root, "fw", FirmwareVersion().c_str());
-    esp_err_t err = SendJson(req, "200 OK", root);
-    cJSON_Delete(root);
-    return err;
+    return SendOkJson(req, root);
 }
 
 esp_err_t LanApi::StatusHandler(httpd_req_t* req) {
@@ -372,15 +384,8 @@ esp_err_t LanApi::EmotionHandler(httpd_req_t* req) {
         return SendError(req, "400 Bad Request", "unknown emotion");
     }
     std::string name = name_item->valuestring;
-    bool allowed = false;
-    for (const char* candidate : kAllowedEmotions) {
-        if (name == candidate) {
-            allowed = true;
-            break;
-        }
-    }
     cJSON_Delete(root);
-    if (!allowed) {
+    if (!IsAllowedEmotion(name)) {
         return SendError(req, "400 Bad Request", "unknown emotion");
     }
 
@@ -393,13 +398,8 @@ esp_err_t LanApi::EmotionHandler(httpd_req_t* req) {
     });
 
     cJSON* response = cJSON_CreateObject();
-    if (response == nullptr) {
-        return SendError(req, "500 Internal Server Error", "out of memory");
-    }
     cJSON_AddBoolToObject(response, "ok", true);
-    esp_err_t err = SendJson(req, "200 OK", response);
-    cJSON_Delete(response);
-    return err;
+    return SendOkJson(req, response);
 }
 
 esp_err_t LanApi::VolumeHandler(httpd_req_t* req) {
@@ -420,14 +420,9 @@ esp_err_t LanApi::VolumeHandler(httpd_req_t* req) {
     ESP_LOGI(TAG, "volume -> %d（临时，不写 NVS）", value);
 
     cJSON* response = cJSON_CreateObject();
-    if (response == nullptr) {
-        return SendError(req, "500 Internal Server Error", "out of memory");
-    }
     cJSON_AddBoolToObject(response, "ok", true);
     cJSON_AddNumberToObject(response, "volume", value);
-    esp_err_t err = SendJson(req, "200 OK", response);
-    cJSON_Delete(response);
-    return err;
+    return SendOkJson(req, response);
 }
 
 esp_err_t LanApi::BrightnessHandler(httpd_req_t* req) {
@@ -448,14 +443,9 @@ esp_err_t LanApi::BrightnessHandler(httpd_req_t* req) {
     ESP_LOGI(TAG, "brightness -> %d（手动入口，自动亮度让位 60 秒）", value);
 
     cJSON* response = cJSON_CreateObject();
-    if (response == nullptr) {
-        return SendError(req, "500 Internal Server Error", "out of memory");
-    }
     cJSON_AddBoolToObject(response, "ok", true);
     cJSON_AddNumberToObject(response, "brightness", value);
-    esp_err_t err = SendJson(req, "200 OK", response);
-    cJSON_Delete(response);
-    return err;
+    return SendOkJson(req, response);
 }
 
 esp_err_t LanApi::SayHandler(httpd_req_t* req) {
@@ -489,15 +479,10 @@ esp_err_t LanApi::SayHandler(httpd_req_t* req) {
     ESP_LOGI(TAG, "say -> %u bytes（仅上屏，无本地 TTS）", static_cast<unsigned>(text.size()));
 
     cJSON* response = cJSON_CreateObject();
-    if (response == nullptr) {
-        return SendError(req, "500 Internal Server Error", "out of memory");
-    }
     cJSON_AddBoolToObject(response, "ok", true);
     cJSON_AddBoolToObject(response, "spoken", false);
     cJSON_AddStringToObject(response, "reason", "no_local_tts");
-    esp_err_t err = SendJson(req, "200 OK", response);
-    cJSON_Delete(response);
-    return err;
+    return SendOkJson(req, response);
 }
 
 esp_err_t LanApi::LookHandler(httpd_req_t* req) {
@@ -534,16 +519,11 @@ esp_err_t LanApi::LookHandler(httpd_req_t* req) {
     }
 
     cJSON* response = cJSON_CreateObject();
-    if (response == nullptr) {
-        return SendError(req, "500 Internal Server Error", "out of memory");
-    }
     cJSON_AddBoolToObject(response, "ok", true);
     cJSON_AddNumberToObject(response, "pan", pan);
     cJSON_AddNumberToObject(response, "pitch",
                             instance_ != nullptr ? instance_->pitch_.load() : pitch);
-    esp_err_t err = SendJson(req, "200 OK", response);
-    cJSON_Delete(response);
-    return err;
+    return SendOkJson(req, response);
 }
 
 namespace {
@@ -630,16 +610,11 @@ esp_err_t LanApi::AlarmSetHandler(httpd_req_t* req) {
         return SendAlarmError(req, code.c_str());
     }
     cJSON* response = cJSON_CreateObject();
-    if (response == nullptr) {
-        cJSON_Delete(parsed);
-        return SendError(req, "500 Internal Server Error", "out of memory");
-    }
     cJSON_AddBoolToObject(response, "ok", true);
     cJSON_AddItemReferenceToObject(response, "id", cJSON_GetObjectItem(parsed, "id"));
     cJSON_AddItemReferenceToObject(response, "next_fire", cJSON_GetObjectItem(parsed, "next_fire"));
     cJSON_AddBoolToObject(response, "time_synced", true);
-    esp_err_t err = SendJson(req, "200 OK", response);
-    cJSON_Delete(response);
+    esp_err_t err = SendOkJson(req, response);
     cJSON_Delete(parsed);
     return err;
 }
@@ -658,19 +633,17 @@ esp_err_t LanApi::AlarmListHandler(httpd_req_t* req) {
         return SendError(req, "500 Internal Server Error", "alarm error");
     }
     cJSON* response = cJSON_CreateObject();
-    if (response == nullptr) {
-        cJSON_Delete(parsed);
-        return SendError(req, "500 Internal Server Error", "out of memory");
-    }
-    cJSON_AddBoolToObject(response, "ok", true);
-    for (const char* key : {"time_synced", "count", "alarms"}) {
-        cJSON* item = cJSON_DetachItemFromObject(parsed, key);
-        if (item != nullptr) {
-            cJSON_AddItemToObject(response, key, item);
+    // 内存不足时不拆 parsed，避免把已拆下的字段丢掉。
+    if (response != nullptr) {
+        cJSON_AddBoolToObject(response, "ok", true);
+        for (const char* key : {"time_synced", "count", "alarms"}) {
+            cJSON* item = cJSON_DetachItemFromObject(parsed, key);
+            if (item != nullptr) {
+                cJSON_AddItemToObject(response, key, item);
+            }
         }
     }
-    esp_err_t err = SendJson(req, "200 OK", response);
-    cJSON_Delete(response);
+    esp_err_t err = SendOkJson(req, response);
     cJSON_Delete(parsed);
     return err;
 }
@@ -705,14 +678,9 @@ esp_err_t LanApi::AlarmCancelHandler(httpd_req_t* req) {
     }
     cJSON* removed = cJSON_GetObjectItem(parsed, "removed");
     cJSON* response = cJSON_CreateObject();
-    if (response == nullptr) {
-        cJSON_Delete(parsed);
-        return SendError(req, "500 Internal Server Error", "out of memory");
-    }
     cJSON_AddBoolToObject(response, "ok", true);
     cJSON_AddNumberToObject(response, "cancelled", cJSON_IsNumber(removed) ? removed->valueint : 0);
-    esp_err_t err = SendJson(req, "200 OK", response);
-    cJSON_Delete(response);
+    esp_err_t err = SendOkJson(req, response);
     cJSON_Delete(parsed);
     return err;
 }
@@ -741,14 +709,9 @@ esp_err_t LanApi::GrooveGetHandler(httpd_req_t* req) {
         return ESP_OK;
     }
     cJSON* response = cJSON_CreateObject();
-    if (response == nullptr) {
-        return SendError(req, "500 Internal Server Error", "out of memory");
-    }
     cJSON_AddBoolToObject(response, "ok", true);
     cJSON_AddBoolToObject(response, "on", Board::GetInstance().IsGrooveEnabled());
-    esp_err_t err = SendJson(req, "200 OK", response);
-    cJSON_Delete(response);
-    return err;
+    return SendOkJson(req, response);
 }
 
 esp_err_t LanApi::WeatherHandler(httpd_req_t* req) {
@@ -836,14 +799,9 @@ esp_err_t LanApi::GrooveHandler(httpd_req_t* req) {
     ESP_LOGI(TAG, "groove -> %s", on ? "on" : "off");
 
     cJSON* response = cJSON_CreateObject();
-    if (response == nullptr) {
-        return SendError(req, "500 Internal Server Error", "out of memory");
-    }
     cJSON_AddBoolToObject(response, "ok", true);
     cJSON_AddBoolToObject(response, "on", on);
-    esp_err_t err = SendJson(req, "200 OK", response);
-    cJSON_Delete(response);
-    return err;
+    return SendOkJson(req, response);
 }
 
 esp_err_t LanApi::OptionsHandler(httpd_req_t* req) {
