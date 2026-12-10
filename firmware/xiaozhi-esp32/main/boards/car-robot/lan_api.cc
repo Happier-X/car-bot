@@ -508,6 +508,12 @@ esp_err_t LanApi::LookHandler(httpd_req_t* req) {
     if (root == nullptr) {
         return SendError(req, "400 Bad Request", "invalid body");
     }
+    // Explicit opt-in for the CHF bench bridge. Existing look requests keep legacy behavior.
+    const bool pitch_only = cJSON_IsTrue(cJSON_GetObjectItemCaseSensitive(root, "pitch_only"));
+    if (pitch_only && (!JsonHasNumber(root, "pitch") || cJSON_GetObjectItemCaseSensitive(root, "pan"))) {
+        cJSON_Delete(root);
+        return SendError(req, "400 Bad Request", "pitch_only requires pitch and forbids pan");
+    }
     int pan = std::clamp(JsonInt(root, "pan", 0), -HEAD_SERVO_PAN_LIMIT_DEG, HEAD_SERVO_PAN_LIMIT_DEG);
     // 带 pitch 才驱动俯仰；不带时行为与旧固件完全一致（俯仰保持原位）。
     const bool has_pitch = JsonHasNumber(root, "pitch");
@@ -516,18 +522,22 @@ esp_err_t LanApi::LookHandler(httpd_req_t* req) {
     cJSON_Delete(root);
 
     Board& board = Board::GetInstance();
-    board.SetGrooveEnabled(false);  // 手动转头优先，律动让位
-    board.SetHeadPanTarget(pan);
+    if (!pitch_only) {
+        board.SetGrooveEnabled(false);
+        board.SetHeadPanTarget(pan);
+    }
     if (has_pitch) {
         board.SetHeadPitchTarget(pitch);
     }
     if (instance_ != nullptr) {
-        instance_->pan_.store(pan);
+        if (!pitch_only) instance_->pan_.store(pan);
         if (has_pitch) {
             instance_->pitch_.store(pitch);
         }
     }
-    if (has_pitch) {
+    if (pitch_only) {
+        ESP_LOGI(TAG, "look -> pitch=%d", pitch);
+    } else if (has_pitch) {
         ESP_LOGI(TAG, "look -> pan=%d pitch=%d（限速逼近）", pan, pitch);
     } else {
         ESP_LOGI(TAG, "look -> pan=%d（限速逼近）", pan);
@@ -538,7 +548,8 @@ esp_err_t LanApi::LookHandler(httpd_req_t* req) {
         return SendError(req, "500 Internal Server Error", "out of memory");
     }
     cJSON_AddBoolToObject(response, "ok", true);
-    cJSON_AddNumberToObject(response, "pan", pan);
+    if (!pitch_only) cJSON_AddNumberToObject(response, "pan", pan);
+    if (pitch_only) cJSON_AddBoolToObject(response, "pitch_only", true);
     cJSON_AddNumberToObject(response, "pitch",
                             instance_ != nullptr ? instance_->pitch_.load() : pitch);
     esp_err_t err = SendJson(req, "200 OK", response);

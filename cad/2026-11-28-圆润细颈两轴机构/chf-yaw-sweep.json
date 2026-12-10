@@ -1,253 +1,830 @@
 {
   "baseline": "b3e7cdc",
-  "method": "SolidCraft inspect.interference, 12 s per pose, finite samples, no saved pose change",
-  "poses": [
+  "method": "SolidCraft inspect.interference; exact Boolean at discrete poses",
+  "working_yaw_deg": [
+    -60,
+    60
+  ],
+  "angle_step_deg": 5,
+  "tension_configs": [
     {
-      "yaw_deg": -90,
-      "baseline_pairs": 37,
-      "updated_pairs": 35,
-      "baseline_unchecked": 0,
-      "updated_unchecked": 0,
-      "baseline_timeout": false,
-      "updated_timeout": false,
-      "added_pairs": [],
-      "removed_pairs": [
-        [
-          "圆屏固定螺钉 2",
-          "躯干独立无刷驱动板预留"
-        ],
-        [
-          "圆屏固定螺钉 4",
-          "躯干独立无刷驱动板预留"
-        ]
+      "offset_y_mm": -0.55,
+      "samples": [
+        {
+          "yaw_deg": -60,
+          "model_pairs": 42,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false,
+          "baseline_pairs": 43,
+          "added_pairs": [],
+          "shared_volume_changed": false
+        },
+        {
+          "yaw_deg": -55,
+          "model_pairs": 42,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": -50,
+          "model_pairs": 42,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": -45,
+          "model_pairs": 42,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false,
+          "baseline_pairs": 43,
+          "added_pairs": [],
+          "shared_volume_changed": false
+        },
+        {
+          "yaw_deg": -40,
+          "model_pairs": 39,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": -35,
+          "model_pairs": 39,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": -30,
+          "model_pairs": 37,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false,
+          "baseline_pairs": 38,
+          "added_pairs": [],
+          "shared_volume_changed": false
+        },
+        {
+          "yaw_deg": -25,
+          "model_pairs": 36,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": -20,
+          "model_pairs": 35,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": -15,
+          "model_pairs": 36,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false,
+          "baseline_pairs": 37,
+          "added_pairs": [],
+          "shared_volume_changed": false
+        },
+        {
+          "yaw_deg": -10,
+          "model_pairs": 36,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": -5,
+          "model_pairs": 37,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": 0,
+          "model_pairs": 32,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false,
+          "baseline_pairs": 33,
+          "added_pairs": [],
+          "shared_volume_changed": false
+        },
+        {
+          "yaw_deg": 5,
+          "model_pairs": 40,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": 10,
+          "model_pairs": 39,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": 15,
+          "model_pairs": 38,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false,
+          "baseline_pairs": 39,
+          "added_pairs": [],
+          "shared_volume_changed": false
+        },
+        {
+          "yaw_deg": 20,
+          "model_pairs": 36,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": 25,
+          "model_pairs": 37,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": 30,
+          "model_pairs": 37,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false,
+          "baseline_pairs": 38,
+          "added_pairs": [],
+          "shared_volume_changed": false
+        },
+        {
+          "yaw_deg": 35,
+          "model_pairs": 39,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": 40,
+          "model_pairs": 39,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": 45,
+          "model_pairs": 42,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false,
+          "baseline_pairs": 43,
+          "added_pairs": [],
+          "shared_volume_changed": false
+        },
+        {
+          "yaw_deg": 50,
+          "model_pairs": 42,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": 55,
+          "model_pairs": 42,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": 60,
+          "model_pairs": 42,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false,
+          "baseline_pairs": 43,
+          "added_pairs": [],
+          "shared_volume_changed": false
+        }
       ],
-      "max_shared_volume_delta_mm3": 0.0,
-      "yaw_drive_pairs": []
+      "motor_tool_interferences": [],
+      "motor_tool_health": {
+        "pairs_not_checked": 0,
+        "skipped_pairs": 0,
+        "budget_exceeded": false
+      }
     },
     {
-      "yaw_deg": -75,
-      "baseline_pairs": 38,
-      "updated_pairs": 37,
-      "baseline_unchecked": 0,
-      "updated_unchecked": 0,
-      "baseline_timeout": false,
-      "updated_timeout": false,
-      "added_pairs": [],
-      "removed_pairs": [
-        [
-          "圆屏固定螺钉 2",
-          "躯干独立无刷驱动板预留"
-        ]
+      "offset_y_mm": 0,
+      "samples": [
+        {
+          "yaw_deg": -60,
+          "model_pairs": 42,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false,
+          "baseline_pairs": 43,
+          "added_pairs": [],
+          "shared_volume_changed": false
+        },
+        {
+          "yaw_deg": -55,
+          "model_pairs": 42,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": -50,
+          "model_pairs": 42,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": -45,
+          "model_pairs": 42,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false,
+          "baseline_pairs": 43,
+          "added_pairs": [],
+          "shared_volume_changed": false
+        },
+        {
+          "yaw_deg": -40,
+          "model_pairs": 39,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": -35,
+          "model_pairs": 39,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": -30,
+          "model_pairs": 37,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false,
+          "baseline_pairs": 38,
+          "added_pairs": [],
+          "shared_volume_changed": false
+        },
+        {
+          "yaw_deg": -25,
+          "model_pairs": 36,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": -20,
+          "model_pairs": 35,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": -15,
+          "model_pairs": 36,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false,
+          "baseline_pairs": 37,
+          "added_pairs": [],
+          "shared_volume_changed": false
+        },
+        {
+          "yaw_deg": -10,
+          "model_pairs": 36,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": -5,
+          "model_pairs": 37,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": 0,
+          "model_pairs": 32,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false,
+          "baseline_pairs": 33,
+          "added_pairs": [],
+          "shared_volume_changed": false
+        },
+        {
+          "yaw_deg": 5,
+          "model_pairs": 40,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": 10,
+          "model_pairs": 39,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": 15,
+          "model_pairs": 38,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false,
+          "baseline_pairs": 39,
+          "added_pairs": [],
+          "shared_volume_changed": false
+        },
+        {
+          "yaw_deg": 20,
+          "model_pairs": 36,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": 25,
+          "model_pairs": 37,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": 30,
+          "model_pairs": 37,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false,
+          "baseline_pairs": 38,
+          "added_pairs": [],
+          "shared_volume_changed": false
+        },
+        {
+          "yaw_deg": 35,
+          "model_pairs": 39,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": 40,
+          "model_pairs": 39,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": 45,
+          "model_pairs": 42,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false,
+          "baseline_pairs": 43,
+          "added_pairs": [],
+          "shared_volume_changed": false
+        },
+        {
+          "yaw_deg": 50,
+          "model_pairs": 42,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": 55,
+          "model_pairs": 42,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": 60,
+          "model_pairs": 42,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false,
+          "baseline_pairs": 43,
+          "added_pairs": [],
+          "shared_volume_changed": false
+        }
       ],
-      "max_shared_volume_delta_mm3": 0.0,
-      "yaw_drive_pairs": []
+      "motor_tool_interferences": [],
+      "motor_tool_health": {
+        "pairs_not_checked": 0,
+        "skipped_pairs": 0,
+        "budget_exceeded": false
+      }
     },
     {
-      "yaw_deg": -60,
-      "baseline_pairs": 43,
-      "updated_pairs": 42,
-      "baseline_unchecked": 0,
-      "updated_unchecked": 0,
-      "baseline_timeout": false,
-      "updated_timeout": false,
-      "added_pairs": [],
-      "removed_pairs": [
-        [
-          "圆屏固定螺钉 2",
-          "躯干独立无刷驱动板预留"
-        ]
+      "offset_y_mm": 0.55,
+      "samples": [
+        {
+          "yaw_deg": -60,
+          "model_pairs": 42,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false,
+          "baseline_pairs": 43,
+          "added_pairs": [],
+          "shared_volume_changed": false
+        },
+        {
+          "yaw_deg": -55,
+          "model_pairs": 42,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": -50,
+          "model_pairs": 42,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": -45,
+          "model_pairs": 42,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false,
+          "baseline_pairs": 43,
+          "added_pairs": [],
+          "shared_volume_changed": false
+        },
+        {
+          "yaw_deg": -40,
+          "model_pairs": 39,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": -35,
+          "model_pairs": 39,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": -30,
+          "model_pairs": 37,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false,
+          "baseline_pairs": 38,
+          "added_pairs": [],
+          "shared_volume_changed": false
+        },
+        {
+          "yaw_deg": -25,
+          "model_pairs": 36,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": -20,
+          "model_pairs": 35,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": -15,
+          "model_pairs": 36,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false,
+          "baseline_pairs": 37,
+          "added_pairs": [],
+          "shared_volume_changed": false
+        },
+        {
+          "yaw_deg": -10,
+          "model_pairs": 36,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": -5,
+          "model_pairs": 37,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": 0,
+          "model_pairs": 32,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false,
+          "baseline_pairs": 33,
+          "added_pairs": [],
+          "shared_volume_changed": false
+        },
+        {
+          "yaw_deg": 5,
+          "model_pairs": 40,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": 10,
+          "model_pairs": 39,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": 15,
+          "model_pairs": 38,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false,
+          "baseline_pairs": 39,
+          "added_pairs": [],
+          "shared_volume_changed": false
+        },
+        {
+          "yaw_deg": 20,
+          "model_pairs": 36,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": 25,
+          "model_pairs": 37,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": 30,
+          "model_pairs": 37,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false,
+          "baseline_pairs": 38,
+          "added_pairs": [],
+          "shared_volume_changed": false
+        },
+        {
+          "yaw_deg": 35,
+          "model_pairs": 39,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": 40,
+          "model_pairs": 39,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": 45,
+          "model_pairs": 42,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false,
+          "baseline_pairs": 43,
+          "added_pairs": [],
+          "shared_volume_changed": false
+        },
+        {
+          "yaw_deg": 50,
+          "model_pairs": 42,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": 55,
+          "model_pairs": 42,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false
+        },
+        {
+          "yaw_deg": 60,
+          "model_pairs": 42,
+          "yaw_related_pairs": [],
+          "pairs_not_checked": 0,
+          "skipped_pairs": 0,
+          "budget_exceeded": false,
+          "baseline_pairs": 43,
+          "added_pairs": [],
+          "shared_volume_changed": false
+        }
       ],
-      "max_shared_volume_delta_mm3": 0.0,
-      "yaw_drive_pairs": []
-    },
-    {
-      "yaw_deg": -45,
-      "baseline_pairs": 43,
-      "updated_pairs": 42,
-      "baseline_unchecked": 0,
-      "updated_unchecked": 0,
-      "baseline_timeout": false,
-      "updated_timeout": false,
-      "added_pairs": [],
-      "removed_pairs": [
-        [
-          "圆屏固定螺钉 2",
-          "躯干独立无刷驱动板预留"
-        ]
-      ],
-      "max_shared_volume_delta_mm3": 0.0,
-      "yaw_drive_pairs": []
-    },
-    {
-      "yaw_deg": -30,
-      "baseline_pairs": 38,
-      "updated_pairs": 37,
-      "baseline_unchecked": 0,
-      "updated_unchecked": 0,
-      "baseline_timeout": false,
-      "updated_timeout": false,
-      "added_pairs": [],
-      "removed_pairs": [
-        [
-          "圆屏固定螺钉 2",
-          "躯干独立无刷驱动板预留"
-        ]
-      ],
-      "max_shared_volume_delta_mm3": 0.0,
-      "yaw_drive_pairs": []
-    },
-    {
-      "yaw_deg": -15,
-      "baseline_pairs": 37,
-      "updated_pairs": 36,
-      "baseline_unchecked": 0,
-      "updated_unchecked": 0,
-      "baseline_timeout": false,
-      "updated_timeout": false,
-      "added_pairs": [],
-      "removed_pairs": [
-        [
-          "圆屏固定螺钉 2",
-          "躯干独立无刷驱动板预留"
-        ]
-      ],
-      "max_shared_volume_delta_mm3": 0.0,
-      "yaw_drive_pairs": []
-    },
-    {
-      "yaw_deg": 0,
-      "baseline_pairs": 33,
-      "updated_pairs": 32,
-      "baseline_unchecked": 0,
-      "updated_unchecked": 0,
-      "baseline_timeout": false,
-      "updated_timeout": false,
-      "added_pairs": [],
-      "removed_pairs": [
-        [
-          "圆屏固定螺钉 1",
-          "躯干独立无刷驱动板预留"
-        ]
-      ],
-      "max_shared_volume_delta_mm3": 0.0,
-      "yaw_drive_pairs": []
-    },
-    {
-      "yaw_deg": 15,
-      "baseline_pairs": 39,
-      "updated_pairs": 38,
-      "baseline_unchecked": 0,
-      "updated_unchecked": 0,
-      "baseline_timeout": false,
-      "updated_timeout": false,
-      "added_pairs": [],
-      "removed_pairs": [
-        [
-          "圆屏固定螺钉 1",
-          "躯干独立无刷驱动板预留"
-        ]
-      ],
-      "max_shared_volume_delta_mm3": 0.0,
-      "yaw_drive_pairs": []
-    },
-    {
-      "yaw_deg": 30,
-      "baseline_pairs": 38,
-      "updated_pairs": 37,
-      "baseline_unchecked": 0,
-      "updated_unchecked": 0,
-      "baseline_timeout": false,
-      "updated_timeout": false,
-      "added_pairs": [],
-      "removed_pairs": [
-        [
-          "圆屏固定螺钉 1",
-          "躯干独立无刷驱动板预留"
-        ]
-      ],
-      "max_shared_volume_delta_mm3": 0.0,
-      "yaw_drive_pairs": []
-    },
-    {
-      "yaw_deg": 45,
-      "baseline_pairs": 43,
-      "updated_pairs": 42,
-      "baseline_unchecked": 0,
-      "updated_unchecked": 0,
-      "baseline_timeout": false,
-      "updated_timeout": false,
-      "added_pairs": [],
-      "removed_pairs": [
-        [
-          "圆屏固定螺钉 1",
-          "躯干独立无刷驱动板预留"
-        ]
-      ],
-      "max_shared_volume_delta_mm3": 0.0,
-      "yaw_drive_pairs": []
-    },
-    {
-      "yaw_deg": 60,
-      "baseline_pairs": 43,
-      "updated_pairs": 42,
-      "baseline_unchecked": 0,
-      "updated_unchecked": 0,
-      "baseline_timeout": false,
-      "updated_timeout": false,
-      "added_pairs": [],
-      "removed_pairs": [
-        [
-          "圆屏固定螺钉 1",
-          "躯干独立无刷驱动板预留"
-        ]
-      ],
-      "max_shared_volume_delta_mm3": 0.0,
-      "yaw_drive_pairs": []
-    },
-    {
-      "yaw_deg": 75,
-      "baseline_pairs": 39,
-      "updated_pairs": 37,
-      "baseline_unchecked": 0,
-      "updated_unchecked": 0,
-      "baseline_timeout": false,
-      "updated_timeout": false,
-      "added_pairs": [],
-      "removed_pairs": [
-        [
-          "圆屏固定螺钉 1",
-          "躯干独立无刷驱动板预留"
-        ],
-        [
-          "圆屏固定螺钉 3",
-          "躯干独立无刷驱动板预留"
-        ]
-      ],
-      "max_shared_volume_delta_mm3": 0.0,
-      "yaw_drive_pairs": []
-    },
-    {
-      "yaw_deg": 90,
-      "baseline_pairs": 37,
-      "updated_pairs": 35,
-      "baseline_unchecked": 0,
-      "updated_unchecked": 0,
-      "baseline_timeout": false,
-      "updated_timeout": false,
-      "added_pairs": [],
-      "removed_pairs": [
-        [
-          "圆屏固定螺钉 1",
-          "躯干独立无刷驱动板预留"
-        ],
-        [
-          "圆屏固定螺钉 3",
-          "躯干独立无刷驱动板预留"
-        ]
-      ],
-      "max_shared_volume_delta_mm3": 0.0,
-      "yaw_drive_pairs": []
+      "motor_tool_interferences": [],
+      "motor_tool_health": {
+        "pairs_not_checked": 0,
+        "skipped_pairs": 0,
+        "budget_exceeded": false
+      }
     }
   ],
-  "model_note": "包含 4 mm 宽闭环皮带包络和主动轮侧内壁让位。"
+  "removal_check": {
+    "angle_deg": 0,
+    "removed_for_access": [
+      "长方体-可拆底板",
+      "长方体-供电底框",
+      "供电小板外形参考"
+    ],
+    "rotor_fasteners_removed": true,
+    "shaft_tool_diameter_mm": 3,
+    "gearbox_tool_diameter_mm": 1.5,
+    "main_path_diameter_mm": 6,
+    "main_path_proxy_diameter_mm": 5.5,
+    "split_holes_diameter_mm": 1.3,
+    "split_proxy_diameter_mm": 1,
+    "rotor_shaft_diameter_mm": 2.4,
+    "bottom_lead_zone_mm": 4.2,
+    "bottom_lead_proxy_length_mm": 4.1,
+    "probes": [
+      {
+        "down_mm": null,
+        "reference_overlap": [
+          {
+            "bodies": [
+              "校核 分束 -1",
+              "校核 接管主通道"
+            ],
+            "volume_mm3": 0.23561945
+          },
+          {
+            "bodies": [
+              "校核 分束 +1",
+              "校核 接管主通道"
+            ],
+            "volume_mm3": 0.23561945
+          }
+        ],
+        "pairs_not_checked": 0,
+        "skipped_pairs": 0,
+        "budget_exceeded": false
+      },
+      {
+        "down_mm": 2,
+        "reference_overlap": [],
+        "pairs_not_checked": 0,
+        "skipped_pairs": 0,
+        "budget_exceeded": false
+      },
+      {
+        "down_mm": 4,
+        "reference_overlap": [],
+        "pairs_not_checked": 0,
+        "skipped_pairs": 0,
+        "budget_exceeded": false
+      },
+      {
+        "down_mm": 6,
+        "reference_overlap": [],
+        "pairs_not_checked": 0,
+        "skipped_pairs": 0,
+        "budget_exceeded": false
+      },
+      {
+        "down_mm": 8,
+        "reference_overlap": [],
+        "pairs_not_checked": 0,
+        "skipped_pairs": 0,
+        "budget_exceeded": false
+      },
+      {
+        "down_mm": 10,
+        "reference_overlap": [],
+        "pairs_not_checked": 0,
+        "skipped_pairs": 0,
+        "budget_exceeded": false
+      },
+      {
+        "down_mm": 12,
+        "reference_overlap": [],
+        "pairs_not_checked": 0,
+        "skipped_pairs": 0,
+        "budget_exceeded": false
+      },
+      {
+        "down_mm": 14,
+        "reference_overlap": [],
+        "pairs_not_checked": 0,
+        "skipped_pairs": 0,
+        "budget_exceeded": false
+      },
+      {
+        "down_mm": 16,
+        "reference_overlap": [],
+        "pairs_not_checked": 0,
+        "skipped_pairs": 0,
+        "budget_exceeded": false
+      },
+      {
+        "down_mm": 18,
+        "reference_overlap": [],
+        "pairs_not_checked": 0,
+        "skipped_pairs": 0,
+        "budget_exceeded": false
+      }
+    ]
+  }
 }

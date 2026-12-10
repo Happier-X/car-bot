@@ -1,6 +1,6 @@
 {
   "about": {
-    "design": "candidate",
+    "design": "final-0",
     "format": "solidcraft/81",
     "replay": "solidcraft-cli eval script.json (timeline.add steps need a build that reads this design format)",
     "version": "0.57.0"
@@ -53720,17 +53720,234 @@
             1.0
           ],
           "base": [
-            -2.1,
             0.0,
-            -22.1
+            0.0,
+            -22.28
           ],
-          "height": "1.6",
+          "height": "0.35",
           "id": 883,
-          "name": "滑环随动套过线 -1",
-          "operation": "cut",
+          "name": "随动套下侧夹紧环",
+          "operation": "join",
           "param_names": [
             "d1846",
             "d1847"
+          ],
+          "participants": [
+            "YM007-06转子随动套"
+          ],
+          "radius": "4.75",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            0.0,
+            0.0,
+            -22.35
+          ],
+          "height": "1.85",
+          "id": 884,
+          "name": "小轴夹紧配合孔",
+          "operation": "cut",
+          "param_names": [
+            "d1848",
+            "d1849"
+          ],
+          "participants": [
+            "YM007-06转子随动套"
+          ],
+          "radius": "1.275",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            0.0,
+            -5.6,
+            -20.6
+          ],
+          "height": "3",
+          "id": 885,
+          "name": "接管定位耳 -1",
+          "operation": "join",
+          "param_names": [
+            "d1850",
+            "d1851"
+          ],
+          "participants": [
+            "CHF 从动轮与滑环空心接管"
+          ],
+          "radius": "1.95",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            0.0,
+            -5.6,
+            -22.28
+          ],
+          "height": "1.68",
+          "id": 886,
+          "name": "随动套定位耳 -1",
+          "operation": "join",
+          "param_names": [
+            "d1852",
+            "d1853"
+          ],
+          "participants": [
+            "YM007-06转子随动套"
+          ],
+          "radius": "1.95",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            0.0,
+            -5.6,
+            -20.66
+          ],
+          "height": "2.5",
+          "id": 887,
+          "name": "接管 M1.4 底孔 -1",
+          "operation": "cut",
+          "param_names": [
+            "d1854",
+            "d1855"
+          ],
+          "participants": [
+            "CHF 从动轮与滑环空心接管"
+          ],
+          "radius": "0.575",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            0.0,
+            -5.6,
+            -20.65
+          ],
+          "height": "0.55",
+          "id": 888,
+          "name": "接管定位肩沉孔 -1",
+          "operation": "cut",
+          "param_names": [
+            "d1856",
+            "d1857"
+          ],
+          "participants": [
+            "CHF 从动轮与滑环空心接管"
+          ],
+          "radius": "0.95",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            0.0,
+            -5.6,
+            -22.38
+          ],
+          "height": "1.88",
+          "id": 889,
+          "name": "随动套定位肩通孔 -1",
+          "operation": "cut",
+          "param_names": [
+            "d1858",
+            "d1859"
+          ],
+          "participants": [
+            "YM007-06转子随动套"
+          ],
+          "radius": "0.95",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            -2.1,
+            0.0,
+            -22.35
+          ],
+          "height": "1.85",
+          "id": 890,
+          "name": "滑环随动套过线 -1",
+          "operation": "cut",
+          "param_names": [
+            "d1860",
+            "d1861"
           ],
           "participants": [
             "YM007-06转子随动套"
@@ -53751,17 +53968,299 @@
             1.0
           ],
           "base": [
+            0.0,
+            -5.6,
+            -23.28
+          ],
+          "body_names": [
+            "CHF 滑环定位肩螺钉 -1"
+          ],
+          "height": "1",
+          "id": 891,
+          "name": "CHF 滑环定位肩螺钉 -1",
+          "operation": "new_body",
+          "param_names": [
+            "d1862",
+            "d1863"
+          ],
+          "radius": "1.2",
+          "requested_body_names": [
+            "CHF 滑环定位肩螺钉 -1"
+          ],
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            0.0,
+            -5.6,
+            -22.281
+          ],
+          "height": "2.13",
+          "id": 892,
+          "name": "定位肩 -1",
+          "operation": "join",
+          "param_names": [
+            "d1864",
+            "d1865"
+          ],
+          "participants": [
+            "CHF 滑环定位肩螺钉 -1"
+          ],
+          "radius": "0.9",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            0.0,
+            -5.6,
+            -20.16
+          ],
+          "height": "1.9",
+          "id": 893,
+          "name": "螺纹底径代理 -1",
+          "operation": "join",
+          "param_names": [
+            "d1866",
+            "d1867"
+          ],
+          "participants": [
+            "CHF 滑环定位肩螺钉 -1"
+          ],
+          "radius": "0.55",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            0.0,
+            -5.6,
+            -39.0
+          ],
+          "height": "17",
+          "id": 894,
+          "name": "底托轴向起子通孔 -1",
+          "operation": "cut",
+          "param_names": [
+            "d1868",
+            "d1869"
+          ],
+          "participants": [
+            "2804定子与滑环可拆底托"
+          ],
+          "radius": "1.6",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            0.0,
+            5.6,
+            -20.6
+          ],
+          "height": "3",
+          "id": 895,
+          "name": "接管定位耳 +1",
+          "operation": "join",
+          "param_names": [
+            "d1870",
+            "d1871"
+          ],
+          "participants": [
+            "CHF 从动轮与滑环空心接管"
+          ],
+          "radius": "1.95",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            0.0,
+            5.6,
+            -22.28
+          ],
+          "height": "1.68",
+          "id": 896,
+          "name": "随动套定位耳 +1",
+          "operation": "join",
+          "param_names": [
+            "d1872",
+            "d1873"
+          ],
+          "participants": [
+            "YM007-06转子随动套"
+          ],
+          "radius": "1.95",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            0.0,
+            5.6,
+            -20.66
+          ],
+          "height": "2.5",
+          "id": 897,
+          "name": "接管 M1.4 底孔 +1",
+          "operation": "cut",
+          "param_names": [
+            "d1874",
+            "d1875"
+          ],
+          "participants": [
+            "CHF 从动轮与滑环空心接管"
+          ],
+          "radius": "0.575",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            0.0,
+            5.6,
+            -20.65
+          ],
+          "height": "0.55",
+          "id": 898,
+          "name": "接管定位肩沉孔 +1",
+          "operation": "cut",
+          "param_names": [
+            "d1876",
+            "d1877"
+          ],
+          "participants": [
+            "CHF 从动轮与滑环空心接管"
+          ],
+          "radius": "0.95",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            0.0,
+            5.6,
+            -22.38
+          ],
+          "height": "1.88",
+          "id": 899,
+          "name": "随动套定位肩通孔 +1",
+          "operation": "cut",
+          "param_names": [
+            "d1878",
+            "d1879"
+          ],
+          "participants": [
+            "YM007-06转子随动套"
+          ],
+          "radius": "0.95",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
             2.1,
             0.0,
-            -22.1
+            -22.35
           ],
-          "height": "1.6",
-          "id": 884,
+          "height": "1.85",
+          "id": 900,
           "name": "滑环随动套过线 +1",
           "operation": "cut",
           "param_names": [
-            "d1848",
-            "d1849"
+            "d1880",
+            "d1881"
           ],
           "participants": [
             "YM007-06转子随动套"
@@ -53776,12 +54275,220 @@
       "command": "timeline.add",
       "params": {
         "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            0.0,
+            5.6,
+            -23.28
+          ],
+          "body_names": [
+            "CHF 滑环定位肩螺钉 +1"
+          ],
+          "height": "1",
+          "id": 901,
+          "name": "CHF 滑环定位肩螺钉 +1",
+          "operation": "new_body",
+          "param_names": [
+            "d1882",
+            "d1883"
+          ],
+          "radius": "1.2",
+          "requested_body_names": [
+            "CHF 滑环定位肩螺钉 +1"
+          ],
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            0.0,
+            5.6,
+            -22.281
+          ],
+          "height": "2.13",
+          "id": 902,
+          "name": "定位肩 +1",
+          "operation": "join",
+          "param_names": [
+            "d1884",
+            "d1885"
+          ],
+          "participants": [
+            "CHF 滑环定位肩螺钉 +1"
+          ],
+          "radius": "0.9",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            0.0,
+            5.6,
+            -20.16
+          ],
+          "height": "1.9",
+          "id": 903,
+          "name": "螺纹底径代理 +1",
+          "operation": "join",
+          "param_names": [
+            "d1886",
+            "d1887"
+          ],
+          "participants": [
+            "CHF 滑环定位肩螺钉 +1"
+          ],
+          "radius": "0.55",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            0.0,
+            5.6,
+            -39.0
+          ],
+          "height": "17",
+          "id": 904,
+          "name": "底托轴向起子通孔 +1",
+          "operation": "cut",
+          "param_names": [
+            "d1888",
+            "d1889"
+          ],
+          "participants": [
+            "2804定子与滑环可拆底托"
+          ],
+          "radius": "1.6",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            0.0,
+            0.0,
+            -23.45
+          ],
+          "body_names": [
+            "2804定子与滑环可拆底托 (1)"
+          ],
+          "height": "6.2",
+          "id": 905,
+          "name": "底托上缘旋转避让",
+          "operation": "cut",
+          "param_names": [
+            "d1890",
+            "d1891"
+          ],
+          "participants": [
+            "2804定子与滑环可拆底托"
+          ],
+          "radius": "7.8",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "bodies": [
+            "2804定子与滑环可拆底托 (1)"
+          ],
+          "id": 906,
+          "name": "移除底托让位后的游离薄屑",
+          "suppressed": false,
+          "type": "remove"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            -0.7071067811865475,
+            -0.7071067811865475,
+            0.0
+          ],
+          "base": [
+            4.0,
+            4.0,
+            -21.44
+          ],
+          "height": "4.7",
+          "id": 907,
+          "name": "随动套径向 M1.4 底孔",
+          "operation": "cut",
+          "param_names": [
+            "d1892",
+            "d1893"
+          ],
+          "participants": [
+            "YM007-06转子随动套"
+          ],
+          "radius": "0.575",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
           "angle": "yaw_only_angle",
           "bodies": [
             "CHF 从动轮与滑环空心接管",
-            "YM007-06转子随动套"
+            "YM007-06转子随动套",
+            "CHF 滑环定位肩螺钉 -1",
+            "CHF 滑环定位肩螺钉 +1"
           ],
-          "id": 885,
+          "id": 908,
           "name": "从动轮及随动套随偏航旋转",
           "origin": [
             0.0,
@@ -53789,10 +54496,10 @@
             0.0
           ],
           "param_names": [
-            "d1850",
-            "d1851",
-            "d1852",
-            "d1853"
+            "d1894",
+            "d1895",
+            "d1896",
+            "d1897"
           ],
           "rotate_axis": [
             0.0,
@@ -53813,10 +54520,10 @@
       "command": "timeline.add",
       "params": {
         "feature": {
-          "id": 886,
+          "id": 909,
           "name": "CHF 同步带闭环截面",
           "param_names": [
-            "d1854"
+            "d1898"
           ],
           "plane": {
             "base": {
@@ -54032,11 +54739,11 @@
             "direction": "positive",
             "distance": "4"
           },
-          "id": 887,
+          "id": 910,
           "name": "CHF 20T-40T 闭环同步带包络",
           "operation": "new_body",
           "param_names": [
-            "d1855"
+            "d1899"
           ],
           "profiles": {
             "loops": [
@@ -54072,7 +54779,7 @@
           "requested_body_names": [
             "CHF 20T-40T 闭环同步带包络"
           ],
-          "sketch": 886,
+          "sketch": 909,
           "suppressed": false,
           "type": "extrude"
         }
@@ -54093,12 +54800,12 @@
             -4.5
           ],
           "height": "5",
-          "id": 888,
+          "id": 911,
           "name": "主动轮侧皮带内壁让位",
           "operation": "cut",
           "param_names": [
-            "d1856",
-            "d1857"
+            "d1900",
+            "d1901"
           ],
           "participants": [
             "长方体-身体外壳"
@@ -54122,14 +54829,14 @@
             -21.4
           ],
           "height": "4",
-          "id": 889,
+          "id": 912,
           "length": "14",
           "name": "CHF 底拆电机托架",
           "operation": "new_body",
           "param_names": [
-            "d1858",
-            "d1859",
-            "d1860"
+            "d1902",
+            "d1903",
+            "d1904"
           ],
           "requested_body_names": [
             "CHF 底拆电机托架"
@@ -54150,14 +54857,14 @@
             -25.6
           ],
           "height": "5",
-          "id": 890,
+          "id": 913,
           "length": "3.3",
           "name": "延伸臂竖肋",
           "operation": "join",
           "param_names": [
-            "d1861",
-            "d1862",
-            "d1863"
+            "d1905",
+            "d1906",
+            "d1907"
           ],
           "participants": [
             "CHF 底拆电机托架"
@@ -54178,14 +54885,14 @@
             -25.6
           ],
           "height": "2",
-          "id": 891,
+          "id": 914,
           "length": "4.6",
           "name": "延伸臂",
           "operation": "join",
           "param_names": [
-            "d1864",
-            "d1865",
-            "d1866"
+            "d1908",
+            "d1909",
+            "d1910"
           ],
           "participants": [
             "CHF 底拆电机托架"
@@ -54211,12 +54918,12 @@
             -21.5
           ],
           "height": "4.2",
-          "id": 892,
+          "id": 915,
           "name": "电机安装槽 1 端 -0.55",
           "operation": "cut",
           "param_names": [
-            "d1867",
-            "d1868"
+            "d1911",
+            "d1912"
           ],
           "participants": [
             "CHF 底拆电机托架"
@@ -54242,12 +54949,12 @@
             -21.5
           ],
           "height": "4.2",
-          "id": 893,
+          "id": 916,
           "name": "电机安装槽 1 端 +0.55",
           "operation": "cut",
           "param_names": [
-            "d1869",
-            "d1870"
+            "d1913",
+            "d1914"
           ],
           "participants": [
             "CHF 底拆电机托架"
@@ -54268,14 +54975,14 @@
             -21.5
           ],
           "height": "4.2",
-          "id": 894,
+          "id": 917,
           "length": "1.7",
           "name": "电机安装槽 1 直段",
           "operation": "cut",
           "param_names": [
-            "d1871",
-            "d1872",
-            "d1873"
+            "d1915",
+            "d1916",
+            "d1917"
           ],
           "participants": [
             "CHF 底拆电机托架"
@@ -54301,12 +55008,12 @@
             -21.5
           ],
           "height": "4.2",
-          "id": 895,
+          "id": 918,
           "name": "电机安装槽 2 端 -0.55",
           "operation": "cut",
           "param_names": [
-            "d1874",
-            "d1875"
+            "d1918",
+            "d1919"
           ],
           "participants": [
             "CHF 底拆电机托架"
@@ -54332,12 +55039,12 @@
             -21.5
           ],
           "height": "4.2",
-          "id": 896,
+          "id": 919,
           "name": "电机安装槽 2 端 +0.55",
           "operation": "cut",
           "param_names": [
-            "d1876",
-            "d1877"
+            "d1920",
+            "d1921"
           ],
           "participants": [
             "CHF 底拆电机托架"
@@ -54358,14 +55065,14 @@
             -21.5
           ],
           "height": "4.2",
-          "id": 897,
+          "id": 920,
           "length": "1.7",
           "name": "电机安装槽 2 直段",
           "operation": "cut",
           "param_names": [
-            "d1878",
-            "d1879",
-            "d1880"
+            "d1922",
+            "d1923",
+            "d1924"
           ],
           "participants": [
             "CHF 底拆电机托架"
@@ -54391,12 +55098,12 @@
             -25.7
           ],
           "height": "2.15",
-          "id": 898,
+          "id": 921,
           "name": "共用右侧底托安装点",
           "operation": "cut",
           "param_names": [
-            "d1881",
-            "d1882"
+            "d1925",
+            "d1926"
           ],
           "participants": [
             "CHF 底拆电机托架"
