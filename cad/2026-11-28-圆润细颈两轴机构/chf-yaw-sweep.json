@@ -1,0 +1,252 @@
+{
+  "baseline": "b3e7cdc",
+  "method": "SolidCraft inspect.interference, 12 s per pose, finite samples, no saved pose change",
+  "poses": [
+    {
+      "yaw_deg": -90,
+      "baseline_pairs": 37,
+      "updated_pairs": 35,
+      "baseline_unchecked": 0,
+      "updated_unchecked": 0,
+      "baseline_timeout": false,
+      "updated_timeout": false,
+      "added_pairs": [],
+      "removed_pairs": [
+        [
+          "圆屏固定螺钉 2",
+          "躯干独立无刷驱动板预留"
+        ],
+        [
+          "圆屏固定螺钉 4",
+          "躯干独立无刷驱动板预留"
+        ]
+      ],
+      "max_shared_volume_delta_mm3": 0.0,
+      "yaw_drive_pairs": []
+    },
+    {
+      "yaw_deg": -75,
+      "baseline_pairs": 38,
+      "updated_pairs": 37,
+      "baseline_unchecked": 0,
+      "updated_unchecked": 0,
+      "baseline_timeout": false,
+      "updated_timeout": false,
+      "added_pairs": [],
+      "removed_pairs": [
+        [
+          "圆屏固定螺钉 2",
+          "躯干独立无刷驱动板预留"
+        ]
+      ],
+      "max_shared_volume_delta_mm3": 0.0,
+      "yaw_drive_pairs": []
+    },
+    {
+      "yaw_deg": -60,
+      "baseline_pairs": 43,
+      "updated_pairs": 42,
+      "baseline_unchecked": 0,
+      "updated_unchecked": 0,
+      "baseline_timeout": false,
+      "updated_timeout": false,
+      "added_pairs": [],
+      "removed_pairs": [
+        [
+          "圆屏固定螺钉 2",
+          "躯干独立无刷驱动板预留"
+        ]
+      ],
+      "max_shared_volume_delta_mm3": 0.0,
+      "yaw_drive_pairs": []
+    },
+    {
+      "yaw_deg": -45,
+      "baseline_pairs": 43,
+      "updated_pairs": 42,
+      "baseline_unchecked": 0,
+      "updated_unchecked": 0,
+      "baseline_timeout": false,
+      "updated_timeout": false,
+      "added_pairs": [],
+      "removed_pairs": [
+        [
+          "圆屏固定螺钉 2",
+          "躯干独立无刷驱动板预留"
+        ]
+      ],
+      "max_shared_volume_delta_mm3": 0.0,
+      "yaw_drive_pairs": []
+    },
+    {
+      "yaw_deg": -30,
+      "baseline_pairs": 38,
+      "updated_pairs": 37,
+      "baseline_unchecked": 0,
+      "updated_unchecked": 0,
+      "baseline_timeout": false,
+      "updated_timeout": false,
+      "added_pairs": [],
+      "removed_pairs": [
+        [
+          "圆屏固定螺钉 2",
+          "躯干独立无刷驱动板预留"
+        ]
+      ],
+      "max_shared_volume_delta_mm3": 0.0,
+      "yaw_drive_pairs": []
+    },
+    {
+      "yaw_deg": -15,
+      "baseline_pairs": 37,
+      "updated_pairs": 36,
+      "baseline_unchecked": 0,
+      "updated_unchecked": 0,
+      "baseline_timeout": false,
+      "updated_timeout": false,
+      "added_pairs": [],
+      "removed_pairs": [
+        [
+          "圆屏固定螺钉 2",
+          "躯干独立无刷驱动板预留"
+        ]
+      ],
+      "max_shared_volume_delta_mm3": 0.0,
+      "yaw_drive_pairs": []
+    },
+    {
+      "yaw_deg": 0,
+      "baseline_pairs": 33,
+      "updated_pairs": 32,
+      "baseline_unchecked": 0,
+      "updated_unchecked": 0,
+      "baseline_timeout": false,
+      "updated_timeout": false,
+      "added_pairs": [],
+      "removed_pairs": [
+        [
+          "圆屏固定螺钉 1",
+          "躯干独立无刷驱动板预留"
+        ]
+      ],
+      "max_shared_volume_delta_mm3": 0.0,
+      "yaw_drive_pairs": []
+    },
+    {
+      "yaw_deg": 15,
+      "baseline_pairs": 39,
+      "updated_pairs": 38,
+      "baseline_unchecked": 0,
+      "updated_unchecked": 0,
+      "baseline_timeout": false,
+      "updated_timeout": false,
+      "added_pairs": [],
+      "removed_pairs": [
+        [
+          "圆屏固定螺钉 1",
+          "躯干独立无刷驱动板预留"
+        ]
+      ],
+      "max_shared_volume_delta_mm3": 0.0,
+      "yaw_drive_pairs": []
+    },
+    {
+      "yaw_deg": 30,
+      "baseline_pairs": 38,
+      "updated_pairs": 37,
+      "baseline_unchecked": 0,
+      "updated_unchecked": 0,
+      "baseline_timeout": false,
+      "updated_timeout": false,
+      "added_pairs": [],
+      "removed_pairs": [
+        [
+          "圆屏固定螺钉 1",
+          "躯干独立无刷驱动板预留"
+        ]
+      ],
+      "max_shared_volume_delta_mm3": 0.0,
+      "yaw_drive_pairs": []
+    },
+    {
+      "yaw_deg": 45,
+      "baseline_pairs": 43,
+      "updated_pairs": 42,
+      "baseline_unchecked": 0,
+      "updated_unchecked": 0,
+      "baseline_timeout": false,
+      "updated_timeout": false,
+      "added_pairs": [],
+      "removed_pairs": [
+        [
+          "圆屏固定螺钉 1",
+          "躯干独立无刷驱动板预留"
+        ]
+      ],
+      "max_shared_volume_delta_mm3": 0.0,
+      "yaw_drive_pairs": []
+    },
+    {
+      "yaw_deg": 60,
+      "baseline_pairs": 43,
+      "updated_pairs": 42,
+      "baseline_unchecked": 0,
+      "updated_unchecked": 0,
+      "baseline_timeout": false,
+      "updated_timeout": false,
+      "added_pairs": [],
+      "removed_pairs": [
+        [
+          "圆屏固定螺钉 1",
+          "躯干独立无刷驱动板预留"
+        ]
+      ],
+      "max_shared_volume_delta_mm3": 0.0,
+      "yaw_drive_pairs": []
+    },
+    {
+      "yaw_deg": 75,
+      "baseline_pairs": 39,
+      "updated_pairs": 37,
+      "baseline_unchecked": 0,
+      "updated_unchecked": 0,
+      "baseline_timeout": false,
+      "updated_timeout": false,
+      "added_pairs": [],
+      "removed_pairs": [
+        [
+          "圆屏固定螺钉 1",
+          "躯干独立无刷驱动板预留"
+        ],
+        [
+          "圆屏固定螺钉 3",
+          "躯干独立无刷驱动板预留"
+        ]
+      ],
+      "max_shared_volume_delta_mm3": 0.0,
+      "yaw_drive_pairs": []
+    },
+    {
+      "yaw_deg": 90,
+      "baseline_pairs": 37,
+      "updated_pairs": 35,
+      "baseline_unchecked": 0,
+      "updated_unchecked": 0,
+      "baseline_timeout": false,
+      "updated_timeout": false,
+      "added_pairs": [],
+      "removed_pairs": [
+        [
+          "圆屏固定螺钉 1",
+          "躯干独立无刷驱动板预留"
+        ],
+        [
+          "圆屏固定螺钉 3",
+          "躯干独立无刷驱动板预留"
+        ]
+      ],
+      "max_shared_volume_delta_mm3": 0.0,
+      "yaw_drive_pairs": []
+    }
+  ]
+}

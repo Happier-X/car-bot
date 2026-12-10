@@ -6,7 +6,7 @@
 
 当前躯干：[D 形圆筒手机正／侧／后对照](round-torso-mobile.html) · [装配和尺寸验证](round-torso-mechanical.md)。
 
-**2026-12-07 正式结构**采用 M 创 2804 单轴偏航，俯仰固定在零位。[整机结构工程](car-bot-整机结构.sc) · [STEP 导出](car-bot-整机结构.step) · [SHA256 清单](SHA256SUMS)
+**当前偏航配合候选**为 [CHF-GW12T-15BY 5 V / 42:1 侧置试装改型](CHF-GW12T-15BY.md)，俯仰保持 `b3e7cdc` 零位装配。以下 YM007-06 与双板接口段落记录 2026-12-07 M 创 2804 的基线（含历史 CHECK 结果，不用作 CHF 的验收）。[整机结构工程](car-bot-整机结构.sc) · [STEP 导出](car-bot-整机结构.step) · [SHA256 清单](SHA256SUMS)
 
 ### YM007-06 滑环装配
 

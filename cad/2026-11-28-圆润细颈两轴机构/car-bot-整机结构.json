@@ -53219,6 +53219,1029 @@
           "type": "cylinder"
         }
       }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "bodies": [
+            "无刷偏航电机预留包络",
+            "M创2804随转磁环预留包络",
+            "躯干独立无刷驱动板预留"
+          ],
+          "id": 867,
+          "name": "Remove3",
+          "suppressed": false,
+          "type": "remove"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body_names": [
+            "CHF 齿轮箱包络"
+          ],
+          "corner": [
+            10.0,
+            -20.65,
+            -17.4
+          ],
+          "height": "10",
+          "id": 868,
+          "length": "12",
+          "name": "CHF 齿轮箱包络",
+          "operation": "new_body",
+          "param_names": [
+            "d1813",
+            "d1814",
+            "d1815"
+          ],
+          "requested_body_names": [
+            "CHF 齿轮箱包络"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "18"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "base": [
+            16.0,
+            -2.6499999999999986,
+            -12.4
+          ],
+          "body_names": [
+            "CHF 15BY 电机包络"
+          ],
+          "height": "10.7",
+          "id": 869,
+          "name": "CHF 15BY 电机包络",
+          "operation": "new_body",
+          "param_names": [
+            "d1816",
+            "d1817"
+          ],
+          "radius": "7.5",
+          "requested_body_names": [
+            "CHF 15BY 电机包络"
+          ],
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "base": [
+            16.0,
+            8.05,
+            -12.4
+          ],
+          "body_names": [
+            "CHF 电机后端凸台"
+          ],
+          "height": "1",
+          "id": 870,
+          "name": "CHF 电机后端凸台",
+          "operation": "new_body",
+          "param_names": [
+            "d1818",
+            "d1819"
+          ],
+          "radius": "2.5",
+          "requested_body_names": [
+            "CHF 电机后端凸台"
+          ],
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            16.0,
+            -16.65,
+            -7.4
+          ],
+          "body_names": [
+            "CHF 实心 D 轴包络"
+          ],
+          "height": "8",
+          "id": 871,
+          "name": "CHF 实心 D 轴包络",
+          "operation": "new_body",
+          "param_names": [
+            "d1820",
+            "d1821"
+          ],
+          "radius": "1.5",
+          "requested_body_names": [
+            "CHF 实心 D 轴包络"
+          ],
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            17.0,
+            -18.65,
+            -7.5
+          ],
+          "height": "8.2",
+          "id": 872,
+          "length": "2",
+          "name": "D 轴平面",
+          "operation": "cut",
+          "param_names": [
+            "d1822",
+            "d1823",
+            "d1824"
+          ],
+          "participants": [
+            "CHF 实心 D 轴包络"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "4"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            16.0,
+            -16.65,
+            -4.4
+          ],
+          "body_names": [
+            "CHF 主动轮包络"
+          ],
+          "height": "4.65",
+          "id": 873,
+          "name": "CHF 主动轮包络",
+          "operation": "new_body",
+          "param_names": [
+            "d1825",
+            "d1826"
+          ],
+          "radius": "6.116197723675814",
+          "requested_body_names": [
+            "CHF 主动轮包络"
+          ],
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            16.0,
+            -16.65,
+            -4.5
+          ],
+          "height": "4.85",
+          "id": 874,
+          "name": "主动轮 D 孔圆侧",
+          "operation": "cut",
+          "param_names": [
+            "d1827",
+            "d1828"
+          ],
+          "participants": [
+            "CHF 主动轮包络"
+          ],
+          "radius": "1.56",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            17.07,
+            -17.83,
+            -4.39
+          ],
+          "height": "4.63",
+          "id": 875,
+          "length": "0.75",
+          "name": "主动轮 D 孔平侧的占位补面",
+          "operation": "join",
+          "param_names": [
+            "d1829",
+            "d1830",
+            "d1831"
+          ],
+          "participants": [
+            "CHF 主动轮包络"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "2.36"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            0.0,
+            0.0,
+            -4.4
+          ],
+          "body_names": [
+            "CHF 从动轮与滑环空心接管"
+          ],
+          "height": "4.65",
+          "id": 876,
+          "name": "CHF 从动轮与滑环空心接管",
+          "operation": "new_body",
+          "param_names": [
+            "d1832",
+            "d1833"
+          ],
+          "radius": "12.482395447351628",
+          "requested_body_names": [
+            "CHF 从动轮与滑环空心接管"
+          ],
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            0.0,
+            0.0,
+            -1.1
+          ],
+          "height": "1.5",
+          "id": 877,
+          "name": "从动轮上缘法兰让位",
+          "operation": "cut",
+          "param_names": [
+            "d1834",
+            "d1835"
+          ],
+          "participants": [
+            "CHF 从动轮与滑环空心接管"
+          ],
+          "radius": "12.2",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            0.0,
+            0.0,
+            -20.6
+          ],
+          "height": "16.3",
+          "id": 878,
+          "name": "接管延伸至滑环套顶",
+          "operation": "join",
+          "param_names": [
+            "d1836",
+            "d1837"
+          ],
+          "participants": [
+            "CHF 从动轮与滑环空心接管"
+          ],
+          "radius": "4.8",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            0.0,
+            0.0,
+            -20.7
+          ],
+          "height": "19.7",
+          "id": 879,
+          "name": "接管及从动轮穿线孔",
+          "operation": "cut",
+          "param_names": [
+            "d1838",
+            "d1839"
+          ],
+          "participants": [
+            "CHF 从动轮与滑环空心接管"
+          ],
+          "radius": "3",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            -8.0,
+            0.0,
+            -3.9
+          ],
+          "height": "2.9",
+          "id": 880,
+          "name": "从动轮 M2.5 底孔 1",
+          "operation": "cut",
+          "param_names": [
+            "d1840",
+            "d1841"
+          ],
+          "participants": [
+            "CHF 从动轮与滑环空心接管"
+          ],
+          "radius": "1.025",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            8.0,
+            0.0,
+            -3.9
+          ],
+          "height": "2.9",
+          "id": 881,
+          "name": "从动轮 M2.5 底孔 2",
+          "operation": "cut",
+          "param_names": [
+            "d1842",
+            "d1843"
+          ],
+          "participants": [
+            "CHF 从动轮与滑环空心接管"
+          ],
+          "radius": "1.025",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            0.0,
+            -8.0,
+            -3.9
+          ],
+          "height": "2.9",
+          "id": 882,
+          "name": "从动轮 M2.5 底孔 3",
+          "operation": "cut",
+          "param_names": [
+            "d1844",
+            "d1845"
+          ],
+          "participants": [
+            "CHF 从动轮与滑环空心接管"
+          ],
+          "radius": "1.025",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            -2.1,
+            0.0,
+            -22.1
+          ],
+          "height": "1.6",
+          "id": 883,
+          "name": "滑环随动套过线 -1",
+          "operation": "cut",
+          "param_names": [
+            "d1846",
+            "d1847"
+          ],
+          "participants": [
+            "YM007-06转子随动套"
+          ],
+          "radius": "0.65",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            2.1,
+            0.0,
+            -22.1
+          ],
+          "height": "1.6",
+          "id": 884,
+          "name": "滑环随动套过线 +1",
+          "operation": "cut",
+          "param_names": [
+            "d1848",
+            "d1849"
+          ],
+          "participants": [
+            "YM007-06转子随动套"
+          ],
+          "radius": "0.65",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "angle": "yaw_only_angle",
+          "bodies": [
+            "CHF 从动轮与滑环空心接管",
+            "YM007-06转子随动套"
+          ],
+          "id": 885,
+          "name": "从动轮及随动套随偏航旋转",
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "param_names": [
+            "d1850",
+            "d1851",
+            "d1852",
+            "d1853"
+          ],
+          "rotate_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "suppressed": false,
+          "translate": [
+            "0",
+            "0",
+            "0"
+          ],
+          "type": "move"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body_names": [
+            "CHF 同步带直段 1"
+          ],
+          "centred": true,
+          "corner": [
+            2.979633065312504,
+            -16.972649856820222,
+            -2.0
+          ],
+          "height": "4",
+          "id": 886,
+          "length": "22.19671206604854",
+          "name": "CHF 同步带直段 1",
+          "operation": "new_body",
+          "param_names": [
+            "d1854",
+            "d1855",
+            "d1856"
+          ],
+          "requested_body_names": [
+            "CHF 同步带直段 1"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "1.25"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "angle": "-30.137178015631754",
+          "bodies": [
+            "CHF 同步带直段 1"
+          ],
+          "id": 887,
+          "name": "Move1",
+          "origin": [
+            2.979633065312504,
+            -16.972649856820222,
+            -2.0
+          ],
+          "param_names": [
+            "d1857",
+            "d1858",
+            "d1859",
+            "d1860"
+          ],
+          "rotate_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "suppressed": false,
+          "translate": [
+            "0",
+            "0",
+            "0"
+          ],
+          "type": "move"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body_names": [
+            "CHF 同步带直段 2"
+          ],
+          "centred": true,
+          "corner": [
+            16.840610778774753,
+            -3.652791393433077,
+            -2.0
+          ],
+          "height": "4",
+          "id": 888,
+          "length": "22.19671206604854",
+          "name": "CHF 同步带直段 2",
+          "operation": "new_body",
+          "param_names": [
+            "d1861",
+            "d1862",
+            "d1863"
+          ],
+          "requested_body_names": [
+            "CHF 同步带直段 2"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "1.25"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "angle": "-62.14382276477773",
+          "bodies": [
+            "CHF 同步带直段 2"
+          ],
+          "id": 889,
+          "name": "Move2",
+          "origin": [
+            16.840610778774753,
+            -3.652791393433077,
+            -2.0
+          ],
+          "param_names": [
+            "d1864",
+            "d1865",
+            "d1866",
+            "d1867"
+          ],
+          "rotate_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "suppressed": false,
+          "translate": [
+            "0",
+            "0",
+            "0"
+          ],
+          "type": "move"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body_names": [
+            "CHF 底拆电机托架"
+          ],
+          "corner": [
+            9.5,
+            -21.549999999999997,
+            -21.4
+          ],
+          "height": "4",
+          "id": 890,
+          "length": "14",
+          "name": "CHF 底拆电机托架",
+          "operation": "new_body",
+          "param_names": [
+            "d1868",
+            "d1869",
+            "d1870"
+          ],
+          "requested_body_names": [
+            "CHF 底拆电机托架"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "5.5"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            20.2,
+            -18.049999999999997,
+            -25.6
+          ],
+          "height": "5",
+          "id": 891,
+          "length": "3.3",
+          "name": "延伸臂竖肋",
+          "operation": "join",
+          "param_names": [
+            "d1871",
+            "d1872",
+            "d1873"
+          ],
+          "participants": [
+            "CHF 底拆电机托架"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "1.9"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            20.1,
+            -17.15,
+            -25.6
+          ],
+          "height": "2",
+          "id": 892,
+          "length": "4.6",
+          "name": "延伸臂",
+          "operation": "join",
+          "param_names": [
+            "d1874",
+            "d1875",
+            "d1876"
+          ],
+          "participants": [
+            "CHF 底拆电机托架"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "12.249999999999998"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            11.75,
+            -19.4,
+            -21.5
+          ],
+          "height": "4.2",
+          "id": 893,
+          "name": "电机安装槽 1 端 -0.55",
+          "operation": "cut",
+          "param_names": [
+            "d1877",
+            "d1878"
+          ],
+          "participants": [
+            "CHF 底拆电机托架"
+          ],
+          "radius": "0.85",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            11.75,
+            -18.299999999999997,
+            -21.5
+          ],
+          "height": "4.2",
+          "id": 894,
+          "name": "电机安装槽 1 端 +0.55",
+          "operation": "cut",
+          "param_names": [
+            "d1879",
+            "d1880"
+          ],
+          "participants": [
+            "CHF 底拆电机托架"
+          ],
+          "radius": "0.85",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            10.9,
+            -19.4,
+            -21.5
+          ],
+          "height": "4.2",
+          "id": 895,
+          "length": "1.7",
+          "name": "电机安装槽 1 直段",
+          "operation": "cut",
+          "param_names": [
+            "d1881",
+            "d1882",
+            "d1883"
+          ],
+          "participants": [
+            "CHF 底拆电机托架"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "1.1"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            20.25,
+            -19.4,
+            -21.5
+          ],
+          "height": "4.2",
+          "id": 896,
+          "name": "电机安装槽 2 端 -0.55",
+          "operation": "cut",
+          "param_names": [
+            "d1884",
+            "d1885"
+          ],
+          "participants": [
+            "CHF 底拆电机托架"
+          ],
+          "radius": "0.85",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            20.25,
+            -18.299999999999997,
+            -21.5
+          ],
+          "height": "4.2",
+          "id": 897,
+          "name": "电机安装槽 2 端 +0.55",
+          "operation": "cut",
+          "param_names": [
+            "d1886",
+            "d1887"
+          ],
+          "participants": [
+            "CHF 底拆电机托架"
+          ],
+          "radius": "0.85",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            19.4,
+            -19.4,
+            -21.5
+          ],
+          "height": "4.2",
+          "id": 898,
+          "length": "1.7",
+          "name": "电机安装槽 2 直段",
+          "operation": "cut",
+          "param_names": [
+            "d1888",
+            "d1889",
+            "d1890"
+          ],
+          "participants": [
+            "CHF 底拆电机托架"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "1.1"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            22.5,
+            -6.7,
+            -25.7
+          ],
+          "height": "2.15",
+          "id": 899,
+          "name": "共用右侧底托安装点",
+          "operation": "cut",
+          "param_names": [
+            "d1891",
+            "d1892"
+          ],
+          "participants": [
+            "CHF 底拆电机托架"
+          ],
+          "radius": "1.15",
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
     }
   ]
 }
