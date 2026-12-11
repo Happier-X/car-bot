@@ -5,7 +5,7 @@
 4,1,10uF,C68,C0603,10uF,CL10A106KP8NNNC,SAMSUNG(三星),C19702,LCSC,C19702,型号与采购码对应,https://jlcpcb.com/partdetail/C19702
 5,1,HDR1X5-M,J6,HDR-TH_5P-P2.54-V-M,,HDR1X5-M,,,,C9900001260,停购：原生5针直排针仅为磁吸占位，需确定防反、行程、额定电流及底盖配合,工程接口说明及原生BOM
 6,1,TYPE-C-31-M-12,J7,USB-C_SMD-TYPE-C-31-M-12_1,,TYPE-C-31-M-12,韩国韩荣,C165948,LCSC,C165948,16触点侧插USB-C母座,https://jlcpcb.com/partdetail/C165948
-7,1,"长排针,2.54mm,6p",J8,HDR-TH_6P-P2.54-V-M-A,,"长排针,2.54mm,6p",,C9900021383,LCSC,C9900021383,2.54mm直插六针长排针；此编号为嘉立创装配料，不单独发货；散购需核对针长与线束,https://jlcpcb.com/partdetail/JLCPCBAssembly-2_54mm6p/C9900021383
+7,2,"长排针,2.54mm,6p","J8,J10",HDR-TH_6P-P2.54-V-M-A,,"长排针,2.54mm,6p",,C9900021383,LCSC,C9900021383,2.54mm直插六针长排针；J8 为滑环接口，J10 为躯干控制接口；样机试装需核对插头高度及方向,https://jlcpcb.com/partdetail/JLCPCBAssembly-2_54mm6p/C9900021383
 8,2,5.1kΩ,"R44,R45",R0402,5.1kΩ,0402WGF5101TCE,UNI-ROYAL(厚声),C25905,LCSC,C25905,两路CC各自下拉,https://jlcpcb.com/partdetail/C25905
 9,1,35.7kΩ,R46,R0402,35.7kΩ,RC0402FR-0735K7L,YAGEO,C276267,LCSC,,U13 ILM约3 A；平台有编码，库存需复查,https://www.lcsc.com/product-image/C276267.html
 10,1,32.4kΩ,R47,R0402,32.4kΩ,RC0402FR-0732K4L,YAGEO,C185425,LCSC,,USB优先阈值上臂,https://item.szlcsc.com/196830.html
