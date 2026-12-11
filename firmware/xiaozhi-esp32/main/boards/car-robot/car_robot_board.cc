@@ -33,6 +33,7 @@
 #include <esp_timer.h>
 #include <esp_lvgl_port.h>
 #include <lvgl.h>
+#include <sdkconfig.h>
 #include <driver/gpio.h>
 #include <driver/i2c_master.h>
 #include <driver/ledc.h>
@@ -51,7 +52,10 @@ LV_FONT_DECLARE(font_car_robot_20);
 
 // CO5300 走 QSPI 时，命令要带上这四个字节的 opcode 前缀
 #define LCD_OPCODE_WRITE_CMD (0x02ULL)
-#define LCD_OPCODE_READ_CMD (0x03ULL)
+#ifdef CONFIG_CAR_ROBOT_DISPLAY_DIAGNOSTICS
+constexpr uint32_t kLcdOpcodeRead = 0x03;
+constexpr uint32_t kPanelReinitDelayMs = 12000;
+#endif
 
 // 面板上电序列：照抄 screen-test-native-orient-F 里在实物上跑通的那份，别改数值。
 // 注意：这里**不写** 0x2A / 0x2B（行列地址窗口）和 0x36（MADCTL），
@@ -116,6 +120,7 @@ static inline int32_t LogicalXFromNativeY(int32_t ny) {
 #endif
 
 // AMOLED 没有背光脚，亮度走 0x51
+#ifdef CONFIG_CAR_ROBOT_DISPLAY_DIAGNOSTICS
 static const char* StateName(DeviceState state) {
     switch (state) {
         case kDeviceStateUnknown: return "unknown";
@@ -133,6 +138,7 @@ static const char* StateName(DeviceState state) {
     }
     return "?";
 }
+#endif
 
 class AmoledBacklight : public Backlight {
 public:
@@ -153,17 +159,20 @@ protected:
         lcd_cmd <<= 8;
         lcd_cmd |= LCD_OPCODE_WRITE_CMD << 24;
 
+#ifdef CONFIG_CAR_ROBOT_DISPLAY_DIAGNOSTICS
         uint8_t pm_before = 0;
         uint8_t madctl_before = 0;
         uint8_t pm_after = 0;
         uint8_t madctl_after = 0;
         auto read_reg = [this](uint8_t reg, uint8_t& out) {
-            uint32_t cmd = (static_cast<uint32_t>(reg) << 8) | (LCD_OPCODE_READ_CMD << 24);
+            uint32_t cmd = (static_cast<uint32_t>(reg) << 8) | (kLcdOpcodeRead << 24);
             return esp_lcd_panel_io_rx_param(panel_io_, cmd, &out, 1);
         };
         const esp_err_t e1 = read_reg(0x0A, pm_before);
         const esp_err_t e2 = read_reg(0x0C, madctl_before);
+#endif
         const esp_err_t tx = esp_lcd_panel_io_tx_param(panel_io_, lcd_cmd, &data, sizeof(data));
+#ifdef CONFIG_CAR_ROBOT_DISPLAY_DIAGNOSTICS
         const esp_err_t e3 = read_reg(0x0A, pm_after);
         const esp_err_t e4 = read_reg(0x0C, madctl_after);
         ESP_LOGW("Disp",
@@ -171,6 +180,11 @@ protected:
                  brightness, StateName(Application::GetInstance().GetDeviceState()), data[0],
                  esp_err_to_name(tx), pm_before, pm_after, esp_err_to_name(e1), esp_err_to_name(e3),
                  madctl_before, madctl_after, esp_err_to_name(e2), esp_err_to_name(e4));
+#else
+        if (tx != ESP_OK) {
+            ESP_LOGE(TAG, "设置亮度失败：%s", esp_err_to_name(tx));
+        }
+#endif
     }
 };
 
@@ -314,6 +328,7 @@ private:
     std::string last_emotion_ = "idle";
     uint16_t* transpose_buf_ = nullptr;   // 原生行列顺序的临时缓冲（DMA 可搬）
     size_t transpose_px_ = 0;
+#ifdef CONFIG_CAR_ROBOT_DISPLAY_DIAGNOSTICS
     uint32_t flush_count_ = 0;
     std::atomic<uint32_t> diag_flush_{0};
     std::atomic<int64_t> diag_last_flush_us_{0};
@@ -347,11 +362,10 @@ public:
         ESP_ERROR_CHECK(esp_timer_create(&args, &diag_timer_));
         ESP_ERROR_CHECK(esp_timer_start_periodic(diag_timer_, 1000000));
 
-#if CAR_ROBOT_DIAG_REINIT_AT_S > 0
         xTaskCreate(
             [](void* arg) {
                 auto* self = static_cast<CarRobotDisplay*>(arg);
-                vTaskDelay(pdMS_TO_TICKS(CAR_ROBOT_DIAG_REINIT_AT_S * 1000));
+                vTaskDelay(pdMS_TO_TICKS(kPanelReinitDelayMs));
                 ESP_LOGW("Disp", "diag-reinit: 开始（0x11 -> 0x29 -> 0x51）");
                 int cmd = 0x11;
                 cmd &= 0xff;
@@ -376,8 +390,10 @@ public:
                 vTaskDelete(nullptr);
             },
             "diag_reinit", 3072, this, 4, nullptr);
-#endif
     }
+#endif
+
+private:
 
     // LVGL 给的是逻辑画布上的一块（RGB565、小端、行距按画布宽度算）。这里把它转成
     // 原生窗口的行列顺序，并且交换高低字节 —— 驱动原样发字节，屏要的是高字节在前。
@@ -422,6 +438,7 @@ public:
             }
         }
 
+#ifdef CONFIG_CAR_ROBOT_DISPLAY_DIAGNOSTICS
         if (self->flush_count_ < 12) {
             ESP_LOGD(TAG, "flush #%u：逻辑 (%d,%d)-(%d,%d) %dx%d → 原生 (%d,%d)-(%d,%d) %dx%d，行距 %d px",
                      (unsigned)++self->flush_count_,
@@ -436,17 +453,22 @@ public:
         self->diag_last_flush_us_.store(esp_timer_get_time());
         self->diag_last_px_.store((uint32_t)(lw * lh));
         const int64_t cost_begin = esp_timer_get_time();
+#endif
 
         // 传输完成由 esp_lvgl_port 注册的 on_color_trans_done 回调放行 flush_ready
         esp_err_t tx = esp_lcd_panel_draw_bitmap(self->panel_, nx0, ny0, nx1 + 1, ny1 + 1, dst);
+#ifdef CONFIG_CAR_ROBOT_DISPLAY_DIAGNOSTICS
         self->diag_last_cost_us_.store(esp_timer_get_time() - cost_begin);
         self->diag_last_err_.store(static_cast<int>(tx));
+#endif
         if (tx != ESP_OK) {
             ESP_LOGE("Disp", "draw_bitmap 失败：%s", esp_err_to_name(tx));
         }
+#ifdef CONFIG_CAR_ROBOT_DISPLAY_DIAGNOSTICS
         if (self->flush_count_ <= 3) {
             ESP_LOGD(TAG, "draw_bitmap 返回 %s", esp_err_to_name(tx));
         }
+#endif
     }
 
     static void OnTap(lv_event_t* e) {
@@ -711,10 +733,7 @@ private:
         if (now < manual_override_until_us_) {
             return;
         }
-#if CAR_ROBOT_DISP_TEST == 1 || CAR_ROBOT_DISP_TEST == 2
-        // 隔离实验：保留采光与日志，但不写 0x51
-        return;
-#endif
+#ifndef CONFIG_CAR_ROBOT_DISPLAY_DIAGNOSTICS
         const uint8_t target = LuxToBrightness(median, median >= 54612.0f);
         const int delta = static_cast<int>(target) - current;
         if (delta <= 8 && delta >= -8) {
@@ -727,6 +746,7 @@ private:
         auto_target_brightness_ = target;
         last_brightness_change_us_ = now;
         ESP_LOGI(TAG, "自动亮度：%.1f lx → %d%%（原 %d%%）", median, target, current);
+#endif
     }
 
     void InitializeI2c() {
@@ -1386,7 +1406,9 @@ public:
         InitializeButtons();
         InitializeTools();
         InitializeServo();
+#ifdef CONFIG_CAR_ROBOT_DISPLAY_DIAGNOSTICS
         display_->StartDiag();
+#endif
         Application::GetInstance().GetAudioService().SetInputMonitor(
             [this](const int16_t* data, size_t samples, int channels) {
                 groove_.OnAudio(data, samples, channels);

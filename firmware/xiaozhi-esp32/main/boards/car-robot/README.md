@@ -37,7 +37,7 @@
 . "C:\Espressif\tools\Microsoft.v6.1.PowerShell_profile.ps1"
 Remove-Item Env:\MSYSTEM -ErrorAction SilentlyContinue   # 关键，否则 idf.py 直接退出
 cd xiaozhi-esp32
-python scripts/build.py car-robot --language zh-CN
+python scripts/build.py car-robot --name car-robot --language zh-CN
 ```
 
 也可以手动：
@@ -48,6 +48,34 @@ idf.py menuconfig      # Xiaozhi Assistant → Board Type → Car Robot
 idf.py build
 ```
 
+## 显示诊断
+
+正式构建默认关闭 `CONFIG_CAR_ROBOT_DISPLAY_DIAGNOSTICS`。面板按原上电序列初始化，
+LVGL 使用原生 410×502 窗口和 X 偏移 22，逻辑画布为横屏 502×410，RGB565 高字节先发。
+开机恢复和手动调光经 CO5300 的 `0x51` 命令生效。接入 BH1750 后，自动调光也走
+同一亮度接口，手动修改后暂停自动调光 60 秒。
+
+需要复现黑屏隔离实验时，在同一 ESP-IDF 环境中显式构建诊断镜像：
+
+```powershell
+python scripts/build.py car-robot --config config.display-diag.json --name car-robot-display-diag --language zh-CN
+```
+
+诊断版每秒记录 flush 状态，亮度写入前后读回 PM/MADCTL，并在启动诊断任务约 12 秒后
+重发一次 `0x11 → 0x29 → 0x51`。BH1750 继续采样并更新照度查询，自动调光写入暂停，
+手动调光仍可用。重新运行上面的正式构建命令即可恢复正式配置。
+
+## 正式镜像上板验收
+
+1. 记录镜像 SHA256。同一镜像分别做断电冷启和复位，确认正常出画面，并检查串口有无
+   `[Disp] flush=`、`diag-reinit`、异常复位和回溯。
+2. 检查横屏左右和上下方向、RGB 色序及四边裁切或绿边。可用同一正式镜像中已有的界面
+   元素检查方向和边缘，方向色条另用同一面板的基准测试图对照，记录测试图来源。
+3. 触发状态栏、表情和聊天文字的局部更新，确认无错位、残影或停刷。
+4. 通过 `self.screen.set_brightness` 手动设定两个亮度并验证变化。接 BH1750 后遮光和
+   补光，检查 `self.sensor.get_light`、自动调光及手动修改后 60 秒内的优先权。
+5. 联网后连续交互超过 190 秒，覆盖待机、唤醒、对话及回待机。同步记录屏幕和串口，
+   确认期间无黑屏、异常复位或停刷。
 
 ## 头部两轴控制
 
