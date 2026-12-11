@@ -1,0 +1,44 @@
+[
+  {
+    "step": "verified input",
+    "project": "C:/Users/zhf52/AppData/Local/Temp/carbot-pcb1-review-a0j9_8g3/PCB1-rule-review.eprj3",
+    "pcb_sha256": "58d2480c15a46d4dba6e4d3e5a67337b994da642efd845c38a9b5e1fb40e1763"
+  },
+  {
+    "step": "open",
+    "inputs": {
+      "path": "C:/Users/zhf52/AppData/Local/Temp/carbot-pcb1-review-a0j9_8g3/PCB1-rule-review.eprj3",
+      "headless": true
+    },
+    "httpTimeoutS": 48,
+    "elapsedS": 20.852,
+    "response": {
+      "ok": false,
+      "error": {
+        "code": "BRIDGE_NOT_READY",
+        "message": "command space not ready in render after 20000ms (reason=command-space-missing); pro-api must expose _EXTAPI_CLI_COMMAND_SPACE_ on the editor window's dev channel"
+      }
+    }
+  },
+  {
+    "step": "open",
+    "inputs": {
+      "path": "C:/Users/zhf52/AppData/Local/Temp/carbot-pcb1-review-a0j9_8g3/PCB1-rule-review.eprj3",
+      "headless": false
+    },
+    "httpTimeoutS": 48,
+    "elapsedS": 22.625,
+    "response": {
+      "ok": false,
+      "error": {
+        "code": "BRIDGE_NOT_READY",
+        "message": "command space not ready in render after 20000ms (reason=command-space-missing); pro-api must expose _EXTAPI_CLI_COMMAND_SPACE_ on the editor window's dev channel"
+      }
+    }
+  },
+  {
+    "step": "hash after",
+    "source": "58d2480c15a46d4dba6e4d3e5a67337b994da642efd845c38a9b5e1fb40e1763",
+    "copy": "58d2480c15a46d4dba6e4d3e5a67337b994da642efd845c38a9b5e1fb40e1763"
+  }
+]
