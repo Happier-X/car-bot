@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "meta": {"name": "P1 typed read preflight", "doc": "85e8a62999c8fc01"},
+  "defaults": {"timeoutSec": 150, "retry": 0},
+  "steps": [
+    {"id": "current-page", "action": "document.current"},
+    {
+      "id": "page-inventory",
+      "action": "schematic.components.list",
+      "payload": {"includePins": true, "includeBBox": true, "includeWires": true, "includePagePrimitives": true, "includeDeviceIdentity": true},
+      "assert": {"$.components": "len>0"}
+    },
+    {"id": "page-geometry", "action": "schematic.geometry.read", "assert": {"$.wiresAvailable": "true"}}
+  ]
+}

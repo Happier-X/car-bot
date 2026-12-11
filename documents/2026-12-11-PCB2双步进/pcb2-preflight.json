@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "meta": {"name": "PCB2 typed read preflight", "doc": "bb0bee253e95fed2"},
+  "defaults": {"timeoutSec": 60, "retry": 0},
+  "steps": [
+    {"id": "current-board", "action": "document.current"},
+    {"id": "board-link", "action": "pcb.board.info", "assert": {"$.linked": "true"}},
+    {"id": "board-snapshot", "run": "pcb dump", "flags": {"include-copper": true}}
+  ]
+}
