@@ -1,0 +1,30 @@
+{
+  "example": true,
+  "yaw": {
+    "sku": "CHF-GW12T-15BY（演示件 A）",
+    "load": "演示：带头部与线束",
+    "conditions": "演示：从零位正转；假设可用转矩在 1.667 rpm 的减速箱输出端取得",
+    "travel_deg": 20,
+    "duration_s": 2,
+    "external_ratio": 1,
+    "motor_step_deg": 7.5,
+    "gear_ratio": 50,
+    "external_efficiency": 0.8,
+    "joint_breakaway_force_n": 2,
+    "joint_lever_arm_mm": 20,
+    "gearbox_running_available_nm": 0.08
+  },
+  "pitch": {
+    "sku": "CHF-GW12T-15BY（118:1 慢速候选，未定型）",
+    "load": null,
+    "conditions": null,
+    "travel_deg": 40,
+    "duration_s": 2,
+    "external_ratio": 3,
+    "motor_step_deg": 7.5,
+    "gear_ratio": 118,
+    "external_efficiency": null,
+    "joint_breakaway_nm": null,
+    "gearbox_running_available_nm": null
+  }
+}
