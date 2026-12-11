@@ -15,11 +15,13 @@
 - 从 U13 输出的 `5V_MAIN` 分出两条新增支路。逻辑候选用 TLV75533PDBVR 产生 `3V3_PCB2`。电机候选用可调限流且反向阻断的 TPS259470LRPWR 生成 `5V_MOTOR`，EN 硬件下拉，限流与斜率可调。用 `MOTOR_PWR_EN` 控制，VM 分支入口留可断开装配位。新增限流按电源实际剩余预算选定，考虑原板负载、Type-C 广告电流及稳压、启动和抱死条件。反向阻断时再生能量留在电机侧，须按实际负载核定局部储能和钳位，暂列装配待定。源端无法确认余量时保持关闭。[TI TLV75533P](https://www.ti.com/product/TLV755P/part-details/TLV75533PDBVR) · [TI TPS259470L](https://www.ti.com/product/TPS25947/part-details/TPS259470LRPWR)
 - 右偏航 42∶1、左俯仰 118∶1，均为 5 V CHF-GW12T-15BY。各设四线防反端子，A1/A2/B1/B2 对应驱动输出，线束侧可换相。预留两套三线输出侧传感器座，3V3/GND/HOME，每轴一只开漏数字 Hall 候选 DRV5033，由输出轴或俯仰从动件携带磁体。HOME 各自上拉并预留串阻和滤波。失磁、开线和运动超时需由归零逻辑限行程并报告。磁体、间隙、激活区、俯仰止挡余量和换向回差须结合正式 CAD 和样件确定。[TI DRV5033](https://www.ti.com/product/DRV5033)
 
-下列 MSPM0 复用对应 RHB 引脚。UART 的 TX/RX 与现有 `NECK_*` 的对应关系须用正式主控端网表或固件实际方向确认，首批数据不交换任何已有网名。UART 引线可预留串阻和断电隔离位置。
+下列 MSPM0 复用对应 RHB 引脚。PCB1 的 ESP32-S3-WROOM-1U 模组 U1 第 10 脚（GPIO17/U1TXD）接 `NECK_TX`，第 11 脚（GPIO18/U1RXD）接 `NECK_RX`。PCB2 的 J8、J10 均为第 3 脚 `NECK_RX`、第 4 脚 `NECK_TX`。PCB2 按主控端网名接线，MSPM0 的 PA11 接收 `NECK_TX`，PA10 发送到 `NECK_RX`。UART 引线预留可断开的串联装配位和断电隔离位置。[乐鑫模组数据手册](https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf)
+
+当前主控固件的 `config.h` 和 `car_robot_board.cc` 将 GPIO17/18 配作舵机 PWM 输出。双板 UART 联调前需在主控固件释放这两个 LEDC 输出并切换到 UART。使用现有固件时，断开 PCB2 的 PA10 发送装配位，避免两端同时驱动 `NECK_RX`。
 
 | 网络或功能 | MCU 引脚 | 配置 |
 | --- | --- | --- |
-| UART TX / RX | PA10 (14) / PA11 (15) | UART0，PF2 |
+| `NECK_RX` / `NECK_TX` | PA10 (14) / PA11 (15) | PCB2 UART0 TX / RX，PF2 |
 | 右 STEP / 左 STEP | PA7 (11) / PA24 (28) | TIMG8_C0 PF4 / TIMG0_C1 PF5 |
 | 右 DIR / 左 DIR | PA8 (12) / PA9 (13) | GPIO |
 | 右使能 / 左使能 | PA12 (16) / PA13 (17) | GPIO 经开漏下拉级，驱动 nENBL |
