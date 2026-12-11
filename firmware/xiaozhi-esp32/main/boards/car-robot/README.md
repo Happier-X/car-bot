@@ -48,6 +48,15 @@ idf.py menuconfig      # Xiaozhi Assistant → Board Type → Car Robot
 idf.py build
 ```
 
+## 双步进版
+
+双 CHF-GW12T-15BY 硬件使用独立的构建配置。主控通过 GPIO17/18 上的 UART
+控制 PCB2，双板联调和 PCB2 构建见 [PCB2 头部控制固件](../../../../pcb2-neck/README.md)。
+
+```powershell
+python scripts/build.py car-robot --config config.stepper.json --name car-robot-chf-stepper --language zh-CN
+```
+
 ## 显示诊断
 
 正式构建默认关闭 `CONFIG_CAR_ROBOT_DISPLAY_DIAGNOSTICS`。面板按原上电序列初始化，
