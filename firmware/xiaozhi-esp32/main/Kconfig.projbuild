@@ -684,13 +684,6 @@ choice BOARD_TYPE
         depends on IDF_TARGET_ESP32S3
 endchoice
 
-config CAR_ROBOT_CHF_STEPPER
-    bool "Car Robot dual CHF stepper neck"
-    depends on BOARD_TYPE_CAR_ROBOT
-    default n
-    help
-        Use the PCB2 stepper controller over UART on GPIO17/18.
-
 config CAR_ROBOT_DISPLAY_DIAGNOSTICS
     bool "Car Robot display diagnostics"
     depends on BOARD_TYPE_CAR_ROBOT

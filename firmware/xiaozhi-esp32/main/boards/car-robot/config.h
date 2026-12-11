@@ -2,7 +2,6 @@
 #define _BOARD_CONFIG_H_
 
 #include <driver/gpio.h>
-#include <sdkconfig.h>
 
 // ============================================================
 //  车载机器人 v1 —— ESP32-S3-N16R8 + 2.06" AMOLED
@@ -124,32 +123,11 @@
 // 无需开关：上电扫描 I2C，找到 0x23/0x5C 即启用。
 // 映射、防抖和手动优先规则见 BH1750_AUTO_BRIGHTNESS.md。
 
-#ifdef CONFIG_CAR_ROBOT_CHF_STEPPER
 #include "../../../../pcb2-neck/neck_link.h"
 #define PCB2_NECK_TX_GPIO GPIO_NUM_17
 #define PCB2_NECK_RX_GPIO GPIO_NUM_18
-#define HEAD_SERVO_PAN_LIMIT_DEG static_cast<int>(NECK_PAN_LIMIT_DEG)
-#define HEAD_SERVO_PITCH_LIMIT_DEG static_cast<int>(NECK_PITCH_LIMIT_DEG)
-#else
-// ---------------- 舵机：TIAOE 9g 离合静音，控制参数待实物验证 ----------------
-// 默认不产生脉冲；接口仅开放待验证中位附近的小范围。
-#define SERVO_YAW_GPIO    GPIO_NUM_17
-#define SERVO_PITCH_GPIO  GPIO_NUM_18
-#define SERVO_MIN_US      1400
-#define SERVO_CENTER_US   1500
-#define SERVO_MAX_US      1600
-
-// 软限幅：偏航沿用既有 ±60°；俯仰机械硬限位 ±24.8°（叉架臂竖槽 + 头壳侧壁销），
-// 固件取 ±22°，留 2.8° 安全余量。改这里就同时改了板级和局域网接口的限幅。
-#define HEAD_SERVO_PAN_LIMIT_DEG    60
-#define HEAD_SERVO_PITCH_LIMIT_DEG  22
-
-// 俯仰 µs/度 标定：占位值，与偏航同比例（100µs/60°，即 1.667µs/度），
-// 目的是让初次上电的俯仰行程足够小、不会撞限位。
-// 实测方法：调 POST /api/look {"pitch":22}，到位日志给出 pitch_us，
-// 量出真实角度 θ 后，真实值 = (pitch_us - 1500) / θ × 1000，写回下面这个数。
-#define HEAD_PITCH_US_PER_DEG_MILLI 1667
-#endif
+#define HEAD_PAN_LIMIT_DEG static_cast<int>(NECK_PAN_LIMIT_DEG)
+#define HEAD_PITCH_LIMIT_DEG static_cast<int>(NECK_PITCH_LIMIT_DEG)
 
 // ---------------- 传感器与预留 ----------------
 // QMI8658 + 温湿度走 I2C1：SDA=38 / SCL=39

@@ -3,7 +3,7 @@
     "target": "esp32s3",
     "builds": [
         {
-            "name": "car-robot-display-diag",
+            "name": "car-robot-chf-stepper-display-diag",
             "sdkconfig_append": [
                 "CONFIG_SPIRAM_MODE_OCT=y",
                 "CONFIG_SPIRAM_SPEED_80M=y",

@@ -493,17 +493,17 @@ esp_err_t LanApi::LookHandler(httpd_req_t* req) {
     if (root == nullptr) {
         return SendError(req, "400 Bad Request", "invalid body");
     }
-    // Explicit opt-in for the CHF bench bridge. Existing look requests keep legacy behavior.
+    // 单独设置俯仰时，保留偏航与律动状态。
     const bool pitch_only = cJSON_IsTrue(cJSON_GetObjectItemCaseSensitive(root, "pitch_only"));
     if (pitch_only && (!JsonHasNumber(root, "pitch") || cJSON_GetObjectItemCaseSensitive(root, "pan"))) {
         cJSON_Delete(root);
         return SendError(req, "400 Bad Request", "pitch_only requires pitch and forbids pan");
     }
-    int pan = std::clamp(JsonInt(root, "pan", 0), -HEAD_SERVO_PAN_LIMIT_DEG, HEAD_SERVO_PAN_LIMIT_DEG);
-    // 带 pitch 才驱动俯仰；不带时行为与旧固件完全一致（俯仰保持原位）。
+    int pan = std::clamp(JsonInt(root, "pan", 0), -HEAD_PAN_LIMIT_DEG, HEAD_PAN_LIMIT_DEG);
+    // 只有提供 pitch 才更新俯仰目标。
     const bool has_pitch = JsonHasNumber(root, "pitch");
     const int pitch =
-        std::clamp(JsonInt(root, "pitch", 0), -HEAD_SERVO_PITCH_LIMIT_DEG, HEAD_SERVO_PITCH_LIMIT_DEG);
+        std::clamp(JsonInt(root, "pitch", 0), -HEAD_PITCH_LIMIT_DEG, HEAD_PITCH_LIMIT_DEG);
     cJSON_Delete(root);
 
     Board& board = Board::GetInstance();

@@ -4,7 +4,7 @@ PCB2 的 MSPM0G3507 通过两颗 DRV8834 控制 CHF-GW12T-15BY。右侧 42∶1 �
 
 ## 构建
 
-- PCB1 使用 [car-robot-chf-stepper 构建配置](../xiaozhi-esp32/main/boards/car-robot/README.md#双步进版)。
+- PCB1 使用 [car-robot-chf-stepper 构建配置](../xiaozhi-esp32/main/boards/car-robot/README.md#编译)。
 - PCB2 在 CCS 导入 MSPM0 SDK 的 `LP_MSPM0G3507 / No RTOS / DriverLib / empty` 示例。用 [main.c](main.c) 替换示例的 `empty.c`，把 `neck_link.h` 放在同一源目录。使用示例自带的设备启动文件、链接配置和 DriverLib。应用直接初始化 PCB2 的 GPIO、UART0 和 SysTick，并使用复位后的 32 MHz 时钟。
 
 ## 双板联调

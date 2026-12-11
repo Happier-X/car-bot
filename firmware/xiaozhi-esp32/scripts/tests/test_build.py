@@ -1551,10 +1551,10 @@ class LanguageBuildTests(unittest.TestCase):
             mock.patch.object(build, "_detect_idf_version", return_value=(6, 1, 0)),
             self.mock_idf() as (_, configure, _),
         ):
-            build.main(["car-robot", "--name", "car-robot", "--language", "zh-CN"])
+            build.main(["car-robot", "--name", "car-robot-chf-stepper", "--language", "zh-CN"])
             target, production, name, _ = configure.call_args.args
             self.assertEqual(target, "esp32s3")
-            self.assertEqual(name, "car-robot")
+            self.assertEqual(name, "car-robot-chf-stepper")
             defaults = build._sdkconfig_assignments([
                 line
                 for path in (ROOT / "sdkconfig.defaults", ROOT / "sdkconfig.defaults.esp32s3")
@@ -1573,11 +1573,11 @@ class LanguageBuildTests(unittest.TestCase):
 
             build.main([
                 "car-robot", "--config", "config.display-diag.json",
-                "--name", "car-robot-display-diag", "--language", "zh-CN",
+                "--name", "car-robot-chf-stepper-display-diag", "--language", "zh-CN",
             ])
             target, diagnostic, name, _ = configure.call_args.args
             self.assertEqual(target, "esp32s3")
-            self.assertEqual(name, "car-robot-display-diag")
+            self.assertEqual(name, "car-robot-chf-stepper-display-diag")
             diagnostic_option = "CONFIG_CAR_ROBOT_DISPLAY_DIAGNOSTICS=y"
             self.assertNotIn(diagnostic_option, production)
             self.assertEqual(set(diagnostic), set(production) | {diagnostic_option})

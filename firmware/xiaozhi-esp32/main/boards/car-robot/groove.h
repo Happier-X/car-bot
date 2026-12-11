@@ -5,7 +5,7 @@
 #include <cstdint>
 #include <functional>
 
-// 音乐律动：从麦克风原始 PCM 取能量，起音时给舵机一个衰减摆动。
+// 音乐律动：从麦克风原始 PCM 取能量，起音时生成逐渐减小的摆动角度。
 // 只在待机、无人说话时工作；开关默认关闭。
 class GrooveController {
 public:
@@ -19,7 +19,7 @@ public:
     // 音频输入任务调用；data 可能是单声道或双声道交织。
     void OnAudio(const int16_t* data, size_t samples, int channels);
 
-    // 舵机定时器调用：返回当前应到的 pan 角度。
+    // 头部控制定时器调用，返回当前目标偏航角度。
     int PanAt(int64_t now_us) const;
 
 private:

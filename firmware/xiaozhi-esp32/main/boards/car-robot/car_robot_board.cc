@@ -36,11 +36,7 @@
 #include <sdkconfig.h>
 #include <driver/gpio.h>
 #include <driver/i2c_master.h>
-#ifdef CONFIG_CAR_ROBOT_CHF_STEPPER
 #include <driver/uart.h>
-#else
-#include <driver/ledc.h>
-#endif
 #include <driver/spi_master.h>
 
 #include <algorithm>
@@ -981,9 +977,9 @@ private:
         };
     }
 
-    static constexpr int kServoTickMs = 20;
+    static constexpr int kNeckTickMs = 20;
 
-    std::atomic<bool> head_servos_enabled_{false};
+    std::atomic<bool> head_drive_enabled_{false};
     std::atomic<int> head_pan_target_{0};
     std::atomic<int> head_pan_current_{0};
     std::atomic<int> head_pitch_target_{0};
@@ -991,15 +987,9 @@ private:
     esp_timer_handle_t head_pan_timer_ = nullptr;
     GrooveController groove_;
     WeatherService weather_;
-#ifdef CONFIG_CAR_ROBOT_CHF_STEPPER
     static constexpr uart_port_t kNeckUart = UART_NUM_1;
     NeckParser neck_parser_{};
     uint8_t neck_status_ = 0;
-#else
-    static constexpr int kServoStepDeg = 2;
-    std::atomic<bool> head_pan_enable_pending_{false};
-    int64_t last_groove_move_log_us_ = 0;
-#endif
 
     static void HeadPanTick(void* arg) {
         static_cast<CarRobotBoard*>(arg)->StepHeadPan();
@@ -1014,7 +1004,6 @@ private:
         ESP_ERROR_CHECK(esp_timer_create(&args, &head_pan_timer_));
     }
 
-#ifdef CONFIG_CAR_ROBOT_CHF_STEPPER
     void InitializeHeadDrive() {
         uart_config_t config = {};
         config.baud_rate = NECK_BAUD;
@@ -1036,7 +1025,7 @@ private:
             return;
         }
         EnsureHeadPanTimer();
-        ESP_ERROR_CHECK(esp_timer_start_periodic(head_pan_timer_, kServoTickMs * 1000));
+        ESP_ERROR_CHECK(esp_timer_start_periodic(head_pan_timer_, kNeckTickMs * 1000));
     }
 
     void StepHeadPan() {
@@ -1059,88 +1048,10 @@ private:
             ? std::clamp(groove_.PanAt(esp_timer_get_time()), -15, 15)
             : head_pan_target_.load();
         uint8_t frame[NECK_FRAME_SIZE];
-        const uint8_t flags = head_servos_enabled_.load() ? NECK_ENABLED : 0;
+        const uint8_t flags = head_drive_enabled_.load() ? NECK_ENABLED : 0;
         neck_encode(frame, NECK_COMMAND, pan, head_pitch_target_.load(), flags);
         uart_tx_chars(kNeckUart, reinterpret_cast<const char*>(frame), sizeof(frame));
     }
-#else
-    // 俯仰角度 -> 脉宽。标定常数在 config.h（HEAD_PITCH_US_PER_DEG_MILLI）。
-    static int PitchPulseFromDeg(int deg) {
-        return SERVO_CENTER_US + (deg * HEAD_PITCH_US_PER_DEG_MILLI) / 1000;
-    }
-
-    // 只在 esp_timer 任务里写 PWM；HTTP/MCP 只改 target。
-    // 偏航与俯仰共用这一个 20ms tick，两轴各自按 2°/tick 逼近。
-    void StepHeadPan() {
-        if (groove_.enabled()) {
-            head_pan_target_.store(std::clamp(groove_.PanAt(esp_timer_get_time()), -15, 15));
-        }
-        if (head_pan_enable_pending_.exchange(false)) {
-            EnableHeadServos(true);
-        }
-        int pan = head_pan_current_.load();
-        int pitch = head_pitch_current_.load();
-        const int pan_target = head_pan_target_.load();
-        const int pitch_target = head_pitch_target_.load();
-        if (pan == pan_target && pitch == pitch_target) return;
-
-        const bool pan_moved = pan != pan_target;
-        const bool pitch_moved = pitch != pitch_target;
-        if (pan_moved) {
-            pan += std::clamp(pan_target - pan, -kServoStepDeg, kServoStepDeg);
-            head_pan_current_.store(pan);
-        }
-        if (pitch_moved) {
-            pitch += std::clamp(pitch_target - pitch, -kServoStepDeg, kServoStepDeg);
-            head_pitch_current_.store(pitch);
-        }
-
-        const int yaw_us = SERVO_CENTER_US + (pan * 100) / 60;
-        const int pitch_us = PitchPulseFromDeg(pitch);
-        SetHeadServoPulse(yaw_us, pitch_us);
-        if (groove_.enabled()) {
-            const int64_t now = esp_timer_get_time();
-            if (now - last_groove_move_log_us_ > 500000) {
-                last_groove_move_log_us_ = now;
-                ESP_LOGI(TAG, "律动摆动：pan=%d yaw=%dus", pan, yaw_us);
-            }
-        }
-        if (pan_moved && pan == pan_target) {
-            ESP_LOGI(TAG, "头部偏航到位：pan=%d yaw=%dus", pan, yaw_us);
-        }
-        if (pitch_moved && pitch == pitch_target) {
-            ESP_LOGI(TAG, "头部俯仰到位：pitch=%d pitch_us=%dus", pitch, pitch_us);
-        }
-    }
-
-    static uint32_t ServoDuty(int us) {
-        return (us * 16384 + 10000) / 20000;
-    }
-
-    void InitializeHeadDrive() {
-        ledc_timer_config_t timer = {};
-        timer.speed_mode = LEDC_LOW_SPEED_MODE;
-        timer.duty_resolution = LEDC_TIMER_14_BIT;
-        timer.timer_num = LEDC_TIMER_2;
-        timer.freq_hz = 50;
-        timer.clk_cfg = LEDC_AUTO_CLK;
-        ESP_ERROR_CHECK(ledc_timer_config(&timer));
-
-        const gpio_num_t pins[] = {SERVO_YAW_GPIO, SERVO_PITCH_GPIO};
-        for (int i = 0; i < 2; ++i) {
-            ledc_channel_config_t channel = {};
-            channel.gpio_num = pins[i];
-            channel.speed_mode = LEDC_LOW_SPEED_MODE;
-            channel.channel = static_cast<ledc_channel_t>(LEDC_CHANNEL_4 + i);
-            channel.timer_sel = LEDC_TIMER_2;
-            channel.duty = 0;
-            channel.hpoint = 0;
-            ESP_ERROR_CHECK(ledc_channel_config(&channel));
-        }
-        ESP_LOGI(TAG, "舵机控制就绪：偏航=%d 俯仰=%d，50Hz，默认无脉冲",
-                 SERVO_YAW_GPIO, SERVO_PITCH_GPIO);
-    }
-#endif
 
     void ReleaseTouch() {
         if (touch_ != nullptr) {
@@ -1431,11 +1342,11 @@ private:
                 SetGrooveEnabled(false);  // 手动转头优先，律动让位
                 if (want_pan) {
                     SetHeadPanTarget(
-                        std::clamp(pan_in, -HEAD_SERVO_PAN_LIMIT_DEG, HEAD_SERVO_PAN_LIMIT_DEG));
+                        std::clamp(pan_in, -HEAD_PAN_LIMIT_DEG, HEAD_PAN_LIMIT_DEG));
                 }
                 if (want_pitch) {
-                    SetHeadPitchTarget(std::clamp(pitch_in, -HEAD_SERVO_PITCH_LIMIT_DEG,
-                                                  HEAD_SERVO_PITCH_LIMIT_DEG));
+                    SetHeadPitchTarget(std::clamp(pitch_in, -HEAD_PITCH_LIMIT_DEG,
+                                                  HEAD_PITCH_LIMIT_DEG));
                 }
                 char json[96];
                 snprintf(json, sizeof(json), "{\"ok\":true,\"pan\":%d,\"pitch\":%d}",
@@ -1497,15 +1408,7 @@ public:
     void SetGrooveEnabled(bool enable) override {
         groove_.Enable(enable);
         if (enable) {
-#ifdef CONFIG_CAR_ROBOT_CHF_STEPPER
-            EnableHeadServos(true);
-#else
-            if (!head_servos_enabled_.load()) head_pan_enable_pending_.store(true);
-            EnsureHeadPanTimer();
-            if (!esp_timer_is_active(head_pan_timer_)) {
-                ESP_ERROR_CHECK(esp_timer_start_periodic(head_pan_timer_, kServoTickMs * 1000));
-            }
-#endif
+            head_drive_enabled_.store(true);
         } else {
             head_pan_target_.store(0);
         }
@@ -1516,45 +1419,15 @@ public:
     int GetHeadPitchAngle() override { return head_pitch_current_.load(); }
 
     void SetHeadPitchTarget(int pitch_deg) override {
-        const int pitch = std::clamp(pitch_deg, -HEAD_SERVO_PITCH_LIMIT_DEG, HEAD_SERVO_PITCH_LIMIT_DEG);
-#ifdef CONFIG_CAR_ROBOT_CHF_STEPPER
+        const int pitch = std::clamp(pitch_deg, -HEAD_PITCH_LIMIT_DEG, HEAD_PITCH_LIMIT_DEG);
         head_pitch_target_.store(pitch);
-        EnableHeadServos(true);
-#else
-        if (pitch == head_pitch_target_.load()) {
-            return;  // 相同目标不重复驱动
-        }
-        head_pitch_target_.store(pitch);
-        if (!head_servos_enabled_.load()) {
-            head_pan_enable_pending_.store(true);
-        }
-        EnsureHeadPanTimer();
-        if (!esp_timer_is_active(head_pan_timer_)) {
-            ESP_ERROR_CHECK(esp_timer_start_periodic(head_pan_timer_, kServoTickMs * 1000));
-        }
-        ESP_LOGI(TAG, "头部俯仰目标：pitch=%d", pitch);
-#endif
+        head_drive_enabled_.store(true);
     }
 
     void SetHeadPanTarget(int pan_deg) override {
-        const int pan = std::clamp(pan_deg, -HEAD_SERVO_PAN_LIMIT_DEG, HEAD_SERVO_PAN_LIMIT_DEG);
-#ifdef CONFIG_CAR_ROBOT_CHF_STEPPER
+        const int pan = std::clamp(pan_deg, -HEAD_PAN_LIMIT_DEG, HEAD_PAN_LIMIT_DEG);
         head_pan_target_.store(pan);
-        EnableHeadServos(true);
-#else
-        if (pan == head_pan_target_.load()) {
-            return;  // 相同目标不重复驱动
-        }
-        head_pan_target_.store(pan);
-        if (!head_servos_enabled_.load()) {
-            head_pan_enable_pending_.store(true);
-        }
-        EnsureHeadPanTimer();
-        if (!esp_timer_is_active(head_pan_timer_)) {
-            ESP_ERROR_CHECK(esp_timer_start_periodic(head_pan_timer_, kServoTickMs * 1000));
-        }
-        ESP_LOGI(TAG, "头部偏航目标：pan=%d", pan);
-#endif
+        head_drive_enabled_.store(true);
     }
 
     // 局域网控制要求随时收得到 UDP 广播发现包，并且 HTTP 查询要低延迟。
@@ -1563,35 +1436,6 @@ public:
         (void)level;
         WifiBoard::SetPowerSaveLevel(PowerSaveLevel::PERFORMANCE);
     }
-
-    void EnableHeadServos(bool enable) override {
-        head_servos_enabled_.store(enable);
-#ifndef CONFIG_CAR_ROBOT_CHF_STEPPER
-        if (enable) {
-            // 上电即回中：物理位置与记录同步归零，后续从中心开始逼近。
-            SetHeadServoPulse(SERVO_CENTER_US, SERVO_CENTER_US);
-            head_pan_current_.store(0);
-            head_pitch_current_.store(0);
-        } else {
-            ESP_ERROR_CHECK(ledc_stop(LEDC_LOW_SPEED_MODE, LEDC_CHANNEL_4, 0));
-            ESP_ERROR_CHECK(ledc_stop(LEDC_LOW_SPEED_MODE, LEDC_CHANNEL_5, 0));
-        }
-#endif
-    }
-
-#ifndef CONFIG_CAR_ROBOT_CHF_STEPPER
-    void SetHeadServoPulse(int yaw_us, int pitch_us) override {
-        if (!head_servos_enabled_.load()) {
-            return;
-        }
-        ESP_ERROR_CHECK(ledc_set_duty(LEDC_LOW_SPEED_MODE, LEDC_CHANNEL_4,
-                                     ServoDuty(std::clamp(yaw_us, SERVO_MIN_US, SERVO_MAX_US))));
-        ESP_ERROR_CHECK(ledc_update_duty(LEDC_LOW_SPEED_MODE, LEDC_CHANNEL_4));
-        ESP_ERROR_CHECK(ledc_set_duty(LEDC_LOW_SPEED_MODE, LEDC_CHANNEL_5,
-                                     ServoDuty(std::clamp(pitch_us, SERVO_MIN_US, SERVO_MAX_US))));
-        ESP_ERROR_CHECK(ledc_update_duty(LEDC_LOW_SPEED_MODE, LEDC_CHANNEL_5));
-    }
-#endif
 
     AudioCodec* GetAudioCodec() override {
         static CarRobotAudioCodec audio_codec(

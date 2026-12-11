@@ -38,7 +38,7 @@ P1 的 R67/R77 采用 10 kΩ（C25804），从各自的 VINT 上拉 DRV8834 的 
 
 下列 MSPM0 复用对应 RHB 引脚。PCB1 的 ESP32-S3-WROOM-1U 模组 U1 第 10 脚（GPIO17/U1TXD）接 `NECK_TX`，第 11 脚（GPIO18/U1RXD）接 `NECK_RX`。PCB2 的 J8、J10 均为第 3 脚 `NECK_RX`、第 4 脚 `NECK_TX`。PCB2 按主控端网名接线，MSPM0 的 PA11 接收 `NECK_TX`，PA10 发送到 `NECK_RX`。UART 引线预留可断开的串联装配位和断电隔离位置。[乐鑫模组数据手册](https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf)
 
-双板联调使用 `car-robot-chf-stepper`，该版本的 GPIO17/18 为 UART。旧舵机版仍将这两脚用作 PWM，台架使用旧镜像时应断开 PCB2 的 PA10 发送装配位。构建和标定见 [PCB2 双 CHF 头部控制固件](../../firmware/pcb2-neck/README.md)。
+双板联调使用主控默认构建 `car-robot-chf-stepper`，GPIO17/18 为 UART。更换历史镜像的样机先刷入双步进版并确认引脚模式，再接通 UART 串联装配位。构建和标定见 [PCB2 双 CHF 头部控制固件](../../firmware/pcb2-neck/README.md)。
 
 | 网络或功能 | MCU 引脚 | 配置 |
 | --- | --- | --- |

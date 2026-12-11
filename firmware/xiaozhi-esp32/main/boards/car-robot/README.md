@@ -37,7 +37,7 @@
 . "C:\Espressif\tools\Microsoft.v6.1.PowerShell_profile.ps1"
 Remove-Item Env:\MSYSTEM -ErrorAction SilentlyContinue   # 关键，否则 idf.py 直接退出
 cd xiaozhi-esp32
-python scripts/build.py car-robot --name car-robot --language zh-CN
+python scripts/build.py car-robot --name car-robot-chf-stepper --language zh-CN
 ```
 
 也可以手动：
@@ -46,15 +46,6 @@ python scripts/build.py car-robot --name car-robot --language zh-CN
 idf.py set-target esp32s3
 idf.py menuconfig      # Xiaozhi Assistant → Board Type → Car Robot
 idf.py build
-```
-
-## 双步进版
-
-双 CHF-GW12T-15BY 硬件使用独立的构建配置。主控通过 GPIO17/18 上的 UART
-控制 PCB2，双板联调和 PCB2 构建见 [PCB2 头部控制固件](../../../../pcb2-neck/README.md)。
-
-```powershell
-python scripts/build.py car-robot --config config.stepper.json --name car-robot-chf-stepper --language zh-CN
 ```
 
 ## 显示诊断
@@ -67,7 +58,7 @@ LVGL 使用原生 410×502 窗口和 X 偏移 22，逻辑画布为横屏 502×41
 需要复现黑屏隔离实验时，在同一 ESP-IDF 环境中显式构建诊断镜像：
 
 ```powershell
-python scripts/build.py car-robot --config config.display-diag.json --name car-robot-display-diag --language zh-CN
+python scripts/build.py car-robot --config config.display-diag.json --name car-robot-chf-stepper-display-diag --language zh-CN
 ```
 
 诊断版每秒记录 flush 状态，亮度写入前后读回 PM/MADCTL，并在启动诊断任务约 12 秒后
@@ -88,32 +79,21 @@ python scripts/build.py car-robot --config config.display-diag.json --name car-r
 
 ## 头部两轴控制
 
-下文是现行 PWM 舵机板的接口。CHF 偏航台架通过[本机 HTTP 适配器与躯干 Pico](../../../../chf-yaw-bench/README.md)控制步进驱动。头部仅在明确提供 pitch_only 时跳过偏航与律动目标，其他舵机请求沿用原有语义。
+主控通过 GPIO17（发送）、GPIO18（接收）与 PCB2 通信，每 20 ms 发送两个角度目标并读取位置状态。PCB2 驱动两颗 CHF-GW12T-15BY，右侧 42∶1 为偏航，左侧 118∶1 为俯仰。
 
-偏航（pan）与俯仰（pitch）都是“只设目标角度”，由板级同一个 20ms `esp_timer`
-按 2°/tick 逼近，HTTP/语音只写目标、不直接写 PWM。限速是为了避免连续大角度动作
-拉低 5V 触发 BOD。
-
-| 轴 | GPIO | 限幅 | 脉宽 |
-|---|---|---|---|
-| 偏航 | 17 | ±60° | 1400–1600µs |
-| 俯仰 | 18 | ±22°（机械硬限位 ±24.8°） | 1400–1600µs |
-
-俯仰的 µs/度 由 `config.h` 的 `HEAD_PITCH_US_PER_DEG_MILLI` 换算，默认与偏航同比例
-（1667 即 1.667µs/度），**尚未在实物上标定**。标定：调 `pitch=22`，从到位日志读
-`pitch_us`，量出真实角度 θ 后写回 `(pitch_us-1500)/θ×1000`。
+协议上限为偏航 ±60°、俯仰 ±18°，实际行程由两轴标定限位限定。首次联调先在机械中位确认两路 HOME，发送零位目标启用驱动。装配、标定和构建见 [PCB2 头部控制固件](../../../../pcb2-neck/README.md)。
 
 局域网接口：
 
 ```
-POST /api/look  {"pan":30}            # 只动偏航，俯仰保持原位（与旧固件一致）
+POST /api/look  {"pan":0,"pitch":0}  # 两路 HOME 确认后启用驱动
+POST /api/look  {"pan":30}            # 设偏航目标，保留俯仰目标
 POST /api/look  {"pan":30,"pitch":-10} # 两轴一起
-POST /api/look  {"pitch":15}          # 只抬头，偏航不动
-GET  /api/status                      # pan/pitch 是目标值，pan_now/pitch_now 是逼近中的实时角度
+POST /api/look  {"pitch":15,"pitch_only":true} # 只设俯仰目标
+GET  /api/status                      # pan/pitch 是目标，pan_now/pitch_now 是 PCB2 的步数估算
 ```
 
-MCP 工具 `self.head.look(pan, pitch)`：两个参数各自可选，没给的轴不动；
-用户说抬头/低头/点头时语音链路应调它。
+MCP 工具 `self.head.look(pan, pitch)` 的两个参数各自可选，省略某轴时保留该轴目标。
 
 ## 节日特效手动测试
 
@@ -149,7 +129,7 @@ BH1750 环境光自动亮度的接线、映射、防抖和验收见 [BH1750_AUTO
 - [x] 屏：CO5300 QSPI，原生 410×502 寻址 + gap 22，横屏 502×410 由 flush 里软件转置
 - [x] 触摸点击位置实测通过（2026-11-17）：CST9217实读型号0x9217、410×502，38/39共用总线、100kHz；用户确认青色点跟手，中心/四角与松手日志通过。当前02诊断版采样上限10分钟。
 - [ ] 表情层换成我们自己的白脸（M2）
-- [ ] 舵机 / IMU / 驾驶反馈（M3）
+- [ ] 双步进实物标定 / IMU / 驾驶反馈（M3）
 - [ ] 低压保护与对话共存（M4）
 
 ## 上板时第一批要调的东西
