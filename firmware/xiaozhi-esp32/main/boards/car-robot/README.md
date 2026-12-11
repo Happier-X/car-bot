@@ -79,6 +79,8 @@ python scripts/build.py car-robot --config config.display-diag.json --name car-r
 
 ## 头部两轴控制
 
+下文是现行 PWM 舵机板的接口。CHF 偏航台架通过[本机 HTTP 适配器与躯干 Pico](../../../../chf-yaw-bench/README.md)控制步进驱动。头部仅在明确提供 pitch_only 时跳过偏航与律动目标，其他舵机请求沿用原有语义。
+
 偏航（pan）与俯仰（pitch）都是“只设目标角度”，由板级同一个 20ms `esp_timer`
 按 2°/tick 逼近，HTTP/语音只写目标、不直接写 PWM。限速是为了避免连续大角度动作
 拉低 5V 触发 BOD。
