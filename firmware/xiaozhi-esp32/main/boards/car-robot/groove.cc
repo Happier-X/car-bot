@@ -82,6 +82,11 @@ void GrooveController::OnAudio(const int16_t* data, size_t samples, int channels
 
 void GrooveController::ProcessFrame(double rms, double low_rms) {
     const int64_t now = esp_timer_get_time();
+    // 每帧结束都把基线均值往当前值拉一点；四条提前返回的路径共用这一份。
+    const auto update_averages = [this, rms, low_rms]() {
+        avg_rms_ += (rms - avg_rms_) * 0.02;
+        avg_low_ += (low_rms - avg_low_) * 0.02;
+    };
     if (warmup_frames_ < 100) {
         ++warmup_frames_;
         avg_rms_ = (avg_rms_ * (warmup_frames_ - 1) + rms) / warmup_frames_;
@@ -94,13 +99,11 @@ void GrooveController::ProcessFrame(double rms, double low_rms) {
                  avg_low_);
     }
     if (now - last_beat_us_ < kBeatCooldownUs) {
-        avg_rms_ += (rms - avg_rms_) * 0.02;
-        avg_low_ += (low_rms - avg_low_) * 0.02;
+        update_averages();
         return;
     }
     if (rms < 350.0) {
-        avg_rms_ += (rms - avg_rms_) * 0.02;
-        avg_low_ += (low_rms - avg_low_) * 0.02;
+        update_averages();
         return;
     }
 
@@ -109,8 +112,7 @@ void GrooveController::ProcessFrame(double rms, double low_rms) {
     const bool strong = low_rms > 200.0 && low_ratio > 1.6;
     const bool weak = ratio > 1.5;
     if (!strong && !weak) {
-        avg_rms_ += (rms - avg_rms_) * 0.02;
-        avg_low_ += (low_rms - avg_low_) * 0.02;
+        update_averages();
         return;
     }
 
@@ -124,8 +126,7 @@ void GrooveController::ProcessFrame(double rms, double low_rms) {
     ESP_LOGI("Groove", "energy=%.0f avg=%.0f amp=%d low=%.0f lowavg=%.0f", rms, avg_rms_, amp,
              low_rms, avg_low_);
 
-    avg_rms_ += (rms - avg_rms_) * 0.02;
-    avg_low_ += (low_rms - avg_low_) * 0.02;
+    update_averages();
 }
 
 int GrooveController::PanAt(int64_t now_us) const {
