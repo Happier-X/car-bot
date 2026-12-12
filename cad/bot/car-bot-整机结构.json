@@ -77454,12 +77454,12 @@
       "params": {
         "feature": {
           "body_names": [
-            "PCB1 R45 装配包络"
+            "PCB1 C90 装配包络"
           ],
           "corner": [
-            2.715,
-            -14.9,
-            55.094
+            -15.979,
+            -12.7,
+            59.8182
           ],
           "height": "1",
           "id": 1313,
@@ -77472,7 +77472,7 @@
             "d2816"
           ],
           "requested_body_names": [
-            "PCB1 R45 装配包络"
+            "PCB1 C90 装配包络"
           ],
           "suppressed": false,
           "type": "box",
@@ -77485,16 +77485,16 @@
       "params": {
         "feature": {
           "body_names": [
-            "PCB1 R46 装配包络"
+            "PCB1 C91 装配包络"
           ],
           "corner": [
-            2.948,
-            -14.9,
-            60.576
+            10.0052,
+            -12.7,
+            60.6818
           ],
-          "height": "0.5",
+          "height": "1",
           "id": 1314,
-          "length": "1",
+          "length": "0.5",
           "name": "PCB1 R46 装配包络",
           "operation": "new_body",
           "param_names": [
@@ -77503,7 +77503,7 @@
             "d2819"
           ],
           "requested_body_names": [
-            "PCB1 R46 装配包络"
+            "PCB1 C91 装配包络"
           ],
           "suppressed": false,
           "type": "box",
@@ -78015,13 +78015,13 @@
             "PCB1 J3 装配包络"
           ],
           "corner": [
-            -14.776,
+            -13.524,
             -12.7,
-            28.312800000000003
+            27.61
           ],
-          "height": "5.4",
+          "height": "7.15",
           "id": 1331,
-          "length": "8",
+          "length": "5.75",
           "name": "PCB1 J3 装配包络",
           "operation": "new_body",
           "param_names": [
@@ -78034,7 +78034,7 @@
           ],
           "suppressed": false,
           "type": "box",
-          "width": "6.6"
+          "width": "4.35"
         }
       }
     },
@@ -78052,7 +78052,7 @@
           ],
           "height": "8.45",
           "id": 1332,
-          "length": "16",
+          "length": "12",
           "name": "PCB1 J9 装配包络",
           "operation": "new_body",
           "param_names": [
@@ -78077,13 +78077,13 @@
             "PCB1 MK1 装配包络"
           ],
           "corner": [
-            -20.9512,
+            -20.0944,
             -12.7,
-            55.583999999999996
+            59.375
           ],
-          "height": "5.75",
+          "height": "2.75",
           "id": 1333,
-          "length": "4.25",
+          "length": "3.6",
           "name": "PCB1 MK1 装配包络",
           "operation": "new_body",
           "param_names": [
@@ -78096,7 +78096,7 @@
           ],
           "suppressed": false,
           "type": "box",
-          "width": "4.5"
+          "width": "1.08"
         }
       }
     },
@@ -78108,13 +78108,13 @@
             "PCB1 MK2 装配包络"
           ],
           "corner": [
-            9.932,
+            12.062,
             -12.7,
-            58.129
+            59.375
           ],
-          "height": "5.75",
+          "height": "2.75",
           "id": 1334,
-          "length": "4.25",
+          "length": "3.6",
           "name": "PCB1 MK2 装配包络",
           "operation": "new_body",
           "param_names": [
@@ -78127,7 +78127,7 @@
           ],
           "suppressed": false,
           "type": "box",
-          "width": "4.5"
+          "width": "1.08"
         }
       }
     },
@@ -78765,7 +78765,7 @@
           ],
           "height": "3.45",
           "id": 1355,
-          "length": "14.53",
+          "length": "10.53",
           "name": "PCB1 J9 配对端占位",
           "operation": "new_body",
           "param_names": [
@@ -78852,8 +78852,8 @@
             "PCB1 R40 装配包络",
             "PCB1 R41 装配包络",
             "PCB1 R42 装配包络",
-            "PCB1 R45 装配包络",
-            "PCB1 R46 装配包络",
+            "PCB1 C90 装配包络",
+            "PCB1 C91 装配包络",
             "PCB1 SW1 装配包络",
             "PCB1 SW2 装配包络",
             "PCB1 U1 装配包络",
@@ -78994,8 +78994,8 @@
             "PCB1 R40 装配包络",
             "PCB1 R41 装配包络",
             "PCB1 R42 装配包络",
-            "PCB1 R45 装配包络",
-            "PCB1 R46 装配包络",
+            "PCB1 C90 装配包络",
+            "PCB1 C91 装配包络",
             "PCB1 SW1 装配包络",
             "PCB1 SW2 装配包络",
             "PCB1 U1 装配包络",
@@ -84135,6 +84135,109 @@
           "suppressed": false,
           "type": "box",
           "width": "12"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body_names": [
+            "扬声器试装空间"
+          ],
+          "corner": [
+            -15.0,
+            7.5,
+            42.0
+          ],
+          "height": "20",
+          "id": 1379,
+          "length": "30",
+          "name": "Box47",
+          "operation": "new_body",
+          "param_names": [
+            "d2988",
+            "d2989",
+            "d2990"
+          ],
+          "requested_body_names": [
+            "扬声器试装空间"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "9.5"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "angle": "chf_pitch_angle",
+          "bodies": [
+            "扬声器试装空间"
+          ],
+          "id": 1380,
+          "name": "Move1",
+          "origin": [
+            0.0,
+            0.0,
+            51.0
+          ],
+          "param_names": [
+            "d2991",
+            "d2992",
+            "d2993",
+            "d2994"
+          ],
+          "rotate_axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "suppressed": false,
+          "translate": [
+            "0",
+            "0",
+            "0"
+          ],
+          "type": "move"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "angle": "yaw_only_angle",
+          "bodies": [
+            "扬声器试装空间"
+          ],
+          "id": 1381,
+          "name": "Move2",
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "param_names": [
+            "d2995",
+            "d2996",
+            "d2997",
+            "d2998"
+          ],
+          "rotate_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "suppressed": false,
+          "translate": [
+            "0",
+            "0",
+            "0"
+          ],
+          "type": "move"
         }
       }
     }

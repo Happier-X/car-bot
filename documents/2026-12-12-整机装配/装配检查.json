@@ -1,9 +1,9 @@
 {
   "units": "mm",
-  "bodies": 314,
-  "closed": 314,
+  "bodies": 315,
+  "closed": 315,
   "timeline": {
-    "features": 1366,
+    "features": 1369,
     "errors": 0,
     "warnings": [
       [
@@ -1628,22 +1628,22 @@
       52.2
     ],
     [
-      "PCB1 R45 装配包络",
-      2.715,
-      -14.9,
-      55.094,
-      3.215,
-      -14.3,
-      56.094
+      "PCB1 C90 装配包络",
+      -15.979,
+      -12.7,
+      59.8182,
+      -15.479,
+      -12.1,
+      60.8182
     ],
     [
-      "PCB1 R46 装配包络",
-      2.948,
-      -14.9,
-      60.576,
-      3.948,
-      -14.3,
-      61.076
+      "PCB1 C91 装配包络",
+      10.0052,
+      -12.7,
+      60.6818,
+      10.5052,
+      -12.1,
+      61.6818
     ],
     [
       "PCB1 SW1 装配包络",
@@ -1791,39 +1791,39 @@
     ],
     [
       "PCB1 J3 装配包络",
-      -14.776,
+      -13.524,
       -12.7,
-      28.3128,
-      -6.776,
-      -6.1,
-      33.7128
+      27.61,
+      -7.774,
+      -8.35,
+      34.76
     ],
     [
       "PCB1 J9 装配包络",
       -8,
       -12.7,
       58.774,
-      8,
+      4,
       -6.8,
       67.224
     ],
     [
       "PCB1 MK1 装配包络",
-      -20.9512,
+      -20.0944,
       -12.7,
-      55.584,
-      -16.7012,
-      -8.2,
-      61.334
+      59.375,
+      -16.4944,
+      -11.62,
+      62.125
     ],
     [
       "PCB1 MK2 装配包络",
-      9.932,
+      12.062,
       -12.7,
-      58.129,
-      14.182,
-      -8.2,
-      63.879
+      59.375,
+      15.662,
+      -11.62,
+      62.125
     ],
     [
       "PCB1 TP2 装配包络",
@@ -2010,7 +2010,7 @@
       -7.265,
       -12.1,
       67.224,
-      7.265,
+      3.265,
       -7.1,
       70.674
     ],
@@ -2049,6 +2049,15 @@
       1.4753,
       4.799,
       72.425
+    ],
+    [
+      "扬声器试装空间",
+      -15,
+      7.5,
+      42,
+      15,
+      17,
+      62
     ]
   ],
   "moving": [
@@ -2117,8 +2126,8 @@
     "PCB1 R40 装配包络",
     "PCB1 R41 装配包络",
     "PCB1 R42 装配包络",
-    "PCB1 R45 装配包络",
-    "PCB1 R46 装配包络",
+    "PCB1 C90 装配包络",
+    "PCB1 C91 装配包络",
     "PCB1 SW1 装配包络",
     "PCB1 SW2 装配包络",
     "PCB1 U1 装配包络",
@@ -2164,7 +2173,8 @@
     "J9 2 芯线行程包络",
     "J9 3 芯线行程包络",
     "J9 4 芯线行程包络",
-    "屏幕排线短边避让参考"
+    "屏幕排线短边避让参考",
+    "扬声器试装空间"
   ],
   "exclude": [
     [
@@ -2204,7 +2214,7 @@
           ]
         },
         {
-          "candidates": 261,
+          "candidates": 260,
           "skipped": 0,
           "unchecked": 0,
           "contacts": []
@@ -2222,7 +2232,7 @@
       "pitch": 18,
       "checks": [
         {
-          "candidates": 242,
+          "candidates": 244,
           "skipped": 0,
           "unchecked": 0,
           "contacts": [
@@ -2234,7 +2244,7 @@
           ]
         },
         {
-          "candidates": 368,
+          "candidates": 371,
           "skipped": 0,
           "unchecked": 0,
           "contacts": []
@@ -2264,7 +2274,7 @@
           ]
         },
         {
-          "candidates": 349,
+          "candidates": 353,
           "skipped": 0,
           "unchecked": 0,
           "contacts": []
@@ -2282,7 +2292,7 @@
       "pitch": -18,
       "checks": [
         {
-          "candidates": 314,
+          "candidates": 318,
           "skipped": 0,
           "unchecked": 0,
           "contacts": [
@@ -2294,7 +2304,7 @@
           ]
         },
         {
-          "candidates": 416,
+          "candidates": 418,
           "skipped": 0,
           "unchecked": 0,
           "contacts": []
@@ -2312,7 +2322,7 @@
       "pitch": 18,
       "checks": [
         {
-          "candidates": 362,
+          "candidates": 364,
           "skipped": 0,
           "unchecked": 0,
           "contacts": [
@@ -2324,7 +2334,7 @@
           ]
         },
         {
-          "candidates": 477,
+          "candidates": 480,
           "skipped": 0,
           "unchecked": 0,
           "contacts": []
@@ -2342,7 +2352,7 @@
       "pitch": 18,
       "checks": [
         {
-          "candidates": 350,
+          "candidates": 353,
           "skipped": 0,
           "unchecked": 0,
           "contacts": [
@@ -2372,7 +2382,7 @@
       "pitch": -18,
       "checks": [
         {
-          "candidates": 308,
+          "candidates": 309,
           "skipped": 0,
           "unchecked": 0,
           "contacts": [
@@ -2384,7 +2394,7 @@
           ]
         },
         {
-          "candidates": 419,
+          "candidates": 420,
           "skipped": 0,
           "unchecked": 0,
           "contacts": []
@@ -2402,7 +2412,7 @@
       "pitch": 0,
       "checks": [
         {
-          "candidates": 291,
+          "candidates": 289,
           "skipped": 0,
           "unchecked": 0,
           "contacts": [
@@ -2414,7 +2424,7 @@
           ]
         },
         {
-          "candidates": 383,
+          "candidates": 386,
           "skipped": 0,
           "unchecked": 0,
           "contacts": []
@@ -2444,7 +2454,7 @@
           ]
         },
         {
-          "candidates": 380,
+          "candidates": 382,
           "skipped": 0,
           "unchecked": 0,
           "contacts": []
@@ -2462,7 +2472,7 @@
       "pitch": 18.5,
       "checks": [
         {
-          "candidates": 244,
+          "candidates": 246,
           "skipped": 0,
           "unchecked": 0,
           "contacts": [
@@ -2479,7 +2489,7 @@
           ]
         },
         {
-          "candidates": 368,
+          "candidates": 371,
           "skipped": 0,
           "unchecked": 0,
           "contacts": []
@@ -2494,8 +2504,8 @@
     }
   ],
   "sha256": {
-    "car-bot-整机结构.json": "0eec756a72b404e2f4689dfdfca78fb621096bb9ceafeefa1c877740e70466cf",
-    "car-bot-整机结构.sc": "cb17749d6ebbad6d4f04690f75d2848af7878870ca7742258833afff38cb2d90",
-    "car-bot-整机结构.step": "f4284fbe325f986a84025a93db1a887253995582f111681f975199ffbbe1d74a"
+    "car-bot-整机结构.json": "5e506c355b5dd9ea001ab9f79a397e2e08f00fe3081978866ac6d6a4bbe78c07",
+    "car-bot-整机结构.sc": "93627175ffe008eb1063e14a8e87f3b4281ec3c79eddbb0d4dd1e02e30f10a33",
+    "car-bot-整机结构.step": "4fd1588364552e260d024de6a785922cadb936da09750386b7be86a13d96392f"
   }
 }

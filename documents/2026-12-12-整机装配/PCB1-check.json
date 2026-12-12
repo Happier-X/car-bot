@@ -1,35 +1,38 @@
 {
   "documentUuid": "48339909dc065e1a",
-  "semanticSha256": "211738871640376fbcca02a162ea4d647b6455e5d8e5261d163727864dc140e4",
+  "semanticSha256": "c0ccdf7640114c3b604a52b5a09ba22714f09376e9ff10682c93f11789697d0c",
   "nativeDrc": {
     "passed": true,
     "total": 0
   },
   "copperLayers": 8,
-  "lines": 2001,
-  "vias": 338,
+  "lines": 1995,
+  "vias": 336,
   "components": 105,
-  "pads": 385,
-  "distinctPinNumbers": 377,
-  "samePadNetsBeforeAndAfter": true,
+  "pads": 387,
+  "distinctPinNumbers": 379,
+  "samePadNetsBeforeAndAfter": false,
   "moved": [
-    "C13",
-    "C5",
-    "C46"
+    "C90",
+    "C91",
+    "J3",
+    "J9",
+    "MK1",
+    "MK2"
   ],
   "posReconciled": 105,
   "standaloneCheck": {
     "danglingEnds": 88,
-    "acuteAngles": 31,
-    "nonOrthogonal": 365,
+    "acuteAngles": 32,
+    "nonOrthogonal": 351,
     "trackOverPad": 0,
     "clearance": 0,
     "silkscreenFlipped": 8,
     "overlappingVias": 0,
-    "singleLayerVias": 35,
+    "singleLayerVias": 34,
     "widthMismatches": 3,
-    "duplicateSegments": 9,
-    "parallelCoupling": 44,
+    "duplicateSegments": 8,
+    "parallelCoupling": 45,
     "antennaKeepout": 1,
     "netlessPours": 0,
     "viaCrossesPlane": 0,
@@ -40,7 +43,7 @@
     "silkOverPad": 0,
     "silkOffBoard": 0,
     "decapTooFar": 16,
-    "viaInPad": 42,
+    "viaInPad": 40,
     "copperNearEdge": 0,
     "fiducialMissing": 1,
     "zoneViolation": 0,
@@ -49,9 +52,9 @@
     "connectorMatingBlocked": 0,
     "connectorOpeningInward": 0,
     "errors": 8,
-    "warnings": 635,
+    "warnings": 619,
     "infos": 4,
-    "total": 647
+    "total": 631
   },
   "standaloneFindings": [
     {
@@ -130,17 +133,6 @@
         "69a94a8c8350f5ba"
       ],
       "message": "collinear overlapping copper (24 mil overlap) — redundant/mergeable"
-    },
-    {
-      "type": "duplicate-segment",
-      "level": "WARN",
-      "net": "WS",
-      "layer": 2,
-      "primitives": [
-        "6ab91d31fa404bf2",
-        "cbc0c4394a7385da"
-      ],
-      "message": "collinear overlapping copper (26 mil overlap) — redundant/mergeable"
     },
     {
       "type": "duplicate-segment",
@@ -730,34 +722,6 @@
     {
       "type": "via-in-pad",
       "level": "WARN",
-      "net": "MBIAS",
-      "designator": "R46",
-      "primitives": [
-        "a438e10110c6d726"
-      ],
-      "message": "via sits ON pad R46.1 (net MBIAS) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
-      "at": {
-        "x": 1133,
-        "y": -1237
-      }
-    },
-    {
-      "type": "via-in-pad",
-      "level": "WARN",
-      "net": "MBIAS",
-      "designator": "R45",
-      "primitives": [
-        "13e037b4791f88b7"
-      ],
-      "message": "via sits ON pad R45.1 (net MBIAS) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
-      "at": {
-        "x": 1116,
-        "y": -1039
-      }
-    },
-    {
-      "type": "via-in-pad",
-      "level": "WARN",
       "net": "GND",
       "designator": "C29",
       "primitives": [
@@ -882,7 +846,7 @@
         5.9,
         9.84
       ],
-      "message": "power net +3V3: 104 track(s) below the power-branch spec width 9.84 mil (thinnest 5.9 mil) — widen for current capacity (route-short sizes by role; pour it instead, or --width-power to override) [规范 §1.2 推荐线宽 — pcb-design-rules.md]",
+      "message": "power net +3V3: 106 track(s) below the power-branch spec width 9.84 mil (thinnest 5.9 mil) — widen for current capacity (route-short sizes by role; pour it instead, or --width-power to override) [规范 §1.2 推荐线宽 — pcb-design-rules.md]",
       "at": {
         "x": 372.53,
         "y": -666.58
@@ -899,7 +863,7 @@
         5.9,
         15.75
       ],
-      "message": "power net +5V: 34 track(s) below the power-trunk spec width 15.7 mil (thinnest 5.9 mil) — widen for current capacity (route-short sizes by role; pour it instead, or --width-power to override) [规范 §1.2 推荐线宽 — pcb-design-rules.md]",
+      "message": "power net +5V: 35 track(s) below the power-trunk spec width 15.7 mil (thinnest 5.9 mil) — widen for current capacity (route-short sizes by role; pour it instead, or --width-power to override) [规范 §1.2 推荐线宽 — pcb-design-rules.md]",
       "at": {
         "x": 509.84,
         "y": -647.07
@@ -916,7 +880,7 @@
         5.9,
         19.69
       ],
-      "message": "power net GND: 335 track(s) below the gnd spec width 19.7 mil (thinnest 5.9 mil) — widen for current capacity (route-short sizes by role; pour it instead, or --width-power to override) [规范 §1.2 推荐线宽 — pcb-design-rules.md]",
+      "message": "power net GND: 339 track(s) below the gnd spec width 19.7 mil (thinnest 5.9 mil) — widen for current capacity (route-short sizes by role; pour it instead, or --width-power to override) [规范 §1.2 推荐线宽 — pcb-design-rules.md]",
       "at": {
         "x": 703.69,
         "y": -399.41
@@ -924,42 +888,47 @@
     }
   ],
   "gerberGeometry": {
-    "padProbes": 385,
+    "padProbes": 387,
     "connectedNetNames": 79,
-    "unnamedPads": 37,
+    "unnamedPads": 31,
     "missingPads": 0,
     "splitNets": 0,
     "mixedNetGroups": 0,
-    "pth": 338,
-    "viaSubset": 338,
+    "pth": 336,
+    "viaSubset": 336,
     "maskOpeningsTouchingDrillTop": 33,
-    "maskOpeningsTouchingDrillBottom": 4,
-    "distinctDrillsInMask": 36,
+    "maskOpeningsTouchingDrillBottom": 3,
+    "distinctDrillsInMask": 35,
     "coveredPadCenters": 0
   },
   "sha256": {
-    "PCB1.epcb2": "c2814b03986ef3c81f3d2419c771c402f3ea6c76de40fc1b9e63e1fe69f9f65a",
-    "PCB1-主控板采购BOM.csv": "b1a62aaefbdfb249978b6f4f1677ac4a80c1fb617cd88b42ca1021d0eefdc0ce",
-    "PCB1-fab.zip": "ef9e0056babda1e0d6a3099d44d808067aaf521874cb92fa633711b916ad8527",
-    "PCB1-pos.csv": "4d2ba39f481bb57729d544ed7f15e766fd2ee634e8b5a6e85f619c001080d14b",
-    "PCB1-netlist.csv": "d2a937453eb208f2dc3f6176bb47dd15589e811341afcd57541e99eaacd30165",
-    "主控板总原理图.esch2": "b1e1ddd38d2c92ee72a718ebcaf5deacb76ee88e1a00270b9db0b9012abc5b99"
+    "PCB1.epcb2": "30eb8129029ce8610e746a693db7a7cfc6e13181e5ee3f015f393d0fd11ddc3e",
+    "PCB1-主控板采购BOM.csv": "1189b82430e450be539d577cc19f81967151e7038a929e33670e70b1dec6e0db",
+    "PCB1-fab.zip": "8c4d1dfeeed720f07d27f4279cbeb471a4c69c2d10b3a8a8aba500c7c078fa42",
+    "PCB1-pos.csv": "74f905d53aa2c95b3a7d644ab271d907891cf901f54e62365797d031fec5c4b4",
+    "PCB1-netlist.csv": "c6aeb78be70f8f81e2c11990f6b9e3221526028efe16d2709469739e4169fbcc",
+    "主控板总原理图.esch2": "8cade09bb5c77d52eed40b62770cc688df362e2a52e77477d6f9d725374c5627"
   },
   "schematicComparison": {
-    "matchedPins": 377,
-    "explicitNoConnect": 37,
+    "matchedPins": 379,
+    "explicitNoConnect": 31,
     "mismatches": 0
   },
   "hashConvention": "Git LF text, binary unchanged",
   "revision": {
-    "base": "155abc1",
-    "C13": "10TPE220MIL / C347538",
-    "bodyMm": [
-      7.3,
-      4.3,
-      2.8
+    "base": "b1a444c",
+    "devices": {
+      "C90": "CL05B104KO5NNNC",
+      "C91": "CL05B104KO5NNNC",
+      "J3": "SM02B-GHS-TB(LF)(SN)",
+      "J9": "5055780471",
+      "MK1": "MA-HFA381-H13-1AF",
+      "MK2": "MA-HFA381-H13-1AF"
+    },
+    "removed": [
+      "R45",
+      "R46"
     ],
-    "modelTransformMil": "287.402,169.291,110.2363,0,0,0,-0.1,0,0",
     "schematicDRC": 0,
     "schCheck": [
       {
