@@ -1,0 +1,52 @@
+sch check: 45 finding(s) — 0 floating pin(s)/0 comp, 0 geom-net mismatch(es), 0 net-marker mismatch(es), 0 multi-net wire(s), 0 wire-contact(s), 0 wire-crossing(s), 0 wire-over-pin(s), 0 zero-length wire(s), 0 dangling wire(s), 1 duplicate-net-marker(s), 0 titleblock-overlap(s), 1 out-of-sheet, 35 marker-overlap(s), 2 missing-deliverable(partition/titleblock), 0 folded-net-label(s), 1 redundant-net-marker(s), 0 reversed-net-flag(s), 1 polarity-convention outlier(s)
+  WARN   polarity-convention-outlier  C72  极性脚约定与同页多数不一致:该电容电源侧接在 pin 2(GND 侧为 pin 1),同页 14 颗同类中 13 颗电源侧为 pin 1 —— 钽/电解电容反接有热失控风险务必核对;MLCC 无极性可忽略 (#183)  [2,1]  nets=[3V3_PCB2,GND]
+  WARN   duplicate-net-marker  4b9f05695852af38  重复 netport(DOCK_DETECT) @(350.00,510.00) ×2 — 建议保留 4b9f05695852af38，删除 a7e8bcf0f6b276b4 (sch prim-delete)  marker=DOCK_DETECT wire=  @(350.00,510.00)
+  WARN   marker-overlap     00e56198a4dc62ee  SS(netport) 与 VBUS(netflag) 视觉重叠 19.50×2.50 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset  marker=SS wire=
+  WARN   marker-overlap     00e56198a4dc62ee  SS(netport) 与 GND(netflag) 视觉重叠 10.00×6.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset  marker=SS wire=
+  WARN   marker-overlap     036ec7bf8946706c  GND(netflag) 与 CC1_SENSE(netport) 视觉重叠 5.50×5.50 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset  marker=GND wire=
+  WARN   marker-overlap     07dd87748a215201  CC1_SENSE(netport) 与 C51(part) 视觉重叠 21.00×11.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset  marker=CC1_SENSE wire=
+  WARN   marker-overlap     0aa3afb1e962983f  VBUS(netflag) 与 USB_DM(netport) 视觉重叠 6.00×6.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset  marker=VBUS wire=
+  WARN   marker-overlap     0aa3afb1e962983f  VBUS(netflag) 与 USB_DP(netport) 视觉重叠 4.50×10.50 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset  marker=VBUS wire=
+  WARN   marker-overlap     0aa3afb1e962983f  VBUS(netflag) 与 ILIM(netport) 视觉重叠 24.00×10.50 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset  marker=VBUS wire=
+  WARN   marker-overlap     R47  R47(part) 与 GND(netflag) 视觉重叠 10.00×9.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset
+  WARN   marker-overlap     R47  R47(part) 与 ILIM(netport) 视觉重叠 16.00×5.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset
+  WARN   marker-overlap     19da676ea7740a09  GND(netflag) 与 GND(netflag) 视觉重叠 10.00×11.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset  marker=GND wire=
+  WARN   marker-overlap     1a5f85315059c61c  GND(netflag) 与 GND(netflag) 视觉重叠 10.00×11.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset  marker=GND wire=
+  WARN   marker-overlap     1a5f85315059c61c  GND(netflag) 与 GND(netflag) 视觉重叠 10.00×11.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset  marker=GND wire=
+  WARN   marker-overlap     200e1920f5975c2c  VBUS(netport) 与 GND(netport) 视觉重叠 9.00×11.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset  marker=VBUS wire=
+  WARN   marker-overlap     R54  R54(part) 与 EN_DIV(netport) 视觉重叠 5.00×9.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset
+  WARN   marker-overlap     22c68ce7d49573cb  GND(netflag) 与 ILIM(netport) 视觉重叠 10.00×6.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset  marker=GND wire=
+  WARN   marker-overlap     336afc5296e83eee  GND(netflag) 与 GND(netflag) 视觉重叠 10.00×11.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset  marker=GND wire=
+  WARN   marker-overlap     336afc5296e83eee  GND(netflag) 与 PR1_SET(netport) 视觉重叠 13.50×2.50 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset  marker=GND wire=
+  WARN   marker-overlap     336afc5296e83eee  GND(netflag) 与 PR1_SET(netport) 视觉重叠 10.00×6.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset  marker=GND wire=
+  WARN   marker-overlap     4137d08eebe5b3d9  GND(netflag) 与 DOCK_DETECT(netport) 视觉重叠 10.00×6.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset  marker=GND wire=
+  WARN   marker-overlap     4137d08eebe5b3d9  GND(netflag) 与 DOCK_DETECT(netport) 视觉重叠 10.00×6.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset  marker=GND wire=
+  WARN   marker-overlap     41942733997abe2c  GND(netflag) 与 GND(netflag) 视觉重叠 10.00×11.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset  marker=GND wire=
+  WARN   marker-overlap     4204ef7cd628e2c1  DOCK_5V(netport) 与 GND(netport) 视觉重叠 26.00×11.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset  marker=DOCK_5V wire=
+  WARN   marker-overlap     U15  U15(part) 与 VBUS_RAW(netflag) 视觉重叠 18.50×12.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset
+  WARN   marker-overlap     4755035008a6d135  GND(netflag) 与 VBUS_RAW(netflag) 视觉重叠 5.50×7.50 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset  marker=GND wire=
+  WARN   marker-overlap     4a98bec9adc91e2f  GND(netport) 与 VBUS(netport) 视觉重叠 9.00×11.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset  marker=GND wire=
+  WARN   marker-overlap     J7  J7(part) 与 VBUS_RAW(netflag) 视觉重叠 18.50×12.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset
+  WARN   marker-overlap     53ad9162da21782d  USB_DP(netport) 与 ILIM(netport) 视觉重叠 12.00×11.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset  marker=USB_DP wire=
+  WARN   marker-overlap     53ad9162da21782d  USB_DP(netport) 与 GND(netflag) 视觉重叠 9.00×6.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset  marker=USB_DP wire=
+  WARN   marker-overlap     5bc324bc924f9db1  GND(netflag) 与 U15_ILM(netport) 视觉重叠 9.00×6.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset  marker=GND wire=
+  WARN   marker-overlap     64a793f66bd4bf29  GND(netflag) 与 PR1_SET(netport) 视觉重叠 13.50×10.50 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset  marker=GND wire=
+  WARN   marker-overlap     64a793f66bd4bf29  GND(netflag) 与 GND(netflag) 视觉重叠 10.00×11.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset  marker=GND wire=
+  WARN   marker-overlap     78d2be81004088ee  CC2_SENSE(netport) 与 VBUS(netflag) 视觉重叠 6.00×11.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset  marker=CC2_SENSE wire=
+  WARN   marker-overlap     99e7dba333f9e066  EN_DIV(netport) 与 EN_DIV(netport) 视觉重叠 31.00×11.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset  marker=EN_DIV wire=
+  WARN   marker-overlap     a85a318d53d6fab5  PR1_SET(netport) 与 U13(part) 视觉重叠 31.00×11.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset  marker=PR1_SET wire=
+  WARN   marker-overlap     e4ea3c90ba99a8bc  EN_DIV(netport) 与 R53(part) 视觉重叠 5.00×9.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset  marker=EN_DIV wire=
+  WARN   redundant-net-marker  同一根线树上有 2 个 DOCK_DETECT(netport)标志 — 一个命名即可,其余是修补残留(视觉堆叠);建议保留 4b9f05695852af38,删除 a7e8bcf0f6b276b4  marker=DOCK_DETECT wire=  @(350.00,510.00)
+  WARN   out-of-sheet       5e4c28f8e19c4527  sheet 的可见属性 Part Number 超出纸张（2334..2439 × 22..36）— 打印不出来；移回图内，或不需要显示时关闭该属性的显示
+  WARN   designator-overlap  R54  Designator overlaps body/marker/title/another designator; non-designator properties excluded
+  WARN   designator-overlap  R47  Designator overlaps body/marker/title/another designator; non-designator properties excluded
+  WARN   designator-overlap  R47  Designator overlaps body/marker/title/another designator; non-designator properties excluded
+  WARN   designator-overlap  R47  Designator overlaps body/marker/title/another designator; non-designator properties excluded
+  WARN   missing-partition  62 个器件的页没有功能分区框 — 铁律#15:`sch zones set` → `sch zone-draw`(整纸版式 `--mode partition`);交付前必须有
+  WARN   missing-titleblock  图签未填:Name(图纸标题)、Drawed(设计者)、Description(图纸说明) — 交付图必须能认领(`sch titleblock --data '{"Name":"…","Drawed":"…"}'`)
+→ duplicate markers: a partial autoconnect stacked coincident flags/ports — sch prim-delete the suggested IDs (keep one)
+→ marker overlap: net markers cover a part/each other — `sch destagger` plans the fix (add --apply to land it; it re-verifies and rolls back on any electrical regression), or re-run autoconnect with more offset
+→ missing-partition: 多器件页没画功能分区框(铁律#15) — `sch zones set`→`sch zone-draw`(整纸版式 --mode partition);若 `sch zone-plan` 报 partitionOverlap,先 `sch zone-arrange --apply` 或拆页,再画
+→ missing-titleblock: 图签必填项空着,交付图必须能认领 — `sch titleblock --data '{"Name":"…","Drawed":"…","Description":"…"}'`
+→ redundant-net-marker: 同一线树上同网标志重复(修补残留)— 按 suggestDeleteIds `sch prim-delete` 清冗余(保留一个)
+→ polarity: verify the flagged caps' rail pin against the page majority (钽/电解 reverse = thermal-runaway/fire risk); MLCC numbering is arbitrary — ignore if non-polarized (#183)
