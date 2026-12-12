@@ -1,12 +1,17 @@
-// Direct3205B only. 32 MHz reset clock. No stepper firmware on this board.
-#include <ti/driverlib/driverlib.h>
+// Direct3205B R4, STSPIN233. 32 MHz reset clock.
+#include <ti/driverlib/dl_adc12.h>
+#include <ti/driverlib/dl_gpio.h>
+#include <ti/driverlib/dl_timera.h>
+#include <ti/driverlib/dl_timerg.h>
+#include <ti/driverlib/dl_uart_main.h>
 #include "neck_link.h"
 
 enum {
     BUS_HZ = 32000000, PERIOD = 1280, TURN = 4096,
-    MOTOR_POWER = DL_GPIO_PIN_25, EN = DL_GPIO_PIN_14 | DL_GPIO_PIN_15
+    MOTOR_POWER = DL_GPIO_PIN_25, EN = DL_GPIO_PIN_14 | DL_GPIO_PIN_15,
+    FAULT_PINS = DL_GPIO_PIN_23 | DL_GPIO_PIN_24
 };
-enum { OFF, PRECHARGE, RUN, FAULT };
+enum { OFF, PRECHARGE, WAKING, RUN, FAULT };
 
 typedef struct {
     int center;         // ADC counts at mechanical zero
@@ -31,6 +36,7 @@ static NeckParser parser;
 static uint8_t reply[NECK_FRAME_SIZE];
 static unsigned sent = NECK_FRAME_SIZE;
 volatile uint16_t raw_angle[2];  // SWD calibration, readable with motor power off
+volatile uint32_t driver_faults; // PA23 yaw, PA24 pitch. Latched until reset.
 
 static int clamp(int x, int cap)
 {
@@ -195,6 +201,15 @@ static bool carriers_ok(void)
            DL_Timer_isRunning(TIMG8) && (skew <= 32 || skew >= PERIOD - 32);
 }
 
+// EN/FAULT is open drain. Observe falling edges as well as levels: the
+// driver's RC retry interval can be shorter than one control period.
+static bool driver_failed(void)
+{
+    uint32_t low = FAULT_PINS & ~DL_GPIO_readPins(GPIOA, FAULT_PINS);
+    driver_faults |= low | DL_GPIO_getRawInterruptStatus(GPIOA, FAULT_PINS);
+    return driver_faults != 0;
+}
+
 static void tick(void)
 {
     ++ms;
@@ -215,10 +230,17 @@ static void tick(void)
         return;
     }
     if (ms - last_command >= 200) { stop(FAULT); return; }
-    if (state == PRECHARGE) {
+    if (state == PRECHARGE || state == WAKING) {
         if (!centered) { stop(FAULT); return; }
-        if (ms - power_on >= 30) {
+        if (state == PRECHARGE && ms - power_on >= 30) {
+            // Both fault inputs must be low while the pull-ups are disabled.
+            if (DL_GPIO_readPins(GPIOA, FAULT_PINS)) { stop(FAULT); return; }
+            DL_GPIO_clearInterruptStatus(GPIOA, FAULT_PINS);
             DL_GPIO_setPins(GPIOA, EN);
+            power_on = ms;
+            state = WAKING;
+        } else if (state == WAKING && ms - power_on >= 5) {
+            if (driver_failed()) { stop(FAULT); return; }
             state = RUN;
         }
         return;
@@ -274,6 +296,11 @@ static void init_board(void)
     DL_GPIO_initDigitalOutput(IOMUX_PINCM37);
     DL_GPIO_initDigitalOutput(IOMUX_PINCM55);
     DL_GPIO_enableOutput(GPIOA, EN | MOTOR_POWER);
+    DL_GPIO_initDigitalInput(IOMUX_PINCM53);
+    DL_GPIO_initDigitalInput(IOMUX_PINCM54);
+    DL_GPIO_setUpperPinsPolarity(GPIOA,
+        DL_GPIO_PIN_23_EDGE_FALL | DL_GPIO_PIN_24_EDGE_FALL);
+    DL_GPIO_clearInterruptStatus(GPIOA, FAULT_PINS);
     // PA16 and PA17 remain in reset (digital buffers disabled).
     adc_init();
     pwm_init(TIMA0, true, DL_TIMER_CC0_OUTPUT | DL_TIMER_CC1_OUTPUT | DL_TIMER_CC2_OUTPUT);
@@ -320,6 +347,7 @@ int main(void)
 {
     init_board();
     for (;;) {
+        if (state == RUN && driver_failed()) stop(FAULT);
         if (SysTick->CTRL & SysTick_CTRL_COUNTFLAG_Msk) {
             tick();
             if (SysTick->CTRL & SysTick_CTRL_COUNTFLAG_Msk) stop(FAULT);

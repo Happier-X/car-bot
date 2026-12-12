@@ -1,5 +1,7 @@
 # Direct3205B R3 · USB-C 单输入
 
+此页记录历史 R3。现行 [R4](../2026-12-12-双3205B-R4/README.md) 已将两路功率驱动集成到底板，接口和固件有变化。R3 原设计使用本目录的工程快照。
+
 在 [R3 全工程](Direct3205B-USB-R3.epro2) 内选 Direct3205B。当前设计为 [P1](../../eda-project/bot/sch/Schematic2_1/P1.esch2) 和 [PCB2_1](../../eda-project/bot/pcb/PCB2_1.epcb2)。其他历史板保留供对照。
 
 桌面与挂屏共用 J7 USB-C 5 V 输入。移除 J6、U13、R46 至 R49、C51、C52、C67，取消底部电池触点、在位检测和电源切换。输入经 U15 保护后直接进入 5V_MAIN。拔掉 USB-C 后没有电池续供。两轴编码器磁体保留。

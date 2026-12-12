@@ -1,0 +1,5 @@
+*.csv -text
+*.epro2 -text
+*.zip -text
+*.bin -text
+*.elf -text
