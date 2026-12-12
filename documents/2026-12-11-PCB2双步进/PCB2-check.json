@@ -1,5 +1,9 @@
 {
-  "boardSemanticSha256": "daef76e3f74155ab41346e8ba85ad98ec58fc8ba8738a01990b111a00eecf3c7",
+  "boardSemanticSha256": "79eeeb1537bc9d978f2d8276a81c31ed4c292e56cd79136425c3fe7a29ff755d",
+  "filesSha256": {
+    "PCB2-fab.zip": "ef54a6879c6c8d6f13156ecedd121b752efe6349daddfc25126bd97bdc9d09f4",
+    "PCB2-pos.csv": "a6cf39379d0aa3baace51cc3025bb06d8e66179ff68c87e978ad0320e3c0765b"
+  },
   "drc": {
     "context": {
       "projectUuid": "692a71969dbfdfe853e51dab60bf1794ce359363210f5979de0b1e61ae40436d",
@@ -8,8 +12,8 @@
       "documentType": "pcb",
       "tabId": "bb0bee253e95fed2@692a71969dbfdfe853e51dab60bf1794ce359363210f5979de0b1e61ae40436d"
     },
-    "windowId": "55e219e8-7f8b-4a08-acff-1e2273e8bd35",
-    "createdAt": "2026-12-12T03:28:25.4896067Z",
+    "windowId": "da50a3ca-59f0-47b3-b838-6e77696e888e",
+    "createdAt": "2026-12-12T03:54:19.6967208Z",
     "passed": true,
     "total": 0,
     "counts": {},
@@ -20,18 +24,36 @@
       "violations": []
     }
   },
+  "schematic": {
+    "fatal": 0,
+    "error": 0,
+    "warn": 1,
+    "info": 0,
+    "unknown": 0,
+    "total": 1
+  },
+  "schematicWarning": "U15 ATTRMATCHCODE",
+  "pinNetComparison": {
+    "pins": 317,
+    "mismatches": 0
+  },
+  "copper": {
+    "lines": 952,
+    "vias": 117,
+    "layers": 2
+  },
   "independentCheck": {
     "danglingEnds": 10,
-    "acuteAngles": 1,
-    "nonOrthogonal": 4,
+    "acuteAngles": 3,
+    "nonOrthogonal": 5,
     "trackOverPad": 5,
-    "clearance": 1124,
+    "clearance": 1183,
     "silkscreenFlipped": 0,
     "overlappingVias": 0,
     "singleLayerVias": 4,
-    "widthMismatches": 5,
-    "duplicateSegments": 3,
-    "parallelCoupling": 47,
+    "widthMismatches": 19,
+    "duplicateSegments": 0,
+    "parallelCoupling": 58,
     "antennaKeepout": 0,
     "netlessPours": 0,
     "viaCrossesPlane": 0,
@@ -50,18 +72,30 @@
     "connectorPlugClearance": 4,
     "connectorMatingBlocked": 0,
     "connectorOpeningInward": 0,
-    "errors": 1124,
-    "warnings": 95,
-    "infos": 6,
-    "total": 1225
+    "errors": 1183,
+    "warnings": 106,
+    "infos": 20,
+    "total": 1309
   },
   "holeTrackRecheck": {
-    "count": 1124,
-    "minimumMil": 13.318484809834995,
+    "count": 1183,
+    "minimumMil": 13.318484809834999,
     "pad": "J14.3",
     "net": "NECK_TX",
     "below6_93mil": 0
   },
+  "gerberCheck": {
+    "method": "Gerbonara + Shapely, copper minus drills, plated connections at PTH and vias, pad nets from P1",
+    "platedHolesIncludingVias": 157,
+    "npth": 2,
+    "viaDrills": 117,
+    "viaDrillsIntersectingTopMaskOpenings": 10,
+    "viaDrillsIntersectingBottomMaskOpenings": 0,
+    "missingPadContacts": 0,
+    "splitNets": 0,
+    "shorts": 0
+  },
+  "placementCount": 86,
   "staticCad": [
     {
       "checked": 11,

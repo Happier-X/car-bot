@@ -16,3 +16,29 @@
 15,1,USBLC6-2SC6,U12,SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL,,USBLC6-2SC6,ST(意法半导体),C7519,LCSC,C7519,型号与采购码对应,https://jlcpcb.com/partdetail/C7519
 16,1,TPS2121RUXR,U13,VQFN-HR-12_L2.5-W2.0-P0.50-BL,,TPS2121RUXR,TI(德州仪器),C485916,LCSC,C485916,型号与采购码对应,https://www.lcsc.com/product-detail/C485916.html
 17,1,TPS259530DSGR,U15,WSON-8_L2.0-W2.0-P0.50-BL-EP_TPS259571DSGR,,TPS259530DSGR,TI(德州仪器),C2155775,LCSC,C2155775,TPS259530DSGR；DSG 8脚2×2mm带散热焊盘，封装库名含571,https://www.lcsc.com/product-detail/C2155775.html
+18,3,1uF,"C70,C71,C76",C0603,1uF,CL10A105KB8NNNC,SAMSUNG(三星),C15849,LCSC,C15849,按 P1 导出，待下单匹配,https://www.lcsc.com/product-detail/C15849.html
+19,1,10uF,C72,C0603,10uF,CL10A106KP8NNNC,SAMSUNG(三星),C19702,LCSC,C19702,按 P1 导出，待下单匹配,https://www.lcsc.com/product-detail/C19702.html
+20,4,100nF,"C73,C75,C84,C89",C0402,100nF,CL05B104KO5NNNC,SAMSUNG(三星),C1525,LCSC,C1525,按 P1 导出，待下单匹配,https://www.lcsc.com/product-detail/C1525.html
+21,1,470nF,C74,C0603,470nF,CC0603KRX7R7BB474,YAGEO(国巨),C106851,LCSC,C106851,按 P1 导出，待下单匹配,https://www.lcsc.com/product-detail/C106851.html
+22,2,1nF,"C77,C78",C0402,1nF,0402B102K500NT,FH(风华),C1523,LCSC,C1523,按 P1 导出，待下单匹配,https://www.lcsc.com/product-detail/C1523.html
+23,5,22uF,"C79,C81,C82,C86,C87",C0805,22uF,CL21A226MOCLRNC,SAMSUNG(三星),C398815,LCSC,C398815,按 P1 导出，待下单匹配,https://www.lcsc.com/product-detail/C398815.html
+24,2,10nF,"C80,C85",C0402,10nF,CL05B103KB5NNNC,SAMSUNG(三星),C15195,LCSC,C15195,按 P1 导出，待下单匹配,https://www.lcsc.com/product-detail/C15195.html
+25,2,4.7uF,"C83,C88",C0805,4.7uF,CL21B475KAFNNNE,SAMSUNG(三星),C98195,LCSC,C98195,按 P1 导出，待下单匹配,https://www.lcsc.com/product-detail/C98195.html
+26,1,SMF6.0A,D14,SOD-123FL_L2.7-W1.8-LS3.8-RD,,SMF6.0A,Littelfuse(美国力特),C207260,LCSC,C207260,按 P1 导出，待下单匹配,https://www.lcsc.com/product-detail/C207260.html
+27,2,KH-1.27PH180-1X4P-L7.2,"J11,J12",HDR-TH_4P-P1.27-V-M,,KH-1.27PH180-1X4P-L7.2,kinghelm(金航标),C2938401,LCSC,C2938401,按 P1 导出，装配前核实线束和插头,https://www.lcsc.com/product-detail/C2938401.html
+28,2,HX PZ1.27-1x3P ZZ,"J13,J14",HDR-TH_3P-P1.27-V-M-1,,HX PZ1.27-1x3P ZZ,hanxia(韩下),C22438100,LCSC,C22438100,按 P1 导出，装配前核实线束和插头,https://www.lcsc.com/product-detail/C22438100.html
+29,1,JXT-PZ1.27-1X5P-A1,J15,HDR-TH_5P-P1.27-V-M,,JXT-PZ1.27-1X5P-A1,JXTCONN(聚兴泰),C54803424,LCSC,C54803424,按 P1 导出，装配前核实线束和插头,https://www.lcsc.com/product-detail/C54803424.html
+30,2,2N7002,"Q21,Q22",SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR,,2N7002,CJ(江苏长电/长晶),C8545,LCSC,C8545,按 P1 导出，待下单匹配,https://www.lcsc.com/product-detail/C8545.html
+31,6,47kΩ,"R55,R59,R68,R69,R78,R79",R0603,47kΩ,0603WAF4702T5E,UNI-ROYAL(厚声),C25819,LCSC,C25819,按 P1 导出，待下单匹配,https://www.lcsc.com/product-detail/C25819.html
+32,2,0Ω,"R56,R57",R0402,0Ω,0402WGF0000TCE,UNI-ROYAL(厚声),C17168,LCSC,C17168,首轮不装，确认两端 UART 固件后再装,https://www.lcsc.com/product-detail/C17168.html
+33,1,0Ω,R58,R0402,0Ω,0402WGF0000TCE,UNI-ROYAL(厚声),C17168,LCSC,C17168,首轮不装，验证逻辑和电机供电后再装,https://www.lcsc.com/product-detail/C17168.html
+34,1,43kΩ,R60,R0402,43kΩ,0402WGF4302TCE,UNI-ROYAL(厚声),C8329,LCSC,C8329,按 P1 导出，待下单匹配,https://www.lcsc.com/product-detail/C8329.html
+35,7,10kΩ,"R61,R67,R70,R72,R77,R80,R82",R0603,10kΩ,0603WAF1002T5E,UNI-ROYAL(厚声),C25804,LCSC,C25804,按 P1 导出，待下单匹配,https://www.lcsc.com/product-detail/C25804.html
+36,1,6.65kΩ,R62,R0402,6.65kΩ,0402WGF6651TCE,UNI-ROYAL(厚声),C45194,LCSC,C45194,按 P1 导出，待下单匹配,https://www.lcsc.com/product-detail/C45194.html
+37,4,3.3Ω,"R63,R64,R73,R74",R0603,3.3Ω,0603WAF330KT5E,UNI-ROYAL(厚声),C22979,LCSC,C22979,按 P1 导出，待下单匹配,https://www.lcsc.com/product-detail/C22979.html
+38,4,51kΩ,"R65,R66,R75,R76",R0402,51kΩ,0402WGF5102TCE,UNI-ROYAL(厚声),C25794,LCSC,C25794,按 P1 导出，待下单匹配,https://www.lcsc.com/product-detail/C25794.html
+39,2,100Ω,"R71,R81",R0402,100Ω,0402WGF1000TCE,UNI-ROYAL(厚声),C25076,LCSC,C25076,按 P1 导出，待下单匹配,https://www.lcsc.com/product-detail/C25076.html
+40,1,MSPM0G3507SRHBR,U16,VQFN-32_L5.0-W5.0-P0.50-TL-EP3.5,,MSPM0G3507SRHBR,TI(德州仪器),C20618748,LCSC,C20618748,按 P1 导出，待下单匹配,https://www.lcsc.com/product-detail/C20618748.html
+41,2,DRV8834RGER,"U17,U18",VQFN-24_L4.0-W4.0-P0.50-TL-EP,,DRV8834RGER,TI(德州仪器),C400392,LCSC,C400392,按 P1 导出，待下单匹配,https://www.lcsc.com/product-detail/C400392.html
+42,1,TLV75533PDBVR,U19,SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR,,TLV75533PDBVR,TI(德州仪器),C404027,LCSC,C404027,按 P1 导出，待下单匹配,https://www.lcsc.com/product-detail/C404027.html
+43,1,TPS259470LRPWR,U20,VQFN-10_L2.0-W2.0-P0.45-TL,,TPS259470LRPWR,TI(德州仪器),C3662793,LCSC,C3662793,按 P1 导出，待下单匹配,https://www.lcsc.com/product-detail/C3662793.html
