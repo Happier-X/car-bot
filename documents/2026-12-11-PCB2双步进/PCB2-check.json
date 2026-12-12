@@ -1,0 +1,79 @@
+{
+  "boardSemanticSha256": "daef76e3f74155ab41346e8ba85ad98ec58fc8ba8738a01990b111a00eecf3c7",
+  "drc": {
+    "context": {
+      "projectUuid": "692a71969dbfdfe853e51dab60bf1794ce359363210f5979de0b1e61ae40436d",
+      "projectName": "bot",
+      "documentUuid": "bb0bee253e95fed2",
+      "documentType": "pcb",
+      "tabId": "bb0bee253e95fed2@692a71969dbfdfe853e51dab60bf1794ce359363210f5979de0b1e61ae40436d"
+    },
+    "windowId": "55e219e8-7f8b-4a08-acff-1e2273e8bd35",
+    "createdAt": "2026-12-12T03:28:25.4896067Z",
+    "passed": true,
+    "total": 0,
+    "counts": {},
+    "netCounts": {},
+    "violations": [],
+    "nativeResult": {
+      "passed": true,
+      "violations": []
+    }
+  },
+  "independentCheck": {
+    "danglingEnds": 10,
+    "acuteAngles": 1,
+    "nonOrthogonal": 4,
+    "trackOverPad": 5,
+    "clearance": 1124,
+    "silkscreenFlipped": 0,
+    "overlappingVias": 0,
+    "singleLayerVias": 4,
+    "widthMismatches": 5,
+    "duplicateSegments": 3,
+    "parallelCoupling": 47,
+    "antennaKeepout": 0,
+    "netlessPours": 0,
+    "viaCrossesPlane": 0,
+    "floatingIslands": 0,
+    "powerNotPoured": 1,
+    "netlessViaInPad": 0,
+    "widthUnderSpec": 2,
+    "silkOverPad": 0,
+    "silkOffBoard": 0,
+    "decapTooFar": 2,
+    "viaInPad": 12,
+    "copperNearEdge": 0,
+    "fiducialMissing": 1,
+    "zoneViolation": 0,
+    "internalOnEdge": 0,
+    "connectorPlugClearance": 4,
+    "connectorMatingBlocked": 0,
+    "connectorOpeningInward": 0,
+    "errors": 1124,
+    "warnings": 95,
+    "infos": 6,
+    "total": 1225
+  },
+  "holeTrackRecheck": {
+    "count": 1124,
+    "minimumMil": 13.318484809834995,
+    "pad": "J14.3",
+    "net": "NECK_TX",
+    "below6_93mil": 0
+  },
+  "staticCad": [
+    {
+      "checked": 11,
+      "count": 0,
+      "pairs_candidate": 29,
+      "skipped_pairs": 0
+    },
+    {
+      "checked": 11,
+      "count": 0,
+      "pairs_candidate": 10,
+      "skipped_pairs": 0
+    }
+  ]
+}

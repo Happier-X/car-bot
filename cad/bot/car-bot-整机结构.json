@@ -71281,6 +71281,658 @@
           "type": "remove"
         }
       }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "bodies": [
+            "供电小板外形参考",
+            "供电小板USB-C座包络",
+            "触点软排线底部包络",
+            "触点软排线至过线孔",
+            "触点软排线竖直段",
+            "小板触点引线参考 1",
+            "小板触点引线参考 2",
+            "小板触点引线参考 3",
+            "小板触点引线参考 4",
+            "小板触点引线参考 5",
+            "长方体-后置USB延长线包络",
+            "USB-C 延长线横向转接包络",
+            "后壁居中USB-C直供口",
+            "YM007-06滑环外壳包络",
+            "滑环转子半束 -1",
+            "滑环转子半束 1",
+            "滑环定子侧引线",
+            "滑环定子接头预留"
+          ],
+          "id": 1124,
+          "name": "替换旧供电小板及转接线包络",
+          "suppressed": false,
+          "type": "remove"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body_names": [
+            "PCB2 双层板外形"
+          ],
+          "corner": [
+            -24.55,
+            -22.5,
+            -44.6
+          ],
+          "height": "1.6",
+          "id": 1125,
+          "length": "39",
+          "name": "PCB2 双层板外形",
+          "operation": "new_body",
+          "param_names": [
+            "d2267",
+            "d2268",
+            "d2269"
+          ],
+          "requested_body_names": [
+            "PCB2 双层板外形"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "44"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            -23.375999999999998,
+            15.666,
+            -41.3
+          ],
+          "height": "3.2",
+          "id": 1126,
+          "length": "13.9",
+          "name": "PCB2 J6 插接让位",
+          "operation": "cut",
+          "param_names": [
+            "d2270",
+            "d2271",
+            "d2272"
+          ],
+          "participants": [
+            "长方体-可拆底板"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "3.54"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body_names": [
+            "PCB2 J6 插接包络"
+          ],
+          "corner": [
+            -22.875999999999998,
+            16.166,
+            -43.0
+          ],
+          "height": "9",
+          "id": 1127,
+          "length": "12.9",
+          "name": "PCB2 J6 插接包络",
+          "operation": "new_body",
+          "param_names": [
+            "d2273",
+            "d2274",
+            "d2275"
+          ],
+          "requested_body_names": [
+            "PCB2 J6 插接包络"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "2.54"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            -9.532999999999998,
+            1.823,
+            -41.3
+          ],
+          "height": "3.2",
+          "id": 1128,
+          "length": "16.439999999999998",
+          "name": "PCB2 J8 插接让位",
+          "operation": "cut",
+          "param_names": [
+            "d2276",
+            "d2277",
+            "d2278"
+          ],
+          "participants": [
+            "长方体-可拆底板"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "3.54"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body_names": [
+            "PCB2 J8 插接包络"
+          ],
+          "corner": [
+            -9.033,
+            2.323,
+            -43.0
+          ],
+          "height": "9",
+          "id": 1129,
+          "length": "15.44",
+          "name": "PCB2 J8 插接包络",
+          "operation": "new_body",
+          "param_names": [
+            "d2279",
+            "d2280",
+            "d2281"
+          ],
+          "requested_body_names": [
+            "PCB2 J8 插接包络"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "2.54"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            -24.7492,
+            -1.3249999999999975,
+            -41.3
+          ],
+          "height": "3.2",
+          "id": 1130,
+          "length": "3.54",
+          "name": "PCB2 J10 插接让位",
+          "operation": "cut",
+          "param_names": [
+            "d2282",
+            "d2283",
+            "d2284"
+          ],
+          "participants": [
+            "长方体-可拆底板"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "16.439999999999998"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body_names": [
+            "PCB2 J10 插接包络"
+          ],
+          "corner": [
+            -24.2492,
+            -0.8249999999999984,
+            -43.0
+          ],
+          "height": "9",
+          "id": 1131,
+          "length": "2.54",
+          "name": "PCB2 J10 插接包络",
+          "operation": "new_body",
+          "param_names": [
+            "d2285",
+            "d2286",
+            "d2287"
+          ],
+          "requested_body_names": [
+            "PCB2 J10 插接包络"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "15.44"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            3.0792,
+            -21.757599999999996,
+            -41.3
+          ],
+          "height": "3.2",
+          "id": 1132,
+          "length": "6.1",
+          "name": "PCB2 J11 插接让位",
+          "operation": "cut",
+          "param_names": [
+            "d2288",
+            "d2289",
+            "d2290"
+          ],
+          "participants": [
+            "长方体-可拆底板"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "3"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body_names": [
+            "PCB2 J11 插接包络"
+          ],
+          "corner": [
+            3.5792,
+            -21.257599999999996,
+            -43.0
+          ],
+          "height": "9",
+          "id": 1133,
+          "length": "5.1",
+          "name": "PCB2 J11 插接包络",
+          "operation": "new_body",
+          "param_names": [
+            "d2291",
+            "d2292",
+            "d2293"
+          ],
+          "requested_body_names": [
+            "PCB2 J11 插接包络"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "2"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            -18.9172,
+            -21.757599999999996,
+            -41.3
+          ],
+          "height": "3.2",
+          "id": 1134,
+          "length": "6.1",
+          "name": "PCB2 J12 插接让位",
+          "operation": "cut",
+          "param_names": [
+            "d2294",
+            "d2295",
+            "d2296"
+          ],
+          "participants": [
+            "长方体-可拆底板"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "3"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body_names": [
+            "PCB2 J12 插接包络"
+          ],
+          "corner": [
+            -18.4172,
+            -21.257599999999996,
+            -43.0
+          ],
+          "height": "9",
+          "id": 1135,
+          "length": "5.1",
+          "name": "PCB2 J12 插接包络",
+          "operation": "new_body",
+          "param_names": [
+            "d2297",
+            "d2298",
+            "d2299"
+          ],
+          "requested_body_names": [
+            "PCB2 J12 插接包络"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "2"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            -1.9245999999999999,
+            -21.557599999999997,
+            -41.3
+          ],
+          "height": "3.2",
+          "id": 1136,
+          "length": "4.83",
+          "name": "PCB2 J13 插接让位",
+          "operation": "cut",
+          "param_names": [
+            "d2300",
+            "d2301",
+            "d2302"
+          ],
+          "participants": [
+            "长方体-可拆底板"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "2.6"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body_names": [
+            "PCB2 J13 插接包络"
+          ],
+          "corner": [
+            -1.4245999999999999,
+            -21.057599999999997,
+            -43.0
+          ],
+          "height": "9",
+          "id": 1137,
+          "length": "3.83",
+          "name": "PCB2 J13 插接包络",
+          "operation": "new_body",
+          "param_names": [
+            "d2303",
+            "d2304",
+            "d2305"
+          ],
+          "requested_body_names": [
+            "PCB2 J13 插接包络"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "1.6"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            -23.921,
+            -21.557599999999997,
+            -41.3
+          ],
+          "height": "3.2",
+          "id": 1138,
+          "length": "4.83",
+          "name": "PCB2 J14 插接让位",
+          "operation": "cut",
+          "param_names": [
+            "d2306",
+            "d2307",
+            "d2308"
+          ],
+          "participants": [
+            "长方体-可拆底板"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "2.6"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body_names": [
+            "PCB2 J14 插接包络"
+          ],
+          "corner": [
+            -23.421,
+            -21.057599999999997,
+            -43.0
+          ],
+          "height": "9",
+          "id": 1139,
+          "length": "3.83",
+          "name": "PCB2 J14 插接包络",
+          "operation": "new_body",
+          "param_names": [
+            "d2309",
+            "d2310",
+            "d2311"
+          ],
+          "requested_body_names": [
+            "PCB2 J14 插接包络"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "1.6"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            -22.2472,
+            -8.107999999999997,
+            -41.3
+          ],
+          "height": "3.2",
+          "id": 1140,
+          "length": "2.6",
+          "name": "PCB2 J15 插接让位",
+          "operation": "cut",
+          "param_names": [
+            "d2312",
+            "d2313",
+            "d2314"
+          ],
+          "participants": [
+            "长方体-可拆底板"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "7.4"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body_names": [
+            "PCB2 J15 插接包络"
+          ],
+          "corner": [
+            -21.7472,
+            -7.607999999999998,
+            -43.0
+          ],
+          "height": "9",
+          "id": 1141,
+          "length": "1.6",
+          "name": "PCB2 J15 插接包络",
+          "operation": "new_body",
+          "param_names": [
+            "d2315",
+            "d2316",
+            "d2317"
+          ],
+          "requested_body_names": [
+            "PCB2 J15 插接包络"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "6.4"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            -5.35,
+            12.900000000000002,
+            -41.2
+          ],
+          "height": "1.9",
+          "id": 1142,
+          "length": "10.7",
+          "name": "后置 USB 连接器与插头内腔",
+          "operation": "cut",
+          "param_names": [
+            "d2318",
+            "d2319",
+            "d2320"
+          ],
+          "participants": [
+            "长方体-可拆底板"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "13.299999999999999"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body_names": [
+            "PCB2 J7 USB-C 座包络"
+          ],
+          "corner": [
+            -3.9079999999999995,
+            13.700000000000001,
+            -43.0
+          ],
+          "height": "3.1",
+          "id": 1143,
+          "length": "9",
+          "name": "PCB2 J7 USB-C 座包络",
+          "operation": "new_body",
+          "param_names": [
+            "d2321",
+            "d2322",
+            "d2323"
+          ],
+          "requested_body_names": [
+            "PCB2 J7 USB-C 座包络"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "8.2"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body_names": [
+            "J7 后壁插入通道"
+          ],
+          "corner": [
+            -3.9079999999999995,
+            21.9,
+            -43.0
+          ],
+          "height": "3.1",
+          "id": 1144,
+          "length": "9",
+          "name": "J7 后壁插入通道",
+          "operation": "new_body",
+          "param_names": [
+            "d2324",
+            "d2325",
+            "d2326"
+          ],
+          "requested_body_names": [
+            "J7 后壁插入通道"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "4.1"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            7.8999999999999995,
+            1.8,
+            -41.3
+          ],
+          "height": "3.2",
+          "id": 1145,
+          "length": "5.4",
+          "name": "头部柔性线束过孔",
+          "operation": "cut",
+          "param_names": [
+            "d2327",
+            "d2328",
+            "d2329"
+          ],
+          "participants": [
+            "长方体-可拆底板"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "3.6"
+        }
+      }
     }
   ]
 }
