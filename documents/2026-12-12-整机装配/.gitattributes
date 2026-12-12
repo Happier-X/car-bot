@@ -1,0 +1,6 @@
+*.csv text eol=lf
+PCB1-pos.csv -text
+*.zip -text
+*.xlsx -text
+*.json text eol=lf
+README.md text eol=lf

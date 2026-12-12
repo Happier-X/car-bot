@@ -1,0 +1,963 @@
+{
+  "documentUuid": "48339909dc065e1a",
+  "semanticSha256": "0811fec094697f523f3887360dda0fd03134cde06cb8ec2425b4c762df4581af",
+  "nativeDrc": {
+    "passed": true,
+    "total": 0
+  },
+  "copperLayers": 8,
+  "lines": 2005,
+  "vias": 338,
+  "components": 105,
+  "pads": 385,
+  "distinctPinNumbers": 377,
+  "samePadNetsBeforeAndAfter": true,
+  "moved": [
+    "C13",
+    "C40",
+    "C43",
+    "C46",
+    "C52",
+    "C53",
+    "J3",
+    "MK1",
+    "R9",
+    "R31",
+    "R34",
+    "R41"
+  ],
+  "posReconciled": 105,
+  "standaloneCheck": {
+    "danglingEnds": 90,
+    "acuteAngles": 31,
+    "nonOrthogonal": 365,
+    "trackOverPad": 0,
+    "clearance": 0,
+    "silkscreenFlipped": 8,
+    "overlappingVias": 0,
+    "singleLayerVias": 35,
+    "widthMismatches": 4,
+    "duplicateSegments": 9,
+    "parallelCoupling": 44,
+    "antennaKeepout": 1,
+    "netlessPours": 0,
+    "viaCrossesPlane": 0,
+    "floatingIslands": 1,
+    "powerNotPoured": 0,
+    "netlessViaInPad": 0,
+    "widthUnderSpec": 3,
+    "silkOverPad": 0,
+    "silkOffBoard": 0,
+    "decapTooFar": 16,
+    "viaInPad": 42,
+    "copperNearEdge": 0,
+    "fiducialMissing": 1,
+    "zoneViolation": 0,
+    "internalOnEdge": 0,
+    "connectorPlugClearance": 0,
+    "connectorMatingBlocked": 0,
+    "connectorOpeningInward": 0,
+    "errors": 8,
+    "warnings": 637,
+    "infos": 5,
+    "total": 650
+  },
+  "standaloneFindings": [
+    {
+      "type": "duplicate-segment",
+      "level": "WARN",
+      "net": "I2SW",
+      "layer": 1,
+      "primitives": [
+        "f38a32daf03232c4",
+        "90a33ea6d2034d6e"
+      ],
+      "message": "collinear overlapping copper (10 mil overlap) — redundant/mergeable"
+    },
+    {
+      "type": "duplicate-segment",
+      "level": "WARN",
+      "net": "I2SW",
+      "layer": 1,
+      "primitives": [
+        "b80fb543792b0fcb",
+        "940872bc84494447"
+      ],
+      "message": "collinear overlapping copper (5 mil overlap) — redundant/mergeable"
+    },
+    {
+      "type": "duplicate-segment",
+      "level": "WARN",
+      "net": "SPKP",
+      "layer": 1,
+      "primitives": [
+        "597934d642d8df81",
+        "d16f0412b2dcd93b"
+      ],
+      "message": "collinear overlapping copper (21 mil overlap) — redundant/mergeable"
+    },
+    {
+      "type": "duplicate-segment",
+      "level": "WARN",
+      "net": "SPKN",
+      "layer": 1,
+      "primitives": [
+        "c8f3b89301dacf5d",
+        "f58f5daff6de5a6b"
+      ],
+      "message": "collinear overlapping copper (21 mil overlap) — redundant/mergeable"
+    },
+    {
+      "type": "duplicate-segment",
+      "level": "WARN",
+      "net": "I2C_SCL",
+      "layer": 16,
+      "primitives": [
+        "134bd296fb8b0899",
+        "f0a8422a78e54a35"
+      ],
+      "message": "collinear overlapping copper (6 mil overlap) — redundant/mergeable"
+    },
+    {
+      "type": "duplicate-segment",
+      "level": "WARN",
+      "net": "I2C_SCL",
+      "layer": 16,
+      "primitives": [
+        "e632d0e235a5e8f4",
+        "ce6b413dde8f465c"
+      ],
+      "message": "collinear overlapping copper (11 mil overlap) — redundant/mergeable"
+    },
+    {
+      "type": "duplicate-segment",
+      "level": "WARN",
+      "net": "+3V3",
+      "layer": 1,
+      "primitives": [
+        "8701e13e8cd4b5b1",
+        "69a94a8c8350f5ba"
+      ],
+      "message": "collinear overlapping copper (24 mil overlap) — redundant/mergeable"
+    },
+    {
+      "type": "duplicate-segment",
+      "level": "WARN",
+      "net": "WS",
+      "layer": 2,
+      "primitives": [
+        "6ab91d31fa404bf2",
+        "cbc0c4394a7385da"
+      ],
+      "message": "collinear overlapping copper (26 mil overlap) — redundant/mergeable"
+    },
+    {
+      "type": "duplicate-segment",
+      "level": "WARN",
+      "net": "+3V3",
+      "layer": 18,
+      "primitives": [
+        "5979fbe7c416285c",
+        "c68eb1ceb8c2f86e"
+      ],
+      "message": "collinear overlapping copper (6 mil overlap) — redundant/mergeable"
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "ERROR",
+      "layer": 3,
+      "designator": "OK-14GF024-04",
+      "primitives": [
+        "71743cded05077f8e40"
+      ],
+      "message": "designator 'OK-14GF024-04' is on the top silkscreen but its component sits on the bottom side — silkscreen flipped to the wrong side [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "ERROR",
+      "layer": 4,
+      "designator": "J2",
+      "primitives": [
+        "71743cded05077f8e41"
+      ],
+      "message": "silkscreen text 'J2' on the bottom silk is reversed — it reads backwards (放反) [规范 §11.2 丝印须清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 1656.65,
+        "y": -478
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "ERROR",
+      "layer": 3,
+      "designator": "OK-14GF024-04",
+      "primitives": [
+        "71743cded05077f8e0"
+      ],
+      "message": "designator 'OK-14GF024-04' is on the top silkscreen but its component sits on the bottom side — silkscreen flipped to the wrong side [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "ERROR",
+      "layer": 3,
+      "designator": "C0603",
+      "primitives": [
+        "9ab0387fbf66ed94e17"
+      ],
+      "message": "designator 'C0603' is on the top silkscreen but its component sits on the bottom side — silkscreen flipped to the wrong side [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "ERROR",
+      "layer": 3,
+      "designator": "CL10A105KB8NNNC",
+      "primitives": [
+        "9ab0387fbf66ed94e0"
+      ],
+      "message": "designator 'CL10A105KB8NNNC' is on the top silkscreen but its component sits on the bottom side — silkscreen flipped to the wrong side [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "ERROR",
+      "layer": 3,
+      "designator": "C0603",
+      "primitives": [
+        "15f39e518f5c41c3"
+      ],
+      "message": "designator 'C0603' is on the top silkscreen but its component sits on the bottom side — silkscreen flipped to the wrong side [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "ERROR",
+      "layer": 4,
+      "designator": "C71",
+      "primitives": [
+        "f62630831b5240a9"
+      ],
+      "message": "silkscreen text 'C71' on the bottom silk is reversed — it reads backwards (放反) [规范 §11.2 丝印须清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 857.1,
+        "y": -115
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "ERROR",
+      "layer": 3,
+      "designator": "CL10A106KP8NNNC",
+      "primitives": [
+        "1970f036b22d4b0b"
+      ],
+      "message": "designator 'CL10A106KP8NNNC' is on the top silkscreen but its component sits on the bottom side — silkscreen flipped to the wrong side [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "GND",
+      "designator": "U10",
+      "primitives": [
+        "e4d2f5027a830957"
+      ],
+      "message": "via sits ON pad U10.7 (net GND) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 699.93,
+        "y": -397.6
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "GND",
+      "designator": "SW1",
+      "primitives": [
+        "783da5ee23b00223"
+      ],
+      "message": "via sits ON pad SW1.2 (net GND) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 433.35,
+        "y": -1049.2
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "PBYP",
+      "designator": "C49",
+      "primitives": [
+        "57f808907320419d"
+      ],
+      "message": "via sits ON pad C49.1 (net PBYP) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 324.8,
+        "y": -647.64
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "PBYP",
+      "designator": "U10",
+      "primitives": [
+        "3d21284d610d4769"
+      ],
+      "message": "via sits ON pad U10.2 (net PBYP) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 691.93,
+        "y": -588.18
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "ASCL",
+      "designator": "R25",
+      "primitives": [
+        "fa59501b96594708"
+      ],
+      "message": "via sits ON pad R25.2 (net ASCL) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 466.67,
+        "y": -507.87
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "MCLK",
+      "designator": "R40",
+      "primitives": [
+        "57debc9bd910414b"
+      ],
+      "message": "via sits ON pad R40.2 (net MCLK) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 702.68,
+        "y": -687.81
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "GND",
+      "designator": "R6",
+      "primitives": [
+        "da1583a4cf724fa7"
+      ],
+      "message": "via sits ON pad R6.2 (net GND) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 842.09,
+        "y": -976.13
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "GND",
+      "designator": "C37",
+      "primitives": [
+        "427b67b691344d28"
+      ],
+      "message": "via sits ON pad C37.2 (net GND) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 1652,
+        "y": -520
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "+3V3",
+      "designator": "U9",
+      "primitives": [
+        "987d0775efe74942"
+      ],
+      "message": "via sits ON pad U9.4 (net +3V3) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 462.85,
+        "y": -427.41
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "I2C_SCL",
+      "designator": "U5",
+      "primitives": [
+        "73921ed586214404"
+      ],
+      "message": "via sits ON pad U5.13 (net I2C_SCL) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 798.04,
+        "y": -670.4
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "DVREF",
+      "designator": "C42",
+      "primitives": [
+        "3731fc228255488f"
+      ],
+      "message": "via sits ON pad C42.1 (net DVREF) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 312.2,
+        "y": -498.03
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "ASDO",
+      "designator": "R26",
+      "primitives": [
+        "47913a01961f4f4a"
+      ],
+      "message": "via sits ON pad R26.1 (net ASDO) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 512.23,
+        "y": -887.99
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "BCLK",
+      "designator": "U9",
+      "primitives": [
+        "d3187510a30b4c6c"
+      ],
+      "message": "via sits ON pad U9.6 (net BCLK) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 506.82,
+        "y": -405.87
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "WS",
+      "designator": "R42",
+      "primitives": [
+        "54682414d9014921"
+      ],
+      "message": "via sits ON pad R42.2 (net WS) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 840.55,
+        "y": -852.23
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "AOUTP",
+      "designator": "U9",
+      "primitives": [
+        "37e38d5036af466a"
+      ],
+      "message": "via sits ON pad U9.12 (net AOUTP) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 468.51,
+        "y": -296.96
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "AOUTP",
+      "designator": "C54",
+      "primitives": [
+        "f60d39b4a7e4432c"
+      ],
+      "message": "via sits ON pad C54.1 (net AOUTP) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 519.81,
+        "y": -496.06
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "DSDA",
+      "designator": "U9",
+      "primitives": [
+        "36fb91d0b9a54043"
+      ],
+      "message": "via sits ON pad U9.19 (net DSDA) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 373.9,
+        "y": -389.16
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "DSDA",
+      "designator": "R33",
+      "primitives": [
+        "414a385f498d4198"
+      ],
+      "message": "via sits ON pad R33.2 (net DSDA) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 296,
+        "y": -384
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "I2C_SCL",
+      "designator": "U16",
+      "primitives": [
+        "fe19e06fafcf47a8"
+      ],
+      "message": "via sits ON pad U16.5 (net I2C_SCL) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 152,
+        "y": -652
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "GND",
+      "designator": "R56",
+      "primitives": [
+        "7fb5fc025907496f"
+      ],
+      "message": "via sits ON pad R56.2 (net GND) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 236,
+        "y": -736
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "WS",
+      "designator": "R42",
+      "primitives": [
+        "48d32a701afe4252"
+      ],
+      "message": "via sits ON pad R42.2 (net WS) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 859.55,
+        "y": -852.23
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "I2SW",
+      "designator": "R42",
+      "primitives": [
+        "fbd51548aa7a41d4"
+      ],
+      "message": "via sits ON pad R42.1 (net I2SW) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 844.79,
+        "y": -908.9
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "I2SW",
+      "designator": "U1",
+      "primitives": [
+        "f40e44499faa40cc"
+      ],
+      "message": "via sits ON pad U1.4 (net I2SW) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 917.48,
+        "y": -445.47
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "QSPI_D0",
+      "designator": "U1",
+      "primitives": [
+        "7f26f79574914d8b"
+      ],
+      "message": "via sits ON pad U1.19 (net QSPI_D0) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 1168,
+        "y": -980
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "QSPI_D1",
+      "designator": "U1",
+      "primitives": [
+        "b541ba39633b4cba"
+      ],
+      "message": "via sits ON pad U1.18 (net QSPI_D1) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 1128,
+        "y": -980
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "GND",
+      "designator": "U1",
+      "primitives": [
+        "5368d4c7ad944a46"
+      ],
+      "message": "via sits ON pad U1.1 (net GND) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 884,
+        "y": -288
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "+5V",
+      "designator": "J9",
+      "primitives": [
+        "9fc5cf4aeba57a15"
+      ],
+      "message": "via sits ON pad J9.1 (net +5V) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 816,
+        "y": -1208
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "+5V",
+      "designator": "J9",
+      "primitives": [
+        "22215e64edf8052b"
+      ],
+      "message": "via sits ON pad J9.1 (net +5V) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 792,
+        "y": -1200
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "GND",
+      "designator": "U6",
+      "primitives": [
+        "f9ef12eb8a522963"
+      ],
+      "message": "via sits ON pad U6.7 (net GND) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 514,
+        "y": -1261
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "GND",
+      "designator": "J9",
+      "primitives": [
+        "e25b52a27bc52303"
+      ],
+      "message": "via sits ON pad J9.2 (net GND) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 846,
+        "y": -1224
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "BST",
+      "designator": "U2",
+      "primitives": [
+        "0da27eb7b4c72e7f"
+      ],
+      "message": "via sits ON pad U2.6 (net BST) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 420.44,
+        "y": -540.99
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "BOOT",
+      "designator": "SW1",
+      "primitives": [
+        "7fe6145d0f24faa9"
+      ],
+      "message": "via sits ON pad SW1.1 (net BOOT) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 635.1,
+        "y": -1057.5
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "M1PR",
+      "designator": "C24",
+      "primitives": [
+        "d337b6c9c9bd693d"
+      ],
+      "message": "via sits ON pad C24.1 (net M1PR) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 740.7,
+        "y": -1185
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "MBIAS",
+      "designator": "R46",
+      "primitives": [
+        "a438e10110c6d726"
+      ],
+      "message": "via sits ON pad R46.1 (net MBIAS) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 1133,
+        "y": -1237
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "MBIAS",
+      "designator": "R45",
+      "primitives": [
+        "13e037b4791f88b7"
+      ],
+      "message": "via sits ON pad R45.1 (net MBIAS) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 1116,
+        "y": -1039
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "GND",
+      "designator": "C29",
+      "primitives": [
+        "4d73f3be33a4d059"
+      ],
+      "message": "via sits ON pad C29.2 (net GND) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 528.4,
+        "y": -1052.2
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "+3V3",
+      "designator": "U6",
+      "primitives": [
+        "14f2100250ddad7a"
+      ],
+      "message": "via sits ON pad U6.1 (net +3V3) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 470.3,
+        "y": -1328.2
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "M4P",
+      "designator": "C34",
+      "primitives": [
+        "a1738a2240c73853"
+      ],
+      "message": "via sits ON pad C34.1 (net M4P) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 1645,
+        "y": -982.2
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "RFP34",
+      "designator": "C35",
+      "primitives": [
+        "7667ac40f86d97d1"
+      ],
+      "message": "via sits ON pad C35.1 (net RFP34) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 1645,
+        "y": -863
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "RFQ34",
+      "designator": "C36",
+      "primitives": [
+        "44da55be3b9ca1f9"
+      ],
+      "message": "via sits ON pad C36.1 (net RFQ34) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 867.2,
+        "y": -1278.4
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "M3P",
+      "designator": "C39",
+      "primitives": [
+        "6407b1ed01e363a7"
+      ],
+      "message": "via sits ON pad C39.2 (net M3P) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 854.4,
+        "y": -577.5
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "AEC_N",
+      "designator": "R30",
+      "primitives": [
+        "60985e4d3ac1881d"
+      ],
+      "message": "via sits ON pad R30.1 (net AEC_N) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 775.66,
+        "y": -593.39
+      }
+    },
+    {
+      "type": "floating-track-island",
+      "level": "WARN",
+      "net": "DVREF",
+      "layer": 18,
+      "primitives": [
+        "30b86a714b5b4353",
+        "36f096b2582d491c",
+        "41fc57a232f14694",
+        "6ec6d59df66a4955",
+        "aaec26557de84c19"
+      ],
+      "message": "island of 5 connected track(s) anchors to NO pad — an entire floating copper group (dangling-end can't see it: members anchor each other); wire it to a pad or delete it (`pcb track-delete --ids …`)",
+      "at": {
+        "x": 359.26,
+        "y": -473.99
+      }
+    },
+    {
+      "type": "width-under-spec",
+      "level": "WARN",
+      "net": "+3V3",
+      "primitives": [
+        "8bcd06ef530e942b"
+      ],
+      "widths": [
+        5.9,
+        9.84
+      ],
+      "message": "power net +3V3: 107 track(s) below the power-branch spec width 9.84 mil (thinnest 5.9 mil) — widen for current capacity (route-short sizes by role; pour it instead, or --width-power to override) [规范 §1.2 推荐线宽 — pcb-design-rules.md]",
+      "at": {
+        "x": 65.44,
+        "y": -231.61
+      }
+    },
+    {
+      "type": "width-under-spec",
+      "level": "WARN",
+      "net": "+5V",
+      "primitives": [
+        "132de06bfa5b9784"
+      ],
+      "widths": [
+        5.9,
+        15.75
+      ],
+      "message": "power net +5V: 34 track(s) below the power-trunk spec width 15.7 mil (thinnest 5.9 mil) — widen for current capacity (route-short sizes by role; pour it instead, or --width-power to override) [规范 §1.2 推荐线宽 — pcb-design-rules.md]",
+      "at": {
+        "x": 509.84,
+        "y": -647.07
+      }
+    },
+    {
+      "type": "width-under-spec",
+      "level": "WARN",
+      "net": "GND",
+      "primitives": [
+        "5c0b97e672535ed1"
+      ],
+      "widths": [
+        5.9,
+        19.69
+      ],
+      "message": "power net GND: 334 track(s) below the gnd spec width 19.7 mil (thinnest 5.9 mil) — widen for current capacity (route-short sizes by role; pour it instead, or --width-power to override) [规范 §1.2 推荐线宽 — pcb-design-rules.md]",
+      "at": {
+        "x": 703.69,
+        "y": -399.41
+      }
+    }
+  ],
+  "gerberGeometry": {
+    "padProbes": 385,
+    "connectedNetNames": 79,
+    "unnamedPads": 37,
+    "missingPads": 0,
+    "splitNets": 0,
+    "mixedNetGroups": 0,
+    "pth": 338,
+    "viaSubset": 338,
+    "maskOpeningsTouchingDrillTop": 33,
+    "maskOpeningsTouchingDrillBottom": 4,
+    "distinctDrillsInMask": 36,
+    "coveredPadCenters": 0
+  },
+  "sha256": {
+    "PCB1.epcb2": "3125a9e7da113d83f93770b4cb196970c97e48e207879dfefd252204d6557f29",
+    "PCB1-主控板采购BOM.csv": "641124cab7c80107910c5f0d7cb1a9ac7e81257c12bcbfb8451eb147898762c3",
+    "PCB1-fab.zip": "370817ed9070e2b5665f6e77c710f9ae4b56dd5751469c100668ef872b531f2b",
+    "PCB1-pos.csv": "87a16c081d028c16baaff8c5e0692951e925f716b5a30566aaa26a95496cccd1",
+    "PCB1-netlist.csv": "27dc3d19144f2d7c999762d04a9af3f95e699ddc7aef2dd516b9c399a836709d",
+    "主控板总原理图.esch2": "c61094c81e0982996a39222abbdb3eca063626f7113f3fa615930d4aaae78bce"
+  },
+  "schematicComparison": {
+    "matchedPins": 377,
+    "explicitNoConnect": 37,
+    "mismatches": 0
+  },
+  "hashConvention": "Git LF text, binary unchanged"
+}
