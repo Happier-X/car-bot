@@ -77984,13 +77984,13 @@
             "PCB1 C13 装配包络"
           ],
           "corner": [
-            -23.1184,
+            -23.4684,
             -12.7,
-            29.51
+            30.2282
           ],
-          "height": "6.6",
+          "height": "4.3",
           "id": 1330,
-          "length": "6.6",
+          "length": "7.3",
           "name": "PCB1 C13 装配包络",
           "operation": "new_body",
           "param_names": [
@@ -78003,7 +78003,7 @@
           ],
           "suppressed": false,
           "type": "box",
-          "width": "5.8"
+          "width": "2.8"
         }
       }
     },
@@ -78325,9 +78325,9 @@
             "PCB1 C5 装配包络"
           ],
           "corner": [
-            -23.9,
+            -22.5068,
             -12.7,
-            34.15
+            34.8246
           ],
           "height": "1",
           "id": 1341,
@@ -78542,13 +78542,13 @@
             "PCB1 C46 装配包络"
           ],
           "corner": [
-            -23.98,
+            -21.7916,
             -12.7,
-            30.659
+            29.4866
           ],
-          "height": "1",
+          "height": "0.5",
           "id": 1348,
-          "length": "0.5",
+          "length": "1",
           "name": "PCB1 C46 装配包络",
           "operation": "new_body",
           "param_names": [

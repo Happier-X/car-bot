@@ -1,12 +1,12 @@
 {
   "documentUuid": "48339909dc065e1a",
-  "semanticSha256": "0811fec094697f523f3887360dda0fd03134cde06cb8ec2425b4c762df4581af",
+  "semanticSha256": "211738871640376fbcca02a162ea4d647b6455e5d8e5261d163727864dc140e4",
   "nativeDrc": {
     "passed": true,
     "total": 0
   },
   "copperLayers": 8,
-  "lines": 2005,
+  "lines": 2001,
   "vias": 338,
   "components": 105,
   "pads": 385,
@@ -14,21 +14,12 @@
   "samePadNetsBeforeAndAfter": true,
   "moved": [
     "C13",
-    "C40",
-    "C43",
-    "C46",
-    "C52",
-    "C53",
-    "J3",
-    "MK1",
-    "R9",
-    "R31",
-    "R34",
-    "R41"
+    "C5",
+    "C46"
   ],
   "posReconciled": 105,
   "standaloneCheck": {
-    "danglingEnds": 90,
+    "danglingEnds": 88,
     "acuteAngles": 31,
     "nonOrthogonal": 365,
     "trackOverPad": 0,
@@ -36,7 +27,7 @@
     "silkscreenFlipped": 8,
     "overlappingVias": 0,
     "singleLayerVias": 35,
-    "widthMismatches": 4,
+    "widthMismatches": 3,
     "duplicateSegments": 9,
     "parallelCoupling": 44,
     "antennaKeepout": 1,
@@ -58,9 +49,9 @@
     "connectorMatingBlocked": 0,
     "connectorOpeningInward": 0,
     "errors": 8,
-    "warnings": 637,
-    "infos": 5,
-    "total": 650
+    "warnings": 635,
+    "infos": 4,
+    "total": 647
   },
   "standaloneFindings": [
     {
@@ -885,16 +876,16 @@
       "level": "WARN",
       "net": "+3V3",
       "primitives": [
-        "8bcd06ef530e942b"
+        "6f64111c7c712656"
       ],
       "widths": [
         5.9,
         9.84
       ],
-      "message": "power net +3V3: 107 track(s) below the power-branch spec width 9.84 mil (thinnest 5.9 mil) — widen for current capacity (route-short sizes by role; pour it instead, or --width-power to override) [规范 §1.2 推荐线宽 — pcb-design-rules.md]",
+      "message": "power net +3V3: 104 track(s) below the power-branch spec width 9.84 mil (thinnest 5.9 mil) — widen for current capacity (route-short sizes by role; pour it instead, or --width-power to override) [规范 §1.2 推荐线宽 — pcb-design-rules.md]",
       "at": {
-        "x": 65.44,
-        "y": -231.61
+        "x": 372.53,
+        "y": -666.58
       }
     },
     {
@@ -925,7 +916,7 @@
         5.9,
         19.69
       ],
-      "message": "power net GND: 334 track(s) below the gnd spec width 19.7 mil (thinnest 5.9 mil) — widen for current capacity (route-short sizes by role; pour it instead, or --width-power to override) [规范 §1.2 推荐线宽 — pcb-design-rules.md]",
+      "message": "power net GND: 335 track(s) below the gnd spec width 19.7 mil (thinnest 5.9 mil) — widen for current capacity (route-short sizes by role; pour it instead, or --width-power to override) [规范 §1.2 推荐线宽 — pcb-design-rules.md]",
       "at": {
         "x": 703.69,
         "y": -399.41
@@ -947,17 +938,59 @@
     "coveredPadCenters": 0
   },
   "sha256": {
-    "PCB1.epcb2": "3125a9e7da113d83f93770b4cb196970c97e48e207879dfefd252204d6557f29",
-    "PCB1-主控板采购BOM.csv": "641124cab7c80107910c5f0d7cb1a9ac7e81257c12bcbfb8451eb147898762c3",
-    "PCB1-fab.zip": "370817ed9070e2b5665f6e77c710f9ae4b56dd5751469c100668ef872b531f2b",
-    "PCB1-pos.csv": "87a16c081d028c16baaff8c5e0692951e925f716b5a30566aaa26a95496cccd1",
-    "PCB1-netlist.csv": "27dc3d19144f2d7c999762d04a9af3f95e699ddc7aef2dd516b9c399a836709d",
-    "主控板总原理图.esch2": "c61094c81e0982996a39222abbdb3eca063626f7113f3fa615930d4aaae78bce"
+    "PCB1.epcb2": "c2814b03986ef3c81f3d2419c771c402f3ea6c76de40fc1b9e63e1fe69f9f65a",
+    "PCB1-主控板采购BOM.csv": "b1a62aaefbdfb249978b6f4f1677ac4a80c1fb617cd88b42ca1021d0eefdc0ce",
+    "PCB1-fab.zip": "ef9e0056babda1e0d6a3099d44d808067aaf521874cb92fa633711b916ad8527",
+    "PCB1-pos.csv": "4d2ba39f481bb57729d544ed7f15e766fd2ee634e8b5a6e85f619c001080d14b",
+    "PCB1-netlist.csv": "d2a937453eb208f2dc3f6176bb47dd15589e811341afcd57541e99eaacd30165",
+    "主控板总原理图.esch2": "b1e1ddd38d2c92ee72a718ebcaf5deacb76ee88e1a00270b9db0b9012abc5b99"
   },
   "schematicComparison": {
     "matchedPins": 377,
     "explicitNoConnect": 37,
     "mismatches": 0
   },
-  "hashConvention": "Git LF text, binary unchanged"
+  "hashConvention": "Git LF text, binary unchanged",
+  "revision": {
+    "base": "155abc1",
+    "C13": "10TPE220MIL / C347538",
+    "bodyMm": [
+      7.3,
+      4.3,
+      2.8
+    ],
+    "modelTransformMil": "287.402,169.291,110.2363,0,0,0,-0.1,0,0",
+    "schematicDRC": 0,
+    "schCheck": [
+      {
+        "at": {
+          "x": 300,
+          "y": 160
+        },
+        "designator": "C3",
+        "level": "warn",
+        "message": "导线触碰该引脚但网表未将其归入任何 net(疑似漏连:未编译网表或仅几何贴合未真正连通)",
+        "pins": [
+          "1"
+        ],
+        "primitiveId": "ff84bdc439c4859a",
+        "type": "geom-net-mismatch"
+      },
+      {
+        "at": {
+          "x": 300,
+          "y": 200
+        },
+        "designator": "C3",
+        "level": "warn",
+        "message": "导线触碰该引脚但网表未将其归入任何 net(疑似漏连:未编译网表或仅几何贴合未真正连通)",
+        "pins": [
+          "2"
+        ],
+        "primitiveId": "ff84bdc439c4859a",
+        "type": "geom-net-mismatch"
+      }
+    ],
+    "pcbDRC": 0
+  }
 }

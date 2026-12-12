@@ -1782,12 +1782,12 @@
     ],
     [
       "PCB1 C13 装配包络",
-      -23.1184,
+      -23.4684,
       -12.7,
-      29.51,
-      -16.5184,
-      -6.9,
-      36.11
+      30.2282,
+      -16.1684,
+      -9.9,
+      34.5282
     ],
     [
       "PCB1 J3 装配包络",
@@ -1881,12 +1881,12 @@
     ],
     [
       "PCB1 C5 装配包络",
-      -23.9,
+      -22.5068,
       -12.7,
-      34.15,
-      -23.4,
+      34.8246,
+      -22.0068,
       -12.1,
-      35.15
+      35.8246
     ],
     [
       "PCB1 C6 装配包络",
@@ -1944,12 +1944,12 @@
     ],
     [
       "PCB1 C46 装配包络",
-      -23.98,
+      -21.7916,
       -12.7,
-      30.659,
-      -23.48,
+      29.4866,
+      -20.7916,
       -12.1,
-      31.659
+      29.9866
     ],
     [
       "PCB1 C47 装配包络",
@@ -2252,7 +2252,7 @@
       "pitch": -18,
       "checks": [
         {
-          "candidates": 195,
+          "candidates": 196,
           "skipped": 0,
           "unchecked": 0,
           "contacts": [
@@ -2294,7 +2294,7 @@
           ]
         },
         {
-          "candidates": 419,
+          "candidates": 416,
           "skipped": 0,
           "unchecked": 0,
           "contacts": []
@@ -2312,7 +2312,7 @@
       "pitch": 18,
       "checks": [
         {
-          "candidates": 363,
+          "candidates": 362,
           "skipped": 0,
           "unchecked": 0,
           "contacts": [
@@ -2324,7 +2324,7 @@
           ]
         },
         {
-          "candidates": 479,
+          "candidates": 477,
           "skipped": 0,
           "unchecked": 0,
           "contacts": []
@@ -2354,7 +2354,7 @@
           ]
         },
         {
-          "candidates": 449,
+          "candidates": 447,
           "skipped": 0,
           "unchecked": 0,
           "contacts": []
@@ -2384,7 +2384,7 @@
           ]
         },
         {
-          "candidates": 422,
+          "candidates": 419,
           "skipped": 0,
           "unchecked": 0,
           "contacts": []
@@ -2414,7 +2414,7 @@
           ]
         },
         {
-          "candidates": 382,
+          "candidates": 383,
           "skipped": 0,
           "unchecked": 0,
           "contacts": []
@@ -2444,7 +2444,7 @@
           ]
         },
         {
-          "candidates": 382,
+          "candidates": 380,
           "skipped": 0,
           "unchecked": 0,
           "contacts": []
@@ -2494,8 +2494,8 @@
     }
   ],
   "sha256": {
-    "car-bot-整机结构.json": "5f45393f6c105a23ba9c7bc43a63979fd308658026acd20cb8cf80c08370cfda",
-    "car-bot-整机结构.sc": "c53134d25a7ebe73c483504543a20dd9f311b82585cc95daf57d2eb9484ffb2d",
-    "car-bot-整机结构.step": "2a96906b4836b73e7327d5439e418a128a870c861dc714d567fa120655e26eae"
+    "car-bot-整机结构.json": "0eec756a72b404e2f4689dfdfca78fb621096bb9ceafeefa1c877740e70466cf",
+    "car-bot-整机结构.sc": "cb17749d6ebbad6d4f04690f75d2848af7878870ca7742258833afff38cb2d90",
+    "car-bot-整机结构.step": "f4284fbe325f986a84025a93db1a887253995582f111681f975199ffbbe1d74a"
   }
 }
