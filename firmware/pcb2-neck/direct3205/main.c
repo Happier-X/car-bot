@@ -20,6 +20,7 @@ typedef struct {
     int phase;          // electrical rotor angle at center, one turn = 4096
     int limit;          // degrees, inside the measured stops
     int amplitude;      // maximum phase duty excursion in timer counts
+    int16_t hold_cos, hold_sin; // signed pitch feedforward in PWM counts, zero disables
 } Calibration;
 
 // Both axes must be measured before either output can be armed.
@@ -54,6 +55,8 @@ static bool calibrated(void)
             c->phase < 0 || c->phase >= TURN ||
             c->limit <= 0 || c->limit > limits[i] ||
             c->amplitude <= 0 || c->amplitude > PERIOD / 16) return false;
+        if (magnitude(c->hold_cos) + magnitude(c->hold_sin) >
+            (i ? c->amplitude : 0)) return false;
         // Keep the full travel away from the analog output discontinuity.
         int margin = (c->limit + 4) * TURN / 360 + 32;
         if (c->center < margin || c->center >= TURN - margin) return false;
@@ -184,7 +187,13 @@ static bool control(int i)
     if (magnitude(error) > 45) {
         if (++a->stalled >= 250) return false;
     } else a->stalled = 0;
-    int q = clamp(2 * error - a->velocity / 4, c->amplitude);
+    // Mechanical angle, independent of rotor phase and pole count.
+    int hold = 0;
+    if (i && (c->hold_cos || c->hold_sin)) {
+        hold = (c->hold_cos * sine(a->position + TURN / 4) +
+                c->hold_sin * sine(a->position)) / 1024;
+    }
+    int q = clamp(2 * error - a->velocity / 4 + hold, c->amplitude);
     a->drive += clamp(q - a->drive, 2);
     commutate(i, a->drive);
     return true;
