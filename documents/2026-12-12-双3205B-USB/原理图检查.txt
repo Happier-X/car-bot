@@ -1,0 +1,21 @@
+sch check: 16 finding(s) — 0 floating pin(s)/0 comp, 0 geom-net mismatch(es), 0 net-marker mismatch(es), 0 multi-net wire(s), 0 wire-contact(s), 0 wire-crossing(s), 0 wire-over-pin(s), 0 zero-length wire(s), 0 dangling wire(s), 0 duplicate-net-marker(s), 0 titleblock-overlap(s), 1 out-of-sheet, 11 marker-overlap(s), 2 missing-deliverable(partition/titleblock), 0 folded-net-label(s), 0 redundant-net-marker(s), 0 reversed-net-flag(s), 1 polarity-convention outlier(s)
+  WARN   polarity-convention-outlier  C72  极性脚约定与同页多数不一致:该电容电源侧接在 pin 2(GND 侧为 pin 1),同页 14 颗同类中 13 颗电源侧为 pin 1 —— 钽/电解电容反接有热失控风险务必核对;MLCC 无极性可忽略 (#183)  [2,1]  nets=[3V3_PCB2,GND]
+  WARN   marker-overlap     1a5f85315059c61c  GND(netflag) 与 GND(netflag) 视觉重叠 10.00×11.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset  marker=GND wire=
+  WARN   marker-overlap     1a5f85315059c61c  GND(netflag) 与 GND(netflag) 视觉重叠 10.00×11.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset  marker=GND wire=
+  WARN   marker-overlap     R54  R54(part) 与 EN_DIV(netport) 视觉重叠 5.00×9.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset
+  WARN   marker-overlap     41942733997abe2c  GND(netflag) 与 GND(netflag) 视觉重叠 10.00×11.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset  marker=GND wire=
+  WARN   marker-overlap     U15  U15(part) 与 VBUS_RAW(netflag) 视觉重叠 18.50×12.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset
+  WARN   marker-overlap     4755035008a6d135  GND(netflag) 与 VBUS_RAW(netflag) 视觉重叠 5.50×7.50 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset  marker=GND wire=
+  WARN   marker-overlap     J7  J7(part) 与 VBUS_RAW(netflag) 视觉重叠 18.50×12.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset
+  WARN   marker-overlap     53ad9162da21782d  USB_DP(netport) 与 GND(netflag) 视觉重叠 9.00×6.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset  marker=USB_DP wire=
+  WARN   marker-overlap     5bc324bc924f9db1  GND(netflag) 与 U15_ILM(netport) 视觉重叠 9.00×6.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset  marker=GND wire=
+  WARN   marker-overlap     99e7dba333f9e066  EN_DIV(netport) 与 EN_DIV(netport) 视觉重叠 31.00×11.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset  marker=EN_DIV wire=
+  WARN   marker-overlap     e4ea3c90ba99a8bc  EN_DIV(netport) 与 R53(part) 视觉重叠 5.00×9.00 — `sch destagger` 可自动搬(默认只算不动),或换方向/offset  marker=EN_DIV wire=
+  WARN   out-of-sheet       5e4c28f8e19c4527  sheet 的可见属性 Part Number 超出纸张（2334..2439 × 22..36）— 打印不出来；移回图内，或不需要显示时关闭该属性的显示
+  WARN   designator-overlap  R54  Designator overlaps body/marker/title/another designator; non-designator properties excluded
+  WARN   missing-partition  53 个器件的页没有功能分区框 — 铁律#15:`sch zones set` → `sch zone-draw`(整纸版式 `--mode partition`);交付前必须有
+  WARN   missing-titleblock  图签未填:Name(图纸标题)、Drawed(设计者)、Description(图纸说明) — 交付图必须能认领(`sch titleblock --data '{"Name":"…","Drawed":"…"}'`)
+→ marker overlap: net markers cover a part/each other — `sch destagger` plans the fix (add --apply to land it; it re-verifies and rolls back on any electrical regression), or re-run autoconnect with more offset
+→ missing-partition: 多器件页没画功能分区框(铁律#15) — `sch zones set`→`sch zone-draw`(整纸版式 --mode partition);若 `sch zone-plan` 报 partitionOverlap,先 `sch zone-arrange --apply` 或拆页,再画
+→ missing-titleblock: 图签必填项空着,交付图必须能认领 — `sch titleblock --data '{"Name":"…","Drawed":"…","Description":"…"}'`
+→ polarity: verify the flagged caps' rail pin against the page majority (钽/电解 reverse = thermal-runaway/fire risk); MLCC numbering is arbitrary — ignore if non-polarized (#183)
