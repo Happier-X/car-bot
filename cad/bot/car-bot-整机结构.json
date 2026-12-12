@@ -84146,13 +84146,13 @@
             "扬声器试装空间"
           ],
           "corner": [
-            -15.0,
-            7.5,
-            42.0
+            -15.1,
+            9.5,
+            41.9
           ],
-          "height": "20",
+          "height": "20.2",
           "id": 1379,
-          "length": "30",
+          "length": "33.5",
           "name": "Box47",
           "operation": "new_body",
           "param_names": [
@@ -84165,7 +84165,7 @@
           ],
           "suppressed": false,
           "type": "box",
-          "width": "9.5"
+          "width": "7.5"
         }
       }
     },
@@ -84225,6 +84225,1152 @@
             "d2996",
             "d2997",
             "d2998"
+          ],
+          "rotate_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "suppressed": false,
+          "translate": [
+            "0",
+            "0",
+            "0"
+          ],
+          "type": "move"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body_names": [
+            "MK1 硅胶导音套"
+          ],
+          "corner": [
+            -20.5444,
+            -11.62,
+            59.25
+          ],
+          "height": "12.25",
+          "id": 1382,
+          "length": "3",
+          "name": "Box48",
+          "operation": "new_body",
+          "param_names": [
+            "d2999",
+            "d3000",
+            "d3001"
+          ],
+          "requested_body_names": [
+            "MK1 硅胶导音套"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "3.8"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "base": [
+            -19.0444,
+            -12.0,
+            60.75
+          ],
+          "body_names": [
+            "MK1 硅胶导音套进音"
+          ],
+          "height": "2.5",
+          "id": 1383,
+          "name": "Cylinder134",
+          "operation": "cut",
+          "param_names": [
+            "d3002",
+            "d3003"
+          ],
+          "participants": [
+            "MK1 硅胶导音套"
+          ],
+          "radius": "(1.4 mm) / 2",
+          "requested_body_names": [
+            "MK1 硅胶导音套进音"
+          ],
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            -19.0444,
+            -9.6,
+            60.65
+          ],
+          "body_names": [
+            "MK1 硅胶导音套通道"
+          ],
+          "height": "11.6",
+          "id": 1384,
+          "name": "Cylinder135",
+          "operation": "cut",
+          "param_names": [
+            "d3004",
+            "d3005"
+          ],
+          "participants": [
+            "MK1 硅胶导音套"
+          ],
+          "radius": "(1.4 mm) / 2",
+          "requested_body_names": [
+            "MK1 硅胶导音套通道"
+          ],
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            -19.0444,
+            -9.6,
+            71.0
+          ],
+          "body_names": [
+            "MK1 硅胶导音套顶孔"
+          ],
+          "height": "4",
+          "id": 1385,
+          "name": "Cylinder136",
+          "operation": "new_body",
+          "param_names": [
+            "d3006",
+            "d3007"
+          ],
+          "radius": "(1.8 mm) / 2",
+          "requested_body_names": [
+            "MK1 硅胶导音套顶孔"
+          ],
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body_names": [
+            "MK2 硅胶导音套"
+          ],
+          "corner": [
+            13.112,
+            -11.62,
+            59.25
+          ],
+          "height": "12.25",
+          "id": 1386,
+          "length": "3",
+          "name": "Box49",
+          "operation": "new_body",
+          "param_names": [
+            "d3008",
+            "d3009",
+            "d3010"
+          ],
+          "requested_body_names": [
+            "MK2 硅胶导音套"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "3.8"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "base": [
+            14.612,
+            -12.0,
+            60.75
+          ],
+          "body_names": [
+            "MK2 硅胶导音套进音"
+          ],
+          "height": "2.5",
+          "id": 1387,
+          "name": "Cylinder137",
+          "operation": "cut",
+          "param_names": [
+            "d3011",
+            "d3012"
+          ],
+          "participants": [
+            "MK2 硅胶导音套"
+          ],
+          "radius": "(1.4 mm) / 2",
+          "requested_body_names": [
+            "MK2 硅胶导音套进音"
+          ],
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            14.612,
+            -9.6,
+            60.65
+          ],
+          "body_names": [
+            "MK2 硅胶导音套通道"
+          ],
+          "height": "11.6",
+          "id": 1388,
+          "name": "Cylinder138",
+          "operation": "cut",
+          "param_names": [
+            "d3013",
+            "d3014"
+          ],
+          "participants": [
+            "MK2 硅胶导音套"
+          ],
+          "radius": "(1.4 mm) / 2",
+          "requested_body_names": [
+            "MK2 硅胶导音套通道"
+          ],
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "base": [
+            14.612,
+            -9.6,
+            71.0
+          ],
+          "body_names": [
+            "MK2 硅胶导音套顶孔"
+          ],
+          "height": "4",
+          "id": 1389,
+          "name": "Cylinder139",
+          "operation": "new_body",
+          "param_names": [
+            "d3015",
+            "d3016"
+          ],
+          "radius": "(1.8 mm) / 2",
+          "requested_body_names": [
+            "MK2 硅胶导音套顶孔"
+          ],
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "angle": "chf_pitch_angle",
+          "bodies": [
+            "MK1 硅胶导音套",
+            "MK2 硅胶导音套",
+            "MK1 硅胶导音套顶孔",
+            "MK2 硅胶导音套顶孔"
+          ],
+          "id": 1390,
+          "name": "Move3",
+          "origin": [
+            0.0,
+            0.0,
+            51.0
+          ],
+          "param_names": [
+            "d3017",
+            "d3018",
+            "d3019",
+            "d3020"
+          ],
+          "rotate_axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "suppressed": false,
+          "translate": [
+            "0",
+            "0",
+            "0"
+          ],
+          "type": "move"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "angle": "yaw_only_angle",
+          "bodies": [
+            "MK1 硅胶导音套",
+            "MK2 硅胶导音套",
+            "MK1 硅胶导音套顶孔",
+            "MK2 硅胶导音套顶孔"
+          ],
+          "id": 1391,
+          "name": "Move4",
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "param_names": [
+            "d3021",
+            "d3022",
+            "d3023",
+            "d3024"
+          ],
+          "rotate_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "suppressed": false,
+          "translate": [
+            "0",
+            "0",
+            "0"
+          ],
+          "type": "move"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "id": 1392,
+          "keep_tools": false,
+          "name": "Combine79",
+          "operation": "cut",
+          "suppressed": false,
+          "target": "头壳",
+          "tools": [
+            "MK1 硅胶导音套顶孔",
+            "MK2 硅胶导音套顶孔"
+          ],
+          "type": "combine"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "base": [
+            -8.0,
+            17.0,
+            48.0
+          ],
+          "body_names": [
+            "出声孔0"
+          ],
+          "height": "4",
+          "id": 1393,
+          "name": "Cylinder140",
+          "operation": "new_body",
+          "param_names": [
+            "d3025",
+            "d3026"
+          ],
+          "radius": "(2.6 mm) / 2",
+          "requested_body_names": [
+            "出声孔0"
+          ],
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "base": [
+            -8.0,
+            17.0,
+            52.0
+          ],
+          "body_names": [
+            "出声孔1"
+          ],
+          "height": "4",
+          "id": 1394,
+          "name": "Cylinder141",
+          "operation": "new_body",
+          "param_names": [
+            "d3027",
+            "d3028"
+          ],
+          "radius": "(2.6 mm) / 2",
+          "requested_body_names": [
+            "出声孔1"
+          ],
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "base": [
+            -8.0,
+            17.0,
+            56.0
+          ],
+          "body_names": [
+            "出声孔2"
+          ],
+          "height": "4",
+          "id": 1395,
+          "name": "Cylinder142",
+          "operation": "new_body",
+          "param_names": [
+            "d3029",
+            "d3030"
+          ],
+          "radius": "(2.6 mm) / 2",
+          "requested_body_names": [
+            "出声孔2"
+          ],
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "base": [
+            -4.0,
+            17.0,
+            48.0
+          ],
+          "body_names": [
+            "出声孔3"
+          ],
+          "height": "4",
+          "id": 1396,
+          "name": "Cylinder143",
+          "operation": "new_body",
+          "param_names": [
+            "d3031",
+            "d3032"
+          ],
+          "radius": "(2.6 mm) / 2",
+          "requested_body_names": [
+            "出声孔3"
+          ],
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "base": [
+            -4.0,
+            17.0,
+            52.0
+          ],
+          "body_names": [
+            "出声孔4"
+          ],
+          "height": "4",
+          "id": 1397,
+          "name": "Cylinder144",
+          "operation": "new_body",
+          "param_names": [
+            "d3033",
+            "d3034"
+          ],
+          "radius": "(2.6 mm) / 2",
+          "requested_body_names": [
+            "出声孔4"
+          ],
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "base": [
+            -4.0,
+            17.0,
+            56.0
+          ],
+          "body_names": [
+            "出声孔5"
+          ],
+          "height": "4",
+          "id": 1398,
+          "name": "Cylinder145",
+          "operation": "new_body",
+          "param_names": [
+            "d3035",
+            "d3036"
+          ],
+          "radius": "(2.6 mm) / 2",
+          "requested_body_names": [
+            "出声孔5"
+          ],
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "base": [
+            0.0,
+            17.0,
+            48.0
+          ],
+          "body_names": [
+            "出声孔6"
+          ],
+          "height": "4",
+          "id": 1399,
+          "name": "Cylinder146",
+          "operation": "new_body",
+          "param_names": [
+            "d3037",
+            "d3038"
+          ],
+          "radius": "(2.6 mm) / 2",
+          "requested_body_names": [
+            "出声孔6"
+          ],
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "base": [
+            0.0,
+            17.0,
+            52.0
+          ],
+          "body_names": [
+            "出声孔7"
+          ],
+          "height": "4",
+          "id": 1400,
+          "name": "Cylinder147",
+          "operation": "new_body",
+          "param_names": [
+            "d3039",
+            "d3040"
+          ],
+          "radius": "(2.6 mm) / 2",
+          "requested_body_names": [
+            "出声孔7"
+          ],
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "base": [
+            0.0,
+            17.0,
+            56.0
+          ],
+          "body_names": [
+            "出声孔8"
+          ],
+          "height": "4",
+          "id": 1401,
+          "name": "Cylinder148",
+          "operation": "new_body",
+          "param_names": [
+            "d3041",
+            "d3042"
+          ],
+          "radius": "(2.6 mm) / 2",
+          "requested_body_names": [
+            "出声孔8"
+          ],
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "base": [
+            4.0,
+            17.0,
+            48.0
+          ],
+          "body_names": [
+            "出声孔9"
+          ],
+          "height": "4",
+          "id": 1402,
+          "name": "Cylinder149",
+          "operation": "new_body",
+          "param_names": [
+            "d3043",
+            "d3044"
+          ],
+          "radius": "(2.6 mm) / 2",
+          "requested_body_names": [
+            "出声孔9"
+          ],
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "base": [
+            4.0,
+            17.0,
+            52.0
+          ],
+          "body_names": [
+            "出声孔10"
+          ],
+          "height": "4",
+          "id": 1403,
+          "name": "Cylinder150",
+          "operation": "new_body",
+          "param_names": [
+            "d3045",
+            "d3046"
+          ],
+          "radius": "(2.6 mm) / 2",
+          "requested_body_names": [
+            "出声孔10"
+          ],
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "base": [
+            4.0,
+            17.0,
+            56.0
+          ],
+          "body_names": [
+            "出声孔11"
+          ],
+          "height": "4",
+          "id": 1404,
+          "name": "Cylinder151",
+          "operation": "new_body",
+          "param_names": [
+            "d3047",
+            "d3048"
+          ],
+          "radius": "(2.6 mm) / 2",
+          "requested_body_names": [
+            "出声孔11"
+          ],
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "base": [
+            8.0,
+            17.0,
+            48.0
+          ],
+          "body_names": [
+            "出声孔12"
+          ],
+          "height": "4",
+          "id": 1405,
+          "name": "Cylinder152",
+          "operation": "new_body",
+          "param_names": [
+            "d3049",
+            "d3050"
+          ],
+          "radius": "(2.6 mm) / 2",
+          "requested_body_names": [
+            "出声孔12"
+          ],
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "base": [
+            8.0,
+            17.0,
+            52.0
+          ],
+          "body_names": [
+            "出声孔13"
+          ],
+          "height": "4",
+          "id": 1406,
+          "name": "Cylinder153",
+          "operation": "new_body",
+          "param_names": [
+            "d3051",
+            "d3052"
+          ],
+          "radius": "(2.6 mm) / 2",
+          "requested_body_names": [
+            "出声孔13"
+          ],
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "base": [
+            8.0,
+            17.0,
+            56.0
+          ],
+          "body_names": [
+            "出声孔14"
+          ],
+          "height": "4",
+          "id": 1407,
+          "name": "Cylinder154",
+          "operation": "new_body",
+          "param_names": [
+            "d3053",
+            "d3054"
+          ],
+          "radius": "(2.6 mm) / 2",
+          "requested_body_names": [
+            "出声孔14"
+          ],
+          "suppressed": false,
+          "type": "cylinder"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "angle": "chf_pitch_angle",
+          "bodies": [
+            "出声孔0",
+            "出声孔1",
+            "出声孔2",
+            "出声孔3",
+            "出声孔4",
+            "出声孔5",
+            "出声孔6",
+            "出声孔7",
+            "出声孔8",
+            "出声孔9",
+            "出声孔10",
+            "出声孔11",
+            "出声孔12",
+            "出声孔13",
+            "出声孔14"
+          ],
+          "id": 1408,
+          "name": "Move5",
+          "origin": [
+            0.0,
+            0.0,
+            51.0
+          ],
+          "param_names": [
+            "d3055",
+            "d3056",
+            "d3057",
+            "d3058"
+          ],
+          "rotate_axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "suppressed": false,
+          "translate": [
+            "0",
+            "0",
+            "0"
+          ],
+          "type": "move"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "angle": "yaw_only_angle",
+          "bodies": [
+            "出声孔0",
+            "出声孔1",
+            "出声孔2",
+            "出声孔3",
+            "出声孔4",
+            "出声孔5",
+            "出声孔6",
+            "出声孔7",
+            "出声孔8",
+            "出声孔9",
+            "出声孔10",
+            "出声孔11",
+            "出声孔12",
+            "出声孔13",
+            "出声孔14"
+          ],
+          "id": 1409,
+          "name": "Move6",
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "param_names": [
+            "d3059",
+            "d3060",
+            "d3061",
+            "d3062"
+          ],
+          "rotate_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "suppressed": false,
+          "translate": [
+            "0",
+            "0",
+            "0"
+          ],
+          "type": "move"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "id": 1410,
+          "keep_tools": false,
+          "name": "Combine80",
+          "operation": "cut",
+          "suppressed": false,
+          "target": "头部后检修盖",
+          "tools": [
+            "出声孔0",
+            "出声孔1",
+            "出声孔2",
+            "出声孔3",
+            "出声孔4",
+            "出声孔5",
+            "出声孔6",
+            "出声孔7",
+            "出声孔8",
+            "出声孔9",
+            "出声孔10",
+            "出声孔11",
+            "出声孔12",
+            "出声孔13",
+            "出声孔14"
+          ],
+          "type": "combine"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "body_names": [
+            "扬声器密封垫试装"
+          ],
+          "corner": [
+            -11.0,
+            17.0,
+            44.6
+          ],
+          "height": "14.8",
+          "id": 1411,
+          "length": "22",
+          "name": "Box50",
+          "operation": "new_body",
+          "param_names": [
+            "d3063",
+            "d3064",
+            "d3065"
+          ],
+          "requested_body_names": [
+            "扬声器密封垫试装"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "0.5"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "corner": [
+            -9.7,
+            16.9,
+            46.2
+          ],
+          "height": "11.6",
+          "id": 1412,
+          "length": "19.4",
+          "name": "Box51",
+          "operation": "cut",
+          "param_names": [
+            "d3066",
+            "d3067",
+            "d3068"
+          ],
+          "participants": [
+            "扬声器密封垫试装"
+          ],
+          "suppressed": false,
+          "type": "box",
+          "width": "0.7"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "angle": "chf_pitch_angle",
+          "bodies": [
+            "扬声器密封垫试装"
+          ],
+          "id": 1413,
+          "name": "Move7",
+          "origin": [
+            0.0,
+            0.0,
+            51.0
+          ],
+          "param_names": [
+            "d3069",
+            "d3070",
+            "d3071",
+            "d3072"
+          ],
+          "rotate_axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "suppressed": false,
+          "translate": [
+            "0",
+            "0",
+            "0"
+          ],
+          "type": "move"
+        }
+      }
+    },
+    {
+      "command": "timeline.add",
+      "params": {
+        "feature": {
+          "angle": "yaw_only_angle",
+          "bodies": [
+            "扬声器密封垫试装"
+          ],
+          "id": 1414,
+          "name": "Move8",
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "param_names": [
+            "d3073",
+            "d3074",
+            "d3075",
+            "d3076"
           ],
           "rotate_axis": [
             0.0,
