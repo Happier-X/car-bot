@@ -1,0 +1,6 @@
+﻿case,holding_mNm,phase_peak_mA_est,copper_loss_mW_est
+light,0.17,4.63,0.22
+nominal,0.41,11.16,1.25
+heavy,1.09,29.68,8.85
+nominal_extra_3g,1.137,30.96,9.63
+ideal_limit,1.713,46.64,21.86
