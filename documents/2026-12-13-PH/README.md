@@ -1,10 +1,12 @@
+> 历史记录。当前打样文件见[唯一交付目录](../../release/README.md)。复现此处脚本与旧文件请使用 Git 提交 `959b013`。
+
 # PH 头板修订与减层评估
 
 本版修复了 [此前现场版的断连](../2026-12-13-Fit/PCB1-PH-BLOCKED-drc.json)，替代其禁止投板的断连结论。GH 归档资料只供对照。PH 与 GH 的 J3 封装、尾线、位置不同，不混用制造文件。当前为送审候选，未下单。
 
 ## 文件配套
 
-- PCB1 选 [PH Gerber](PCB1-PH.zip)、[97 位首装 BOM](PH-BOM.csv)、[97 位贴装坐标](PH-SMT.csv)。[105 位原始导出](PCB1-PH.csv)仅用于核对。J3 为 S2B-PH-SM4-TB(LF)(SN)，2 mm，1 接 SPKP，2 接 SPKN。先核实喇叭尾线极性和插合方向。
+- PCB1 选 [PH Gerber](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/documents/2026-12-13-PH/PCB1-PH.zip)、[97 位首装 BOM](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/documents/2026-12-13-PH/PH-BOM.csv)、[97 位贴装坐标](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/documents/2026-12-13-PH/PH-SMT.csv)。[105 位原始导出](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/documents/2026-12-13-PH/PCB1-PH.csv)仅用于核对。J3 为 S2B-PH-SM4-TB(LF)(SN)，2 mm，1 接 SPKP，2 接 SPKN。先核实喇叭尾线极性和插合方向。
 - 头板原空位 C57、C58、C59、R35、TP1 继续不装。四芯线束无 CC 回传，头板 MCP3422 U16 及 R55、R56 不装，保留焊盘。EDA 全量导出仍包含这三项。R5、R6 监测 +5V。**底板 U16 为主控，R56 为串口跳线，均需装配。**
 - 底板沿用 [R4 双层版](../2026-12-12-双3205B-R4/README.md)，只取该包的底板资料。J8 前四脚直连 J9，依次为 5V、GND、底板发、底板收。
 - [桌面 SC](../../cad/peek/direct3205/FitPHDesk.sc) · [STEP](../../cad/peek/direct3205/FitPHDesk.step) · [屏挂 SC](../../cad/peek/direct3205/FitPHHang.sc) · [STEP](../../cad/peek/direct3205/FitPHHang.step)。J3 按 PH 中心更新，预留 7.9 × 8.6 × 5.5 mm。偏航 0° 时两款各检查俯仰 −18° 至 +18° 七个位置，未见实体重叠。只建了五个关键元件占位，未含实物排线、插头和线束。

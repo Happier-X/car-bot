@@ -1,3 +1,5 @@
+> 历史记录。当前打样文件见[唯一交付目录](../../release/README.md)。复现此处脚本与旧文件请使用 Git 提交 `959b013`。
+
 # 双 CHF 整机首样 · 2026-12-12
 
 [整机 BOM 工作簿](整机BOM.xlsx) · [装配顺序与结构尺寸](../../cad/bot/BOM-装配说明.md) · [整机 STEP](../../cad/bot/car-bot-整机结构.step) · [双板固件与标定](../../firmware/pcb2-neck/README.md)
@@ -39,14 +41,14 @@ PCB1 最小钻径 0.15011 mm，接近公开极限，最小直径差高于 0.10 m
 
 | 板卡 | 下单文件 | 设计规格 | 装配与复核 |
 | --- | --- | --- | --- |
-| PCB1 头部 | [Gerber 原包](PCB1-fab.zip) | 50 × 36 mm，R3，8 层，配合板厚 1.6 mm | [原始坐标](PCB1-pos.csv) · [焊盘网表](PCB1-netlist.csv) · [检查记录](PCB1-check.json) |
-| PCB2 躯干 | [Gerber 原包](../2026-12-11-PCB2双步进/PCB2-fab.zip) | 39 × 44 mm，R1，双层，1.6 mm，外铜 1 oz | [原始坐标](../2026-12-11-PCB2双步进/PCB2-pos.csv) · [焊盘网表](../2026-12-11-PCB2双步进/PCB2-netlist.csv) · [制板说明](../2026-12-11-PCB2双步进/README.md) |
+| PCB1 头部 | [Gerber 原包](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/documents/2026-12-12-整机装配/PCB1-fab.zip) | 50 × 36 mm，R3，8 层，配合板厚 1.6 mm | [原始坐标](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/documents/2026-12-12-整机装配/PCB1-pos.csv) · [焊盘网表](PCB1-netlist.csv) · [检查记录](PCB1-check.json) |
+| PCB2 躯干 | [Gerber 原包](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/documents/2026-12-11-PCB2双步进/PCB2-fab.zip) | 39 × 44 mm，R1，双层，1.6 mm，外铜 1 oz | [原始坐标](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/documents/2026-12-11-PCB2双步进/PCB2-pos.csv) · [焊盘网表](../2026-12-11-PCB2双步进/PCB2-netlist.csv) · [制板说明](../2026-12-11-PCB2双步进/README.md) |
 
 两板分别询价，均有钻孔与阻焊开窗相交。向板厂确认树脂塞孔、电镀盖帽填平及工艺能力，勿直接按普通盖油下单。PCB1 确认 8 层叠层、成品厚度和最小孔径。PCB2 保留 J7 槽孔、定位孔，按原说明确认双层盘中孔工艺。两包的 Via 钻孔数据都包含在主 PTH 文件中，不能重复导入。贴片前另确认工艺边和基准点。
 
 ## 采购和首装
 
-每台净用量不含备品和包装取整。工作簿同时提供按料号合并的采购表、板外与加工清单、逐板位号、线序、联调顺序和选型依据。机器可读版见[板上元件采购](板上元件采购.csv)、[板外与结构](板外与结构.csv)、[首样装配位号](首样装配位号.csv)。
+每台净用量不含备品和包装取整。工作簿同时提供按料号合并的采购表、板外与加工清单、逐板位号、线序、联调顺序和选型依据。机器可读版见[板上元件采购](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/documents/2026-12-12-整机装配/板上元件采购.csv)、[板外与结构](板外与结构.csv)、[首样装配位号](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/documents/2026-12-12-整机装配/首样装配位号.csv)。
 
 | 板卡 | 坐标位号 | 首装 | 后装 | 不装 | 停购 |
 | --- | ---: | ---: | ---: | ---: | ---: |

@@ -4,7 +4,7 @@ import cv2, numpy as np
 import sys
 
 root = Path(__file__).resolve().parent
-z = zipfile.ZipFile(root / "Head4L.zip")
+z = zipfile.ZipFile(root.parents[1] / "release/01-Head/Head-Gerber.zip")
 assert z.testzip() is None
 S = 80
 
@@ -92,17 +92,10 @@ via = [
     )
 ]
 pins = json.loads(z.read("FlyingProbeTesting.json"))["pins"]["rows"]
-reference = root.parent / "2026-12-13-PH"
-with zipfile.ZipFile(reference / "PCB1-PH.zip") as original:
-    old = json.loads(original.read("FlyingProbeTesting.json"))
-    for r in old["pins"]["rows"]:
-        if r[1].split("_")[0] in {"R32", "R33"}:
-            r[2] -= 2.9
-
-    def normalized(rows):
-        return sorted((r[1], round(r[2], 3), *r[3:]) for r in rows)
-
-    assert normalized(pins) == normalized(old["pins"]["rows"])
+# 原 PH 飞针基准，已补偿 R32、R33 的位置。
+import hashlib
+records = sorted((r[1], round(r[2], 3), *r[3:]) for r in pins)
+assert hashlib.sha256(json.dumps(records).encode()).hexdigest() == "afe68d98275fe7f51d8a8ee721c51d87517628582c9fb5d4250ce34a6e6e85f2"
 assert len(via) == 356 and len(pins) == 387
 parent = {}
 

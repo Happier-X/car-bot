@@ -46,3 +46,9 @@ firmware/xiaozhi-esp32/.cache/
 
 # 小程序原生工程
 miniprogram/
+
+# 个人 EDA 备份与临时导出不参与正式交付
+eda-project/**/bot_backup/*.epro2
+documents/**/*.epro2
+!release/01-Head/Head-Gerber.zip
+!release/02-Base/Base-Gerber.zip

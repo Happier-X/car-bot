@@ -2,12 +2,7 @@ import csv, zipfile, json, math
 from pathlib import Path
 
 root = Path(__file__).resolve().parent
-old = root.parent / "2026-12-13-Head4L"
-
-
-def read(path):
-    with path.open(encoding="utf-8-sig", newline="") as f:
-        return list(csv.reader(f))
+release = root.parents[1] / "release/01-Head"
 
 
 def write(filename, rows):
@@ -15,32 +10,8 @@ def write(filename, rows):
         csv.writer(f).writerows(rows)
 
 
-def pos(folder):
-    with (folder / "Head4L.csv").open(encoding="utf-16", newline="") as f:
-        h, *rows = csv.reader(f, delimiter="\t")
-    return h, {r[0]: r for r in rows}
-
-
-h, p = pos(root)
-_, q = pos(old)
-assert len(p) == 105 and p.keys() == q.keys()
-assert {k for k in p if p[k] != q[k]} == {"R32", "R33"}
-z = zipfile.ZipFile(root / "Head4L.zip")
+z = zipfile.ZipFile(release / "Head-Gerber.zip")
 probe = json.loads(z.read("FlyingProbeTesting.json"))
-for _, name, layer, x, y, angle in probe["components"]["rows"]:
-    r = p[name]
-    assert r[10] == layer and (float(r[11]) - angle) % 360 == 0
-    assert max(abs(v * 0.0254 - float(r[i][:-2])) for i, v in [(3, x), (4, y)]) < 0.002
-bom = read(old / "PH-BOM.csv")
-smt = [h]
-for r in bom[1:]:
-    a = p[r[1]]
-    r[0] = "PCB1_1"
-    r[7:10] = [a[3][:-2], a[4][:-2], a[11]]
-    smt.append(a)
-assert len(smt) == 98
-write("PH-BOM.csv", bom)
-write("PH-SMT.csv", smt)
 nets = {row[1]: row[6] for row in probe["pins"]["rows"]}
 fpc = "TP_VDD TP_SCL TP_SDA TP_INT TP_RST TP_GND VDD VBAT NC VDD_or_NC GND LCD_RST GND QSPI_D0 GND QSPI_CLK GND QSPI_D3 NC QSPI_D2 LCD_CS QSPI_D1 OLED_EN LCD_TE".split()
 rows = [["FPC", "PY206", "J2", "PCB net"]]

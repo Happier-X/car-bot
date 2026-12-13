@@ -1,11 +1,13 @@
+> 历史记录。当前打样文件见[唯一交付目录](../../release/README.md)。复现此处脚本与旧文件请使用 Git 提交 `959b013`。
+
 # 车载机器人首板评审 · GH 头板与 R4 底板
 
 **暂缓投板。** 现场 PCB1 已改用 PH 扬声器座，原生检查 [28 条断连](PCB1-PH-BLOCKED-drc.json)，涉及 AOUTN、AOUTP、DSDIN、INN、INP、P5V、PA_EN、PBYP、SPKN、WS。保留现场修改，勿从该标签页导出生产文件。下表只推荐归档 GH 头板与 R4 底板组合，切勿使用归档整机包中的旧底板。
 
 | 板 | 送审文件 | 首装 | 检查依据 |
 |---|---|---|---|
-| PCB1，8 层 | [GH Gerber](../2026-12-12-整机装配/PCB1-fab.zip) | [100 位 BOM](GH-BOM.csv) · [坐标](GH-SMT.csv) | [归档原生检查 0 项](../2026-12-12-整机装配/PCB1-check.json)，未对归档工程重跑 |
-| PCB2_1，2 层 | [R4 Gerber](../2026-12-12-双3205B-R4/R4-Gerber.zip) | [BOM 含空位](../2026-12-12-双3205B-R4/底板BOM.csv) · [53 位坐标](../2026-12-12-双3205B-R4/R4-SMT.csv) | [本轮原生检查 0 项](R4-drc.json) |
+| PCB1，8 层 | [GH Gerber](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/documents/2026-12-12-整机装配/PCB1-fab.zip) | [100 位 BOM](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/documents/2026-12-13-Fit/GH-BOM.csv) · [坐标](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/documents/2026-12-13-Fit/GH-SMT.csv) | [归档原生检查 0 项](../2026-12-12-整机装配/PCB1-check.json)，未对归档工程重跑 |
+| PCB2_1，2 层 | [R4 Gerber](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/documents/2026-12-12-双3205B-R4/R4-Gerber.zip) | [BOM 含空位](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/documents/2026-12-12-双3205B-R4/底板BOM.csv) · [53 位坐标](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/documents/2026-12-12-双3205B-R4/R4-SMT.csv) | [本轮原生检查 0 项](R4-drc.json) |
 
 归档头板与现场头板的 379 个不同位号及引脚组合具有相同的网络定义，走线及封装不同。运行 verify.py 可重建 GH 首装表，并检查两份 ZIP 的 CRC、元件坐标、面别、角度和飞针网络分组。头板 105 位、387 焊盘、110 组，底板 60 位、232 焊盘、66 组。重复通孔记录按对应焊盘合并。飞针表同源核对不能证明蚀刻铜皮连续。
 

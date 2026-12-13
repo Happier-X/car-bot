@@ -23,7 +23,7 @@ with fitz.open(supplier / "浦洋2.06寸转接板原理图.pdf") as doc:
         assert tuple(sorted(((x, 280.08), junction))) in wires
     assert ((431.28, 276.48), junction) in wires
 
-with zipfile.ZipFile(root / "Head4L.zip") as z:
+with zipfile.ZipFile(root.parents[1] / "release/01-Head/Head-Gerber.zip") as z:
     probe = json.loads(z.read("FlyingProbeTesting.json"))
 assert probe["lengthUnit"] == "mil"
 pads = {int(r[1][3:]): r for r in probe["pins"]["rows"] if r[1].startswith("J2_")}

@@ -1,3 +1,5 @@
+> 历史记录。当前打样文件见[唯一交付目录](../../release/README.md)。复现此处脚本与旧文件请使用 Git 提交 `959b013`。
+
 # PCB2 双步进裸板打样
 
 ## 当前接线方案
@@ -17,9 +19,9 @@ R56/R57 是 UART 串联装配位。先刷入双步进主控固件，确认 GPIO1
 
 ## 2026-12-12 裸板下单
 
-上传 [PCB2-fab.zip](PCB2-fab.zip) 原包。FR-4 双层，39 × 44 mm，板厚 1.6 mm，外层 1 oz，建议沉金。**必须选树脂塞孔并电镀盖帽填平（盘中孔），双层板需加价。** 不能只盖油。保留 J7 四个金属化槽孔和两个非金属定位孔，板框按 GKO。PTH 主钻孔文件已含 117 个过孔，Via 文件为子集，不能重复钻。按[嘉立创工艺说明](https://www.jlc.com/portal/q6i38451.html)核实下单选项。如工厂不能提供该工艺，暂停生产。
+上传 [PCB2-fab.zip](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/documents/2026-12-11-PCB2双步进/PCB2-fab.zip) 原包。FR-4 双层，39 × 44 mm，板厚 1.6 mm，外层 1 oz，建议沉金。**必须选树脂塞孔并电镀盖帽填平（盘中孔），双层板需加价。** 不能只盖油。保留 J7 四个金属化槽孔和两个非金属定位孔，板框按 GKO。PTH 主钻孔文件已含 117 个过孔，Via 文件为子集，不能重复钻。按[嘉立创工艺说明](https://www.jlc.com/portal/q6i38451.html)核实下单选项。如工厂不能提供该工艺，暂停生产。
 
-[检查结果及文件 SHA-256](PCB2-check.json) · [引脚网表](PCB2-netlist.csv) · [采购表](../../eda-project/bot/PCB2-底板采购BOM.csv) · [贴片坐标](PCB2-pos.csv) · [底板配准](../../cad/bot/README.md)
+[检查结果及文件 SHA-256](PCB2-check.json) · [引脚网表](PCB2-netlist.csv) · [采购表](../../eda-project/bot/PCB2-底板采购BOM.csv) · [贴片坐标](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/documents/2026-12-11-PCB2双步进/PCB2-pos.csv) · [底板配准](../../cad/bot/README.md)
 
 - 正式工程保存成功。自动重开超时后手动重开并重新读取，原生 PCB DRC 0 违规。952 段走线、117 个过孔、两面 GND 铺铜。板框、器件位置和面别未改。P1 检查 0 错误，U15 有 ATTRMATCHCODE 警告。[C2155775](https://www.lcsc.com/product-detail/C2155775.html) 对应 TPS259530DSGR，贴片前仍须核实物料映射。
 - 86 个器件的 317 个引脚网络与 P1 一致。贴片文件为 UTF-16 制表符分隔，含通孔及暂不装器件。核对了位号、中心、角度和面别。Gerber 与坐标的导出版本一致。按铜层图元、钻孔及镀通位置重建连通性，未发现焊盘开路、跨网短接或焊盘中心缺阻焊开窗。该几何检查不能替代工厂 CAM 和飞针测试。

@@ -1,0 +1,3 @@
+*.zip binary
+*.epro2 binary
+*.csv -text whitespace=cr-at-eol

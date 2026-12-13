@@ -1,11 +1,13 @@
+> 历史记录。当前打样文件见[唯一交付目录](../../release/README.md)。复现此处脚本与旧文件请使用 Git 提交 `959b013`。
+
 # 车载机器人四层头板评审
 
-在[嘉立创工程](Head4L.epro2)中选择 **Board1_1 / PCB1_1**。原八层 Board1 / PCB1 仍保留。工程包包含其他板，已核实包内有副本文档，未做另机导入。底板仍用 [Direct3205B / PCB2_1](../2026-12-12-双3205B-R4/README.md)。
+在[嘉立创工程](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/documents/2026-12-13-Head4L/Head4L.epro2)中选择 **Board1_1 / PCB1_1**。原八层 Board1 / PCB1 仍保留。工程包包含其他板，已核实包内有副本文档，未做另机导入。底板仍用 [Direct3205B / PCB2_1](../2026-12-12-双3205B-R4/README.md)。
 
 ## 送审资料
 
-- [四层 Gerber](Head4L.zip) · [原生 DRC](PCB1_1-DRC.json) · [原始坐标](Head4L.csv) · [疑似盘中孔清单](via-pad.csv)
-- [97 位首装 BOM](PH-BOM.csv) · [97 位首装坐标](PH-SMT.csv)。J3 为 PH 2.0 mm，J9 接底板四芯。仅头板 C57、C58、C59、R35、TP1、U16、R55、R56 不装。底板 U16 和 R56 必须装配。
+- [四层 Gerber](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/documents/2026-12-13-Head4L/Head4L.zip) · [原生 DRC](PCB1_1-DRC.json) · [原始坐标](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/documents/2026-12-13-Head4L/Head4L.csv) · [疑似盘中孔清单](via-pad.csv)
+- [97 位首装 BOM](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/documents/2026-12-13-Head4L/PH-BOM.csv) · [97 位首装坐标](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/documents/2026-12-13-Head4L/PH-SMT.csv)。J3 为 PH 2.0 mm，J9 接底板四芯。仅头板 C57、C58、C59、R35、TP1、U16、R55、R56 不装。底板 U16 和 R56 必须装配。
 - 50 × 36 mm，目标成品厚度 1.6 mm。沿用 [PH 桌面](../../cad/peek/direct3205/FitPHDesk.sc)和[屏挂](../../cad/peek/direct3205/FitPHHang.sc)试装模型。保留全部 105 个封装及原理图，未移动屏幕、天线、麦克风或插头。未使用的 CC 测量支路保留空焊位。
 
 ## 设计变化

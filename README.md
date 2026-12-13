@@ -1,8 +1,10 @@
 # car-bot · 车载桌面机器人
 
-双步进桌面机器人，头部用 AMOLED 显示表情，躯干内的两台电机分别控制偏航和俯仰。目前处于双板首样阶段。
+**[当前唯一交付目录](release/README.md)** · [嘉立创双板工程](release/CarBot.epro2)
 
-## 双步进样机硬件
+当前为双 3205B 无刷方案。头板、底板的 Gerber、BOM 和贴装坐标统一从 `release/` 取用。日期目录与 EDA 工作区用于研发追溯。
+
+## 早期双步进样机硬件
 
 [整机 BOM](documents/2026-12-12-整机装配/整机BOM.xlsx) · [裸板文件与装配范围](documents/2026-12-12-整机装配/README.md) · [整机模型](cad/bot/README.md) · [双板联调](firmware/pcb2-neck/README.md)
 

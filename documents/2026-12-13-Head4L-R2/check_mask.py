@@ -5,7 +5,7 @@ from pathlib import Path
 from shapely.geometry import Point, MultiPoint, LineString
 
 root = Path(__file__).resolve().parent
-z = zipfile.ZipFile(root / "Head4L.zip")
+z = zipfile.ZipFile(root.parents[1] / "release/01-Head/Head-Gerber.zip")
 
 
 def apertures(name):

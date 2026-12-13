@@ -1,12 +1,14 @@
+> 历史记录。当前打样文件见[唯一交付目录](../../release/README.md)。复现此处脚本与旧文件请使用 Git 提交 `959b013`。
+
 # Direct3205B R4 板载双轴驱动
 
 用于首轮工程样板评审。USB-C 单输入，39 × 44 mm 双层底板。保留横屏头板、四芯通信、AS5600 双轴反馈、桌面及屏挂结构。取消两块外接功率板和托架，不使用磁吸电池。尚未完成板厂 DFM、实板上电和带载验证。
 
 ## 文件与装配
 
-- 在 [嘉立创 EDA 工程](Direct3205B-R4.epro2) 内选 **Direct3205B / PCB2_1**。仓库内的 [P1](../../eda-project/bot/sch/Schematic2_1/P1.esch2) 和 [PCB](../../eda-project/bot/pcb/PCB2_1.epcb2) 同步更新，旧双步进板仍在 Board2。不要用旧版 J11、J12 接线图。
-- 裸板用 [Gerber ZIP](R4-Gerber.zip)。首轮建议 5 块裸板，先装 1 块验证。双层，按 1.6 mm 板厚、1 oz 外层铜设计。下单前确认工厂孔径、环宽、线距、阻焊桥及 QFN 钢网。未下单。
-- [底板 BOM](底板BOM.csv) 中 60 个位号，装 53 个。J8、J10、J13、J14、J16、J17 不装排针，按需直焊线束，J15 接探针。R56、R57 装 0 Ω 以连通头板 UART。原生 [全量坐标](R4-Placement.csv) 含 60 个位号，[首装坐标](R4-SMT.csv) 仅含装配件。坐标沿用 EDA 原点，板框左边 X 约 −7 mm，移位时所有层同步。复核 U21、U22 的 1 脚方向、裸焊盘接地和 J7 固定脚焊接。
+- 在 [嘉立创 EDA 工程](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/documents/2026-12-12-双3205B-R4/Direct3205B-R4.epro2) 内选 **Direct3205B / PCB2_1**。仓库内的 [P1](../../eda-project/bot/sch/Schematic2_1/P1.esch2) 和 [PCB](../../eda-project/bot/pcb/PCB2_1.epcb2) 同步更新，旧双步进板仍在 Board2。不要用旧版 J11、J12 接线图。
+- 裸板用 [Gerber ZIP](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/documents/2026-12-12-双3205B-R4/R4-Gerber.zip)。首轮建议 5 块裸板，先装 1 块验证。双层，按 1.6 mm 板厚、1 oz 外层铜设计。下单前确认工厂孔径、环宽、线距、阻焊桥及 QFN 钢网。未下单。
+- [底板 BOM](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/documents/2026-12-12-双3205B-R4/底板BOM.csv) 中 60 个位号，装 53 个。J8、J10、J13、J14、J16、J17 不装排针，按需直焊线束，J15 接探针。R56、R57 装 0 Ω 以连通头板 UART。原生 [全量坐标](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/documents/2026-12-12-双3205B-R4/R4-Placement.csv) 含 60 个位号，[首装坐标](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/documents/2026-12-12-双3205B-R4/R4-SMT.csv) 仅含装配件。坐标沿用 EDA 原点，板框左边 X 约 −7 mm，移位时所有层同步。复核 U21、U22 的 1 脚方向、裸焊盘接地和 J7 固定脚焊接。
 - [桌面 SC](../../cad/peek/direct3205/SpinDesk.sc) · [桌面 STEP](../../cad/peek/direct3205/SpinDesk.step) · [挂屏 SC](../../cad/peek/direct3205/SpinHang.sc) · [挂屏 STEP](../../cad/peek/direct3205/SpinHang.step)。零位分别检查 60、74 个实体，无干涉。芯片按 3 × 3 × 1 mm 包络，电机焊点按 2 mm 高度检查，完整元件、线束弯折、插头、连续转动及挂架承重仍需试装。
 
 ## 接线
