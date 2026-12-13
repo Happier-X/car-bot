@@ -1,0 +1,20 @@
+{
+  "context": {
+    "projectUuid": "692a71969dbfdfe853e51dab60bf1794ce359363210f5979de0b1e61ae40436d",
+    "projectName": "bot",
+    "documentUuid": "48339909dc065e1a",
+    "documentType": "pcb",
+    "tabId": "48339909dc065e1a@692a71969dbfdfe853e51dab60bf1794ce359363210f5979de0b1e61ae40436d"
+  },
+  "windowId": "f6c625a3-0376-4574-8b1c-672f54443e0a",
+  "createdAt": "2026-12-13T00:04:49.3007833Z",
+  "passed": true,
+  "total": 0,
+  "counts": {},
+  "netCounts": {},
+  "violations": [],
+  "nativeResult": {
+    "passed": true,
+    "violations": []
+  }
+}
