@@ -33,6 +33,11 @@
         "uuid": "9d9ffe850545a37f",
         "title": "Direct3205B",
         "zIndex": 2
+      },
+      "83cbcb6e85094001": {
+        "uuid": "83cbcb6e85094001",
+        "title": "Board1_1",
+        "zIndex": 1
       }
     },
     "schematics": {
@@ -59,6 +64,14 @@
         "source": "",
         "version": "1797087450642",
         "updateTime": 1797087450642
+      },
+      "96e8225cb0f0b16e": {
+        "uuid": "96e8225cb0f0b16e",
+        "name": "Schematic1_1",
+        "board": "83cbcb6e85094001",
+        "source": "",
+        "version": "1797066337536",
+        "updateTime": 1797120646836
       }
     },
     "sheets": {
@@ -88,6 +101,15 @@
         "source": "",
         "version": "1797087450642",
         "updateTime": 1797087450642
+      },
+      "85045ac2953aac17": {
+        "uuid": "85045ac2953aac17",
+        "title": "主控板总原理图",
+        "schematic_uuid": "96e8225cb0f0b16e",
+        "zIndex": 7,
+        "source": "",
+        "version": "1797066337536",
+        "updateTime": 1797120646836
       }
     },
     "pcbs": {
@@ -117,6 +139,15 @@
         "source": "",
         "version": "1797090132573",
         "updateTime": 1797090132573
+      },
+      "42ebe7c686e6287e": {
+        "uuid": "42ebe7c686e6287e",
+        "title": "PCB1_1",
+        "board": "83cbcb6e85094001",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1797121380122",
+        "updateTime": 1797121380122
       }
     },
     "panels": {
