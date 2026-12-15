@@ -1,0 +1,412 @@
+[
+  {
+    "boolean_ms": 2345.232,
+    "budget_exceeded": false,
+    "budget_s": 240.0,
+    "checked": 67,
+    "count": 0,
+    "interferences": [],
+    "ms": 377.125,
+    "pairs_candidate": 148,
+    "pairs_cleared": 71,
+    "pairs_excluded": 0,
+    "pairs_intersected": 77,
+    "pairs_not_checked": 0,
+    "skipped_pairs": 0,
+    "slowest": [
+      {
+        "a": "头罩",
+        "b": "侧置扬声器托",
+        "boolean_ms": 157.58,
+        "ms": 157.694,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "头罩",
+        "b": "前框",
+        "boolean_ms": 154.953,
+        "ms": 155.033,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "底座外圈",
+        "b": "固定上盖",
+        "boolean_ms": 152.833,
+        "ms": 152.882,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "底盖",
+        "b": "底座外圈",
+        "boolean_ms": 136.861,
+        "ms": 136.873,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "转盘",
+        "b": "遮线裙边",
+        "boolean_ms": 134.935,
+        "ms": 134.944,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "防滑垫",
+        "b": "底盖",
+        "boolean_ms": 124.241,
+        "ms": 124.25,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "底座外圈",
+        "b": "M3嵌件27",
+        "boolean_ms": 109.902,
+        "ms": 109.918,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "底座外圈",
+        "b": "M3嵌件-27",
+        "boolean_ms": 89.387,
+        "ms": 89.436,
+        "tessellate_ms": 0.0
+      }
+    ],
+    "tessellate_ms": 0.0,
+    "threads": 16,
+    "truncated": false,
+    "unchecked": []
+  },
+  {
+    "bodies": [
+      {
+        "area_mm2": 30689.543275151947,
+        "bbox": {
+          "max": [
+            30.0,
+            35.70000000000001,
+            108.50000000000001
+          ],
+          "min": [
+            -30.0,
+            -30.5,
+            58.5
+          ]
+        },
+        "center_of_mass": [
+          0.0412305891883267,
+          7.5895920505777985,
+          84.1760018333946
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 172,
+        "face_types": {
+          "cylinder": 16,
+          "other": 4,
+          "plane": 44
+        },
+        "faces": 64,
+        "kernel": {
+          "edges": 175,
+          "faces": 65,
+          "shells": 1,
+          "vertices": 114
+        },
+        "mass_g": 38.42573145137266,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "头罩",
+        "notes": [],
+        "vertices": 112,
+        "volume_mm3": 29787.38872199431
+      },
+      {
+        "area_mm2": 3875.2000000000003,
+        "bbox": {
+          "max": [
+            25.0,
+            -24.9,
+            101.5
+          ],
+          "min": [
+            -25.0,
+            -26.5,
+            65.5
+          ]
+        },
+        "center_of_mass": [
+          0.0,
+          -25.7,
+          83.5
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 12,
+        "face_types": {
+          "plane": 6
+        },
+        "faces": 6,
+        "kernel": {
+          "edges": 12,
+          "faces": 6,
+          "shells": 1,
+          "vertices": 8
+        },
+        "mass_g": 3.7152000000000034,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "PCB1 轮廓",
+        "notes": [],
+        "vertices": 8,
+        "volume_mm3": 2880.0000000000027
+      },
+      {
+        "area_mm2": 480.2679999999997,
+        "bbox": {
+          "max": [
+            4.0,
+            -19.0,
+            103.69999999999999
+          ],
+          "min": [
+            -8.0,
+            -24.9,
+            94.24
+          ]
+        },
+        "center_of_mass": [
+          -2.000000000000001,
+          -21.95,
+          98.97
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 12,
+        "face_types": {
+          "plane": 6
+        },
+        "faces": 6,
+        "kernel": {
+          "edges": 12,
+          "faces": 6,
+          "shells": 1,
+          "vertices": 8
+        },
+        "mass_g": 0.8640007200000018,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Body2",
+        "notes": [],
+        "vertices": 8,
+        "volume_mm3": 669.7680000000014
+      },
+      {
+        "area_mm2": 69.63600000000004,
+        "bbox": {
+          "max": [
+            9.3048,
+            -21.599999999999998,
+            100.89
+          ],
+          "min": [
+            4.8048,
+            -24.9,
+            98.33
+          ]
+        },
+        "center_of_mass": [
+          7.0548,
+          -23.25,
+          99.61
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 12,
+        "face_types": {
+          "plane": 6
+        },
+        "faces": 6,
+        "kernel": {
+          "edges": 12,
+          "faces": 6,
+          "shells": 1,
+          "vertices": 8
+        },
+        "mass_g": 0.04904063999999979,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "SW2 SKRTLBE010",
+        "notes": [],
+        "vertices": 8,
+        "volume_mm3": 38.015999999999835
+      },
+      {
+        "area_mm2": 11.56106096521048,
+        "bbox": {
+          "max": [
+            8.0548,
+            -22.2,
+            101.73000000000003
+          ],
+          "min": [
+            6.0548,
+            -24.2,
+            100.88999999999999
+          ]
+        },
+        "center_of_mass": [
+          7.0547999999999975,
+          -23.200000000000003,
+          101.31
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 3,
+        "face_types": {
+          "cylinder": 1,
+          "plane": 2
+        },
+        "faces": 3,
+        "kernel": {
+          "edges": 3,
+          "faces": 3,
+          "shells": 1,
+          "vertices": 2
+        },
+        "mass_g": 0.0034042297994299787,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "SW2 EN",
+        "notes": [],
+        "vertices": 2,
+        "volume_mm3": 2.6389378290154872
+      }
+    ],
+    "body_count": 5,
+    "total": {
+      "area_mm2": 35126.20833611715,
+      "edges": 211,
+      "faces": 85,
+      "mass_g": 43.057377041172096,
+      "open_bodies_skipped": 0,
+      "vertices": 138,
+      "volume_mm3": 33377.81165982334
+    }
+  },
+  {
+    "bodies": [
+      "防滑垫",
+      "底盖",
+      "底座外圈",
+      "PCB2 轮廓",
+      "供电接口延伸区",
+      "板垫-17 -19",
+      "板垫-17 19",
+      "板垫17 -19",
+      "板垫17 19",
+      "固定上盖",
+      "线束活动预留环",
+      "M3嵌件-27",
+      "M3嵌件27",
+      "转盘",
+      "遮线裙边",
+      "颈芯",
+      "后走线盖",
+      "后盖支脚",
+      "后盖侧壁-4",
+      "后盖侧壁3",
+      "一体内叉",
+      "M1.4螺钉包络-4.8",
+      "螺头-4.8",
+      "M1.4螺钉包络4.8",
+      "螺头4.8",
+      "内置支轴",
+      "俯仰磁片",
+      "头罩",
+      "俯仰角度板",
+      "俯仰读头",
+      "左轴套",
+      "轴套支撑",
+      "前框",
+      "黑色盖板",
+      "显示模组",
+      "PCB1 轮廓",
+      "扬声器",
+      "表情眼-10",
+      "表情眼10",
+      "偏航3205B",
+      "偏航安装台",
+      "上盖吊筋-14",
+      "上盖吊筋8",
+      "上盖立柱-21",
+      "上盖立柱14",
+      "偏航读头预留",
+      "偏航角度芯片",
+      "偏航传感磁体",
+      "磁体延长轴",
+      "转盘接头",
+      "俯仰定子接盘",
+      "俯仰定子柱",
+      "俯仰3205B",
+      "俯仰输出盘",
+      "输出盘背梁",
+      "侧置扬声器托",
+      "U21 偏航驱动",
+      "U22 俯仰驱动",
+      "J16 相线焊点",
+      "J17 相线焊点",
+      "Body1",
+      "Body2",
+      "Body3",
+      "Body4",
+      "Body5",
+      "SW2 SKRTLBE010",
+      "SW2 EN",
+      "Probe"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Probe"
+    ],
+    "feature": 231,
+    "ms": 18.133799999999997,
+    "name": "Cylinder4",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "boolean_ms": 10.134,
+    "budget_exceeded": false,
+    "budget_s": 240.0,
+    "checked": 3,
+    "count": 0,
+    "interferences": [],
+    "ms": 39.202,
+    "pairs_candidate": 5,
+    "pairs_cleared": 3,
+    "pairs_excluded": 0,
+    "pairs_intersected": 2,
+    "pairs_not_checked": 0,
+    "skipped_pairs": 0,
+    "slowest": [
+      {
+        "a": "SW2 SKRTLBE010",
+        "b": "SW2 EN",
+        "boolean_ms": 5.566,
+        "ms": 5.577,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "PCB1 轮廓",
+        "b": "SW2 SKRTLBE010",
+        "boolean_ms": 4.568,
+        "ms": 4.576,
+        "tessellate_ms": 0.0
+      }
+    ],
+    "tessellate_ms": 0.0,
+    "threads": 0,
+    "truncated": false,
+    "unchecked": []
+  }
+]
