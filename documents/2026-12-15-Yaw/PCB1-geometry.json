@@ -1,6 +1,6 @@
 {
  "unit": "mil",
- "source": "Head40-WIP/pcb/PCB1_1.epcb2",
+ "source": "../../eda-project/bot/pcb/PCB1_1.epcb2",
  "geometry": {
   "POLY1039670de08331c5": {
    "path": [

@@ -2,27 +2,7 @@
   {
     "sch": "85045ac2953aac17",
     "pcb": "42ebe7c686e6287e",
-    "drc": [],
-    "parts": 105,
-    "pins": 379,
-    "scope": "PCB1_1 保留的旧头板，非试排板",
-    "editor": "4.1.128",
-    "strict": true
-  },
-  {
-    "sch": "7eae4622b1849276",
-    "pcb": "a7bfc58b87d1cf4e",
-    "drc": [],
-    "parts": 49,
-    "pins": 193,
-    "scope": "PCB2_1 单轴底板",
-    "editor": "4.1.128",
-    "strict": true
-  },
-  {
-    "sch": "85045ac2953aac17",
-    "pcb": "42ebe7c686e6287e",
-    "scope": "Head40-WIP/Head40-WIP.eprj3，单轴小头板，保存重开后",
+    "scope": "PCB1_1 单轴无凸舌头板",
     "editor": "4.1.128",
     "strict": true,
     "drc": [],
@@ -39,5 +19,15 @@
       "15": 138
     },
     "vias": 273
+  },
+  {
+    "sch": "7eae4622b1849276",
+    "pcb": "a7bfc58b87d1cf4e",
+    "drc": [],
+    "parts": 49,
+    "pins": 193,
+    "scope": "PCB2_1 单轴底板",
+    "editor": "4.1.128",
+    "strict": true
   }
 ]

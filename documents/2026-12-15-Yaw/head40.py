@@ -9,7 +9,7 @@ if not __debug__:
     raise SystemExit("请关闭 Python 优化选项，启用断言")
 
 here = Path(__file__).resolve().parent
-pcb = here / "Head40-WIP/pcb/PCB1_1.epcb2"
+pcb = here.parents[1] / "eda-project/bot/pcb/PCB1_1.epcb2"
 items = defaultdict(dict)
 active = False
 with pcb.open(encoding="utf-8") as f:
@@ -55,7 +55,7 @@ for kind in ("POLY", "REGION", "POUR"):
 assert checked == set(geometry)
 
 audit, = [a for a in json.loads((here / "DRC.json").read_text(encoding="utf-8"))
-          if a["scope"].startswith("Head40-WIP/")]
+          if a["scope"].startswith("PCB1_1 ")]
 lines = list(items["LINE"].values())
 vias = list(items["VIA"].values())
 assert Counter(str(t["layerId"]) for t in lines) == audit["linesPerLayer"]
