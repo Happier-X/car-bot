@@ -1,0 +1,126 @@
+[
+  {
+    "command": "solid.box",
+    "params": {
+      "corner": [
+        10.17,
+        -12.9,
+        57.3664
+      ],
+      "length": 5.8,
+      "width": 12,
+      "height": 12,
+      "operation": "new",
+      "body_name": "Travel"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "corner": [
+        5.17,
+        -19,
+        59
+      ],
+      "length": 5,
+      "width": 18,
+      "height": 8,
+      "operation": "new",
+      "body_name": "Release"
+    }
+  },
+  {
+    "command": "inspect.interference",
+    "params": {
+      "bodies": [
+        "Travel",
+        "Release",
+        "PCB1 轮廓",
+        "J9 PCB",
+        "Body1",
+        "Body3",
+        "Body4",
+        "Body5",
+        "SW2 SKRTLBE010",
+        "SW2 EN"
+      ]
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "corner": [
+        14.98,
+        -4.7772,
+        18.6
+      ],
+      "length": 5.8,
+      "width": 12,
+      "height": 12,
+      "operation": "new",
+      "body_name": "J8Travel"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "corner": [
+        20.78,
+        -3,
+        12
+      ],
+      "length": 5,
+      "width": 8,
+      "height": 18,
+      "operation": "new",
+      "body_name": "J8Release"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "corner": [
+        -5,
+        0.8,
+        6.6
+      ],
+      "length": 2,
+      "width": 2,
+      "height": 1.1,
+      "operation": "new",
+      "body_name": "C71"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "corner": [
+        12,
+        -11.8,
+        6.6
+      ],
+      "length": 2.5,
+      "width": 2.5,
+      "height": 1.5,
+      "operation": "new",
+      "body_name": "C82"
+    }
+  },
+  {
+    "command": "inspect.interference",
+    "params": {
+      "bodies": [
+        "C71",
+        "C82",
+        "J8Travel",
+        "J8Release",
+        "PCB2 轮廓",
+        "U21 偏航驱动",
+        "U22 俯仰驱动",
+        "J16 相线焊点",
+        "J17 相线焊点",
+        "供电接口延伸区"
+      ]
+    }
+  }
+]

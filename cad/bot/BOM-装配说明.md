@@ -1,6 +1,6 @@
 # 双 CHF 装配与用料
 
-> 本页保留旧双 CHF 配套。研发版 SilkPHDesk / Hang 的 J8 和 J9 已改为星坤 X2011 卧贴，请改用[下沿内藏线束装配说明](../../documents/2026-12-15-X2011/README.md)，勿采购本页 2 mm 配件。
+> 本页保留旧双 CHF 配套。研发版 SilkPHDesk / Hang 的 J8 和 J9 已改为星坤 X2011WVS 立贴顶插，请改用[下沿内藏线束装配说明](../../documents/2026-12-15-WVS/README.md)，勿采购本页 2 mm 配件。
 
 [整机 BOM](../../documents/2026-12-12-整机装配/整机BOM.xlsx) · [制板、首装与接口](../../documents/2026-12-12-整机装配/README.md) · [SolidCraft 正式工程](car-bot-整机结构.sc) · [STEP](car-bot-整机结构.step) · [检查数据](../../documents/2026-12-12-整机装配/装配检查.json)
 

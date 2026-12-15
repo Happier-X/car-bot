@@ -1,0 +1,102 @@
+{
+  "J8": {
+    "nearest": "固定上盖",
+    "surface_gap": 0.757,
+    "min_radius": 17.774,
+    "length": 24.623,
+    "wire_gap": 1.06
+  },
+  "J9": [
+    {
+      "pitch": -18,
+      "length_pin1_to_4": [
+        37.739,
+        39.043,
+        40.675,
+        42.549
+      ],
+      "min_radius": 3.211,
+      "nearest": "一体内叉",
+      "surface_gap": 0.179,
+      "wire_gap": 0.13
+    },
+    {
+      "pitch": -12,
+      "length_pin1_to_4": [
+        36.715,
+        38.163,
+        39.941,
+        41.955
+      ],
+      "min_radius": 3.207,
+      "nearest": "一体内叉",
+      "surface_gap": 0.179,
+      "wire_gap": 0.13
+    },
+    {
+      "pitch": -6,
+      "length_pin1_to_4": [
+        35.796,
+        37.493,
+        39.524,
+        41.786
+      ],
+      "min_radius": 3.153,
+      "nearest": "一体内叉",
+      "surface_gap": 0.179,
+      "wire_gap": 0.119
+    },
+    {
+      "pitch": 0,
+      "length_pin1_to_4": [
+        34.681,
+        36.71,
+        39.139,
+        41.834
+      ],
+      "min_radius": 3.194,
+      "nearest": "一体内叉",
+      "surface_gap": 0.179,
+      "wire_gap": 0.115
+    },
+    {
+      "pitch": 6,
+      "length_pin1_to_4": [
+        37.083,
+        39.221,
+        41.787,
+        44.649
+      ],
+      "min_radius": 3.298,
+      "nearest": "俯仰3205B",
+      "surface_gap": 0.154,
+      "wire_gap": 0.106
+    },
+    {
+      "pitch": 12,
+      "length_pin1_to_4": [
+        37.724,
+        40.4,
+        43.513,
+        46.914
+      ],
+      "min_radius": 3.152,
+      "nearest": "一体内叉",
+      "surface_gap": 0.179,
+      "wire_gap": 0.115
+    },
+    {
+      "pitch": 18,
+      "length_pin1_to_4": [
+        39.208,
+        42.521,
+        46.171,
+        50.035
+      ],
+      "min_radius": 2.995,
+      "nearest": "一体内叉",
+      "surface_gap": 0.179,
+      "wire_gap": 0.112
+    }
+  ]
+}
