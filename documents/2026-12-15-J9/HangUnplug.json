@@ -1,0 +1,77 @@
+{
+  "boolean_ms": 73.475,
+  "budget_exceeded": false,
+  "budget_s": 240.0,
+  "checked": 10,
+  "count": 0,
+  "interferences": [],
+  "ms": 22.106,
+  "pairs_candidate": 9,
+  "pairs_cleared": 0,
+  "pairs_excluded": 0,
+  "pairs_intersected": 9,
+  "pairs_not_checked": 0,
+  "skipped_pairs": 0,
+  "slowest": [
+    {
+      "a": "PCB1 轮廓",
+      "b": "J9 PCB",
+      "boolean_ms": 10.282,
+      "ms": 10.295,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "Travel",
+      "b": "Release",
+      "boolean_ms": 8.95,
+      "ms": 8.959,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "SW2 SKRTLBE010",
+      "b": "SW2 EN",
+      "boolean_ms": 8.251,
+      "ms": 8.264,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "PCB1 轮廓",
+      "b": "Body3",
+      "boolean_ms": 8.139,
+      "ms": 8.169,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "PCB1 轮廓",
+      "b": "Travel",
+      "boolean_ms": 8.08,
+      "ms": 8.098,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "PCB1 轮廓",
+      "b": "Body1",
+      "boolean_ms": 7.558,
+      "ms": 7.599,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "PCB1 轮廓",
+      "b": "Body4",
+      "boolean_ms": 7.525,
+      "ms": 7.541,
+      "tessellate_ms": 0.0
+    },
+    {
+      "a": "PCB1 轮廓",
+      "b": "Body5",
+      "boolean_ms": 7.372,
+      "ms": 7.388,
+      "tessellate_ms": 0.0
+    }
+  ],
+  "tessellate_ms": 0.0,
+  "threads": 9,
+  "truncated": false,
+  "unchecked": []
+}
