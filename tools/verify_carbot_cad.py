@@ -1,10 +1,10 @@
-"""核对双 3205B 立贴版 CAD 目录及配套 SHA-256。"""
+"""核对单轴全面屏 CAD 目录及配套 SHA-256。"""
 import argparse
 import hashlib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-MANIFEST = ROOT / "documents/2026-12-15-WVS/SHA256.txt"
+MANIFEST = ROOT / "documents/2026-12-15-Yaw/SHA256.txt"
 CAD = ROOT / "cad"
 
 

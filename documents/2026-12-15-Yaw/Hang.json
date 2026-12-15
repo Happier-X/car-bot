@@ -1,0 +1,122 @@
+{
+  "yaw 0": {
+    "count": 0,
+    "checked": 80,
+    "pairs_not_checked": 0,
+    "unchecked": [],
+    "budget_exceeded": false,
+    "truncated": false
+  },
+  "yaw -60": {
+    "count": 0,
+    "checked": 80,
+    "pairs_not_checked": 0,
+    "unchecked": [],
+    "budget_exceeded": false,
+    "truncated": false
+  },
+  "yaw -45": {
+    "count": 0,
+    "checked": 80,
+    "pairs_not_checked": 0,
+    "unchecked": [],
+    "budget_exceeded": false,
+    "truncated": false
+  },
+  "yaw -30": {
+    "count": 0,
+    "checked": 80,
+    "pairs_not_checked": 0,
+    "unchecked": [],
+    "budget_exceeded": false,
+    "truncated": false
+  },
+  "yaw -15": {
+    "count": 0,
+    "checked": 80,
+    "pairs_not_checked": 0,
+    "unchecked": [],
+    "budget_exceeded": false,
+    "truncated": false
+  },
+  "yaw 15": {
+    "count": 0,
+    "checked": 80,
+    "pairs_not_checked": 0,
+    "unchecked": [],
+    "budget_exceeded": false,
+    "truncated": false
+  },
+  "yaw 30": {
+    "count": 0,
+    "checked": 80,
+    "pairs_not_checked": 0,
+    "unchecked": [],
+    "budget_exceeded": false,
+    "truncated": false
+  },
+  "yaw 45": {
+    "count": 0,
+    "checked": 80,
+    "pairs_not_checked": 0,
+    "unchecked": [],
+    "budget_exceeded": false,
+    "truncated": false
+  },
+  "yaw 60": {
+    "count": 0,
+    "checked": 80,
+    "pairs_not_checked": 0,
+    "unchecked": [],
+    "budget_exceeded": false,
+    "truncated": false
+  },
+  "rear off": {
+    "count": 0,
+    "checked": 80,
+    "pairs_not_checked": 0,
+    "unchecked": [],
+    "budget_exceeded": false,
+    "truncated": false
+  },
+  "withdraw +3": {
+    "count": 0,
+    "checked": 80,
+    "pairs_not_checked": 0,
+    "unchecked": [],
+    "budget_exceeded": false,
+    "truncated": false
+  },
+  "withdraw +12": {
+    "count": 0,
+    "checked": 80,
+    "pairs_not_checked": 0,
+    "unchecked": [],
+    "budget_exceeded": false,
+    "truncated": false
+  },
+  "withdraw +23": {
+    "count": 0,
+    "checked": 80,
+    "pairs_not_checked": 0,
+    "unchecked": [],
+    "budget_exceeded": false,
+    "truncated": false
+  },
+  "unplug J9": {
+    "count": 0,
+    "checked": 80,
+    "pairs_not_checked": 0,
+    "unchecked": [],
+    "budget_exceeded": false,
+    "truncated": false
+  },
+  "J8 off chassis": {
+    "count": 0,
+    "checked": 5,
+    "pairs_not_checked": 0,
+    "unchecked": [],
+    "budget_exceeded": false,
+    "truncated": false
+  }
+}
