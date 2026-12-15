@@ -1,0 +1,22 @@
+[
+  {
+    "sch": "85045ac2953aac17",
+    "pcb": "42ebe7c686e6287e",
+    "drc": [],
+    "parts": 105,
+    "pins": 379,
+    "scope": "PCB1_1 保留的旧头板，非试排板",
+    "editor": "4.1.128",
+    "strict": true
+  },
+  {
+    "sch": "7eae4622b1849276",
+    "pcb": "a7bfc58b87d1cf4e",
+    "drc": [],
+    "parts": 49,
+    "pins": 193,
+    "scope": "PCB2_1 单轴底板",
+    "editor": "4.1.128",
+    "strict": true
+  }
+]

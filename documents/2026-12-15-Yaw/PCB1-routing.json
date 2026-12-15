@@ -1,0 +1,20 @@
+{
+  "editor": "4.1.128",
+  "scope": "PCB1_1 试排隔离副本",
+  "parts": 105,
+  "preRouteDrc": [
+    {
+      "name": "Connection Error",
+      "count": 316
+    }
+  ],
+  "engine": "ULTRA_FAST",
+  "state": "canceled",
+  "logExtract": [
+    " 277.6 net round 0 open M1N MB34 M3P WS I2C_SDA I2C_SCL +3V3 MCLK RFP12 RFP34",
+    " 366.0 cluster M1N no solution",
+    " 460.7 cluster MB34 no solution",
+    " 576.1 cluster M3P no solution",
+    " 721.8 cluster WS no solution"
+  ]
+}

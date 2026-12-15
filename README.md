@@ -1,14 +1,12 @@
 # car-bot · 车载桌面机器人
 
-**[当前唯一交付目录](release/README.md)** · [嘉立创双板工程](release/CarBot.epro2)
+## 单轴全面屏研发版
 
-当前为双 3205B 无刷方案。头板、底板的 Gerber、BOM 和贴装坐标统一从 `release/` 取用。日期目录与 EDA 工作区用于研发追溯。
+[桌面与屏挂结构](cad/README.md) · [试装与电路验证](documents/2026-12-15-Yaw/README.md) · [单轴控制固件](firmware/pcb2-neck/direct3205/README.md)
 
-[嘉立创研发工程](eda-project/bot/bot.eprj3)中，四层头板 R2 对应 `Board1_1 / PCB1_1 / Schematic1_1`，双无刷底板 R4 对应 `Direct3205B / PCB2_1 / Schematic2_1`。旧板可从 Git 历史查阅。
+正面使用原装 45.5 × 37.3 mm 玻璃，固定颈随底座单颗 3205B 左右转动。**研发候选，暂勿下单或上电。** [嘉立创工程](eda-project/bot/bot.eprj3) 的 Direct3205B / PCB2_1 已改偏航单轴。Board1_1 / PCB1_1 仍为已布通的大头板，装不进新壳。[小头板试排](documents/2026-12-15-Yaw/PCB1-placement.csv) 尚未布通。两端线束使用[星坤立贴](eda-project/bot/J9-线束候选.csv)。
 
-## 研发版整机
-
-[桌面和屏挂模型](cad/README.md)采用双 3205B 直驱。头板、颈部线束与机壳按 [J8 / J9 星坤 2 mm 立贴顶插装配与验证](documents/2026-12-15-WVS/README.md) 和 [候选用料](eda-project/bot/J9-线束候选.csv) 试装，采购未定。首板交付包仍为旧接口，不能与立贴版机壳混装。
+[旧双轴交付包](release/README.md) 保持历史，Gerber、线束、BOM 和固件不能套到新结构。旧 WVS 双轴研发版见 Git `84425c4`。
 
 ## 早期双步进样机硬件
 
@@ -65,7 +63,7 @@ documents/                   文档：规格书、接线图、屏幕调试记录
 cad/                         桌面与屏挂整机（SolidCraft 原生工程 + STEP + README）
 eda-project/                 嘉立创 EDA 工程（原理图 + PCB）
 firmware/                    固件：firmware/xiaozhi-esp32（小智固件，主仓库跟踪源码）
-  ├─ pcb2-neck/                    躯干双轴控制固件
+  ├─ pcb2-neck/                    direct3205 单轴偏航，旧步进工程留档
   └─ xiaozhi-esp32-history.bundle   并入前的 28 个提交与上游历史（8 MB）
 miniprogram/                 微信小程序
 迁移记录-20261118.md          目录重组记录

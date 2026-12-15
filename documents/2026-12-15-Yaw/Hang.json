@@ -1,7 +1,7 @@
 {
   "yaw 0": {
     "count": 0,
-    "checked": 80,
+    "checked": 165,
     "pairs_not_checked": 0,
     "unchecked": [],
     "budget_exceeded": false,
@@ -9,7 +9,7 @@
   },
   "yaw -60": {
     "count": 0,
-    "checked": 80,
+    "checked": 165,
     "pairs_not_checked": 0,
     "unchecked": [],
     "budget_exceeded": false,
@@ -17,7 +17,7 @@
   },
   "yaw -45": {
     "count": 0,
-    "checked": 80,
+    "checked": 165,
     "pairs_not_checked": 0,
     "unchecked": [],
     "budget_exceeded": false,
@@ -25,7 +25,7 @@
   },
   "yaw -30": {
     "count": 0,
-    "checked": 80,
+    "checked": 165,
     "pairs_not_checked": 0,
     "unchecked": [],
     "budget_exceeded": false,
@@ -33,7 +33,7 @@
   },
   "yaw -15": {
     "count": 0,
-    "checked": 80,
+    "checked": 165,
     "pairs_not_checked": 0,
     "unchecked": [],
     "budget_exceeded": false,
@@ -41,7 +41,7 @@
   },
   "yaw 15": {
     "count": 0,
-    "checked": 80,
+    "checked": 165,
     "pairs_not_checked": 0,
     "unchecked": [],
     "budget_exceeded": false,
@@ -49,7 +49,7 @@
   },
   "yaw 30": {
     "count": 0,
-    "checked": 80,
+    "checked": 165,
     "pairs_not_checked": 0,
     "unchecked": [],
     "budget_exceeded": false,
@@ -57,7 +57,7 @@
   },
   "yaw 45": {
     "count": 0,
-    "checked": 80,
+    "checked": 165,
     "pairs_not_checked": 0,
     "unchecked": [],
     "budget_exceeded": false,
@@ -65,7 +65,7 @@
   },
   "yaw 60": {
     "count": 0,
-    "checked": 80,
+    "checked": 165,
     "pairs_not_checked": 0,
     "unchecked": [],
     "budget_exceeded": false,
@@ -73,31 +73,31 @@
   },
   "rear off": {
     "count": 0,
-    "checked": 80,
+    "checked": 165,
     "pairs_not_checked": 0,
     "unchecked": [],
     "budget_exceeded": false,
     "truncated": false
   },
-  "withdraw +3": {
+  "withdraw 3": {
     "count": 0,
-    "checked": 80,
+    "checked": 165,
     "pairs_not_checked": 0,
     "unchecked": [],
     "budget_exceeded": false,
     "truncated": false
   },
-  "withdraw +12": {
+  "withdraw 15": {
     "count": 0,
-    "checked": 80,
+    "checked": 165,
     "pairs_not_checked": 0,
     "unchecked": [],
     "budget_exceeded": false,
     "truncated": false
   },
-  "withdraw +23": {
+  "withdraw 38": {
     "count": 0,
-    "checked": 80,
+    "checked": 165,
     "pairs_not_checked": 0,
     "unchecked": [],
     "budget_exceeded": false,
@@ -105,7 +105,7 @@
   },
   "unplug J9": {
     "count": 0,
-    "checked": 80,
+    "checked": 166,
     "pairs_not_checked": 0,
     "unchecked": [],
     "budget_exceeded": false,

@@ -30,10 +30,14 @@ for angle in [0, -60, -45, -30, -15, 15, 30, 45, 60]:
 move(rotor, origin=[0, 0, 0], axis=[0, 0, 1], angle=-last)
 move(rear, delta=[0, 70, 0])
 check('rear off')
+distance = 0
 for dy in [3, 12, 23]:
+    distance += dy
     move(board, delta=[0, dy, 0])
-    check(f'withdraw +{dy}')
-move(['J9星坤插合'], delta=[0, 12, 0])
+    check(f'withdraw {distance}')
+# 板离壳后，用连续矩形体覆盖 J9 向 +Y 的 12 mm 拔出路径。
+checks.append(dict(command='solid.box', params=dict(corner=[-18.1, 34.81, 74],
+    length=5.8, width=12, height=12, operation='new_body', body_name='J9Travel')))
 check('unplug J9')
 # J8 在底板离壳时，保留相邻电容及解锁带，沿用 WVS 的轴向扫掠体。
 j8 = json.loads((here.parent/'2026-12-15-WVS/unplug.json').read_text(encoding='utf8'))[3:7]
