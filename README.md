@@ -4,6 +4,8 @@
 
 当前为双 3205B 无刷方案。头板、底板的 Gerber、BOM 和贴装坐标统一从 `release/` 取用。日期目录与 EDA 工作区用于研发追溯。
 
+[嘉立创研发工程](eda-project/bot/bot.eprj3)中，四层头板 R2 对应 `Board1_1 / PCB1_1 / Schematic1_1`，双无刷底板 R4 对应 `Direct3205B / PCB2_1 / Schematic2_1`。旧板可从 Git 历史查阅。
+
 ## 早期双步进样机硬件
 
 [整机 BOM](documents/2026-12-12-整机装配/整机BOM.xlsx) · [裸板文件与装配范围](documents/2026-12-12-整机装配/README.md) · [整机模型](cad/bot/README.md) · [双板联调](firmware/pcb2-neck/README.md)
