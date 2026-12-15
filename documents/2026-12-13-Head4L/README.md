@@ -8,7 +8,7 @@
 
 - [四层 Gerber](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/documents/2026-12-13-Head4L/Head4L.zip) · [原生 DRC](PCB1_1-DRC.json) · [原始坐标](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/documents/2026-12-13-Head4L/Head4L.csv) · [疑似盘中孔清单](via-pad.csv)
 - [97 位首装 BOM](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/documents/2026-12-13-Head4L/PH-BOM.csv) · [97 位首装坐标](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/documents/2026-12-13-Head4L/PH-SMT.csv)。J3 为 PH 2.0 mm，J9 接底板四芯。仅头板 C57、C58、C59、R35、TP1、U16、R55、R56 不装。底板 U16 和 R56 必须装配。
-- 50 × 36 mm，目标成品厚度 1.6 mm。沿用 [PH 桌面](../../cad/peek/direct3205/FitPHDesk.sc)和[屏挂](../../cad/peek/direct3205/FitPHHang.sc)试装模型。保留全部 105 个封装及原理图，未移动屏幕、天线、麦克风或插头。未使用的 CC 测量支路保留空焊位。
+- 50 × 36 mm，目标成品厚度 1.6 mm。沿用 [PH 桌面](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/cad/peek/direct3205/FitPHDesk.sc)和[屏挂](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/cad/peek/direct3205/FitPHHang.sc)试装模型。保留全部 105 个封装及原理图，未移动屏幕、天线、麦克风或插头。未使用的 CC 测量支路保留空焊位。
 
 ## 设计变化
 

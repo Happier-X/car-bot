@@ -8,7 +8,7 @@ python tools/chf-bench/bench.py tools/chf-bench/example.json
 
 实测时复制 `example.json`，将 `example` 改为 `false`，以实测值替换演示值。每组负载、方向和动作工况保存一份 JSON。暂缺的字段留作 `null` 或省略，核算结果随可用数据逐项显示。两种启动阻力输入方式中未使用的一组会显示待测，可忽略。
 
-正式 CAD 的右侧 CHF-GW12T-15BY 驱动偏航，左侧同系列电机经 3:1 双拉索驱动俯仰，俯仰名义工作范围 ±20°。从 −20° 到 +20° 的动作行程为 40°。118:1 为慢速候选，待定型。示例中的步距角、偏航减速比、负载和转矩均为演示输入。正式 CAD 记录见 `cad/bot/README.md` 和 `cad/bot/chf-dual-axis-selfcheck.md`。
+历史双 CHF 方案的右侧 CHF-GW12T-15BY 驱动偏航，左侧同系列电机经 3:1 双拉索驱动俯仰，俯仰名义工作范围 ±20°。从 −20° 到 +20° 的动作行程为 40°。118:1 为慢速候选，待定型。示例中的步距角、偏航减速比、负载和转矩均为演示输入。见[双 CHF 装配](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/cad/bot/README.md)和[早期自检](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/cad/bot/chf-dual-axis-selfcheck.md)。本算例不适用于[现用双 3205B](../../cad/README.md)。
 
 | 字段 | 填写口径 |
 | --- | --- |

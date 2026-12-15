@@ -9,7 +9,7 @@ git show <commit>:documents/<路径>         # 取回单个文件
 
 命名约定：`YYYY-MM-DD-主题.扩展名`；一个主题有多个文件时建成 `YYYY-MM-DD-主题/` 目录，目录里放 `README.md` 说明来龙去脉。
 
-体积较大的原生工程已单独入库，不放在本目录：`eda-project/`（嘉立创 EDA）、`cad/`（3D 结构模型）。
+体积较大的原生工程已单独入库，不放在本目录：`eda-project/`（嘉立创 EDA）、[桌面与屏挂模型](../cad/README.md)（[立贴版装配及校验](2026-12-15-WVS/README.md)）。
 
 ---
 

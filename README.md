@@ -6,11 +6,15 @@
 
 [嘉立创研发工程](eda-project/bot/bot.eprj3)中，四层头板 R2 对应 `Board1_1 / PCB1_1 / Schematic1_1`，双无刷底板 R4 对应 `Direct3205B / PCB2_1 / Schematic2_1`。旧板可从 Git 历史查阅。
 
+## 研发版整机
+
+[桌面和屏挂模型](cad/README.md)采用双 3205B 直驱。头板、颈部线束与机壳按 [J8 / J9 星坤 2 mm 立贴顶插装配与验证](documents/2026-12-15-WVS/README.md) 和 [候选用料](eda-project/bot/J9-线束候选.csv) 试装，采购未定。首板交付包仍为旧接口，不能与立贴版机壳混装。
+
 ## 早期双步进样机硬件
 
-研发版 SilkPH 的头板、颈部线束与机壳按 [J8 / J9 星坤 2 mm 立贴顶插装配与验证](documents/2026-12-15-WVS/README.md) 和 [候选用料](eda-project/bot/J9-线束候选.csv) 试装，采购未定。下列旧版清单中的 J9 配件不能混用。
+下列旧版清单中的 J9 配件不能与研发版混用。
 
-[整机 BOM](documents/2026-12-12-整机装配/整机BOM.xlsx) · [裸板文件与装配范围](documents/2026-12-12-整机装配/README.md) · [整机模型](cad/bot/README.md) · [双板联调](firmware/pcb2-neck/README.md)
+[整机 BOM](documents/2026-12-12-整机装配/整机BOM.xlsx) · [裸板文件与装配范围](documents/2026-12-12-整机装配/README.md) · [双 CHF 历史模型](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/cad/bot/README.md) · [双板联调](firmware/pcb2-neck/README.md)
 
 | 部件 | 型号或接口 | 说明 |
 | --- | --- | --- |
@@ -33,7 +37,7 @@
 
 ## 早期面包板接线图
 
-以下为开发板原型记录。双步进样机请按[当前装配说明](cad/bot/BOM-装配说明.md)接线。
+以下为开发板原型记录。双步进样机请按[双 CHF 版装配说明](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/cad/bot/BOM-装配说明.md)接线。
 
 **[整机实物接线图（HTML，自包含单文件）](documents/2026-11-14-实物接线图.html)** ·
 [PDF 版](documents/2026-11-14-实物接线图.pdf) ·
@@ -58,8 +62,7 @@ documents/                   文档：规格书、接线图、屏幕调试记录
   ├─ 2026-11-22-嘉立创工程-主控板v2/
   ├─ 2026-11-25-主控板布局/ ·  2026-11-25-主控板布线/
   └─ materials/                    屏幕供应商资料与评审记录
-cad/                         3D 结构模型（SolidCraft 原生工程 + STEP + 渲染图）
-  └─ bot/                         双 CHF 正式模型、命令流与试装记录
+cad/                         桌面与屏挂整机（SolidCraft 原生工程 + STEP + README）
 eda-project/                 嘉立创 EDA 工程（原理图 + PCB）
 firmware/                    固件：firmware/xiaozhi-esp32（小智固件，主仓库跟踪源码）
   ├─ pcb2-neck/                    躯干双轴控制固件
@@ -68,7 +71,7 @@ miniprogram/                 微信小程序
 迁移记录-20261118.md          目录重组记录
 ```
 
-3D 结构用 SolidCraft 建模。正式源文件、STEP 和命令流见 [cad/bot](cad/bot/README.md)。
+3D 结构用 SolidCraft 建模。源文件、STEP 和校验方法见 [CAD 说明](cad/README.md)。
 
 ## 固件版本管理
 

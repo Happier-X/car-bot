@@ -10,7 +10,7 @@
 
 ## R2 试装和供电
 
-[桌面模型](../../cad/peek/direct3205/MiniDesk.sc) · [桌面 STEP](../../cad/peek/direct3205/MiniDesk.step) · [挂屏模型](../../cad/peek/direct3205/MiniHang.sc) · [挂屏 STEP](../../cad/peek/direct3205/MiniHang.step)
+[桌面模型](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/cad/peek/direct3205/MiniDesk.sc) · [桌面 STEP](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/cad/peek/direct3205/MiniDesk.step) · [挂屏模型](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/cad/peek/direct3205/MiniHang.sc) · [挂屏 STEP](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/cad/peek/direct3205/MiniHang.step)
 
 两块驱动分别位于 Y = ±18 mm，单块按 25 × 24 × 4.25 mm 预留，Z = 11.25 至 15.5 mm。板下至底板顶面净高 4.65 mm。四个托架支撑板边，底部和驱动板需另行固定并绝缘。后右托架已局部减薄避开供电口。USB 方向朝后，按底板 J7 中心 X = 5.51 mm 调整后壳开口。J6 位于 X = −11.50、Y = 17.94 mm，需引线至前侧触点转接区。桌面 68、挂屏 82 个实体在零位干涉均为 0。驱动板总高度是设计限制，仍需实测。EDA 未返回元件 STEP，模型未覆盖底板元件、焊点、插头、线束和防脱结构。
 

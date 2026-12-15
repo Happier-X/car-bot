@@ -1,5 +1,7 @@
 # SilkPH 顶部复位试装
 
+> 历史试装。模型、脚本及 SHA256.txt 中的路径均以 [`5bc538e`](https://github.com/Happier-X/car-bot/tree/5bc538e5691fe4c4ab48c5e1c58a265fc7134ff9/cad/peek/direct3205) 为准。现用立贴版见[整机说明](../../cad/README.md)。
+
 仅研发版 PCB1_1 和 SilkPHDesk、SilkPHHang 适用。release 仍对应原按键，不能混装。SHA256.txt 按交付工作树文件字节计算，文本换行转换会改变摘要。
 
 ## 电路

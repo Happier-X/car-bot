@@ -38,14 +38,14 @@
 
 ### 首板装配基准 · SilkPH 原厂丝印对位版
 
-桌面和屏挂均采用 SilkPH。沿用四层 R2 的 J2 位置和 3.3 V 接法。两图的 1.36 mm 横向差值留到首板试装核对，不能当作排线允许拉伸量。下单前仍需按上文请板厂复核阻焊和钻孔工艺。
+本节对应首板交付包的 SilkPH。J8/J9 立贴版请另见[研发版装配记录](../2026-12-15-WVS/README.md)。沿用四层 R2 的 J2 位置和 3.3 V 接法。两图的 1.36 mm 横向差值留到首板试装核对，不能当作排线允许拉伸量。下单前仍需按上文请板厂复核阻焊和钻孔工艺。
 
 1. **断电预装。** 固定主板，托住屏幕，保留背胶离型纸。核对 J2 方向，让排线自然折回，折弯段留空，不粘死、不压出折痕。
 2. **先扣接。** 公母座平行对正后垂直扣合。对不准就调整屏幕位置，不能拉排线或用前框把插头压入。
 3. **再试合。** 屏幕就位后松开定位外力，检查插头无翘起、排线不绷紧、合盖不夹线。以实际屏背到板面的净距核对 2.90 mm 模型值，计入背胶厚度及局部凸起。模型显示体与盖板合计 2.1 mm，商品标称总厚 2.3 ± 0.1 mm，需按相同基准量取。
 4. **最后固定。** 临时支撑屏幕，通电检查显示与触摸，再断电固定背胶。若必须持续按压才能显示、合盖有回弹或排线受力，暂停固定，优先调整支撑高度或屏幕位置。
 
-[桌面 SC](../../cad/peek/direct3205/SilkPHDesk.sc) · [桌面 STEP](../../cad/peek/direct3205/SilkPHDesk.step) · [屏挂 SC](../../cad/peek/direct3205/SilkPHHang.sc) · [屏挂 STEP](../../cad/peek/direct3205/SilkPHHang.step) · [对应纸规](SilkJ2.pdf)
+[桌面 SC](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/cad/peek/direct3205/SilkPHDesk.sc) · [桌面 STEP](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/cad/peek/direct3205/SilkPHDesk.step) · [屏挂 SC](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/cad/peek/direct3205/SilkPHHang.sc) · [屏挂 STEP](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/cad/peek/direct3205/SilkPHHang.step) · [对应纸规](SilkJ2.pdf)
 
 按[原厂转接板正面图](../materials/2026-11-13-PY206-W38-V2-supplier/商品图-原装转接板与脚1.webp)的白色丝印中心线标定。800 × 800 原图左上为原点，屏框左右 x 为 239.76、563.36，上下 y 为 192.68、592.04，母座框中心 (476.58, 246.85)。假定屏框对应 37.3 × 45.5 mm 且母座位于框中心，横放后偏移绝对值为 (392.36−246.85) × 45.5 / 399.36 ≈ 16.58 mm 和 (476.58−401.56) × 37.3 / 323.60 ≈ 8.65 mm。旧版 15 mm 横向估算有误。小数位供复算，图像标定不代表制造公差。
 
@@ -55,7 +55,7 @@
 
 ### AlignPH 旧试装副本（仅供对照）
 
-[桌面 SC](../../cad/peek/direct3205/AlignPHDesk.sc) · [桌面 STEP](../../cad/peek/direct3205/AlignPHDesk.step) · [屏挂 SC](../../cad/peek/direct3205/AlignPHHang.sc) · [屏挂 STEP](../../cad/peek/direct3205/AlignPHHang.step) · [1:1 定位纸规](FitJ2.pdf)
+[桌面 SC](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/cad/peek/direct3205/AlignPHDesk.sc) · [桌面 STEP](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/cad/peek/direct3205/AlignPHDesk.step) · [屏挂 SC](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/cad/peek/direct3205/AlignPHHang.sc) · [屏挂 STEP](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/cad/peek/direct3205/AlignPHHang.step) · [1:1 定位纸规](FitJ2.pdf)
 
 保留 FitPH 的 PCB、插头和麦克风位置。按原厂转接板照片中轮廓中心约 (402,393)、母座中心约 (477,247)、轮廓约 326 × 400 像素换算，横放目标偏移取 15.0、8.65 mm，仅为试装假设。J2 原板坐标 (39.04, −11.709) mm。按 J3、J9 占位确定板方向，整机 X 向右、Z 向上，屏幕与表情沿 X 移 −0.96 mm、Z 移 +2.36 mm，黑盖板上移 1 mm，扩大前框通窗。两款中位模型检查分别为 65 和 79 个实体，未检出实体重叠。未包含实际排线和完整贴片，未重新扫全行程。
 

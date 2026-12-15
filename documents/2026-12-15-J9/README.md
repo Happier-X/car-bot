@@ -1,5 +1,7 @@
 # SilkPH 头板下沿侧出试装
 
+> 历史试装。模型、脚本及 SHA256.txt 中的路径均以 [`edd70bb`](https://github.com/Happier-X/car-bot/tree/edd70bbb916bb798f81bab9a96cb5de76e27e4f1/cad/peek/direct3205) 为准。现用立贴版见[整机说明](../../cad/README.md)。
+
 适用于 5bc538e 之后本次配套的 PCB1_1、SilkPHDesk 和 SilkPHHang。底板、原理图、顶部 SW2 及采购型号沿用，旧 release 与本版板壳不能混装。此前 TopReset 记录中 Body2、J9 间隙和头板板框以本次为准。
 
 ## 板与线束

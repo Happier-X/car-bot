@@ -38,7 +38,7 @@ Until the separate members exist, car-bot plays all four roles one after another
 
 ## Improving how you work
 
-- `cad/` 只保留一个可编辑的正式 SolidCraft 工程。结构修改保存到该工程，按完成阶段提交 Git，旧版从 Git 历史取回。
+- `cad/` 只保留 [README.md](cad/README.md)、桌面 CarBot-Desk 和屏挂 CarBot-Hang 的 .sc 与 .step，共五个文件。结构修改同步更新对应 SolidCraft 工程、中位 STEP 与研发校验清单，运行 `python tools/verify_carbot_cad.py`。预览、备份和中间产物放在目录外，旧版从 Git 历史取回。
 - Write down how car-bot should work: steps, conventions, checklists, things to avoid.
 - car-bot may edit this file and the skills in `.agents/skills/` to improve its own way of working. Changes apply to the next task; versions are kept, so any edit can be reviewed and undone.
 - Who the buddy is (name, personality, relationship) stays in its profile, not here.

@@ -20,8 +20,8 @@
 
 ## 机械文件
 
-- [桌面版 SC](../../cad/peek/direct3205/UsbDesk.sc) · [桌面 STEP](../../cad/peek/direct3205/UsbDesk.step)
-- [屏挂版 SC](../../cad/peek/direct3205/UsbHang.sc) · [屏挂 STEP](../../cad/peek/direct3205/UsbHang.step)
+- [桌面版 SC](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/cad/peek/direct3205/UsbDesk.sc) · [桌面 STEP](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/cad/peek/direct3205/UsbDesk.step)
+- [屏挂版 SC](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/cad/peek/direct3205/UsbHang.sc) · [屏挂 STEP](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/cad/peek/direct3205/UsbHang.step)
 
 取消转接区、五个触点及对应底盖和防滑垫孔。零位检查桌面 62、挂屏 76 个实体，均无干涉。两块驱动各按 25 × 24 × 4.25 mm 预留，元件和线束仍待实物试装。
 

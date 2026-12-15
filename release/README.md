@@ -9,7 +9,8 @@
 
 - 头板不装 C57、C58、C59、R35、TP1、U16、R55、R56。按[头板装配说明](../documents/2026-12-13-Head4L-R2/README.md)先扣排线，再固定屏幕。
 - 底板 J8、J10、J13、J14、J16、J17 留作线束直焊，J15 使用探针，均不装排针。BOM 和坐标已排除这些位置。
-- 结构选用 [SilkPH 桌面](../cad/peek/direct3205/SilkPHDesk.sc) 或 [SilkPH 屏挂](../cad/peek/direct3205/SilkPHHang.sc)。
+- 本包按 `50a7bf3` 的 [SilkPH 桌面](https://github.com/Happier-X/car-bot/blob/50a7bf35f0f0b3e5c26e513749e23a47f0991cf7/cad/peek/direct3205/SilkPHDesk.sc) 或 [SilkPH 屏挂](https://github.com/Happier-X/car-bot/blob/50a7bf35f0f0b3e5c26e513749e23a47f0991cf7/cad/peek/direct3205/SilkPHHang.sc) 试装。
+- 另有[研发版结构说明](../cad/README.md)、[CarBot 桌面](../cad/CarBot-Desk.sc)和[CarBot 屏挂](../cad/CarBot-Hang.sc)。两款均配 J8/J9 立贴顶插研发双板，不能与本包混装。
 - 打样前仍需板厂复核头板阻焊开窗与钻孔间距、底板 U15 方向及钢网。当前没有实物验证结论。
 
 ## 底板贴装

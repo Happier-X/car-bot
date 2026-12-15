@@ -17,11 +17,11 @@
 
 ## 装配候选
 
-[桌面 SC](../../cad/peek/direct3205/FitGHDesk.sc) · [STEP](../../cad/peek/direct3205/FitGHDesk.step) · [屏挂 SC](../../cad/peek/direct3205/FitGHHang.sc) · [STEP](../../cad/peek/direct3205/FitGHHang.step)
+[桌面 SC](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/cad/peek/direct3205/FitGHDesk.sc) · [STEP](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/cad/peek/direct3205/FitGHDesk.step) · [屏挂 SC](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/cad/peek/direct3205/FitGHHang.sc) · [STEP](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/cad/peek/direct3205/FitGHHang.step)
 
 相对 Trim 版，屏幕与 PCB1 整体前移 6.5 mm，后盖和扬声器后移 6.2 mm。前后总深增加 12.7 mm。屏板面距仍为 2.9 mm。裸板至电机 7.6 mm。Body1 至 Body5 分别为 U1、J9、J3、L1、C13 的保守占位，高度分别按 4.5、5.9、5.5、3.2、2.8 mm 建模。J3 沿用较大包络并按 GH 坐标定位。顶壳开两个直径 1.8 mm 麦克风预留孔，尚缺导音套。
 
-两款在偏航零位的俯仰 −18° 至 +18° 每 6° 采样均无实体重叠。[沿用 Trim 三组重量假设](../../cad/peek/direct3205/Trim.md)，占位质量计入主板，不重复累加。估算偏心 0.50、0.59、1.13 mm，对应最大重力矩约 0.17、0.41、1.09 mN·m。偏重情景超过 1 mm 目标。装好器件的 PCB1 重量尤其敏感，若在中间假设基础上增加 3 g，额外力矩约 0.73 mN·m。
+两款在偏航零位的俯仰 −18° 至 +18° 每 6° 采样均无实体重叠。[沿用 Trim 三组重量假设](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/cad/peek/direct3205/Trim.md)，占位质量计入主板，不重复累加。估算偏心 0.50、0.59、1.13 mm，对应最大重力矩约 0.17、0.41、1.09 mN·m。偏重情景超过 1 mm 目标。装好器件的 PCB1 重量尤其敏感，若在中间假设基础上增加 3 g，额外力矩约 0.73 mN·m。
 
 ## 下单前仍需关闭的风险
 

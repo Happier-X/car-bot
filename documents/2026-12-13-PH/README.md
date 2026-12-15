@@ -9,7 +9,7 @@
 - PCB1 选 [PH Gerber](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/documents/2026-12-13-PH/PCB1-PH.zip)、[97 位首装 BOM](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/documents/2026-12-13-PH/PH-BOM.csv)、[97 位贴装坐标](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/documents/2026-12-13-PH/PH-SMT.csv)。[105 位原始导出](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/documents/2026-12-13-PH/PCB1-PH.csv)仅用于核对。J3 为 S2B-PH-SM4-TB(LF)(SN)，2 mm，1 接 SPKP，2 接 SPKN。先核实喇叭尾线极性和插合方向。
 - 头板原空位 C57、C58、C59、R35、TP1 继续不装。四芯线束无 CC 回传，头板 MCP3422 U16 及 R55、R56 不装，保留焊盘。EDA 全量导出仍包含这三项。R5、R6 监测 +5V。**底板 U16 为主控，R56 为串口跳线，均需装配。**
 - 底板沿用 [R4 双层版](../2026-12-12-双3205B-R4/README.md)，只取该包的底板资料。J8 前四脚直连 J9，依次为 5V、GND、底板发、底板收。
-- [桌面 SC](../../cad/peek/direct3205/FitPHDesk.sc) · [STEP](../../cad/peek/direct3205/FitPHDesk.step) · [屏挂 SC](../../cad/peek/direct3205/FitPHHang.sc) · [STEP](../../cad/peek/direct3205/FitPHHang.step)。J3 按 PH 中心更新，预留 7.9 × 8.6 × 5.5 mm。偏航 0° 时两款各检查俯仰 −18° 至 +18° 七个位置，未见实体重叠。只建了五个关键元件占位，未含实物排线、插头和线束。
+- [桌面 SC](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/cad/peek/direct3205/FitPHDesk.sc) · [STEP](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/cad/peek/direct3205/FitPHDesk.step) · [屏挂 SC](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/cad/peek/direct3205/FitPHHang.sc) · [STEP](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/cad/peek/direct3205/FitPHHang.step)。J3 按 PH 中心更新，预留 7.9 × 8.6 × 5.5 mm。偏航 0° 时两款各检查俯仰 −18° 至 +18° 七个位置，未见实体重叠。只建了五个关键元件占位，未含实物排线、插头和线束。
 
 ## 走线检查
 

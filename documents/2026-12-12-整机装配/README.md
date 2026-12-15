@@ -2,13 +2,13 @@
 
 # 双 CHF 整机首样 · 2026-12-12
 
-[整机 BOM 工作簿](整机BOM.xlsx) · [装配顺序与结构尺寸](../../cad/bot/BOM-装配说明.md) · [整机 STEP](../../cad/bot/car-bot-整机结构.step) · [双板固件与标定](../../firmware/pcb2-neck/README.md)
+[整机 BOM 工作簿](整机BOM.xlsx) · [装配顺序与结构尺寸](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/cad/bot/BOM-装配说明.md) · [整机 STEP](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/cad/bot/car-bot-整机结构.step) · [双板固件与标定](../../firmware/pcb2-neck/README.md)
 
 本版用于首件询价、板厂 CAM 审查和试装。尚未打板、贴装或上电。PCB2 沿用已归档的双层版本，未改动 PCB2 电路或板框。头部仅用四芯线束，双电机和驱动都在躯干。
 
 ## 双麦与线束采购
 
-- MK1、MK2 各贴一只 [MA-HFA381-H13-1AF](https://www.lcsc.com/product-detail/C50275762.html)，合计两只计入 E011。按[规格书](https://atta.szlcsc.com/upload/public/pdf/source/20250811/5565748A322295A669F789002CF1EB5C.pdf)顶进音，标称 3.5 × 2.65 × 0.98 mm。嘉立创库缺少双麦三维模型，整机按 3.6 × 2.75 × 1.08 mm 试装。参见[简化 STEP](../../cad/bot/MA-HFA381-H13-1AF.step)，底面中心为原点，声孔沿 +Y 偏 0.75 mm。顶孔仅示意，未模拟内部腔体及焊盘，未绑定到 EDA。原带线咪头及插座取消。
+- MK1、MK2 各贴一只 [MA-HFA381-H13-1AF](https://www.lcsc.com/product-detail/C50275762.html)，合计两只计入 E011。按[规格书](https://atta.szlcsc.com/upload/public/pdf/source/20250811/5565748A322295A669F789002CF1EB5C.pdf)顶进音，标称 3.5 × 2.65 × 0.98 mm。嘉立创库缺少双麦三维模型，整机按 3.6 × 2.75 × 1.08 mm 试装。参见[简化 STEP](https://github.com/Happier-X/car-bot/blob/959b0137c52f13cca9733c8609c34d943ebe9828/cad/bot/MA-HFA381-H13-1AF.step)，底面中心为原点，声孔沿 +Y 偏 0.75 mm。顶孔仅示意，未模拟内部腔体及焊盘，未绑定到 EDA。原带线咪头及插座取消。
 - ES7210 的 MBIAS 同时供两只麦克风，去掉 PCB1 的 R45、R46，改用 C90、C91 各 100 nF 就近去耦。首件确认两个 6 脚带载均在 1.6 至 3.3 V，核查通道、增益、噪声与回声。
 - [兴华鑫 C49247002](https://jlcpcb.com/partdetail/C49247002) 对应 XHXDZ-3020BOX-1.25-L160。2025-06-18 承认书 1/6、5/6 页给出 4 Ω ±20%、额定 3 W、本体 30 × 20 × 6.8 mm、含胶总厚 7.3 mm，各尺寸 ±0.2 mm。线长 160 ±10 mm，绝缘外径 0.8 mm。承认书 SHA-256 为 `301f2ee02003ec2be86f86e88aee3f1326ed10a5a152b89118ef7bffb3548256`。
 - 出线朝 −X，凸耳朝 +X。最大外形 30.2 × 20.2 × 7.5 mm，另留 3.3 mm 给图中未标尺寸的凸耳。试装空间 X −15.1 至 18.4、Y 9.5 至 17、Z 41.9 至 62.1 mm。额外密封垫按压合 0.5 mm 试装，先核实胶层、振膜活动范围、凸耳和尾线折弯，避免压住振膜。后盖开 5 × 3 个 Ø2.6 mm 出声孔，孔距 4 mm，中心在 X 0、Z 52 mm。零位各孔通过 Ø2.45 mm 探针检查。

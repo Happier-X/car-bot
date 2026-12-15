@@ -1,5 +1,7 @@
 # SilkPH 下沿 J9 试装候选
 
+> 历史试装。模型、脚本及 SHA256.txt 中的路径均以 [`beb433c`](https://github.com/Happier-X/car-bot/tree/beb433ceaf39c7e7a700a3245886e13da5d8f517/cad/peek/direct3205) 为准。现用立贴版见[整机说明](../../cad/README.md)。
+
 基线 edd70bb。仅供研发比较，未定购、未投板。原厂料号用于定义配合基准，暂停 J9 及其配套采购。请勿直接下单 EDA 导出 BOM。旧 release 与历史整机 BOM 保留原状。
 
 ## 封装与接线

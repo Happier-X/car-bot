@@ -1,12 +1,14 @@
 # SilkPH 双端 X2011 研发试装
 
-基线 95d2492。仅适用于本次 [研发双板](../../eda-project/bot/) 和 [SilkPHDesk、SilkPHHang](../../cad/peek/direct3205/) 同名 SC / STEP。旧 release、历史直焊表和旧 J9 图留档。**暂缓投板和整套下单**，须先核板座焊盘与来料、线端降额、压接、弯曲及整机样件。
+> 历史试装。模型、脚本及 SHA256.txt 中的路径均以 [`ff5470b`](https://github.com/Happier-X/car-bot/tree/ff5470b6e0be48dcb75d88f7cdb4c34d784aade4/cad/peek/direct3205) 为准。现用立贴版见[整机说明](../../cad/README.md)。
+
+基线 95d2492。仅适用于本次 [研发双板](https://github.com/Happier-X/car-bot/tree/ff5470b6e0be48dcb75d88f7cdb4c34d784aade4/eda-project/bot/) 和 [SilkPHDesk、SilkPHHang](https://github.com/Happier-X/car-bot/tree/ff5470b6e0be48dcb75d88f7cdb4c34d784aade4/cad/peek/direct3205/) 同名 SC / STEP。旧 release、历史直焊表和旧 J9 图留档。**暂缓投板和整套下单**，须先核板座焊盘与来料、线端降额、压接、弯曲及整机样件。
 
 ## 每台用料及成本
 
 - [C571322 星坤 X2011WRS-04A-9TSN](https://item.szlcsc.com/597295.html) 2 个，国产单排四芯卧贴带扣，线平行板面。2026-12-15 商品页公开价格字段 0.4304 元/个，两座合计 **0.8608 元**。查询时库存字段 49 个，非成交价，未核数量阶梯。图纸为本色 PA9T，白色要求需实样确认，不接受黑色替代。
 - 商品配套栏列 X2011H-04A-N0 壳 2 个、X2011T-PSN-A 端子 8 个。未获得指定壳、端子或合规双头线的现货报价、原厂压接图和线规降额，不能报整束总价。成本另含四芯线、压接、试样损耗及运费。相似的 [X2011TF-PSN-A 图](https://atta.szlcsc.com/upload/public/pdf/source/20260921/A056DD4D000222F633F9F35AD4F9FB21.pdf) 仅 2 A，配 X2011HM，不能代用。另查 [瀚源 2016WRS](https://atta.szlcsc.com/upload/public/pdf/source/20230801/18B5EACF4B36C9D99D658AD9E26F6D32.pdf) 原图仅 2 A，商城参数 3 A 有冲突，排除。
-- [线束表](../../eda-project/bot/J9-线束候选.csv) 选 [UL10064 24 AWG 多股规格](https://m.zjadsxl.com/tflgwx/mb/10064.html) 作几何和电阻基准，7 × 0.20，标称外径 0.92 mm，20 °C 导阻按 94.2 Ω/km。试样实测含公差外径须 ≤0.94 mm。未证实该绞线适合反复小半径运动。须核端子压接截面、绝缘抓持、拉脱力和动态寿命，不按 UL 编号推定尺寸。
+- [线束表](https://github.com/Happier-X/car-bot/blob/ff5470b6e0be48dcb75d88f7cdb4c34d784aade4/eda-project/bot/J9-线束候选.csv) 选 [UL10064 24 AWG 多股规格](https://m.zjadsxl.com/tflgwx/mb/10064.html) 作几何和电阻基准，7 × 0.20，标称外径 0.92 mm，20 °C 导阻按 94.2 Ω/km。试样实测含公差外径须 ≤0.94 mm。未证实该绞线适合反复小半径运动。须核端子压接截面、绝缘抓持、拉脱力和动态寿命，不按 UL 编号推定尺寸。
 
 ## 电源限制
 
