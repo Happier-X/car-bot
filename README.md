@@ -4,7 +4,7 @@
 
 [桌面与屏挂结构](cad/README.md) · [试装与电路验证](documents/2026-12-15-Yaw/README.md) · [单轴控制固件](firmware/pcb2-neck/direct3205/README.md)
 
-正面使用原装 45.5 × 37.3 mm 玻璃，固定颈随底座单颗 3205B 左右转动。**研发候选，暂勿下单或上电。** [嘉立创工程](eda-project/bot/bot.eprj3) 的 Direct3205B / PCB2_1 已改偏航单轴。Board1_1 / PCB1_1 仍为已布通的大头板，装不进新壳。[小头板试排](documents/2026-12-15-Yaw/PCB1-placement.csv) 尚未布通。两端线束使用[星坤立贴](eda-project/bot/J9-线束候选.csv)。
+正面使用原装 45.5 × 37.3 mm 玻璃，固定颈随底座单颗 3205B 左右转动。**研发候选，暂勿下单或上电。** [嘉立创工程](eda-project/bot/bot.eprj3) 的 Direct3205B / PCB2_1 已改偏航单轴。Board1_1 / PCB1_1 仍为已布通的大头板，装不进新壳。新壳配套的 [40 × 31.8 mm 小头板](documents/2026-12-15-Yaw/Head40-WIP/Head40-WIP.eprj3) 已在独立工程布通，原生 DRC 为零，仍需复核电源、信号完整性和实物扣合。两端线束使用[星坤立贴](eda-project/bot/J9-线束候选.csv)。
 
 [旧双轴交付包](release/README.md) 保持历史，Gerber、线束、BOM 和固件不能套到新结构。旧 WVS 双轴研发版见 Git `84425c4`。
 

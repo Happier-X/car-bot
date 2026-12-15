@@ -18,5 +18,26 @@
     "scope": "PCB2_1 单轴底板",
     "editor": "4.1.128",
     "strict": true
+  },
+  {
+    "sch": "85045ac2953aac17",
+    "pcb": "42ebe7c686e6287e",
+    "scope": "Head40-WIP/Head40-WIP.eprj3，单轴小头板，保存重开后",
+    "editor": "4.1.128",
+    "strict": true,
+    "drc": [],
+    "parts": 105,
+    "pins": 379,
+    "pcbPadsInNetlist": 380,
+    "extraUnconnectedMechanicalPin": "SW2.MP1",
+    "reference": "PCB1-netlist.csv",
+    "netlistDifferences": [],
+    "linesPerLayer": {
+      "2": 452,
+      "1": 424,
+      "16": 120,
+      "15": 138
+    },
+    "vias": 273
   }
 ]
