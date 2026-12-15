@@ -1,0 +1,93 @@
+[
+  {
+    "pitch": -18,
+    "length_pin1_to_4": [
+      58.877,
+      60.296,
+      61.922,
+      63.71
+    ],
+    "min_radius": 4.513,
+    "nearest": "一体内叉",
+    "surface_gap": 0.199,
+    "wire_gap": 0.078
+  },
+  {
+    "pitch": -12,
+    "length_pin1_to_4": [
+      57.927,
+      59.515,
+      61.304,
+      63.242
+    ],
+    "min_radius": 4.513,
+    "nearest": "一体内叉",
+    "surface_gap": 0.199,
+    "wire_gap": 0.078
+  },
+  {
+    "pitch": -6,
+    "length_pin1_to_4": [
+      57.309,
+      59.084,
+      61.038,
+      63.12
+    ],
+    "min_radius": 4.513,
+    "nearest": "一体内叉",
+    "surface_gap": 0.199,
+    "wire_gap": 0.078
+  },
+  {
+    "pitch": 0,
+    "length_pin1_to_4": [
+      57.076,
+      59.024,
+      61.123,
+      63.329
+    ],
+    "min_radius": 4.513,
+    "nearest": "一体内叉",
+    "surface_gap": 0.199,
+    "wire_gap": 0.078
+  },
+  {
+    "pitch": 6,
+    "length_pin1_to_4": [
+      55.947,
+      57.989,
+      60.183,
+      62.483
+    ],
+    "min_radius": 4.524,
+    "nearest": "一体内叉",
+    "surface_gap": 0.199,
+    "wire_gap": 0.071
+  },
+  {
+    "pitch": 12,
+    "length_pin1_to_4": [
+      55.039,
+      57.179,
+      59.472,
+      61.869
+    ],
+    "min_radius": 4.364,
+    "nearest": "一体内叉",
+    "surface_gap": 0.199,
+    "wire_gap": 0.058
+  },
+  {
+    "pitch": 18,
+    "length_pin1_to_4": [
+      54.391,
+      56.622,
+      59.009,
+      61.503
+    ],
+    "min_radius": 4.106,
+    "nearest": "一体内叉",
+    "surface_gap": 0.199,
+    "wire_gap": 0.037
+  }
+]

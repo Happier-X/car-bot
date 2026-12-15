@@ -8,6 +8,8 @@
 
 ## 早期双步进样机硬件
 
+研发版 SilkPH 的头板、颈部线束与机壳按 [J9 1.25 mm 装配与验证](documents/2026-12-15-J9Mini/README.md) 和 [候选用料](eda-project/bot/J9-线束候选.csv) 试装，采购未定。下列旧版清单中的 J9 配件不能混用。
+
 [整机 BOM](documents/2026-12-12-整机装配/整机BOM.xlsx) · [裸板文件与装配范围](documents/2026-12-12-整机装配/README.md) · [整机模型](cad/bot/README.md) · [双板联调](firmware/pcb2-neck/README.md)
 
 | 部件 | 型号或接口 | 说明 |
