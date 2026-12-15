@@ -982,8 +982,6 @@ private:
     std::atomic<bool> head_drive_enabled_{false};
     std::atomic<int> head_pan_target_{0};
     std::atomic<int> head_pan_current_{0};
-    std::atomic<int> head_pitch_target_{0};
-    std::atomic<int> head_pitch_current_{0};
     esp_timer_handle_t head_pan_timer_ = nullptr;
     GrooveController groove_;
     WeatherService weather_;
@@ -1036,7 +1034,6 @@ private:
             const uint8_t status = neck_parser_.bytes[5];
             if (status & NECK_ENABLED) {
                 head_pan_current_.store(static_cast<int>(neck_parser_.bytes[3]) - 128);
-                head_pitch_current_.store(static_cast<int>(neck_parser_.bytes[4]) - 128);
             }
             if (status != neck_status_) {
                 neck_status_ = status;
@@ -1049,7 +1046,7 @@ private:
             : head_pan_target_.load();
         uint8_t frame[NECK_FRAME_SIZE];
         const uint8_t flags = head_drive_enabled_.load() ? NECK_ENABLED : 0;
-        neck_encode(frame, NECK_COMMAND, pan, head_pitch_target_.load(), flags);
+        neck_encode(frame, NECK_COMMAND, pan, 0, flags);
         uart_tx_chars(kNeckUart, reinterpret_cast<const char*>(frame), sizeof(frame));
     }
 
@@ -1321,36 +1318,26 @@ private:
             PropertyList(),
             [this](const PropertyList&) -> ReturnValue { return alarm_manager_.Stop(); });
 
-        // 头部转向。pan / pitch 各自独立：只给一个时另一个保持不动。
-        // MCP 的 PropertyList 总会填上默认值，所以用 kHeadAngleUnset 当"未指定"哨兵。
+        // 保留旧客户端的 pitch 字段，但仅 pan 可以改变驱动状态。
         McpServer::GetInstance().AddTool(
             "self.head.look",
-            "转动头部指向某个方向。pan 是水平偏航角度（度，负=左，正=右，范围 -60..60）；"
-            "pitch 是俯仰角度（度，负=低头，正=抬头，范围 -22..22）。用户说抬头、低头、"
-            "点头、往上看、往下看或看向某个方向时调用。可以只给 pan 或只给 pitch，"
-            "只给的轴会动，没给的轴保持原位。返回 JSON：ok、pan、pitch（均为限幅后的目标值）。",
+            "左右转头。pan 为水平角度，负值向左、正值向右，范围 -60 到 60 度。"
+            "单轴硬件不支持俯仰。返回限幅后的偏航目标。",
             PropertyList({Property("pan", kPropertyTypeInteger, kHeadAngleUnset),
                           Property("pitch", kPropertyTypeInteger, kHeadAngleUnset)}),
             [this](const PropertyList& properties) -> ReturnValue {
                 const int pan_in = properties["pan"].value<int>();
-                const int pitch_in = properties["pitch"].value<int>();
-                const bool want_pan = pan_in != kHeadAngleUnset;
-                const bool want_pitch = pitch_in != kHeadAngleUnset;
-                if (!want_pan && !want_pitch) {
-                    return std::string("{\"ok\":false,\"error\":\"no_angle\"}");
+                if (pan_in == kHeadAngleUnset) {
+                    if (properties["pitch"].value<int>() != kHeadAngleUnset) {
+                        return std::string(R"({"ok":false,"pitch":0,"error":"pitch_unsupported"})");
+                    }
+                    return std::string(R"({"ok":false,"error":"no_angle"})");
                 }
-                SetGrooveEnabled(false);  // 手动转头优先，律动让位
-                if (want_pan) {
-                    SetHeadPanTarget(
-                        std::clamp(pan_in, -HEAD_PAN_LIMIT_DEG, HEAD_PAN_LIMIT_DEG));
-                }
-                if (want_pitch) {
-                    SetHeadPitchTarget(std::clamp(pitch_in, -HEAD_PITCH_LIMIT_DEG,
-                                                  HEAD_PITCH_LIMIT_DEG));
-                }
+                SetGrooveEnabled(false);
+                SetHeadPanTarget(pan_in);
                 char json[96];
-                snprintf(json, sizeof(json), "{\"ok\":true,\"pan\":%d,\"pitch\":%d}",
-                         head_pan_target_.load(), head_pitch_target_.load());
+                snprintf(json, sizeof(json), R"({"ok":true,"pan":%d,"pitch":0})",
+                         head_pan_target_.load());
                 return std::string(json);
             });
     }
@@ -1415,14 +1402,6 @@ public:
     }
 
     int GetHeadPanAngle() override { return head_pan_current_.load(); }
-
-    int GetHeadPitchAngle() override { return head_pitch_current_.load(); }
-
-    void SetHeadPitchTarget(int pitch_deg) override {
-        const int pitch = std::clamp(pitch_deg, -HEAD_PITCH_LIMIT_DEG, HEAD_PITCH_LIMIT_DEG);
-        head_pitch_target_.store(pitch);
-        head_drive_enabled_.store(true);
-    }
 
     void SetHeadPanTarget(int pan_deg) override {
         const int pan = std::clamp(pan_deg, -HEAD_PAN_LIMIT_DEG, HEAD_PAN_LIMIT_DEG);

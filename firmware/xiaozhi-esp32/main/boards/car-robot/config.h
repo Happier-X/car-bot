@@ -127,7 +127,6 @@
 #define PCB2_NECK_TX_GPIO GPIO_NUM_17
 #define PCB2_NECK_RX_GPIO GPIO_NUM_18
 #define HEAD_PAN_LIMIT_DEG static_cast<int>(NECK_PAN_LIMIT_DEG)
-#define HEAD_PITCH_LIMIT_DEG static_cast<int>(NECK_PITCH_LIMIT_DEG)
 
 // ---------------- 传感器与预留 ----------------
 // QMI8658 + 温湿度走 I2C1：SDA=38 / SCL=39

@@ -31,7 +31,7 @@ def verify(full: bool) -> None:
             continue
         path = ROOT / name
         data = path.read_bytes()
-        if path.suffix != ".sc":
+        if path.suffix not in {".sc", ".bin", ".elf"}:
             data = data.replace(b"\r\n", b"\n")
         if hashlib.sha256(data).hexdigest() != digest:
             raise SystemExit(f"SHA-256 不符 {name}")

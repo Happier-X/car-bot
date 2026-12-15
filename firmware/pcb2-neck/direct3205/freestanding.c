@@ -23,6 +23,14 @@ void *memset(void *dst, int value, size_t size)
     return dst;
 }
 
+void *memcpy(void *dst, const void *src, size_t size)
+{
+    unsigned char *out = dst;
+    const unsigned char *in = src;
+    while (size--) *out++ = *in++;
+    return dst;
+}
+
 // DriverLib computes the UART divisor at initialization.
 uint32_t __aeabi_uidiv(uint32_t n, uint32_t d)
 {

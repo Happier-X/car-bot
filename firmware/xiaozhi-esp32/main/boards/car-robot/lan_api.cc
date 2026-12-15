@@ -348,7 +348,8 @@ esp_err_t LanApi::StatusHandler(httpd_req_t* req) {
     }
 
     cJSON_AddNumberToObject(root, "pan", instance_ != nullptr ? instance_->pan_.load() : 0);
-    cJSON_AddNumberToObject(root, "pitch", instance_ != nullptr ? instance_->pitch_.load() : 0);
+    cJSON_AddNumberToObject(root, "pitch", 0);
+    cJSON_AddBoolToObject(root, "pitch_supported", false);
     // 限速逼近中的实时角度（不等于上面的目标值）。
     cJSON_AddNumberToObject(root, "pan_now", Board::GetInstance().GetHeadPanAngle());
     cJSON_AddNumberToObject(root, "pitch_now", Board::GetInstance().GetHeadPitchAngle());
@@ -493,47 +494,33 @@ esp_err_t LanApi::LookHandler(httpd_req_t* req) {
     if (root == nullptr) {
         return SendError(req, "400 Bad Request", "invalid body");
     }
-    // 单独设置俯仰时，保留偏航与律动状态。
+    // 兼容仅传 pitch 的旧请求。任何未指明 pan 的请求都不能使能或回中。
     const bool pitch_only = cJSON_IsTrue(cJSON_GetObjectItemCaseSensitive(root, "pitch_only"));
-    if (pitch_only && (!JsonHasNumber(root, "pitch") || cJSON_GetObjectItemCaseSensitive(root, "pan"))) {
-        cJSON_Delete(root);
-        return SendError(req, "400 Bad Request", "pitch_only requires pitch and forbids pan");
-    }
-    int pan = std::clamp(JsonInt(root, "pan", 0), -HEAD_PAN_LIMIT_DEG, HEAD_PAN_LIMIT_DEG);
-    // 只有提供 pitch 才更新俯仰目标。
+    const bool has_pan = JsonHasNumber(root, "pan");
     const bool has_pitch = JsonHasNumber(root, "pitch");
-    const int pitch =
-        std::clamp(JsonInt(root, "pitch", 0), -HEAD_PITCH_LIMIT_DEG, HEAD_PITCH_LIMIT_DEG);
+    if ((!has_pan && !has_pitch) || (pitch_only && has_pan) ||
+        (cJSON_GetObjectItem(root, "pan") && !has_pan)) {
+        cJSON_Delete(root);
+        return SendError(req, "400 Bad Request", "invalid look target");
+    }
+    const int pan = std::clamp(JsonInt(root, "pan", 0), -HEAD_PAN_LIMIT_DEG, HEAD_PAN_LIMIT_DEG);
     cJSON_Delete(root);
 
-    Board& board = Board::GetInstance();
-    if (!pitch_only) {
+    cJSON* response = cJSON_CreateObject();
+    cJSON_AddBoolToObject(response, "ok", has_pan);
+    cJSON_AddBoolToObject(response, "pitch_supported", false);
+    cJSON_AddNumberToObject(response, "pitch", 0);
+    if (has_pan) {
+        Board& board = Board::GetInstance();
         board.SetGrooveEnabled(false);
         board.SetHeadPanTarget(pan);
-    }
-    if (has_pitch) {
-        board.SetHeadPitchTarget(pitch);
-    }
-    if (instance_ != nullptr) {
-        if (!pitch_only) instance_->pan_.store(pan);
-        if (has_pitch) {
-            instance_->pitch_.store(pitch);
-        }
-    }
-    if (pitch_only) {
-        ESP_LOGI(TAG, "look -> pitch=%d", pitch);
-    } else if (has_pitch) {
-        ESP_LOGI(TAG, "look -> pan=%d pitch=%d（限速逼近）", pan, pitch);
+        if (instance_ != nullptr)
+            instance_->pan_.store(pan);
+        cJSON_AddNumberToObject(response, "pan", pan);
     } else {
-        ESP_LOGI(TAG, "look -> pan=%d（限速逼近）", pan);
+        cJSON_AddBoolToObject(response, "pitch_only", true);
+        cJSON_AddStringToObject(response, "error", "pitch_unsupported");
     }
-
-    cJSON* response = cJSON_CreateObject();
-    cJSON_AddBoolToObject(response, "ok", true);
-    if (!pitch_only) cJSON_AddNumberToObject(response, "pan", pan);
-    if (pitch_only) cJSON_AddBoolToObject(response, "pitch_only", true);
-    cJSON_AddNumberToObject(response, "pitch",
-                            instance_ != nullptr ? instance_->pitch_.load() : pitch);
     return SendOkJson(req, response);
 }
 

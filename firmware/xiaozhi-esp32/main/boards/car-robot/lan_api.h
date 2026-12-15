@@ -16,7 +16,6 @@ public:
     void Stop();
 
     int pan() const { return pan_.load(); }
-    int pitch() const { return pitch_.load(); }
 
 private:
     static LanApi* instance_;
@@ -26,7 +25,6 @@ private:
     std::atomic<bool> wait_started_{false};
     std::atomic<bool> udp_running_{true};
     std::atomic<int> pan_{0};
-    std::atomic<int> pitch_{0};
 
     static esp_err_t PingHandler(httpd_req_t* req);
     static esp_err_t StatusHandler(httpd_req_t* req);

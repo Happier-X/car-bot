@@ -1,10 +1,14 @@
-# PCB2 双 CHF 头部控制固件
+# PCB2 头部控制
+
+当前单轴无刷方案见 [direct3205](direct3205/README.md)。本目录顶层 main.c 仅供历史步进底板，不能用于单轴 PCB2_1。共用 neck_link.h 保持历史帧格式。
+
+## 双 CHF 历史固件
 
 PCB2 的 MSPM0G3507 通过两颗 DRV8834 控制 CHF-GW12T-15BY。右侧 42∶1 驱动偏航，左侧 118∶1 经双拉索驱动俯仰。PCB1 的双步进版通过 GPIO17 TX、GPIO18 RX 与 PCB2 的 PA11 RX、PA10 TX 通信。串口为 115200 8N1，目标和位置单位均为输出侧角度，帧定义见 [neck_link.h](neck_link.h)。
 
 ## 构建
 
-- PCB1 使用 [car-robot-chf-stepper 构建配置](../xiaozhi-esp32/main/boards/car-robot/README.md#编译)。
+- PCB1 使用 Git 84425c4 中的 car-robot-chf-stepper 构建配置。
 - PCB2 在 CCS 导入 MSPM0 SDK 的 `LP_MSPM0G3507 / No RTOS / DriverLib / empty` 示例。用 [main.c](main.c) 替换示例的 `empty.c`，把 `neck_link.h` 放在同一源目录。使用示例自带的设备启动文件、链接配置和 DriverLib。应用直接初始化 PCB2 的 GPIO、UART0 和 SysTick，并使用复位后的 32 MHz 时钟。
 
 ## 双板联调

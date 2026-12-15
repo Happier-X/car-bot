@@ -172,9 +172,6 @@ choice BOARD_TYPE
     config BOARD_TYPE_BREAD_COMPACT_NT26
         bool "Bread Compact NT26 4G (面包板)"
         depends on IDF_TARGET_ESP32S3
-    config BOARD_TYPE_CAR_ROBOT
-        bool "Car Robot (车载机器人: S3 + 2.06 AMOLED + INMP441 + MAX98357)"
-        depends on IDF_TARGET_ESP32S3
     config BOARD_TYPE_BREAD_COMPACT_WIFI
         bool "Bread Compact Wi-Fi (面包板)"
         depends on IDF_TARGET_ESP32S3
@@ -183,6 +180,9 @@ choice BOARD_TYPE
         depends on IDF_TARGET_ESP32S3
     config BOARD_TYPE_BREAD_COMPACT_WIFI_CAM
         bool "Bread Compact Wi-Fi + LCD + Camera (面包板)"
+        depends on IDF_TARGET_ESP32S3
+    config BOARD_TYPE_CAR_ROBOT
+        bool "Car Robot (车载机器人单轴偏航版)"
         depends on IDF_TARGET_ESP32S3
     config BOARD_TYPE_CHD_ESP32S3_BOX
         bool "CHD ESP32-S3-BOX (虫洞)"

@@ -849,8 +849,8 @@ class TargetConfigurationTests(unittest.TestCase):
 
     def test_configure_build_uses_all_cmake_values_in_one_run(self):
         previous_cwd = Path.cwd()
-        try:
-            with tempfile.TemporaryDirectory() as temp_dir:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            try:
                 os.chdir(temp_dir)
                 Path("sdkconfig").write_text(
                     'CONFIG_IDF_TARGET="esp32s3"\nCONFIG_OLD_VARIANT=y\n',
@@ -889,13 +889,13 @@ class TargetConfigurationTests(unittest.TestCase):
                     "reconfigure",
                     preview=False,
                 )
-        finally:
-            os.chdir(previous_cwd)
+            finally:
+                os.chdir(previous_cwd)
 
     def test_configure_build_replaces_stale_sdkconfig_backup(self):
         previous_cwd = Path.cwd()
-        try:
-            with tempfile.TemporaryDirectory() as temp_dir:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            try:
                 os.chdir(temp_dir)
                 Path("sdkconfig").write_text(
                     'CONFIG_IDF_TARGET="esp32s3"\n',
@@ -919,8 +919,8 @@ class TargetConfigurationTests(unittest.TestCase):
                     Path("sdkconfig.old").read_text(encoding="utf-8"),
                     'CONFIG_IDF_TARGET="esp32s3"\n',
                 )
-        finally:
-            os.chdir(previous_cwd)
+            finally:
+                os.chdir(previous_cwd)
 
 
 class BuildOptionTests(unittest.TestCase):
@@ -1114,8 +1114,8 @@ class BuildOptionTests(unittest.TestCase):
 
     def test_configured_build_options_are_verified(self):
         previous_cwd = Path.cwd()
-        try:
-            with tempfile.TemporaryDirectory() as temp_dir:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            try:
                 os.chdir(temp_dir)
                 Path("sdkconfig").write_text(
                     "CONFIG_LANGUAGE_EN_US=y\n",
@@ -1130,13 +1130,13 @@ class BuildOptionTests(unittest.TestCase):
                         ["CONFIG_SR_WN_UNKNOWN"],
                         "--wake-word",
                     )
-        finally:
-            os.chdir(previous_cwd)
+            finally:
+                os.chdir(previous_cwd)
 
     def test_disabled_build_options_accept_symbols_hidden_by_kconfig(self):
         previous_cwd = Path.cwd()
-        try:
-            with tempfile.TemporaryDirectory() as temp_dir:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            try:
                 os.chdir(temp_dir)
                 Path("sdkconfig").write_text(
                     "CONFIG_SELECTED_STYLE=y\n"
@@ -1169,8 +1169,8 @@ class BuildOptionTests(unittest.TestCase):
                         ["CONFIG_HIDDEN_BY_DEPENDENCY=y"],
                         "--build-options-json",
                     )
-        finally:
-            os.chdir(previous_cwd)
+            finally:
+                os.chdir(previous_cwd)
 
     def test_lcd_board_exposes_curated_display_options(self):
         config = json.loads(
@@ -1551,10 +1551,10 @@ class LanguageBuildTests(unittest.TestCase):
             mock.patch.object(build, "_detect_idf_version", return_value=(6, 1, 0)),
             self.mock_idf() as (_, configure, _),
         ):
-            build.main(["car-robot", "--name", "car-robot-chf-stepper", "--language", "zh-CN"])
+            build.main(["car-robot", "--name", "car-robot-yaw-3205b", "--language", "zh-CN"])
             target, production, name, _ = configure.call_args.args
             self.assertEqual(target, "esp32s3")
-            self.assertEqual(name, "car-robot-chf-stepper")
+            self.assertEqual(name, "car-robot-yaw-3205b")
             defaults = build._sdkconfig_assignments([
                 line
                 for path in (ROOT / "sdkconfig.defaults", ROOT / "sdkconfig.defaults.esp32s3")
@@ -1573,11 +1573,11 @@ class LanguageBuildTests(unittest.TestCase):
 
             build.main([
                 "car-robot", "--config", "config.display-diag.json",
-                "--name", "car-robot-chf-stepper-display-diag", "--language", "zh-CN",
+                "--name", "car-robot-yaw-3205b-display-diag", "--language", "zh-CN",
             ])
             target, diagnostic, name, _ = configure.call_args.args
             self.assertEqual(target, "esp32s3")
-            self.assertEqual(name, "car-robot-chf-stepper-display-diag")
+            self.assertEqual(name, "car-robot-yaw-3205b-display-diag")
             diagnostic_option = "CONFIG_CAR_ROBOT_DISPLAY_DIAGNOSTICS=y"
             self.assertNotIn(diagnostic_option, production)
             self.assertEqual(set(diagnostic), set(production) | {diagnostic_option})
@@ -1890,8 +1890,8 @@ class BoardSourceTests(unittest.TestCase):
 class ZipTests(unittest.TestCase):
     def test_zip_is_always_recreated(self):
         previous_cwd = Path.cwd()
-        try:
-            with tempfile.TemporaryDirectory() as temp_dir:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            try:
                 os.chdir(temp_dir)
                 Path("build").mkdir()
                 Path("build/merged-binary.bin").write_bytes(b"new firmware")
@@ -1906,8 +1906,8 @@ class ZipTests(unittest.TestCase):
                         archive.read("merged-binary.bin"),
                         b"new firmware",
                     )
-        finally:
-            os.chdir(previous_cwd)
+            finally:
+                os.chdir(previous_cwd)
 
 
 if __name__ == "__main__":

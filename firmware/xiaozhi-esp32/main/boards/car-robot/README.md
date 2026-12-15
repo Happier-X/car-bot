@@ -1,6 +1,6 @@
 # Car Robot (车载机器人 v1)
 
-挂在车机悬浮屏上沿、只露出 50mm 头的两轴桌面机器人。
+桌面或屏挂，单轴偏航。下方音频配置仍为原型机，未对新板双麦音频链做整机适配验证。
 
 - **主控**：ESP32-S3-N16R8（16MB Flash / 8MB Octal PSRAM）
 - **屏**：2.06" AMOLED PY206-W38-V2，CO5300，QSPI，面板原生 410×502，装成横屏 502×410
@@ -37,7 +37,7 @@
 . "C:\Espressif\tools\Microsoft.v6.1.PowerShell_profile.ps1"
 Remove-Item Env:\MSYSTEM -ErrorAction SilentlyContinue   # 关键，否则 idf.py 直接退出
 cd xiaozhi-esp32
-python scripts/build.py car-robot --name car-robot-chf-stepper --language zh-CN
+python scripts/build.py car-robot --name car-robot-yaw-3205b --language zh-CN
 ```
 
 也可以手动：
@@ -58,7 +58,7 @@ LVGL 使用原生 410×502 窗口和 X 偏移 22，逻辑画布为横屏 502×41
 需要复现黑屏隔离实验时，在同一 ESP-IDF 环境中显式构建诊断镜像：
 
 ```powershell
-python scripts/build.py car-robot --config config.display-diag.json --name car-robot-chf-stepper-display-diag --language zh-CN
+python scripts/build.py car-robot --config config.display-diag.json --name car-robot-yaw-3205b-display-diag --language zh-CN
 ```
 
 诊断版每秒记录 flush 状态，亮度写入前后读回 PM/MADCTL，并在启动诊断任务约 12 秒后
@@ -77,23 +77,15 @@ python scripts/build.py car-robot --config config.display-diag.json --name car-r
 5. 联网后连续交互超过 190 秒，覆盖待机、唤醒、对话及回待机。同步记录屏幕和串口，
    确认期间无黑屏、异常复位或停刷。
 
-## 头部两轴控制
+## 单轴偏航
 
-主控通过 GPIO17（发送）、GPIO18（接收）与 PCB2 通信，每 20 ms 发送两个角度目标并读取位置状态。PCB2 驱动两颗 CHF-GW12T-15BY，右侧 42∶1 为偏航，左侧 118∶1 为俯仰。
+GPIO17 TX、GPIO18 RX，每 20 ms 向 [PCB2](../../../../pcb2-neck/direct3205/README.md) 发送兼容帧。水平目标 ±60°，俯仰字段固定零。开机保持禁用，底板未标定时即使收到使能请求也不驱动。回报值为最后一次有效使能状态的角度，不能用作在线证明。
 
-协议上限为偏航 ±60°、俯仰 ±18°，实际行程由两轴标定限位限定。首次联调先在机械中位确认两路 HOME，发送零位目标启用驱动。装配、标定和构建见 [PCB2 头部控制固件](../../../../pcb2-neck/README.md)。
-
-局域网接口：
-
-```
-POST /api/look  {"pan":0,"pitch":0}  # 两路 HOME 确认后启用驱动
-POST /api/look  {"pan":30}            # 设偏航目标，保留俯仰目标
-POST /api/look  {"pan":30,"pitch":-10} # 两轴一起
-POST /api/look  {"pitch":15,"pitch_only":true} # 只设俯仰目标
-GET  /api/status                      # pan/pitch 是目标，pan_now/pitch_now 是 PCB2 的步数估算
-```
-
-MCP 工具 `self.head.look(pan, pitch)` 的两个参数各自可选，省略某轴时保留该轴目标。
+- `POST /api/look {"pan":0}` 请求中位。底板仅允许已标定并稳定居中的零位使能。
+- `POST /api/look {"pan":30,"pitch":-10}` 只设水平目标。响应中的 pitch 为 0。
+- 只有 pitch 的请求（含旧 pitch_only）返回 ok=false、pitch_unsupported，不改变偏航、律动或使能。空目标、非数字 pan、pitch_only 与 pan 并存返回 400。
+- `GET /api/status` 保留 pitch、pitch_now，恒为零，pitch_supported=false。
+- MCP 工具 `self.head.look` 同样只执行 pan，单独传 pitch 返回不支持。
 
 ## 节日特效手动测试
 
