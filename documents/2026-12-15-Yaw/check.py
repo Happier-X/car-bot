@@ -1,10 +1,54 @@
 """从中位 SC 运行 SolidCraft 全体干涉及分步装配检查。"""
 import json
 import subprocess
+import zipfile
 from pathlib import Path
 
 here = Path(__file__).resolve().parent
 root = here.parents[1]
+
+
+def check_mounts():
+    """用板文档中的独立 NPTH 核对两款底板、螺丝与嵌件轴线。"""
+    pads = {}
+    active = False
+    with (root/'eda-project/bot/pcb/PCB2_1.epcb2').open(encoding='utf8') as src:
+        for line in src:
+            header, sep, data = line.rstrip().partition('||')
+            if not sep:
+                continue
+            meta = json.loads(header)
+            if meta['type'] == 'DOCHEAD':
+                active = json.loads(data.removesuffix('|'))['docType'] == 'PCB'
+            elif active and meta['type'] == 'PAD':
+                if data == '|':
+                    pads.pop(meta['id'], None)
+                else:
+                    pads[meta['id']] = json.loads(data.removesuffix('|'))
+    axes = []
+    for pad in pads.values():
+        hole = pad.get('hole')
+        if hole and not pad['plated'] and hole['holeType'] == 'ROUND':
+            if abs(hole['width'] * .0254 - 2.2) > .001 or pad['netName']:
+                raise ValueError(pad)
+            axes.append([round(c-pad[k]*.0254, 3) for c, k in
+                         [(12.5, 'centerX'), (22, 'centerY')]])
+    if len(axes) != 4:
+        raise ValueError(axes)
+    for model in ('Desk', 'Hang'):
+        with zipfile.ZipFile(root/f'cad/CarBot-{model}.sc') as archive:
+            fs = json.loads(archive.read('document.json'))['features']
+        for bodies, radius in [(['PCB2 轮廓'], '1.1'), (['底盖'], '1.6'),
+                               ([f'底板{i}螺丝' for i in range(1, 5)], '1.9'),
+                               ([f'底板{i}铜套' for i in range(1, 5)], '1.6')]:
+            points = [f['base'][:2] for f in fs if f['type'] == 'cylinder'
+                      and not f['suppressed'] and f['radius'] == radius
+                      and set(f.get('participants', f.get('body_names', []))) & set(bodies)]
+            if sorted(points) != sorted(axes):
+                raise ValueError((model, bodies, points, axes))
+
+
+check_mounts()
 rotor = json.loads((here / 'rotor.json').read_text(encoding='utf8'))
 rear = rotor[rotor.index('后盖'):]
 board = ['PCB1', 'J2扣合区'] + rotor[rotor.index('J9星坤插合'):rotor.index('后盖')]
@@ -30,6 +74,12 @@ for angle in [0, -60, -45, -30, -15, 15, 30, 45, 60]:
 move(rotor, origin=[0, 0, 0], axis=[0, 0, 1], angle=-last)
 move(rear, delta=[0, 70, 0])
 check('rear off')
+for side, sign in [('上', 1), ('下', -1)]:
+    move([side+'螺丝'], delta=[0, 0, 9*sign])
+check('screws out')
+for dy in (5, 35, 50):
+    move(['上压块', '上铜套', '下压块', '下铜套'], delta=[0, dy, 0])
+    check(f'clamps +{dy}')
 distance = 0
 for dy in [3, 12, 23]:
     distance += dy

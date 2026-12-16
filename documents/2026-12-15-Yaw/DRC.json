@@ -28,6 +28,13 @@
     "pins": 193,
     "scope": "PCB2_1 单轴底板",
     "editor": "4.1.128",
-    "strict": true
+    "strict": true,
+    "mountRevision": {
+      "method": "pcb_Drc.checkDetailed",
+      "state": "passed",
+      "totalCount": 0,
+      "npth": 4,
+      "pourKeepouts": 4
+    }
   }
 ]
