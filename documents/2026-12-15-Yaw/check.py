@@ -2,10 +2,58 @@
 import json
 import subprocess
 import zipfile
+from math import hypot, isclose
 from pathlib import Path
 
 here = Path(__file__).resolve().parent
 root = here.parents[1]
+
+
+def check_head_stack(model, features):
+    """从 SC 读取配合面。余量扣减为装配验收条件，单位 mm。"""
+    bodies = {name: f for f in features if not f['suppressed']
+              for name in f.get('body_names', []) if f.get('operation') == 'new_body'}
+    pcb, panel = bodies['PCB1'], bodies['屏背含泡棉']
+    front = pcb['corner'][1]
+    seat = front + float(pcb['width'])
+    screen = panel['corner'][1] + float(panel['width'])
+    for side in ('上', '下'):
+        head, ring, insert = [bodies[side+k] for k in ('螺丝', '绝缘隔套', '铜套')]
+        shaft, = [f for f in features if f.get('participants') == [side+'螺丝']
+                  and f.get('operation') == 'join' and not f['suppressed']]
+        bore, = [f for f in features if f.get('participants') == [side+'绝缘隔套']
+                 and f.get('operation') == 'cut' and not f['suppressed']]
+        x, y, z = head['base']
+        under = y - float(head['height'])
+        tip = shaft['base'][1] - float(shaft['height'])
+        for part in (head, shaft, ring, bore, insert):
+            if part['axis'] != [0, -1, 0] or part['base'][::2] != [x, z]:
+                raise ValueError((model, side, part))
+        fits = [(under, ring['base'][1]), (under-float(ring['height']), seat),
+                (insert['base'][1], front), (under-tip, 5), (float(bore['radius']), 1.05),
+                (float(shaft['radius']), 1), (float(insert['height']), 2)]
+        if not all(isclose(a, b, abs_tol=1e-6) for a, b in fits):
+            raise ValueError((model, side, fits))
+        # 螺长、板厚各 ±0.10，隔套高 ±0.05，屏背相对板前面 ±0.20。
+        margins = {'屏背': tip-screen-.45, '入套深度': front-tip-.25}
+        for label, part, offset in [('隔套', ring, .22), ('螺丝头', head, .12)]:
+            bottom = part['base'][1] - float(part['height'])
+            gaps = []
+            for name, obj in bodies.items():
+                if obj['type'] != 'box' or not isclose(obj['corner'][1], seat):
+                    continue
+                u, _, w = obj['corner']
+                radius = hypot(max(u-x, x-u-float(obj['length']), 0),
+                               max(w-z, z-w-float(obj['height']), 0))
+                # 径向漂移含安装偏心和外径偏差，器件横向另留 0.10。
+                lateral = radius-float(part['radius'])-offset-.10
+                axial = bottom-seat-float(obj['width'])-.15-.05
+                gaps.append((max(lateral, axial), name))
+            gap, nearest = min(gaps)
+            margins[label+'到'+nearest] = gap
+        print(model, side, {k: round(v, 3) for k, v in margins.items()})
+        if margins['入套深度'] < 1.5 or margins['屏背'] < .6 or min(margins.values()) < .15:
+            raise ValueError((model, side, margins))
 
 
 def check_mounts(head):
@@ -44,8 +92,9 @@ def check_mounts(head):
                                ([f'底板{i}螺丝' for i in range(1, 5)], '1.9'),
                                ([f'底板{i}铜套' for i in range(1, 5)], '1.6')]
         if head:
+            check_head_stack(model, fs)
             groups = [(['PCB1'], '1.1'), (['直筒头壳'], '1.5'),
-                      (['上螺丝', '下螺丝'], '1.6'), (['上铜套', '下铜套'], '1.5')]
+                      (['上螺丝', '下螺丝'], '1.9'), (['上绝缘隔套', '下绝缘隔套'], '1.4'), (['上铜套', '下铜套'], '1.5')]
         for bodies, radius in groups:
             points = [f['base'][::2] if head else f['base'][:2] for f in fs if f['type'] == 'cylinder'
                       and not f['suppressed'] and f['radius'] == radius
@@ -88,12 +137,12 @@ check('rear off')
 tools = []
 for side, x, z in [('上', -15.6, 92), ('下', 10.5, 67.1)]:
     tools.append(side+'批杆')
-    checks.append(dict(command='solid.cylinder', params=dict(base=[x, -13.89, z],
-        axis=[0, 1, 0], radius=1.6, height=40, operation='new_body', body_name=tools[-1])))
+    checks.append(dict(command='solid.cylinder', params=dict(base=[x, -12.09, z],
+        axis=[0, 1, 0], radius=1.9, height=40, operation='new_body', body_name=tools[-1])))
 check('driver access')
 move(tools, translate=[0, 140, 0])
 for dy in (6, 54):
-    move(['上螺丝', '下螺丝'], translate=[0, dy, 0])
+    move(['上螺丝', '下螺丝', '上绝缘隔套', '下绝缘隔套'], translate=[0, dy, 0])
     check(f'screws +{dy}')
 distance = 0
 for dy in [3, 12, 23]:
