@@ -52,6 +52,7 @@ private:
     float gaze_target_y_ = 0;
     float prev_accel_[3] = {0, 0, 0};
     bool motion_ready_ = false;
+    int64_t motion_sample_us_ = 0;
     unsigned motion_baseline_samples_ = 0;
     float accel_baseline_[3] = {0, 0, 0};
     float turn_baseline_ = 0;

@@ -66,7 +66,7 @@ void McpServer::AddCommonTools() {
                 [backlight](const PropertyList& properties) -> ReturnValue {
                     uint8_t brightness =
                         static_cast<uint8_t>(properties["brightness"].value<int>());
-                    backlight->SetBrightness(brightness, true);
+                    backlight->SetManualBrightness(brightness, true);
                     return true;
                 });
     }

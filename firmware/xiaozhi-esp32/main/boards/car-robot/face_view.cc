@@ -141,7 +141,10 @@ void FaceView::Tick() {
     auto* codec = board.GetAudioCodec();
     float accel[3];
     float gyro[3];
-    if (board.GetMotion(accel, gyro)) {
+    int64_t sample_us = 0;
+    if (board.GetMotion(accel, gyro, &sample_us)) {
+        const bool fresh = sample_us != motion_sample_us_;
+        motion_sample_us_ = sample_us;
         if (!motion_ready_) {
             std::memcpy(prev_accel_, accel, sizeof(prev_accel_));
             motion_ready_ = true;
@@ -152,11 +155,13 @@ void FaceView::Tick() {
         std::memcpy(prev_accel_, accel, sizeof(prev_accel_));
         // 上电保持静止：前 8 次有效读取取均值，扣除安装角度和陀螺静态偏置。
         if (motion_baseline_samples_ < 8) {
-            const float weight = 1.0f / ++motion_baseline_samples_;
-            for (int axis = 0; axis < 3; ++axis) {
-                accel_baseline_[axis] += (accel[axis] - accel_baseline_[axis]) * weight;
+            if (fresh) {
+                const float weight = 1.0f / ++motion_baseline_samples_;
+                for (int axis = 0; axis < 3; ++axis) {
+                    accel_baseline_[axis] += (accel[axis] - accel_baseline_[axis]) * weight;
+                }
+                turn_baseline_ += (gyro[1] - turn_baseline_) * weight;
             }
-            turn_baseline_ += (gyro[1] - turn_baseline_) * weight;
         } else {
             const float jolt = std::sqrt(dx * dx + dy * dy + dz * dz);
             if (jolt > 0.55f) {
@@ -170,6 +175,7 @@ void FaceView::Tick() {
             pitch_ += (std::clamp((accel[2] - accel_baseline_[2]) * 2.6f, -1.0f, 1.0f) - pitch_) * smooth;
         }
     } else {
+        motion_ready_ = false;  // 恢复后的第一个样本只作为差分起点。
         const float decay = 1 - std::min(dt * 6, 1.0f);
         lean_ *= decay;
         turn_ *= decay;

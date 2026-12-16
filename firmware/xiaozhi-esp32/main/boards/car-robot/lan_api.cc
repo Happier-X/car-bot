@@ -440,7 +440,7 @@ esp_err_t LanApi::BrightnessHandler(httpd_req_t* req) {
     }
     int value = std::clamp(JsonInt(root, "value", backlight->brightness()), 5, 100);
     cJSON_Delete(root);
-    backlight->SetBrightness(static_cast<uint8_t>(value));
+    backlight->SetManualBrightness(static_cast<uint8_t>(value));
     ESP_LOGI(TAG, "brightness -> %d（手动入口，自动亮度让位 60 秒）", value);
 
     cJSON* response = cJSON_CreateObject();

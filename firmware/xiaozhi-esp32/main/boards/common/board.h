@@ -83,7 +83,7 @@ public:
     virtual void OnClockTick() {}
     virtual bool IsAlarmRinging() { return false; }
     // 最近一次六轴读数：加速度 g、角速度 度/秒；返回 false 表示还没有数据
-    virtual bool GetMotion(float accel[3], float gyro[3]) { (void)accel; (void)gyro; return false; }
+    virtual bool GetMotion(float[3], float[3], int64_t* = nullptr) { return false; }
     // 舵机需显式启用；脉宽范围由板级配置限制，尚未标定为机械角度。
     virtual void EnableHeadServos(bool enable) { (void)enable; }
     virtual void SetHeadServoPulse(int yaw_us, int pitch_us) { (void)yaw_us; (void)pitch_us; }

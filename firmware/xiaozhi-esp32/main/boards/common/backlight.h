@@ -14,6 +14,9 @@ public:
 
     void RestoreBrightness();
     void SetBrightness(uint8_t brightness, bool permanent = false);
+    virtual void SetManualBrightness(uint8_t brightness, bool permanent = false) {
+        SetBrightness(brightness, permanent);
+    }
     inline uint8_t brightness() const { return brightness_; }
 
 protected:

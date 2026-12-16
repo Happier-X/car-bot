@@ -22,6 +22,7 @@
 #include "lan_api.h"
 #include "face_view.h"
 #include "groove.h"
+#include "head_feedback.h"
 #include "weather.h"
 #include "holiday_effect.h"
 #include "mcp_server.h"
@@ -141,8 +142,29 @@ static const char* StateName(DeviceState state) {
 #endif
 
 class AmoledBacklight : public Backlight {
+    std::mutex control_;
+    car_robot::AmbientLight ambient_;
+
 public:
     explicit AmoledBacklight(esp_lcd_panel_io_handle_t panel_io) : Backlight(), panel_io_(panel_io) {}
+
+    void SetManualBrightness(uint8_t value, bool permanent = false) override {
+        std::lock_guard<std::mutex> lock(control_);
+        ambient_.Manual(esp_timer_get_time());
+        SetBrightness(value, permanent);
+    }
+
+    void AmbientSample(float lux, bool moving) {
+        std::lock_guard<std::mutex> lock(control_);
+        if (lux < 0) {
+            ambient_.ResetSamples();
+            return;
+        }
+#ifndef CONFIG_CAR_ROBOT_DISPLAY_DIAGNOSTICS
+        const int value = ambient_.Sample(lux, esp_timer_get_time(), target_brightness_, moving);
+        if (value >= 0) SetBrightness(static_cast<uint8_t>(value));
+#endif
+    }
 
 protected:
     esp_lcd_panel_io_handle_t panel_io_;
@@ -512,17 +534,6 @@ private:
     float lux_ = 0;
     bool lux_valid_ = false;
     bool lux_saturated_ = false;
-    static constexpr int kLuxWindowSize = 5;
-    float lux_window_[kLuxWindowSize] = {0, 0, 0, 0, 0};
-    int lux_window_count_ = 0;
-    int lux_window_write_ = 0;
-    float last_lux_sample_ = -1;
-    int same_lux_streak_ = 0;
-    bool window_diag_logged_ = false;
-    int auto_target_brightness_ = -1;
-    int64_t boot_us_ = 0;
-    int64_t manual_override_until_us_ = 0;
-    int64_t last_brightness_change_us_ = 0;
     bool bh1750_error_logged_ = false;
     std::mutex sensor_mutex_;
     std::string sensor_summary_ = "等待传感器数据";
@@ -532,11 +543,11 @@ private:
     std::mutex motion_mutex_;
     float accel_[3] = {0, 0, 0};
     float gyro_[3] = {0, 0, 0};
-    bool motion_valid_ = false;
+    int64_t motion_sample_us_ = 0;
     esp_lcd_panel_io_handle_t panel_io_ = nullptr;
     esp_lcd_panel_handle_t panel_ = nullptr;
     CarRobotDisplay* display_ = nullptr;
-    Backlight* backlight_ = nullptr;
+    AmoledBacklight* backlight_ = nullptr;
     Button boot_button_;
     AlarmManager alarm_manager_;
     LanApi lan_api_;
@@ -583,30 +594,6 @@ private:
         }
     }
 
-    static uint8_t LuxToBrightness(float lux, bool saturated) {
-        if (saturated) {
-            return 100;
-        }
-        if (lux <= 1.0f) {
-            return 5;
-        }
-        float ratio = log10f(lux) / log10f(10000.0f);
-        if (ratio > 1.0f) {
-            ratio = 1.0f;
-        }
-        int value = 5 + static_cast<int>(ratio * 95.0f + 0.5f);
-        if (lux > 2000.0f && value < 85) {
-            value = 85;
-        }
-        if (value < 5) {
-            value = 5;
-        }
-        if (value > 100) {
-            value = 100;
-        }
-        return static_cast<uint8_t>(value);
-    }
-
     void InitializeBh1750() {
         const uint16_t candidates[] = {0x23, 0x5C};
         for (uint16_t address : candidates) {
@@ -647,11 +634,6 @@ private:
                     lux_valid_ = true;
                     lux_saturated_ = saturated;
                 }
-                lux_window_[lux_window_write_] = lux;
-                lux_window_write_ = (lux_window_write_ + 1) % kLuxWindowSize;
-                if (lux_window_count_ < kLuxWindowSize) {
-                    ++lux_window_count_;
-                }
                 ESP_LOGI(TAG, "BH1750 首次读数：%.1f lx%s，当前亮度 %d%%",
                          lux, saturated ? "（饱和）" : "", backlight_->brightness());
             } else {
@@ -671,6 +653,12 @@ private:
         uint8_t data[2];
         esp_err_t err = i2c_master_receive(bh1750_, data, sizeof(data), 100);
         if (err != ESP_OK) {
+            {
+                std::lock_guard<std::mutex> lock(sensor_mutex_);
+                lux_valid_ = false;
+                lux_saturated_ = false;
+            }
+            backlight_->AmbientSample(-1, false);
             if (!bh1750_error_logged_) {
                 bh1750_error_logged_ = true;
                 ESP_LOGE(TAG, "BH1750 读取失败：%s（保持当前亮度 %d%%）",
@@ -689,72 +677,8 @@ private:
             lux_saturated_ = saturated;
         }
 
-        if (lux == last_lux_sample_) {
-            ++same_lux_streak_;
-        } else {
-            last_lux_sample_ = lux;
-            same_lux_streak_ = 1;
-        }
-        lux_window_[lux_window_write_] = lux;
-        lux_window_write_ = (lux_window_write_ + 1) % kLuxWindowSize;
-        if (lux_window_count_ < kLuxWindowSize) {
-            ++lux_window_count_;
-        }
-        if (lux_window_count_ < kLuxWindowSize) {
-            ESP_LOGI(TAG, "BH1750: %.1f lx（窗口 %d/%d）", lux, lux_window_count_, kLuxWindowSize);
-            return;
-        }
-        float sorted[kLuxWindowSize];
-        for (int i = 0; i < kLuxWindowSize; ++i) {
-            sorted[i] = lux_window_[i];
-        }
-        for (int i = 1; i < kLuxWindowSize; ++i) {
-            const float value = sorted[i];
-            int j = i - 1;
-            while (j >= 0 && sorted[j] > value) {
-                sorted[j + 1] = sorted[j];
-                --j;
-            }
-            sorted[j + 1] = value;
-        }
-        const float median = sorted[kLuxWindowSize / 2];
-        ESP_LOGI(TAG, "BH1750: %.1f lx（中位数 %.1f）", lux, median);
-        if (!window_diag_logged_ && same_lux_streak_ >= 6) {
-            window_diag_logged_ = true;
-            ESP_LOGI(TAG,
-                     "BH1750 窗口自检：连续 %d 次 %.1f lx，write=%d count=%d window=[%.1f, %.1f, %.1f, %.1f, %.1f] 中位数=%.1f",
-                     same_lux_streak_, lux, lux_window_write_, lux_window_count_, lux_window_[0],
-                     lux_window_[1], lux_window_[2], lux_window_[3], lux_window_[4], median);
-        }
-
-        const int64_t now = esp_timer_get_time();
-        const int current = backlight_->brightness();
-        if (now - boot_us_ < 5000000) {
-            auto_target_brightness_ = current;
-            return;
-        }
-        if (auto_target_brightness_ >= 0 && current != auto_target_brightness_) {
-            manual_override_until_us_ = now + 60000000;
-            auto_target_brightness_ = current;
-            ESP_LOGI(TAG, "检测到手动亮度 %d%%，自动亮度暂停 60 秒", current);
-        }
-        if (now < manual_override_until_us_) {
-            return;
-        }
-#ifndef CONFIG_CAR_ROBOT_DISPLAY_DIAGNOSTICS
-        const uint8_t target = LuxToBrightness(median, median >= 54612.0f);
-        const int delta = static_cast<int>(target) - current;
-        if (delta <= 8 && delta >= -8) {
-            return;
-        }
-        if (now - last_brightness_change_us_ < 2000000) {
-            return;
-        }
-        backlight_->SetBrightness(target);
-        auto_target_brightness_ = target;
-        last_brightness_change_us_ = now;
-        ESP_LOGI(TAG, "自动亮度：%.1f lx → %d%%（原 %d%%）", median, target, current);
-#endif
+        bh1750_error_logged_ = false;
+        backlight_->AmbientSample(lux, PanMoving());
     }
 
     void InitializeI2c() {
@@ -768,6 +692,9 @@ private:
         ESP_ERROR_CHECK(i2c_new_master_bus(&sensor_cfg, &sensor_bus_));
         vTaskDelay(pdMS_TO_TICKS(100));
         ScanI2cBus();
+    }
+
+    void StartSensors() {
         BaseType_t created = xTaskCreate([](void* arg) {
             auto* self = static_cast<CarRobotBoard*>(arg);
             auto bus = self->sensor_bus_;
@@ -775,29 +702,42 @@ private:
             cfg.dev_addr_length = I2C_ADDR_BIT_LEN_7;
             cfg.scl_speed_hz = 100000;
             cfg.device_address = 0x44;
-            i2c_master_dev_handle_t sht;
-            ESP_ERROR_CHECK(i2c_master_bus_add_device(bus, &cfg, &sht));
+            i2c_master_dev_handle_t sht = nullptr;
+            if (i2c_master_bus_add_device(bus, &cfg, &sht) != ESP_OK) {
+                ESP_LOGW(TAG, "温湿度设备注册失败，保留光照和运动采集");
+                sht = nullptr;
+            }
             cfg.device_address = 0x6b;
-            i2c_master_dev_handle_t imu;
-            ESP_ERROR_CHECK(i2c_master_bus_add_device(bus, &cfg, &imu));
+            i2c_master_dev_handle_t imu = nullptr;
+            bool imu_ready = i2c_master_bus_add_device(bus, &cfg, &imu) == ESP_OK;
 
             // QMI8658：加速度 ±8g、角速度 ±512度/秒，开启两类测量。
             const uint8_t settings[][2] = {{0x08, 0x00}, {0x02, 0x60},
                                           {0x03, 0x23}, {0x04, 0x43}, {0x08, 0x03}};
             for (const auto& setting : settings) {
-                ESP_ERROR_CHECK(i2c_master_transmit(imu, setting, sizeof(setting), 100));
+                if (!imu_ready || i2c_master_transmit(imu, setting, sizeof(setting), 100) != ESP_OK) {
+                    ESP_LOGW(TAG, "六轴初始化失败，保留光照和温湿度采集");
+                    imu_ready = false;
+                    break;
+                }
             }
             vTaskDelay(pdMS_TO_TICKS(100));
             ESP_LOGI(TAG, "传感器读取启动：六轴 50ms 一采，温湿度每 2 秒");
-            int rounds = 0;
+            int64_t next_lux = 0;
+            int64_t next_climate = 0;
             while (true) {
                 char climate[96] = "温湿度读取失败";
                 char motion[192] = "六轴读取失败";
-                const bool climate_due = rounds % 40 == 0;
-                const bool log_due = rounds % 40 == 0;
-                ++rounds;
+                const int64_t now = esp_timer_get_time();
+                if (now >= next_lux) {
+                    next_lux = now + car_robot::AmbientLight::kPeriodUs;
+                    self->UpdateLuxAndBrightness();
+                }
+                const bool climate_due = now >= next_climate;
+                if (climate_due) next_climate = now + 2000000;
+                const bool log_due = climate_due;
                 esp_err_t result = ESP_OK;
-                if (climate_due) {
+                if (climate_due && sht) {
                     float temperature = 0;
                     float humidity = 0;
                     bool climate_ok = false;
@@ -843,45 +783,46 @@ private:
                             self->humidity_pct_ = humidity;
                         }
                     }
-                    self->UpdateLuxAndBrightness();
                 }
 
-                uint8_t reg = 0x2e;
-                uint8_t status;
-                result = i2c_master_transmit_receive(imu, &reg, 1, &status, 1, 100);
-                if (result == ESP_OK && (status & 0x03) == 0x03) {
-                    reg = 0x35;
-                    uint8_t data[12];
-                    result = i2c_master_transmit_receive(imu, &reg, 1, data, sizeof(data), 100);
-                    if (result == ESP_OK) {
-                        float axes[6];
-                        for (int i = 0; i < 6; ++i) {
-                            axes[i] = static_cast<int16_t>((data[i * 2 + 1] << 8) | data[i * 2]) /
-                                      (i < 3 ? 4096.0f : 64.0f);
-                        }
-                        snprintf(motion, sizeof(motion),
-                                 "加速度 (g)\nX %+.2f  Y %+.2f  Z %+.2f\n角速度 (度/秒)\nX %+.1f  Y %+.1f  Z %+.1f",
-                                 axes[0], axes[1], axes[2], axes[3], axes[4], axes[5]);
-                        if (log_due) {
-                            ESP_LOGI(TAG, "六轴：加速度[g] X=%.3f Y=%.3f Z=%.3f 合量=%.3f；角速度[度/秒] X=%.2f Y=%.2f Z=%.2f",
-                                     axes[0], axes[1], axes[2],
-                                     std::sqrt(axes[0] * axes[0] + axes[1] * axes[1] + axes[2] * axes[2]),
-                                     axes[3], axes[4], axes[5]);
-                        }
-                        {
-                            std::lock_guard<std::mutex> lock(self->motion_mutex_);
-                            for (int i = 0; i < 3; ++i) {
-                                self->accel_[i] = axes[i];
-                                self->gyro_[i] = axes[i + 3];
+                if (imu_ready) {
+                    uint8_t reg = 0x2e;
+                    uint8_t status;
+                    result = i2c_master_transmit_receive(imu, &reg, 1, &status, 1, 100);
+                    if (result == ESP_OK && (status & 0x03) == 0x03) {
+                        reg = 0x35;
+                        uint8_t data[12];
+                        result = i2c_master_transmit_receive(imu, &reg, 1, data, sizeof(data), 100);
+                        if (result == ESP_OK) {
+                            float axes[6];
+                            for (int i = 0; i < 6; ++i) {
+                                axes[i] = static_cast<int16_t>((data[i * 2 + 1] << 8) | data[i * 2]) /
+                                          (i < 3 ? 4096.0f : 64.0f);
                             }
-                            self->motion_valid_ = true;
+                            snprintf(motion, sizeof(motion),
+                                     "加速度 (g)\nX %+.2f  Y %+.2f  Z %+.2f\n角速度 (度/秒)\nX %+.1f  Y %+.1f  Z %+.1f",
+                                     axes[0], axes[1], axes[2], axes[3], axes[4], axes[5]);
+                            if (log_due) {
+                                ESP_LOGI(TAG, "六轴：加速度[g] X=%.3f Y=%.3f Z=%.3f 合量=%.3f；角速度[度/秒] X=%.2f Y=%.2f Z=%.2f",
+                                         axes[0], axes[1], axes[2],
+                                         std::sqrt(axes[0] * axes[0] + axes[1] * axes[1] + axes[2] * axes[2]),
+                                         axes[3], axes[4], axes[5]);
+                            }
+                            {
+                                std::lock_guard<std::mutex> lock(self->motion_mutex_);
+                                for (int i = 0; i < 3; ++i) {
+                                    self->accel_[i] = axes[i];
+                                    self->gyro_[i] = axes[i + 3];
+                                }
+                                self->motion_sample_us_ = esp_timer_get_time();
+                            }
                         }
+                    } else if (result == ESP_OK && log_due) {
+                        ESP_LOGW(TAG, "六轴：数据尚未就绪，状态=0x%02x", status);
                     }
-                } else if (result == ESP_OK && log_due) {
-                    ESP_LOGW(TAG, "六轴：数据尚未就绪，状态=0x%02x", status);
-                }
-                if (result != ESP_OK) {
-                    ESP_LOGE(TAG, "六轴读取失败：%s", esp_err_to_name(result));
+                    if (result != ESP_OK) {
+                        ESP_LOGE(TAG, "六轴读取失败：%s", esp_err_to_name(result));
+                    }
                 }
                 if (log_due) {
                     std::lock_guard<std::mutex> lock(self->sensor_mutex_);
@@ -996,6 +937,19 @@ private:
     static constexpr uart_port_t kNeckUart = UART_NUM_1;
     NeckParser neck_parser_{};
     uint8_t neck_status_ = 0;
+    int64_t last_neck_reply_us_ = 0;
+    car_robot::PanActivity pan_activity_;
+    std::atomic<uint32_t> pan_moved_ms_{0};
+
+    bool PanMoving() const {
+        const uint32_t last = pan_moved_ms_.load();
+        const uint32_t now = esp_timer_get_time() / 1000;
+        return last != 0 && now - last < 300;
+    }
+
+    void MarkPanMoving() {
+        pan_moved_ms_.store(static_cast<uint32_t>(esp_timer_get_time() / 1000));
+    }
 
     static void HeadPanTick(void* arg) {
         static_cast<CarRobotBoard*>(arg)->StepHeadPan();
@@ -1039,9 +993,12 @@ private:
         const int count = uart_read_bytes(kNeckUart, rx, sizeof(rx), 0);
         for (int i = 0; i < count; ++i) {
             if (!neck_receive(&neck_parser_, rx[i], NECK_STATUS)) continue;
+            last_neck_reply_us_ = esp_timer_get_time();
             const uint8_t status = neck_parser_.bytes[5];
             if (status & NECK_ENABLED) {
-                head_pan_current_.store(static_cast<int>(neck_parser_.bytes[3]) - 128);
+                const int measured = static_cast<int>(neck_parser_.bytes[3]) - 128;
+                head_pan_current_.store(measured);
+                if (pan_activity_.Report(measured)) MarkPanMoving();
             }
             if (status != neck_status_) {
                 neck_status_ = status;
@@ -1054,6 +1011,10 @@ private:
             : head_pan_target_.load();
         uint8_t frame[NECK_FRAME_SIZE];
         const uint8_t flags = head_drive_enabled_.load() ? NECK_ENABLED : 0;
+        if ((neck_status_ & NECK_ENABLED) && esp_timer_get_time() - last_neck_reply_us_ < 200000 &&
+            pan_activity_.Command(pan)) {
+            MarkPanMoving();
+        }
         neck_encode(frame, NECK_COMMAND, pan, 0, flags);
         uart_tx_chars(kNeckUart, reinterpret_cast<const char*>(frame), sizeof(frame));
     }
@@ -1352,7 +1313,6 @@ private:
 
 public:
     CarRobotBoard() : boot_button_(BOOT_BUTTON_GPIO) {
-        boot_us_ = esp_timer_get_time();
         // 先关闭 NS4150B，随后由 ES8311 驱动按播放状态控制。
         gpio_config_t pa = {};
         pa.pin_bit_mask = 1ULL << AUDIO_CODEC_PA_PIN;
@@ -1385,6 +1345,7 @@ public:
         });
         GetBacklight()->RestoreBrightness();
         InitializeBh1750();
+        StartSensors();
         weather_.Init();
     }
 
@@ -1435,11 +1396,12 @@ public:
         return &audio_codec;
     }
 
-    bool GetMotion(float accel[3], float gyro[3]) override {
+    bool GetMotion(float accel[3], float gyro[3], int64_t* sample_us = nullptr) override {
         std::lock_guard<std::mutex> lock(motion_mutex_);
-        if (!motion_valid_) {
+        if (!motion_sample_us_ || esp_timer_get_time() - motion_sample_us_ > 250000 || PanMoving()) {
             return false;
         }
+        if (sample_us) *sample_us = motion_sample_us_;
         for (int i = 0; i < 3; ++i) {
             accel[i] = accel_[i];
             gyro[i] = gyro_[i];
