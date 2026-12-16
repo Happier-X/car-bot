@@ -8,11 +8,12 @@ here = Path(__file__).resolve().parent
 root = here.parents[1]
 
 
-def check_mounts():
-    """用板文档中的独立 NPTH 核对两款底板、螺丝与嵌件轴线。"""
+def check_mounts(head):
+    """用板文档中的独立 NPTH 核对两款双板、螺丝与嵌件轴线。"""
     pads = {}
     active = False
-    with (root/'eda-project/bot/pcb/PCB2_1.epcb2').open(encoding='utf8') as src:
+    pcb = 'PCB1_1' if head else 'PCB2_1'
+    with (root/f'eda-project/bot/pcb/{pcb}.epcb2').open(encoding='utf8') as src:
         for line in src:
             header, sep, data = line.rstrip().partition('||')
             if not sep:
@@ -31,24 +32,30 @@ def check_mounts():
         if hole and not pad['plated'] and hole['holeType'] == 'ROUND':
             if abs(hole['width'] * .0254 - 2.2) > .001 or pad['netName']:
                 raise ValueError(pad)
-            axes.append([round(c-pad[k]*.0254, 3) for c, k in
-                         [(12.5, 'centerX'), (22, 'centerY')]])
-    if len(axes) != 4:
+            x, y = pad['centerX']*.0254, pad['centerY']*.0254
+            pair = (x-20, 64.1-y) if head else (12.5-x, 22-y)
+            axes.append([round(c, 3) for c in pair])
+    if len(axes) != (2 if head else 4):
         raise ValueError(axes)
     for model in ('Desk', 'Hang'):
         with zipfile.ZipFile(root/f'cad/CarBot-{model}.sc') as archive:
             fs = json.loads(archive.read('document.json'))['features']
-        for bodies, radius in [(['PCB2 轮廓'], '1.1'), (['底盖'], '1.6'),
+        groups = [(['PCB2 轮廓'], '1.1'), (['底盖'], '1.6'),
                                ([f'底板{i}螺丝' for i in range(1, 5)], '1.9'),
-                               ([f'底板{i}铜套' for i in range(1, 5)], '1.6')]:
-            points = [f['base'][:2] for f in fs if f['type'] == 'cylinder'
+                               ([f'底板{i}铜套' for i in range(1, 5)], '1.6')]
+        if head:
+            groups = [(['PCB1'], '1.1'), (['直筒头壳'], '1.5'),
+                      (['上螺丝', '下螺丝'], '1.6'), (['上铜套', '下铜套'], '1.5')]
+        for bodies, radius in groups:
+            points = [f['base'][::2] if head else f['base'][:2] for f in fs if f['type'] == 'cylinder'
                       and not f['suppressed'] and f['radius'] == radius
                       and set(f.get('participants', f.get('body_names', []))) & set(bodies)]
             if sorted(points) != sorted(axes):
                 raise ValueError((model, bodies, points, axes))
 
 
-check_mounts()
+check_mounts(head=True)
+check_mounts(head=False)
 rotor = json.loads((here / 'rotor.json').read_text(encoding='utf8'))
 rear = rotor[rotor.index('后盖'):]
 board = ['PCB1', 'J2扣合区'] + rotor[rotor.index('J9星坤插合'):rotor.index('后盖')]
@@ -56,7 +63,11 @@ checks = []
 names = []
 
 
-def move(bodies, **kwargs):
+def move(bodies, *, translate=None, **kwargs):
+    if translate is not None:
+        kwargs["translate"] = translate
+    elif "angle" not in kwargs:
+        raise ValueError(kwargs)
     checks.append(dict(command='solid.move', params=dict(bodies=bodies, **kwargs)))
 
 
@@ -72,18 +83,22 @@ for angle in [0, -60, -45, -30, -15, 15, 30, 45, 60]:
     check(f'yaw {angle}')
     last = angle
 move(rotor, origin=[0, 0, 0], axis=[0, 0, 1], angle=-last)
-move(rear, delta=[0, 70, 0])
+move(rear, translate=[0, 70, 0])
 check('rear off')
-for side, sign in [('上', 1), ('下', -1)]:
-    move([side+'螺丝'], delta=[0, 0, 9*sign])
-check('screws out')
-for dy in (5, 35, 50):
-    move(['上压块', '上铜套', '下压块', '下铜套'], delta=[0, dy, 0])
-    check(f'clamps +{dy}')
+tools = []
+for side, x, z in [('上', -15.6, 92), ('下', 10.5, 67.1)]:
+    tools.append(side+'批杆')
+    checks.append(dict(command='solid.cylinder', params=dict(base=[x, -13.89, z],
+        axis=[0, 1, 0], radius=1.6, height=40, operation='new_body', body_name=tools[-1])))
+check('driver access')
+move(tools, translate=[0, 140, 0])
+for dy in (6, 54):
+    move(['上螺丝', '下螺丝'], translate=[0, dy, 0])
+    check(f'screws +{dy}')
 distance = 0
 for dy in [3, 12, 23]:
     distance += dy
-    move(board, delta=[0, dy, 0])
+    move(board, translate=[0, dy, 0])
     check(f'withdraw {distance}')
 # 板离壳后，用连续矩形体覆盖 J9 向 +Y 的 12 mm 拔出路径。
 checks.append(dict(command='solid.box', params=dict(corner=[-18.1, 34.81, 74],

@@ -18,7 +18,14 @@
       "16": 120,
       "15": 138
     },
-    "vias": 273
+    "vias": 273,
+    "mountRevision": {
+      "method": "pcb_Drc.checkDetailed",
+      "state": "passed",
+      "totalCount": 0,
+      "npth": 2,
+      "regions": 3
+    }
   },
   {
     "sch": "7eae4622b1849276",

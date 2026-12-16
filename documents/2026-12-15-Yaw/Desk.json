@@ -1,7 +1,7 @@
 {
   "yaw 0": {
     "count": 0,
-    "checked": 161,
+    "checked": 159,
     "pairs_not_checked": 0,
     "unchecked": [],
     "budget_exceeded": false,
@@ -9,7 +9,7 @@
   },
   "yaw -60": {
     "count": 0,
-    "checked": 161,
+    "checked": 159,
     "pairs_not_checked": 0,
     "unchecked": [],
     "budget_exceeded": false,
@@ -17,7 +17,7 @@
   },
   "yaw -45": {
     "count": 0,
-    "checked": 161,
+    "checked": 159,
     "pairs_not_checked": 0,
     "unchecked": [],
     "budget_exceeded": false,
@@ -25,7 +25,7 @@
   },
   "yaw -30": {
     "count": 0,
-    "checked": 161,
+    "checked": 159,
     "pairs_not_checked": 0,
     "unchecked": [],
     "budget_exceeded": false,
@@ -33,7 +33,7 @@
   },
   "yaw -15": {
     "count": 0,
-    "checked": 161,
+    "checked": 159,
     "pairs_not_checked": 0,
     "unchecked": [],
     "budget_exceeded": false,
@@ -41,7 +41,7 @@
   },
   "yaw 15": {
     "count": 0,
-    "checked": 161,
+    "checked": 159,
     "pairs_not_checked": 0,
     "unchecked": [],
     "budget_exceeded": false,
@@ -49,7 +49,7 @@
   },
   "yaw 30": {
     "count": 0,
-    "checked": 161,
+    "checked": 159,
     "pairs_not_checked": 0,
     "unchecked": [],
     "budget_exceeded": false,
@@ -57,7 +57,7 @@
   },
   "yaw 45": {
     "count": 0,
-    "checked": 161,
+    "checked": 159,
     "pairs_not_checked": 0,
     "unchecked": [],
     "budget_exceeded": false,
@@ -65,7 +65,7 @@
   },
   "yaw 60": {
     "count": 0,
-    "checked": 161,
+    "checked": 159,
     "pairs_not_checked": 0,
     "unchecked": [],
     "budget_exceeded": false,
@@ -73,13 +73,13 @@
   },
   "rear off": {
     "count": 0,
-    "checked": 161,
+    "checked": 159,
     "pairs_not_checked": 0,
     "unchecked": [],
     "budget_exceeded": false,
     "truncated": false
   },
-  "screws out": {
+  "driver access": {
     "count": 0,
     "checked": 161,
     "pairs_not_checked": 0,
@@ -87,7 +87,7 @@
     "budget_exceeded": false,
     "truncated": false
   },
-  "clamps +5": {
+  "screws +6": {
     "count": 0,
     "checked": 161,
     "pairs_not_checked": 0,
@@ -95,15 +95,7 @@
     "budget_exceeded": false,
     "truncated": false
   },
-  "clamps +35": {
-    "count": 0,
-    "checked": 161,
-    "pairs_not_checked": 0,
-    "unchecked": [],
-    "budget_exceeded": false,
-    "truncated": false
-  },
-  "clamps +50": {
+  "screws +54": {
     "count": 0,
     "checked": 161,
     "pairs_not_checked": 0,
