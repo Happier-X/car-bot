@@ -118,6 +118,11 @@ def check(name):
     checks.append(dict(command='inspect.interference', params={}))
 
 
+# 从 U6 顶面后退 0.65 mm，避免斜圆柱端面切入传感器自身。
+checks.append(dict(command='solid.cylinder', params=dict(base=[-11.569, -13.14, 92.65],
+    axis=[-.26, 1, 1], radius=.55, height=14, operation='new_body', body_name='U6光路')))
+check('U6 light path')
+move(['U6光路'], translate=[-100, 0, 0])
 last = 0
 for angle in [0, -60, -45, -30, -15, 15, 30, 45, 60]:
     if angle:

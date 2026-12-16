@@ -5,31 +5,23 @@
 
 // ============================================================
 //  车载机器人 v1 —— ESP32-S3-N16R8 + 2.06" AMOLED
-//  音频：INMP441 单声道麦克风 + MAX98357A 功放（两条独立 I2S）
+//  音频：ES7210 双麦 + ES8311 DAC + NS4150B
 //  屏：  CO5300 QSPI，面板原生 410x502 竖屏，装到头上是横的
 // ============================================================
 
 // ---------------- 音频 ----------------
 #define AUDIO_INPUT_SAMPLE_RATE  16000
-#define AUDIO_OUTPUT_SAMPLE_RATE 24000
+#define AUDIO_OUTPUT_SAMPLE_RATE 16000
 
-// 麦克风与功放各占一条 I2S（面包板接法）
-#define AUDIO_I2S_METHOD_SIMPLEX
+// PCB1_1 的 U1 引脚 22 / 5 / 4 / 6 / 9 对应 I2SM / I2SB / I2SW / ADIN / DDOUT。
+#define AUDIO_I2S_MCLK GPIO_NUM_14
+#define AUDIO_I2S_BCLK GPIO_NUM_5
+#define AUDIO_I2S_WS   GPIO_NUM_4
+#define AUDIO_I2S_DIN  GPIO_NUM_6
+#define AUDIO_I2S_DOUT GPIO_NUM_16
+#define AUDIO_CODEC_PA_PIN GPIO_NUM_2
 
-#define AUDIO_I2S_MIC_GPIO_WS   GPIO_NUM_4
-#define AUDIO_I2S_MIC_GPIO_SCK  GPIO_NUM_5
-#define AUDIO_I2S_MIC_GPIO_DIN  GPIO_NUM_6
-
-// 功放三根线沿用我们规格书 §5 的定义（别照抄面包板版的脚位，
-// 那套 DOUT=7/BCLK=15/LRCK=16 和我们的接线图不一致）
-#define AUDIO_I2S_SPK_GPIO_BCLK GPIO_NUM_7
-#define AUDIO_I2S_SPK_GPIO_LRCK GPIO_NUM_15
-#define AUDIO_I2S_SPK_GPIO_DOUT GPIO_NUM_16
-
-// MAX98357A 的 SD/MODE 脚：低电平关断。也是低压保护 SHED 档的执行手段
-#define AUDIO_CODEC_PA_PIN      GPIO_NUM_2
-
-// 车板固定输出音量：驱动会把 70 平方成约 49% 振幅；实测 80 在响度与破音间较平衡。
+// 沿用开机音量，实板需要重新标定。
 #define CAR_ROBOT_OUTPUT_VOLUME 80
 
 // ---------------- 显示：CO5300 QSPI ----------------

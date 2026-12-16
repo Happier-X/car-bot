@@ -1,19 +1,19 @@
 // ============================================================
 //  车载机器人 v1 —— 小智 AI 板级定义
 //
-//  音频：INMP441（单声道）+ MAX98357A，两条独立 I2S
+//  音频：ES7210 双麦和 ES8311 共用 I2S，NS4150B 驱动扬声器
 //  屏：  CO5300 QSPI，面板原生 410x502 竖屏；LVGL 按 502x410 横屏画，
 //        flush 时软件转置成原生行列顺序（不开硬件换轴）
 //  触摸：CST9217（商家规格），与传感器共用 I2C1，实物坐标待验证
 //
-//  参考：bread-compact-wifi（音频）+ waveshare 2.16 AMOLED（屏）
+//  参考：waveshare 2.16 AMOLED（屏）
 // ============================================================
 #include "wifi_board.h"
 #include "display/lcd_display.h"
 #include "display/lvgl_display/lvgl_theme.h"
 #include "esp_lcd_co5300.h"
 
-#include "codecs/no_audio_codec.h"
+#include "codecs/box_audio_codec.h"
 #include "application.h"
 #include "assets/lang_config.h"
 #include "button.h"
@@ -486,9 +486,9 @@ private:
     }
 };
 
-class CarRobotAudioCodec : public NoAudioCodecSimplex {
+class CarRobotAudioCodec : public BoxAudioCodec {
 public:
-    using NoAudioCodecSimplex::NoAudioCodecSimplex;
+    using BoxAudioCodec::BoxAudioCodec;
 
     void Start() override {
         AudioCodec::Start();
@@ -498,7 +498,7 @@ public:
 
     // 局域网音量只在本次运行内生效：不写 NVS，重启后回到固定 80。
     void SetOutputVolume(int volume) override {
-        output_volume_ = std::clamp(volume, 0, 100);
+        SetRuntimeVolume(std::clamp(volume, 0, 100));
         ESP_LOGI(TAG, "Set output volume to %d (temporary, not saved to NVS)", output_volume_);
     }
 };
@@ -543,6 +543,8 @@ private:
 
     // ---------------- I2C1：传感器与触摸共用；由 IDF 串行化总线传输 ----------------
     void ScanI2cBus() {
+        bool dac_found = false;
+        bool adc_found = false;
         bool found_23 = false;
         bool found_44 = false;
         bool found_5c = false;
@@ -554,12 +556,18 @@ private:
             }
             ESP_LOGI(TAG, "I2C scan: 0x%02X", address);
             ++count;
+            // 扫描使用 7 位地址，esp_codec_dev 使用包含读写位的地址。
+            dac_found |= address == (ES8311_CODEC_DEFAULT_ADDR >> 1);
+            adc_found |= address == (ES7210_CODEC_DEFAULT_ADDR >> 1);
             found_23 = found_23 || address == 0x23;
             found_44 = found_44 || address == 0x44;
             found_5c = found_5c || address == 0x5C;
             found_6b = found_6b || address == 0x6B;
         }
         ESP_LOGI(TAG, "I2C scan done: %d device(s)", count);
+        if (!dac_found || !adc_found) {
+            ESP_LOGW(TAG, "音频 I2C 探测 ES8311=%d ES7210=%d", dac_found, adc_found);
+        }
         if (found_23) {
             ESP_LOGI(TAG, "BH1750 探测：0x23 命中");
         } else if (found_5c) {
@@ -1345,12 +1353,12 @@ private:
 public:
     CarRobotBoard() : boot_button_(BOOT_BUTTON_GPIO) {
         boot_us_ = esp_timer_get_time();
-        // 功放使能：MAX98357A 的 SD 脚，拉高才出声
+        // 先关闭 NS4150B，随后由 ES8311 驱动按播放状态控制。
         gpio_config_t pa = {};
         pa.pin_bit_mask = 1ULL << AUDIO_CODEC_PA_PIN;
         pa.mode = GPIO_MODE_OUTPUT;
         gpio_config(&pa);
-        gpio_set_level(AUDIO_CODEC_PA_PIN, 1);
+        gpio_set_level(AUDIO_CODEC_PA_PIN, 0);
 
         InitializeI2c();
         InitializeSpi();
@@ -1418,11 +1426,12 @@ public:
 
     AudioCodec* GetAudioCodec() override {
         static CarRobotAudioCodec audio_codec(
-            AUDIO_INPUT_SAMPLE_RATE, AUDIO_OUTPUT_SAMPLE_RATE,
-            AUDIO_I2S_SPK_GPIO_BCLK, AUDIO_I2S_SPK_GPIO_LRCK, AUDIO_I2S_SPK_GPIO_DOUT,
-            I2S_STD_SLOT_LEFT,
-            AUDIO_I2S_MIC_GPIO_SCK, AUDIO_I2S_MIC_GPIO_WS, AUDIO_I2S_MIC_GPIO_DIN,
-            I2S_STD_SLOT_BOTH);   // 双麦左右分列，用来做声源定位
+            sensor_bus_, AUDIO_INPUT_SAMPLE_RATE, AUDIO_OUTPUT_SAMPLE_RATE,
+            AUDIO_I2S_MCLK, AUDIO_I2S_BCLK, AUDIO_I2S_WS, AUDIO_I2S_DOUT, AUDIO_I2S_DIN,
+            AUDIO_CODEC_PA_PIN, ES8311_CODEC_DEFAULT_ADDR, ES7210_CODEC_DEFAULT_ADDR,
+            /*input_reference=*/false, /*input_gain=*/30.0f,
+            /*reference_gain_channel=*/-1, /*reference_gain=*/0.0f,
+            /*pa_voltage=*/5.0f, /*dual_mic=*/true);
         return &audio_codec;
     }
 

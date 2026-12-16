@@ -2,6 +2,7 @@
 #define _NO_AUDIO_CODEC_H
 
 #include "audio_codec.h"
+#include "stereo_mic_mixer.h"
 
 #include <driver/gpio.h>
 #include <driver/i2s_pdm.h>
@@ -12,13 +13,7 @@ protected:
     std::mutex data_if_mutex_;
     // 麦克风走左右双声道时，Read 收到的是交织数据，需要自己降混成单声道
     bool stereo_input_ = false;
-    // 各声道自己的安静电平，用来抵消两只麦的灵敏度差异
-    float floor_left_ = 100;
-    float floor_right_ = 100;
-    bool floors_ready_ = false;
-    int warmup_ = 0;
-    int32_t prev_left_ = 0;
-    int32_t prev_right_ = 0;
+    StereoMicMixer mixer_;
 
     virtual int Write(const int16_t* data, int samples) override;
     virtual int Read(int16_t* dest, int samples) override;

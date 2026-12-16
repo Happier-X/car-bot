@@ -10,7 +10,9 @@ BoxAudioCodec::BoxAudioCodec(void* i2c_master_handle, int input_sample_rate, int
                              gpio_num_t mclk, gpio_num_t bclk, gpio_num_t ws, gpio_num_t dout,
                              gpio_num_t din, gpio_num_t pa_pin, uint8_t es8311_addr,
                              uint8_t es7210_addr, bool input_reference, float input_gain,
-                             int reference_gain_channel, float reference_gain, float pa_voltage) {
+                             int reference_gain_channel, float reference_gain, float pa_voltage, bool dual_mic) {
+    assert(!(dual_mic && input_reference));
+    dual_mic_ = dual_mic;
     duplex_ = true;                              // 是否双工
     input_reference_ = input_reference;          // 是否使用参考输入，实现回声消除
     input_channels_ = input_reference_ ? 2 : 1;  // 输入通道数
@@ -69,7 +71,10 @@ BoxAudioCodec::BoxAudioCodec(void* i2c_master_handle, int input_sample_rate, int
 
     es7210_codec_cfg_t es7210_cfg = {};
     es7210_cfg.ctrl_if = in_ctrl_if_;
-    es7210_cfg.mic_selected = ES7210_SEL_MIC1 | ES7210_SEL_MIC2 | ES7210_SEL_MIC3 | ES7210_SEL_MIC4;
+    es7210_cfg.mic_selected = ES7210_SEL_MIC1 | ES7210_SEL_MIC2;
+    if (!dual_mic_) {
+        es7210_cfg.mic_selected |= ES7210_SEL_MIC3 | ES7210_SEL_MIC4;
+    }
     in_codec_if_ = es7210_codec_new(&es7210_cfg);
     assert(in_codec_if_ != NULL);
 
@@ -179,10 +184,25 @@ void BoxAudioCodec::CreateDuplexChannels(gpio_num_t mclk, gpio_num_t bclk, gpio_
     };
 
     ESP_ERROR_CHECK(i2s_channel_init_std_mode(tx_handle_, &std_cfg));
-    ESP_ERROR_CHECK(i2s_channel_init_tdm_mode(rx_handle_, &tdm_cfg));
+    if (dual_mic_) {
+        // 两路输入与 DAC 共用 MCLK、BCLK 和 WS，均采用标准 I2S。
+        std_cfg.gpio_cfg.dout = I2S_GPIO_UNUSED;
+        std_cfg.gpio_cfg.din = din;
+        ESP_ERROR_CHECK(i2s_channel_init_std_mode(rx_handle_, &std_cfg));
+    } else {
+        ESP_ERROR_CHECK(i2s_channel_init_tdm_mode(rx_handle_, &tdm_cfg));
+    }
     ESP_ERROR_CHECK(i2s_channel_enable(tx_handle_));
     ESP_ERROR_CHECK(i2s_channel_enable(rx_handle_));
     ESP_LOGI(TAG, "Duplex channels created");
+}
+
+void BoxAudioCodec::SetRuntimeVolume(int volume) {
+    std::lock_guard<std::mutex> lock(data_if_mutex_);
+    if (output_enabled_) {
+        ESP_ERROR_CHECK(esp_codec_dev_set_out_vol(output_dev_, volume));
+    }
+    output_volume_ = volume;
 }
 
 void BoxAudioCodec::SetOutputVolume(int volume) {
@@ -198,17 +218,17 @@ void BoxAudioCodec::EnableInput(bool enable) {
     if (enable) {
         esp_codec_dev_sample_info_t fs = {
             .bits_per_sample = 16,
-            .channel = 4,
+            .channel = static_cast<uint8_t>(dual_mic_ ? 2 : 4),
             .channel_mask = ESP_CODEC_DEV_MAKE_CHANNEL_MASK(0),
             .sample_rate = (uint32_t)output_sample_rate_,
             .mclk_multiple = 0,
         };
-        if (input_reference_) {
+        if (input_reference_ || dual_mic_) {
             fs.channel_mask |= ESP_CODEC_DEV_MAKE_CHANNEL_MASK(1);
         }
         ESP_ERROR_CHECK(esp_codec_dev_open(input_dev_, &fs));
         ESP_ERROR_CHECK(esp_codec_dev_set_in_channel_gain(
-            input_dev_, ESP_CODEC_DEV_MAKE_CHANNEL_MASK(0), input_gain_));
+            input_dev_, dual_mic_ ? fs.channel_mask : ESP_CODEC_DEV_MAKE_CHANNEL_MASK(0), input_gain_));
         if (input_reference_ && reference_gain_channel_ >= 0) {
             // ES7210 gain masks use physical MIC numbering, which differs
             // from the TDM slot order (MIC1, MIC3, MIC2, MIC4).
@@ -245,6 +265,14 @@ void BoxAudioCodec::EnableOutput(bool enable) {
 }
 
 int BoxAudioCodec::Read(int16_t* dest, int samples) {
+    if (dual_mic_) {
+        if (!input_enabled_ || samples <= 0) return 0;
+        stereo_.resize(2 * samples);
+        if (esp_codec_dev_read(input_dev_, stereo_.data(), stereo_.size() * sizeof(int16_t)) != ESP_OK) {
+            return 0;
+        }
+        return mixer_.Mix<0>(stereo_.data(), dest, samples, mic_balance_);
+    }
     if (input_enabled_) {
         ESP_ERROR_CHECK_WITHOUT_ABORT(esp_codec_dev_read(input_dev_, (void*)dest, samples * sizeof(int16_t)));
     }
