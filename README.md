@@ -1,6 +1,12 @@
 # car-bot · 车载桌面机器人
 
-## 单轴全面屏研发版
+## 当前方向 · 车载喵伴
+
+[首版方案与适配清单](documents/2026-12-16-车载喵伴.md) · [喵伴板级代码](firmware/xiaozhi-esp32/main/boards/espressif/esp-vocat/)
+
+优先复用 ESP-VoCat 本体、原版表情和旋转底座，开发免胶屏挂和圆形 AMOLED 适配。**处于选型阶段，暂停旧双板打样。**
+
+## 历史方案 · 单轴全面屏研发版
 
 [桌面与屏挂结构](cad/README.md) · [试装与电路验证](documents/2026-12-15-Yaw/README.md) · [单轴控制固件](firmware/pcb2-neck/direct3205/README.md)
 
