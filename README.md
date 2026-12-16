@@ -1,10 +1,10 @@
 # car-bot · 车载桌面机器人
 
-## 当前方向 · 车载喵伴
+## 车载喵伴 · ESP-VoCat-S31
 
-[首版方案与适配清单](documents/2026-12-16-车载喵伴.md) · [喵伴板级代码](firmware/xiaozhi-esp32/main/boards/espressif/esp-vocat/)
+[首版方案与适配清单](documents/2026-12-16-车载喵伴.md) · [乐鑫 S31 核心板、模型与参考固件](https://oshwhub.com/esp-college/project_fqjutmff)
 
-优先复用 ESP-VoCat 本体、原版表情和旋转底座，开发免胶屏挂和圆形 AMOLED 适配。**处于选型阶段，暂停旧双板打样。**
+主控选用 ESP32-S31-WROOM-1，音频采用 ES8389。首版沿用喵伴原屏、原版表情及旋转底座，后续适配免胶屏挂和圆形 AMOLED。**仓库内的 esp-vocat 固件仅适用于 S3。S31 板级移植尚未完成，旧双板暂停打样。**
 
 ## 历史方案 · 单轴全面屏研发版
 
