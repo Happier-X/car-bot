@@ -13,18 +13,27 @@
     "reference": "PCB1-netlist.csv",
     "netlistDifferences": [],
     "linesPerLayer": {
-      "2": 452,
-      "1": 424,
+      "2": 459,
+      "1": 426,
       "16": 120,
       "15": 138
     },
-    "vias": 273,
+    "vias": 269,
     "mountRevision": {
       "method": "pcb_Drc.checkDetailed",
       "state": "passed",
       "totalCount": 0,
       "npth": 2,
-      "regions": 3
+      "regions": 4,
+      "strictDrc": [],
+      "nearestPadMm": [
+        2.52,
+        2.976
+      ],
+      "nearestTrackOrViaMm": [
+        2.5,
+        3.012
+      ]
     }
   },
   {
